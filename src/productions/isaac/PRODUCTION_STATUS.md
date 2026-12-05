@@ -65,3 +65,5 @@ V1 files (`Isaac.tsx`, `scenes/`, `three.tsx`, `master.*`) are not modified; V2 
 **Render (resumable)**
 `COMP=IsaacDarkestSecretsV2 OUTDIR=out/isaac-v2 MASTER=public/productions/isaac/audio/master_v2.wav NAME=the-darkest-secrets-of-the-binding-of-isaac-v2 bash scripts/isaac-render.sh`
 Review stills: `COMP=IsaacDarkestSecretsV2 node scripts/isaac-stills.mjs <dir> c3d+450 …` (after `npx remotion bundle --out-dir=build`).
+
+**V2 render complete** (2026-12-05): `out/isaac-v2/the-darkest-secrets-of-the-binding-of-isaac-v2.mp4`, 630.37 s, 18,911 frames, H.264 1920×1080 30 fps + AAC 320k 48 kHz, 435 MB (gitignored; re-render with the command above).
