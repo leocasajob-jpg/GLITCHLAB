@@ -1,0 +1,58 @@
+[
+ {"id":"c0a","ch":0,"lines":["In November 2015, people who played a video game went looking for it in the real world.","Not online. In a California beach town. With shovels."]},
+ {"id":"c0b","ch":0,"lines":["Somewhere under the dirt was a character who did not exist anywhere in the game's code.","No file to datamine. No hidden switch to flip.","Just a hole in the ground, and a crowd of strangers who had decided, together, to dig."]},
+ {"id":"c0c","ch":0,"lines":["To understand how a game about a crying child ended in an actual excavation, you have to start with a ghost."]},
+ {"id":"t0","ch":0,"title":true,"lines":[]},
+
+ {"id":"h1","ch":1,"card":true,"lines":[]},
+ {"id":"c1a","ch":1,"lines":["The Binding of Isaac: Rebirth launched on November 4th, 2014.","Hidden inside it was a character Edmund McMillen clearly meant to stay hidden for a long time.","The Lost."]},
+ {"id":"c1b","ch":1,"lines":["A ghost. No health to speak of. One hit, and the run is over.","And the way to unlock him was designed to sound like a rumor whispered across a playground."]},
+ {"id":"c1c","ch":1,"lines":["Die as Isaac, to a Mulliboom, in the first chapter.","Die as Magdalene, to your own bomb, in the caves.","Die as Judas, crushed under Mom's Foot.","Die as Azazel, killed by Satan himself.","Four deaths, in order. Each one deliberate."]},
+ {"id":"c1d","ch":1,"lines":["The hints were scattered as fragments: jigsaw pieces on Isaac's last will.","Putting them together was meant to be a shared effort, thousands of players comparing notes, slowly rebuilding a ritual."]},
+ {"id":"c1e","ch":1,"lines":["That is not what happened.","Dataminers opened the game files and pulled the answer out within days."]},
+ {"id":"c1f","ch":1,"lines":["In an interview with Vinesauce, McMillen and Nicalis's Tyrone Rodriguez called it disheartening.","McMillen later pushed back on the idea that he had been angry.","But what he did next speaks for itself.","He never hid a secret the same way again."]},
+
+ {"id":"h2","ch":2,"card":true,"lines":[]},
+ {"id":"c2a","ch":2,"lines":["Afterbirth arrived on October 30th, 2015.","This time, the biggest reward was not hidden in the code.","It wasn't in the code at all."]},
+ {"id":"c2b","ch":2,"lines":["Players noticed that the new donation machine in Greed Mode stopped at one hundred and nine coins, and refused to take any more.","One, oh, nine became an obsession.","It even turned up at the end of a download code McMillen tweeted for someone special."]},
+ {"id":"c2c","ch":2,"lines":["Years later, McMillen explained the freeze was a bug.","The unlocks were missing from the day-one build, and the team joked that it was part of the puzzle.","But in 2015, nobody knew that. And the number kept pulling the hunt forward."]},
+ {"id":"c2d","ch":2,"lines":["Then McMillen started tweeting riddles.","One read: we almost revealed more evil, right?","Take the first letters.","Warmer."]},
+ {"id":"c2e","ch":2,"lines":["Another mentioned People Are Strange, the song that opens The Lost Boys.","A vampire film set on the boardwalk of Santa Cruz, California."]},
+ {"id":"c2f","ch":2,"lines":["On November 13th, a Reddit user's brother went to the spot the clues pointed to.","Taped up in the real world was a missing poster, matching the one players knew from inside the game.","At the bottom, a phone number with its last three digits torn away.","The community filled them in. One. Oh. Nine."]},
+ {"id":"c2g","ch":2,"lines":["The trail ended underground.","People brought shovels, and someone dug up a small doll of a brand new character.","The Keeper.","McMillen would later sum it up in a single line: that crazy ARG that ended with someone digging up the Keeper."]},
+ {"id":"c2h","ch":2,"lines":["Only then did a patch add the Keeper to the game, unlocked through the same machine that had started it all.","The Lost was pulled out of the files in days.","The Keeper had to be pulled out of the earth."]},
+
+ {"id":"h3","ch":3,"card":true,"lines":[]},
+ {"id":"c3a","ch":3,"lines":["That idea, that the game is hiding something just beneath you, runs through every layer of Isaac."]},
+ {"id":"c3b","ch":3,"lines":["Some walls hide secret rooms. Some floors hide crawlspaces.","And once in a while, a door leads somewhere that shouldn't exist at all.","A scrambled room of stray items, named after one of gaming's strangest lines.","I am error."]},
+ {"id":"c3c","ch":3,"lines":["Even time is a secret.","Beat the heart of the Womb fast enough, and a blue door opens to a floor called Blue Womb, and to Hush.","Take too long, and you'll never know it was there."]},
+ {"id":"c3d","ch":3,"lines":["Repentance pushed it further.","Use a Red Key on the edge of the map, and you can tear open rooms that were never meant to exist.","Red rooms, spilling off the grid. Sometimes leading to an Ultra Secret Room, bathed in red light."]},
+
+ {"id":"h4","ch":4,"card":true,"lines":[]},
+ {"id":"c4a","ch":4,"lines":["Repentance launched on March 31st, 2021, built in part from the fan expansion Antibirth.","And at the end of its new path, it finally sends Isaac back to the place every run had been running from.","Home."]},
+ {"id":"c4b","ch":4,"lines":["The first time you get there, the chest in Mom's bedroom gives you a Red Key.","Use it on the hallway wall, and a closet opens that was never on any map."]},
+ {"id":"c4c","ch":4,"lines":["Inside is the character you're playing. Only, wrong.","A tainted version. Damaged. Rebuilt around new rules.","Touch them, and they're yours.","Seventeen of them, one for every character in the game."]},
+ {"id":"c4d","ch":4,"lines":["The Lost has a tainted form. So does the Keeper.","The two characters who once had to be dragged out of the files, and out of the ground, return one last time, from behind a hidden door in a child's house."]},
+
+ {"id":"h5","ch":5,"card":true,"lines":[]},
+ {"id":"c5a","ch":5,"lines":["So why does this game keep hiding things in walls, in closets, in the dark?","Part of the answer is in its title."]},
+ {"id":"c5b","ch":5,"lines":["In Genesis, God commands Abraham to sacrifice his son, Isaac, and stops him at the last moment.","McMillen's game opens with a mother watching Christian broadcasts on television, who hears a voice from above.","First, it tells her that her son has been corrupted by sin.","Then, it asks for him."]},
+ {"id":"c5c","ch":5,"lines":["McMillen has never been coy about where that came from.","He has talked about growing up between Catholic and born-again Christian relatives.","And he has said that most of the game's themes of violence came from his Catholic upbringing, adding that, in a lot of ways, he loved that part of it."]},
+ {"id":"c5d","ch":5,"lines":["He wanted to talk about religion, in his words, with dark humor and satire.","The basement is full of both.","But under the jokes is something much less funny.","A child hiding from the adults he loves, in a house he can't escape, turning his fear into monsters."]},
+ {"id":"c5e","ch":5,"lines":["That last part is interpretation.","The game rarely says anything outright. It lets you find it."]},
+
+ {"id":"h6","ch":6,"card":true,"lines":[]},
+ {"id":"c6a","ch":6,"lines":["And in Repentance, there's one last thing to find.","Push through Home, and the television itself turns on you.","Dogma. A static-born angel, rising out of the screen that started it all."]},
+ {"id":"c6b","ch":6,"lines":["Many players read Dogma as the game finally putting a face on the broadcasts that consumed Isaac's mother.","The game never says it out loud. But it's hard to unsee."]},
+ {"id":"c6c","ch":6,"lines":["Beyond it waits The Beast, the final boss of the entire series, flanked by the Four Horsemen in their ultra forms.","McMillen has said this ending, along with Dogma and the Tainted characters, was first set aside for a possible sequel."]},
+ {"id":"c6d","ch":6,"lines":["Then, at the climax, the narrator's voice changes.","It's Isaac's father. McMillen has confirmed the narrator is him.","He asks Isaac if this is really how he wants the story to end.","Half asleep, Isaac says no.","And the story begins again, toward somewhere warmer."]},
+ {"id":"c6e","ch":6,"lines":["The last line echoes the narration that opens the game, the words players had heard thousands of times.","Every run, it suggests, was a story told at a bedside.","Whether Isaac was alive to hear it, the game has never answered.","Players are still arguing."]},
+
+ {"id":"h7","ch":7,"card":true,"lines":[]},
+ {"id":"c7a","ch":7,"lines":["Put it all together, and a pattern appears.","A ghost, unlocked by dying on purpose.","A character who only existed after strangers dug him out of the ground.","A key that opens a closet in your own house.","And a father who finally admits he's the one telling the story."]},
+ {"id":"c7b","ch":7,"lines":["Isaac is a game built around secrets, perhaps because it's a game about a child who couldn't say what was happening to him.","The truth is always one wall away.","You just have to be willing to blow it open."]},
+ {"id":"c7c","ch":7,"lines":["Years later, McMillen made a card for his Four Souls board game: the Keeper's resting place.","A hole in the ground in California is part of the canon now."]},
+ {"id":"c7d","ch":7,"lines":["If you like digging this deep into the games you love, subscribe to GLITCHLAB.","There are more buried things to find."]},
+ {"id":"c7e","ch":7,"lines":["The basement always went deeper than it looked."]},
+ {"id":"end","ch":7,"end":true,"lines":[]}
+]

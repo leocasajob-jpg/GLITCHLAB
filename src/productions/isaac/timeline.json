@@ -1,0 +1,1085 @@
+{
+ "fps": 30,
+ "total": 18911,
+ "segs": [
+  {
+   "id": "c0a",
+   "ch": 0,
+   "from": 0,
+   "lines": [
+    {
+     "key": "c0a_00",
+     "text": "In November 2015, people who played a video game went looking for it in the real world.",
+     "at": 12,
+     "dur": 187
+    },
+    {
+     "key": "c0a_01",
+     "text": "Not online. In a California beach town. With shovels.",
+     "at": 218,
+     "dur": 105
+    }
+   ],
+   "dur": 339
+  },
+  {
+   "id": "c0b",
+   "ch": 0,
+   "from": 339,
+   "lines": [
+    {
+     "key": "c0b_00",
+     "text": "Somewhere under the dirt was a character who did not exist anywhere in the game's code.",
+     "at": 12,
+     "dur": 163
+    },
+    {
+     "key": "c0b_01",
+     "text": "No file to datamine. No hidden switch to flip.",
+     "at": 186,
+     "dur": 104
+    },
+    {
+     "key": "c0b_02",
+     "text": "Just a hole in the ground, and a crowd of strangers who had decided, together, to dig.",
+     "at": 307,
+     "dur": 162
+    }
+   ],
+   "dur": 485
+  },
+  {
+   "id": "c0c",
+   "ch": 0,
+   "from": 824,
+   "lines": [
+    {
+     "key": "c0c_00",
+     "text": "To understand how a game about a crying child ended in an actual excavation, you have to start with a ghost.",
+     "at": 12,
+     "dur": 215
+    }
+   ],
+   "dur": 267
+  },
+  {
+   "id": "t0",
+   "ch": 0,
+   "from": 1091,
+   "lines": [],
+   "dur": 210
+  },
+  {
+   "id": "h1",
+   "ch": 1,
+   "from": 1301,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c1a",
+   "ch": 1,
+   "from": 1421,
+   "lines": [
+    {
+     "key": "c1a_00",
+     "text": "The Binding of Isaac: Rebirth launched on November 4th, 2014.",
+     "at": 12,
+     "dur": 159
+    },
+    {
+     "key": "c1a_01",
+     "text": "Hidden inside it was a character Edmund McMillen clearly meant to stay hidden for a long time.",
+     "at": 182,
+     "dur": 189
+    },
+    {
+     "key": "c1a_02",
+     "text": "The Lost.",
+     "at": 404,
+     "dur": 29
+    }
+   ],
+   "dur": 449
+  },
+  {
+   "id": "c1b",
+   "ch": 1,
+   "from": 1870,
+   "lines": [
+    {
+     "key": "c1b_00",
+     "text": "A ghost. No health to speak of. One hit, and the run is over.",
+     "at": 12,
+     "dur": 125
+    },
+    {
+     "key": "c1b_01",
+     "text": "And the way to unlock him was designed to sound like a rumor whispered across a playground.",
+     "at": 154,
+     "dur": 177
+    }
+   ],
+   "dur": 347
+  },
+  {
+   "id": "c1c",
+   "ch": 1,
+   "from": 2217,
+   "lines": [
+    {
+     "key": "c1c_00",
+     "text": "Die as Isaac, to a Mulliboom, in the first chapter.",
+     "at": 12,
+     "dur": 104
+    },
+    {
+     "key": "c1c_01",
+     "text": "Die as Magdalene, to your own bomb, in the caves.",
+     "at": 127,
+     "dur": 100
+    },
+    {
+     "key": "c1c_02",
+     "text": "Die as Judas, crushed under Mom's Foot.",
+     "at": 238,
+     "dur": 82
+    },
+    {
+     "key": "c1c_03",
+     "text": "Die as Azazel, killed by Satan himself.",
+     "at": 331,
+     "dur": 96
+    },
+    {
+     "key": "c1c_04",
+     "text": "Four deaths, in order. Each one deliberate.",
+     "at": 452,
+     "dur": 84
+    }
+   ],
+   "dur": 552
+  },
+  {
+   "id": "c1d",
+   "ch": 1,
+   "from": 2769,
+   "lines": [
+    {
+     "key": "c1d_00",
+     "text": "The hints were scattered as fragments: jigsaw pieces on Isaac's last will.",
+     "at": 12,
+     "dur": 144
+    },
+    {
+     "key": "c1d_01",
+     "text": "Putting them together was meant to be a shared effort, thousands of players comparing notes, slowly rebuilding a ritual.",
+     "at": 167,
+     "dur": 230
+    }
+   ],
+   "dur": 413
+  },
+  {
+   "id": "c1e",
+   "ch": 1,
+   "from": 3182,
+   "lines": [
+    {
+     "key": "c1e_00",
+     "text": "That is not what happened.",
+     "at": 12,
+     "dur": 52
+    },
+    {
+     "key": "c1e_01",
+     "text": "Dataminers opened the game files and pulled the answer out within days.",
+     "at": 85,
+     "dur": 141
+    }
+   ],
+   "dur": 242
+  },
+  {
+   "id": "c1f",
+   "ch": 1,
+   "from": 3424,
+   "lines": [
+    {
+     "key": "c1f_00",
+     "text": "In an interview with Vinesauce, McMillen and Nicalis's Tyrone Rodriguez called it disheartening.",
+     "at": 12,
+     "dur": 187
+    },
+    {
+     "key": "c1f_01",
+     "text": "McMillen later pushed back on the idea that he had been angry.",
+     "at": 210,
+     "dur": 116
+    },
+    {
+     "key": "c1f_02",
+     "text": "But what he did next speaks for itself.",
+     "at": 337,
+     "dur": 73
+    },
+    {
+     "key": "c1f_03",
+     "text": "He never hid a secret the same way again.",
+     "at": 435,
+     "dur": 74
+    }
+   ],
+   "dur": 549
+  },
+  {
+   "id": "h2",
+   "ch": 2,
+   "from": 3973,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c2a",
+   "ch": 2,
+   "from": 4093,
+   "lines": [
+    {
+     "key": "c2a_00",
+     "text": "Afterbirth arrived on October 30th, 2015.",
+     "at": 12,
+     "dur": 129
+    },
+    {
+     "key": "c2a_01",
+     "text": "This time, the biggest reward was not hidden in the code.",
+     "at": 152,
+     "dur": 107
+    },
+    {
+     "key": "c2a_02",
+     "text": "It wasn't in the code at all.",
+     "at": 284,
+     "dur": 55
+    }
+   ],
+   "dur": 355
+  },
+  {
+   "id": "c2b",
+   "ch": 2,
+   "from": 4448,
+   "lines": [
+    {
+     "key": "c2b_00",
+     "text": "Players noticed that the new donation machine in Greed Mode stopped at one hundred and nine coins, and refused to take any more.",
+     "at": 12,
+     "dur": 255
+    },
+    {
+     "key": "c2b_01",
+     "text": "One, oh, nine became an obsession.",
+     "at": 278,
+     "dur": 77
+    },
+    {
+     "key": "c2b_02",
+     "text": "It even turned up at the end of a download code McMillen tweeted for someone special.",
+     "at": 366,
+     "dur": 169
+    }
+   ],
+   "dur": 551
+  },
+  {
+   "id": "c2c",
+   "ch": 2,
+   "from": 4999,
+   "lines": [
+    {
+     "key": "c2c_00",
+     "text": "Years later, McMillen explained the freeze was a bug.",
+     "at": 12,
+     "dur": 103
+    },
+    {
+     "key": "c2c_01",
+     "text": "The unlocks were missing from the day-one build, and the team joked that it was part of the puzzle.",
+     "at": 126,
+     "dur": 171
+    },
+    {
+     "key": "c2c_02",
+     "text": "But in 2015, nobody knew that. And the number kept pulling the hunt forward.",
+     "at": 308,
+     "dur": 168
+    }
+   ],
+   "dur": 492
+  },
+  {
+   "id": "c2d",
+   "ch": 2,
+   "from": 5491,
+   "lines": [
+    {
+     "key": "c2d_00",
+     "text": "Then McMillen started tweeting riddles.",
+     "at": 12,
+     "dur": 69
+    },
+    {
+     "key": "c2d_01",
+     "text": "One read: we almost revealed more evil, right?",
+     "at": 92,
+     "dur": 102
+    },
+    {
+     "key": "c2d_02",
+     "text": "Take the first letters.",
+     "at": 219,
+     "dur": 48
+    },
+    {
+     "key": "c2d_03",
+     "text": "Warmer.",
+     "at": 304,
+     "dur": 27
+    }
+   ],
+   "dur": 347
+  },
+  {
+   "id": "c2e",
+   "ch": 2,
+   "from": 5838,
+   "lines": [
+    {
+     "key": "c2e_00",
+     "text": "Another mentioned People Are Strange, the song that opens The Lost Boys.",
+     "at": 12,
+     "dur": 150
+    },
+    {
+     "key": "c2e_01",
+     "text": "A vampire film set on the boardwalk of Santa Cruz, California.",
+     "at": 173,
+     "dur": 138
+    }
+   ],
+   "dur": 327
+  },
+  {
+   "id": "c2f",
+   "ch": 2,
+   "from": 6165,
+   "lines": [
+    {
+     "key": "c2f_00",
+     "text": "On November 13th, a Reddit user's brother went to the spot the clues pointed to.",
+     "at": 12,
+     "dur": 166
+    },
+    {
+     "key": "c2f_01",
+     "text": "Taped up in the real world was a missing poster, matching the one players knew from inside the game.",
+     "at": 189,
+     "dur": 190
+    },
+    {
+     "key": "c2f_02",
+     "text": "At the bottom, a phone number with its last three digits torn away.",
+     "at": 390,
+     "dur": 124
+    },
+    {
+     "key": "c2f_03",
+     "text": "The community filled them in. One. Oh. Nine.",
+     "at": 539,
+     "dur": 93
+    }
+   ],
+   "dur": 648
+  },
+  {
+   "id": "c2g",
+   "ch": 2,
+   "from": 6813,
+   "lines": [
+    {
+     "key": "c2g_00",
+     "text": "The trail ended underground.",
+     "at": 12,
+     "dur": 64
+    },
+    {
+     "key": "c2g_01",
+     "text": "People brought shovels, and someone dug up a small doll of a brand new character.",
+     "at": 97,
+     "dur": 148
+    },
+    {
+     "key": "c2g_02",
+     "text": "The Keeper.",
+     "at": 278,
+     "dur": 30
+    },
+    {
+     "key": "c2g_03",
+     "text": "McMillen would later sum it up in a single line: that crazy ARG that ended with someone digging up the Keeper.",
+     "at": 329,
+     "dur": 225
+    }
+   ],
+   "dur": 570
+  },
+  {
+   "id": "c2h",
+   "ch": 2,
+   "from": 7383,
+   "lines": [
+    {
+     "key": "c2h_00",
+     "text": "Only then did a patch add the Keeper to the game, unlocked through the same machine that had started it all.",
+     "at": 12,
+     "dur": 191
+    },
+    {
+     "key": "c2h_01",
+     "text": "The Lost was pulled out of the files in days.",
+     "at": 214,
+     "dur": 80
+    },
+    {
+     "key": "c2h_02",
+     "text": "The Keeper had to be pulled out of the earth.",
+     "at": 317,
+     "dur": 73
+    }
+   ],
+   "dur": 430
+  },
+  {
+   "id": "h3",
+   "ch": 3,
+   "from": 7813,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c3a",
+   "ch": 3,
+   "from": 7933,
+   "lines": [
+    {
+     "key": "c3a_00",
+     "text": "That idea, that the game is hiding something just beneath you, runs through every layer of Isaac.",
+     "at": 12,
+     "dur": 187
+    }
+   ],
+   "dur": 215
+  },
+  {
+   "id": "c3b",
+   "ch": 3,
+   "from": 8148,
+   "lines": [
+    {
+     "key": "c3b_00",
+     "text": "Some walls hide secret rooms. Some floors hide crawlspaces.",
+     "at": 12,
+     "dur": 134
+    },
+    {
+     "key": "c3b_01",
+     "text": "And once in a while, a door leads somewhere that shouldn't exist at all.",
+     "at": 157,
+     "dur": 132
+    },
+    {
+     "key": "c3b_02",
+     "text": "A scrambled room of stray items, named after one of gaming's strangest lines.",
+     "at": 300,
+     "dur": 162
+    },
+    {
+     "key": "c3b_03",
+     "text": "I am error.",
+     "at": 493,
+     "dur": 38
+    }
+   ],
+   "dur": 547
+  },
+  {
+   "id": "c3c",
+   "ch": 3,
+   "from": 8695,
+   "lines": [
+    {
+     "key": "c3c_00",
+     "text": "Even time is a secret.",
+     "at": 12,
+     "dur": 59
+    },
+    {
+     "key": "c3c_01",
+     "text": "Beat the heart of the Womb fast enough, and a blue door opens to a floor called Blue Womb, and to Hush.",
+     "at": 82,
+     "dur": 205
+    },
+    {
+     "key": "c3c_02",
+     "text": "Take too long, and you'll never know it was there.",
+     "at": 308,
+     "dur": 86
+    }
+   ],
+   "dur": 410
+  },
+  {
+   "id": "c3d",
+   "ch": 3,
+   "from": 9105,
+   "lines": [
+    {
+     "key": "c3d_00",
+     "text": "Repentance pushed it further.",
+     "at": 12,
+     "dur": 56
+    },
+    {
+     "key": "c3d_01",
+     "text": "Use a Red Key on the edge of the map, and you can tear open rooms that were never meant to exist.",
+     "at": 79,
+     "dur": 182
+    },
+    {
+     "key": "c3d_02",
+     "text": "Red rooms, spilling off the grid. Sometimes leading to an Ultra Secret Room, bathed in red light.",
+     "at": 272,
+     "dur": 204
+    }
+   ],
+   "dur": 516
+  },
+  {
+   "id": "h4",
+   "ch": 4,
+   "from": 9621,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c4a",
+   "ch": 4,
+   "from": 9741,
+   "lines": [
+    {
+     "key": "c4a_00",
+     "text": "Repentance launched on March 31st, 2021, built in part from the fan expansion Antibirth.",
+     "at": 12,
+     "dur": 237
+    },
+    {
+     "key": "c4a_01",
+     "text": "And at the end of its new path, it finally sends Isaac back to the place every run had been running from.",
+     "at": 260,
+     "dur": 196
+    },
+    {
+     "key": "c4a_02",
+     "text": "Home.",
+     "at": 487,
+     "dur": 24
+    }
+   ],
+   "dur": 527
+  },
+  {
+   "id": "c4b",
+   "ch": 4,
+   "from": 10268,
+   "lines": [
+    {
+     "key": "c4b_00",
+     "text": "The first time you get there, the chest in Mom's bedroom gives you a Red Key.",
+     "at": 12,
+     "dur": 139
+    },
+    {
+     "key": "c4b_01",
+     "text": "Use it on the hallway wall, and a closet opens that was never on any map.",
+     "at": 162,
+     "dur": 154
+    }
+   ],
+   "dur": 332
+  },
+  {
+   "id": "c4c",
+   "ch": 4,
+   "from": 10600,
+   "lines": [
+    {
+     "key": "c4c_00",
+     "text": "Inside is the character you're playing. Only, wrong.",
+     "at": 12,
+     "dur": 104
+    },
+    {
+     "key": "c4c_01",
+     "text": "A tainted version. Damaged. Rebuilt around new rules.",
+     "at": 137,
+     "dur": 116
+    },
+    {
+     "key": "c4c_02",
+     "text": "Touch them, and they're yours.",
+     "at": 274,
+     "dur": 52
+    },
+    {
+     "key": "c4c_03",
+     "text": "Seventeen of them, one for every character in the game.",
+     "at": 337,
+     "dur": 109
+    }
+   ],
+   "dur": 462
+  },
+  {
+   "id": "c4d",
+   "ch": 4,
+   "from": 11062,
+   "lines": [
+    {
+     "key": "c4d_00",
+     "text": "The Lost has a tainted form. So does the Keeper.",
+     "at": 12,
+     "dur": 98
+    },
+    {
+     "key": "c4d_01",
+     "text": "The two characters who once had to be dragged out of the files, and out of the ground, return one last time, from behind a hidden door in a child's house.",
+     "at": 121,
+     "dur": 306
+    }
+   ],
+   "dur": 467
+  },
+  {
+   "id": "h5",
+   "ch": 5,
+   "from": 11529,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c5a",
+   "ch": 5,
+   "from": 11649,
+   "lines": [
+    {
+     "key": "c5a_00",
+     "text": "So why does this game keep hiding things in walls, in closets, in the dark?",
+     "at": 12,
+     "dur": 149
+    },
+    {
+     "key": "c5a_01",
+     "text": "Part of the answer is in its title.",
+     "at": 172,
+     "dur": 69
+    }
+   ],
+   "dur": 257
+  },
+  {
+   "id": "c5b",
+   "ch": 5,
+   "from": 11906,
+   "lines": [
+    {
+     "key": "c5b_00",
+     "text": "In Genesis, God commands Abraham to sacrifice his son, Isaac, and stops him at the last moment.",
+     "at": 12,
+     "dur": 211
+    },
+    {
+     "key": "c5b_01",
+     "text": "McMillen's game opens with a mother watching Christian broadcasts on television, who hears a voice from above.",
+     "at": 234,
+     "dur": 216
+    },
+    {
+     "key": "c5b_02",
+     "text": "First, it tells her that her son has been corrupted by sin.",
+     "at": 461,
+     "dur": 109
+    },
+    {
+     "key": "c5b_03",
+     "text": "Then, it asks for him.",
+     "at": 591,
+     "dur": 51
+    }
+   ],
+   "dur": 658
+  },
+  {
+   "id": "c5c",
+   "ch": 5,
+   "from": 12564,
+   "lines": [
+    {
+     "key": "c5c_00",
+     "text": "McMillen has never been coy about where that came from.",
+     "at": 12,
+     "dur": 104
+    },
+    {
+     "key": "c5c_01",
+     "text": "He has talked about growing up between Catholic and born-again Christian relatives.",
+     "at": 127,
+     "dur": 148
+    },
+    {
+     "key": "c5c_02",
+     "text": "And he has said that most of the game's themes of violence came from his Catholic upbringing, adding that, in a lot of ways, he loved that part of it.",
+     "at": 286,
+     "dur": 284
+    }
+   ],
+   "dur": 586
+  },
+  {
+   "id": "c5d",
+   "ch": 5,
+   "from": 13150,
+   "lines": [
+    {
+     "key": "c5d_00",
+     "text": "He wanted to talk about religion, in his words, with dark humor and satire.",
+     "at": 12,
+     "dur": 145
+    },
+    {
+     "key": "c5d_01",
+     "text": "The basement is full of both.",
+     "at": 168,
+     "dur": 54
+    },
+    {
+     "key": "c5d_02",
+     "text": "But under the jokes is something much less funny.",
+     "at": 241,
+     "dur": 95
+    },
+    {
+     "key": "c5d_03",
+     "text": "A child hiding from the adults he loves, in a house he can't escape, turning his fear into monsters.",
+     "at": 359,
+     "dur": 203
+    }
+   ],
+   "dur": 578
+  },
+  {
+   "id": "c5e",
+   "ch": 5,
+   "from": 13728,
+   "lines": [
+    {
+     "key": "c5e_00",
+     "text": "That last part is interpretation.",
+     "at": 12,
+     "dur": 73
+    },
+    {
+     "key": "c5e_01",
+     "text": "The game rarely says anything outright. It lets you find it.",
+     "at": 106,
+     "dur": 119
+    }
+   ],
+   "dur": 265
+  },
+  {
+   "id": "h6",
+   "ch": 6,
+   "from": 13993,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c6a",
+   "ch": 6,
+   "from": 14113,
+   "lines": [
+    {
+     "key": "c6a_00",
+     "text": "And in Repentance, there's one last thing to find.",
+     "at": 12,
+     "dur": 99
+    },
+    {
+     "key": "c6a_01",
+     "text": "Push through Home, and the television itself turns on you.",
+     "at": 122,
+     "dur": 111
+    },
+    {
+     "key": "c6a_02",
+     "text": "Dogma. A static-born angel, rising out of the screen that started it all.",
+     "at": 256,
+     "dur": 148
+    }
+   ],
+   "dur": 420
+  },
+  {
+   "id": "c6b",
+   "ch": 6,
+   "from": 14533,
+   "lines": [
+    {
+     "key": "c6b_00",
+     "text": "Many players read Dogma as the game finally putting a face on the broadcasts that consumed Isaac's mother.",
+     "at": 12,
+     "dur": 219
+    },
+    {
+     "key": "c6b_01",
+     "text": "The game never says it out loud. But it's hard to unsee.",
+     "at": 242,
+     "dur": 116
+    }
+   ],
+   "dur": 374
+  },
+  {
+   "id": "c6c",
+   "ch": 6,
+   "from": 14907,
+   "lines": [
+    {
+     "key": "c6c_00",
+     "text": "Beyond it waits The Beast, the final boss of the entire series, flanked by the Four Horsemen in their ultra forms.",
+     "at": 12,
+     "dur": 231
+    },
+    {
+     "key": "c6c_01",
+     "text": "McMillen has said this ending, along with Dogma and the Tainted characters, was first set aside for a possible sequel.",
+     "at": 254,
+     "dur": 237
+    }
+   ],
+   "dur": 507
+  },
+  {
+   "id": "c6d",
+   "ch": 6,
+   "from": 15414,
+   "lines": [
+    {
+     "key": "c6d_00",
+     "text": "Then, at the climax, the narrator's voice changes.",
+     "at": 12,
+     "dur": 98
+    },
+    {
+     "key": "c6d_01",
+     "text": "It's Isaac's father. McMillen has confirmed the narrator is him.",
+     "at": 137,
+     "dur": 137
+    },
+    {
+     "key": "c6d_02",
+     "text": "He asks Isaac if this is really how he wants the story to end.",
+     "at": 285,
+     "dur": 128
+    },
+    {
+     "key": "c6d_03",
+     "text": "Half asleep, Isaac says no.",
+     "at": 438,
+     "dur": 64
+    },
+    {
+     "key": "c6d_04",
+     "text": "And the story begins again, toward somewhere warmer.",
+     "at": 531,
+     "dur": 101
+    }
+   ],
+   "dur": 648
+  },
+  {
+   "id": "c6e",
+   "ch": 6,
+   "from": 16062,
+   "lines": [
+    {
+     "key": "c6e_00",
+     "text": "The last line echoes the narration that opens the game, the words players had heard thousands of times.",
+     "at": 12,
+     "dur": 204
+    },
+    {
+     "key": "c6e_01",
+     "text": "Every run, it suggests, was a story told at a bedside.",
+     "at": 227,
+     "dur": 119
+    },
+    {
+     "key": "c6e_02",
+     "text": "Whether Isaac was alive to hear it, the game has never answered.",
+     "at": 357,
+     "dur": 127
+    },
+    {
+     "key": "c6e_03",
+     "text": "Players are still arguing.",
+     "at": 511,
+     "dur": 57
+    }
+   ],
+   "dur": 608
+  },
+  {
+   "id": "h7",
+   "ch": 7,
+   "from": 16670,
+   "lines": [],
+   "dur": 120
+  },
+  {
+   "id": "c7a",
+   "ch": 7,
+   "from": 16790,
+   "lines": [
+    {
+     "key": "c7a_00",
+     "text": "Put it all together, and a pattern appears.",
+     "at": 12,
+     "dur": 76
+    },
+    {
+     "key": "c7a_01",
+     "text": "A ghost, unlocked by dying on purpose.",
+     "at": 107,
+     "dur": 82
+    },
+    {
+     "key": "c7a_02",
+     "text": "A character who only existed after strangers dug him out of the ground.",
+     "at": 200,
+     "dur": 144
+    },
+    {
+     "key": "c7a_03",
+     "text": "A key that opens a closet in your own house.",
+     "at": 355,
+     "dur": 86
+    },
+    {
+     "key": "c7a_04",
+     "text": "And a father who finally admits he's the one telling the story.",
+     "at": 452,
+     "dur": 124
+    }
+   ],
+   "dur": 592
+  },
+  {
+   "id": "c7b",
+   "ch": 7,
+   "from": 17382,
+   "lines": [
+    {
+     "key": "c7b_00",
+     "text": "Isaac is a game built around secrets, perhaps because it's a game about a child who couldn't say what was happening to him.",
+     "at": 12,
+     "dur": 231
+    },
+    {
+     "key": "c7b_01",
+     "text": "The truth is always one wall away.",
+     "at": 268,
+     "dur": 77
+    },
+    {
+     "key": "c7b_02",
+     "text": "You just have to be willing to blow it open.",
+     "at": 356,
+     "dur": 78
+    }
+   ],
+   "dur": 450
+  },
+  {
+   "id": "c7c",
+   "ch": 7,
+   "from": 17832,
+   "lines": [
+    {
+     "key": "c7c_00",
+     "text": "Years later, McMillen made a card for his Four Souls board game: the Keeper's resting place.",
+     "at": 12,
+     "dur": 187
+    },
+    {
+     "key": "c7c_01",
+     "text": "A hole in the ground in California is part of the canon now.",
+     "at": 210,
+     "dur": 125
+    }
+   ],
+   "dur": 351
+  },
+  {
+   "id": "c7d",
+   "ch": 7,
+   "from": 18183,
+   "lines": [
+    {
+     "key": "c7d_00",
+     "text": "If you like digging this deep into the games you love, subscribe to GLITCHLAB.",
+     "at": 12,
+     "dur": 143
+    },
+    {
+     "key": "c7d_01",
+     "text": "There are more buried things to find.",
+     "at": 166,
+     "dur": 65
+    }
+   ],
+   "dur": 247
+  },
+  {
+   "id": "c7e",
+   "ch": 7,
+   "from": 18430,
+   "lines": [
+    {
+     "key": "c7e_00",
+     "text": "The basement always went deeper than it looked.",
+     "at": 32,
+     "dur": 79
+    }
+   ],
+   "dur": 151
+  },
+  {
+   "id": "end",
+   "ch": 7,
+   "from": 18581,
+   "lines": [],
+   "dur": 330
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "note": "Per-segment gamma lift for V3, from mean luma (YAVG, 0-255) measured on the V2 render. gamma = clamp((38/yavg)^0.55, 1.06, 1.35); ramps 0.4 s across segment starts.",
+ "segs": {
+  "c0a": {
+   "yavg": 34.3,
+   "gamma": 1.06
+  },
+  "c0b": {
+   "yavg": 40.2,
+   "gamma": 1.06
+  },
+  "c0c": {
+   "yavg": 42.9,
+   "gamma": 1.06
+  },
+  "t0": {
+   "yavg": 32.8,
+   "gamma": 1.084
+  },
+  "h1": {
+   "yavg": 34.6,
+   "gamma": 1.06
+  },
+  "c1a": {
+   "yavg": 26,
+   "gamma": 1.233
+  },
+  "c1b": {
+   "yavg": 49.1,
+   "gamma": 1.06
+  },
+  "c1c": {
+   "yavg": 63,
+   "gamma": 1.06
+  },
+  "c1d": {
+   "yavg": 45.7,
+   "gamma": 1.06
+  },
+  "c1e": {
+   "yavg": 22.7,
+   "gamma": 1.327
+  },
+  "c1f": {
+   "yavg": 44.4,
+   "gamma": 1.06
+  },
+  "h2": {
+   "yavg": 35.6,
+   "gamma": 1.06
+  },
+  "c2a": {
+   "yavg": 22.7,
+   "gamma": 1.327
+  },
+  "c2b": {
+   "yavg": 24.1,
+   "gamma": 1.284
+  },
+  "c2c": {
+   "yavg": 47.1,
+   "gamma": 1.06
+  },
+  "c2d": {
+   "yavg": 24,
+   "gamma": 1.288
+  },
+  "c2e": {
+   "yavg": 27,
+   "gamma": 1.208
+  },
+  "c2f": {
+   "yavg": 39.1,
+   "gamma": 1.06
+  },
+  "c2g": {
+   "yavg": 52.5,
+   "gamma": 1.06
+  },
+  "c2h": {
+   "yavg": 23.5,
+   "gamma": 1.301
+  },
+  "h3": {
+   "yavg": 40.5,
+   "gamma": 1.06
+  },
+  "c3a": {
+   "yavg": 37.2,
+   "gamma": 1.06
+  },
+  "c3b": {
+   "yavg": 23.9,
+   "gamma": 1.291
+  },
+  "c3c": {
+   "yavg": 28.6,
+   "gamma": 1.169
+  },
+  "c3d": {
+   "yavg": 33.7,
+   "gamma": 1.069
+  },
+  "h4": {
+   "yavg": 29.8,
+   "gamma": 1.143
+  },
+  "c4a": {
+   "yavg": 19.7,
+   "gamma": 1.35
+  },
+  "c4b": {
+   "yavg": 23.5,
+   "gamma": 1.301
+  },
+  "c4c": {
+   "yavg": 28.9,
+   "gamma": 1.163
+  },
+  "c4d": {
+   "yavg": 45.6,
+   "gamma": 1.06
+  },
+  "h5": {
+   "yavg": 29.2,
+   "gamma": 1.156
+  },
+  "c5a": {
+   "yavg": 23.9,
+   "gamma": 1.292
+  },
+  "c5b": {
+   "yavg": 33.9,
+   "gamma": 1.065
+  },
+  "c5c": {
+   "yavg": 73.2,
+   "gamma": 1.06
+  },
+  "c5d": {
+   "yavg": 27.9,
+   "gamma": 1.186
+  },
+  "c5e": {
+   "yavg": 47.8,
+   "gamma": 1.06
+  },
+  "h6": {
+   "yavg": 27.8,
+   "gamma": 1.187
+  },
+  "c6a": {
+   "yavg": 28.3,
+   "gamma": 1.176
+  },
+  "c6b": {
+   "yavg": 21.7,
+   "gamma": 1.35
+  },
+  "c6c": {
+   "yavg": 34.8,
+   "gamma": 1.06
+  },
+  "c6d": {
+   "yavg": 33.5,
+   "gamma": 1.071
+  },
+  "c6e": {
+   "yavg": 62.2,
+   "gamma": 1.06
+  },
+  "h7": {
+   "yavg": 30.2,
+   "gamma": 1.135
+  },
+  "c7a": {
+   "yavg": 50,
+   "gamma": 1.06
+  },
+  "c7b": {
+   "yavg": 50.7,
+   "gamma": 1.06
+  },
+  "c7c": {
+   "yavg": 44.1,
+   "gamma": 1.06
+  },
+  "c7d": {
+   "yavg": 24,
+   "gamma": 1.289
+  },
+  "c7e": {
+   "yavg": 26.5,
+   "gamma": 1.219
+  },
+  "end": {
+   "yavg": 21.5,
+   "gamma": 1.35
+  }
+ }
+}
