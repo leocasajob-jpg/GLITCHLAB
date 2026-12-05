@@ -13,3 +13,6 @@
 Local patches to vendored code are marked `GLITCHLAB patch` (`src/vendor/remocn/lib/remocn/canvas-presentation.tsx`).
 
 Evaluated and not installed: `av/remotion-bits` (package.json says MIT but the repo has no LICENSE file); `shadcn-labs/snapcn` (MIT, aimed at product demos, overlaps with Remocn).
+
+## Agent tooling (not bundled, built at session start)
+- RTK v1.3.0, github.com/rtk-ai/rtk: built with `--no-default-features`, which compiles only the Apache-2.0 code (no BUSL-1.1 engine). Fetched and built by `scripts/agent/install-rtk.sh` into `~/.local/bin`; nothing of it is committed here.
