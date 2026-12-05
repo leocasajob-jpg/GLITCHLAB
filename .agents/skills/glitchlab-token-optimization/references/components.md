@@ -10,6 +10,9 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   src: string; bars?: number = 48; height?: number = 220; color?: string = theme.color.cyan
 - **beatPulse** `src/glitchlab/audio/useAudioSync.ts` `(frame: number, beatFrames: number[], decay: number) => number`
 - **bpmToFrames** `src/glitchlab/audio/useAudioSync.ts` `(bpm: number, fps: number, bars: number, offsetFrames: number) => number[]`
+- **Brackets** `src/glitchlab/branding/Brand.tsx`
+  x: number; y: number; w: number; h: number; p: number; color?: string = BRAND.ink; len?: number = 46; round?: boolean
+- **BRAND** `src/glitchlab/branding/Brand.tsx` `{ name: string; accent: string; tagline: string; red: "#FF2A5A"; cyan: "#00E0FF"; ink: "#…`
 - **CameraShake** `src/glitchlab/effects/Overlays.tsx`
   intensity?: number = 6; speed?: number = 0.08; impactAt?: number; impactDecay?: number = 18; children: ReactNode
 - **ChapterCard** `src/glitchlab/typography/ChapterCard.tsx`
@@ -19,12 +22,19 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **cuesToFrames** `src/glitchlab/audio/useAudioSync.ts` `(seconds: number[], fps: number) => number[]`
 - **DataCallout** `src/glitchlab/typography/DataCallout.tsx`
   value: number; label: string; prefix?: string = ''; suffix?: string = ''; decimals?: number = 0; duration?: number = 45; color?: string = theme.color.acid
+- **ENDSCREEN** `src/glitchlab/branding/Outro.tsx` `{ readonly video: { readonly x: 150; readonly y: 300; readonly w: 896; readonly h: 504; }…`
 - **FilmGrain** `src/glitchlab/effects/FilmGrain.tsx`
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
+- **GlitchlabIntro** `src/glitchlab/branding/Intro.tsx`
+  sound?: boolean = true; tagline?: string = BRAND.tagline
+- **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
+  sound?: boolean = true; guides?: boolean = false; cta?: string = 'Every game has somethi…; nextLabel?: string = 'WATCH NEXT'; subLabel?: string = 'SUBSCRIBE'
 - **HeroObject** `src/glitchlab/three/HeroObject.tsx`
   shape?: "box" | "icosa" | "torusKnot" = 'icosa'; color?: string = theme.color.ink; wireframe?: boolean = false; spin?: number = 0.6
+- **INTRO_FRAMES** `src/glitchlab/branding/Intro.tsx` `105`
+- **INTRO_HIT** `src/glitchlab/branding/Intro.tsx` `34`
 - **KenBurns** `src/glitchlab/motion/KenBurns.tsx`
   src: string; from?: Focus = {x: 0.5, y: 0.5, scale:…; to?: Focus = {x: 0.55, y: 0.45, scal…; durationInFrames?: number
 - **Letterbox** `src/glitchlab/effects/Overlays.tsx`
@@ -33,10 +43,15 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   name: string; role?: string; accent?: string = theme.color.signal
 - **MaskReveal** `src/glitchlab/motion/MaskReveal.tsx`
   shape?: MaskShape = 'wipe-right'; start?: number = 0; duration?: number = 24; bars?: number = 6; children: ReactNode
+- **OUTRO_FRAMES** `src/glitchlab/branding/Outro.tsx` `540`
+- **PowerLine** `src/glitchlab/branding/Brand.tsx`
+  w: number; h?: number = 3; color?: string = BRAND.ink; o?: number = 1
 - **RetroGrid** `src/glitchlab/three/RetroGrid.tsx`
   speed?: number = 2; color?: string = theme.color.signal; size?: number = 60
 - **Scanlines** `src/glitchlab/effects/Overlays.tsx`
   opacity?: number = 0.18; pitch?: number = 3
+- **SignalField** `src/glitchlab/branding/Brand.tsx`
+  intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
 - **ThreeStage** `src/glitchlab/three/ThreeStage.tsx`
   children: ReactNode; background?: string = theme.color.void; fov?: number = 40; cameraPosition?: [number, number, number] = [0, 1.2, 6]; fog?: false | [number, number] = [6, 22]
@@ -44,6 +59,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **useBassLevel** `src/glitchlab/audio/useAudioSync.ts` `(src: string) => number`
 - **Vignette** `src/glitchlab/effects/Overlays.tsx`
   strength?: number = 0.7
+- **Wordmark** `src/glitchlab/branding/Brand.tsx`
+  size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
 - Types: FinishProps, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
