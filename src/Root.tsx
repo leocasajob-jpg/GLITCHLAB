@@ -1,5 +1,6 @@
 import React from 'react';
 import {Composition, Folder} from 'remotion';
+import {Dreamcast, DREAMCAST_DURATION} from './productions/dreamcast/Dreamcast';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -7,6 +8,9 @@ const HD = {fps: 30, width: 1920, height: 1080} as const;
 export const RemotionRoot: React.FC = () => (
 	<>
 		{/* Productions go in their own <Folder> under src/productions/<slug>. */}
+		<Folder name="Dreamcast">
+			<Composition id="DreamcastAheadOfItsTime" component={Dreamcast} durationInFrames={DREAMCAST_DURATION} {...HD} />
+		</Folder>
 		<Folder name="Lab">
 			<Composition id="LabEffects" component={LabEffects} durationInFrames={120} {...HD} />
 			<Composition id="LabChapter" component={LabChapter} durationInFrames={90} {...HD} />

@@ -12,3 +12,8 @@
 Local patches to vendored code are marked `GLITCHLAB patch` (`src/vendor/remocn/lib/remocn/canvas-presentation.tsx`).
 
 Evaluated and not installed: `av/remotion-bits` (package.json says MIT but the repo has no LICENSE file); `shadcn-labs/snapcn` (MIT, aimed at product demos, overlaps with Remocn).
+
+## Production: Dreamcast (src/productions/dreamcast)
+- Hardware photographs in `public/productions/dreamcast/img/`: Evan-Amos, Wikimedia Commons, public domain (see `src/productions/dreamcast/README.md` for file names).
+- Narration voice: generated with Kokoro-82M (Apache-2.0) via kokoro-onnx (MIT). The model is not redistributed here.
+- Music and sound effects: original, synthesized for this production.
