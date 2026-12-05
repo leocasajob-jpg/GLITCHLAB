@@ -12,5 +12,6 @@ export * from './audio/AudioBars';
 export * from './three/ThreeStage';
 export * from './three/RetroGrid';
 export * from './three/HeroObject';
+export * from './branding';
 export * as transitions from './transitions';
 export * as remocn from './remocn';
