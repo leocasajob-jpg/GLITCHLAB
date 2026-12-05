@@ -79,3 +79,10 @@ Publishing: `publish/PUBLISHING_FINAL.md` (title, description, chapters for this
 Gameplay: none authorised; exact missing shots in `GAMEPLAY_SHOTLIST.md`; integration path via `v2/footage.json` (full / inset).
 Branding (reusable, also on main): `src/glitchlab/branding/`, renders in `exports/glitchlab/`.
 Licences: all imagery original (3D/procedural), music/SFX synthesised, narration Kokoro-82M (Apache-2.0), fonts via @remotion/google-fonts (OFL). No third-party media.
+
+## Shorts (6 × vertical)
+- Compositions `IsaacShort-<lost|keeper|redkey|tainted|dogma|beast>` in `shorts/` (config.ts = clip list + framing).
+- Source: copy the V3 final to `public/productions/isaac/shorts-src/final.mp4` (gitignored), then `npx remotion bundle --out-dir=build`.
+- Render (resumable): `for id in lost keeper redkey tainted dogma beast; do [ -s out/isaac-shorts/isaac-short-$id.mp4 ] || scripts/agent/quiet.sh npx remotion render build IsaacShort-$id out/isaac-shorts/isaac-short-$id.mp4 --crf=18 --concurrency=4; done`
+- QC: all six are 1080×1920 at 30 fps with AAC audio. Durations: 45.0 / 52.0 / 35.5 / 40.4 / 48.5 / 47.4 s. Loudness: −13.6 to −14.4 LUFS.
+- Publishing kit: `publish/SHORTS.md`. Not published.
