@@ -52,7 +52,10 @@
     "fonts:sync": "node scripts/sync-fonts.mjs",
     "render": "remotion render",
     "render:check": "remotion render RenderCheck out/render-check.mp4",
-    "still": "remotion still"
+    "still": "remotion still",
+    "agent:index": "node scripts/agent/component-index.mjs",
+    "agent:report": "bash scripts/agent/token-report.sh",
+    "agent:rtk": "bash scripts/agent/install-rtk.sh"
   },
   "allowScripts": {
     "esbuild": false

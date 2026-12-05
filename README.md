@@ -57,5 +57,8 @@ import {Finish, ChapterCard, LowerThird, transitions as T, remocn} from '../glit
 - Some Remocn pieces are light-theme designs (for example `RGBGlitchText` paints a `#fafafa` plate). Re-theme a copy for dark scenes.
 - Measured speed in the cloud: a 202-frame 1080p30 RenderCheck takes about 80 s at concurrency 2 (4 vCPU).
 
+## Agent token optimization
+Claude Code sessions load `.claude/settings.json`: a SessionStart hook builds a pinned, audited [RTK](https://github.com/rtk-ai/rtk) (Apache-2.0 edition) and a Bash hook compresses command output through it. Renders and FFmpeg go through `scripts/agent/quiet.sh` (full log in `out/logs/`, short summary in the transcript). See `.claude/skills/glitchlab-token-optimization/` for the rules, the generated component index, measurements and the tool evaluation. `npm run agent:report` shows measured savings; `GLITCHLAB_RTK=0` turns the hook off.
+
 ## License
 Remotion is free for individuals and companies of up to 3 people. See `THIRD_PARTY_LICENSES.md` for all third-party code and assets.
