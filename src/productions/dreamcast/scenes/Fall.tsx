@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, random, Sequence, useCurrentFrame} from 'remotion';
 import {CameraShake, DataCallout, remocn, theme} from '../../../glitchlab';
-import {ChapterTag, CutFlash, DC, ez, Kicker, Particles, Photo, Win} from '../parts';
+import {CutFlash, DC, ez, Kicker, Particles, Photo, Win} from '../parts';
 import {sceneStart} from '../timing';
 
 const S = sceneStart(4); // 1188
@@ -16,7 +16,7 @@ export const Fall: React.FC = () => (
 				<CameraShake intensity={2} impactAt={30}>
 					<remocn.BossBar
 						boss="SEGA DREAMCAST"
-						tag="FINAL STAGE"
+						tag="CH.04 · GAME OVER"
 						hits={[
 							{label: 'PS2 HYPE', damage: 420},
 							{label: 'PIRACY', damage: 300},
@@ -34,7 +34,6 @@ export const Fall: React.FC = () => (
 		<Win from={L(1346)} to={330}>
 			<Ending />
 		</Win>
-		<ChapterTag index="04" title="Game over" start={L(1208)} end={L(1236)} />
 		<CutFlash at={L(1346)} seed="f1" />
 	</AbsoluteFill>
 );
