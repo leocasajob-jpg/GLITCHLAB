@@ -12,7 +12,7 @@ Branch: `claude/isaac-documentary-production-4vpqpp` · Composition: `IsaacDarke
 - [x] Visual QA via stills (`scripts/isaac-stills.mjs`) of every chapter
 - [x] Thumbnail (`IsaacThumbnail` composition → `publish/thumbnail-1280x720.png`)
 - [x] Publishing package: `publish/PUBLISHING.md`
-- [ ] Full render (see below)
+- [x] Full render: `out/isaac/the-darkest-secrets-of-the-binding-of-isaac.mp4` (630.37 s, 18,911 frames, H.264 CRF 17 + AAC 320k 48 kHz, −14.5 LUFS, 288 MB; 11 chunks, ~42 min in the cloud). Delivered to the user as a file attachment on 2026-12-05 (out/ is gitignored).
 
 ## Render / resume
 ```bash
@@ -37,4 +37,4 @@ python src/productions/isaac/audio-src/build_audio.py public/productions/isaac/a
 - Music/SFX: synthesized with NumPy/SciPy in `build_audio.py`.
 
 ## Next step
-Wait for `scripts/isaac-render.sh` to finish (log: `out/isaac-render.log`), spot-check the MP4 (sync at shovel hits / jam / bomb / blast), deliver.
+Production complete. Optional follow-ups: vertical Shorts re-cuts (see `publish/PUBLISHING.md`), a human listen-through of the synthesized narration/mix, and YouTube upload by the channel owner (nothing is published automatically).
