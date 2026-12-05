@@ -38,3 +38,30 @@ python src/productions/isaac/audio-src/build_audio.py public/productions/isaac/a
 
 ## Next step
 Production complete. Optional follow-ups: vertical Shorts re-cuts (see `publish/PUBLISHING.md`), a human listen-through of the synthesized narration/mix, and YouTube upload by the channel owner (nothing is published automatically).
+
+---
+
+## V2 · second-pass edit (separate cut; V1 untouched)
+
+Composition `IsaacDarkestSecretsV2` (`src/productions/isaac/v2/`). Same narration, timeline and duration (18,911 frames, 10:30).
+V1 files (`Isaac.tsx`, `scenes/`, `three.tsx`, `master.*`) are not modified; V2 reuses every V1 scene it does not replace.
+
+**Replaced scenes (weakest in the V1 review contact sheets)**
+- h1–h7 chapter cards: seven identical red title cards → a trapdoor dive per chapter, each a different floor palette (basement, cellar, caves, home, depths, womb, dark).
+- c0c, c1b: 2D ghost glyph / heart → 3D cloth-sheet ghost in a lit basement room; "one hit" collapses the sheet; rumours scratched into the floor.
+- c3a, c3d: flat room grid → dollhouse floor maps with stacked floors beneath; Red Key, red rooms spilling off the grid, Ultra Secret Room.
+- c4c, c4d: glyph figures → backlit closet (silhouette only), corridor of 17 closet doors lighting in sync with the 17 clicks; Tainted Lost / Keeper doors (ghost, coin spill).
+- c1f, c2c, c5c, c5e, c6e: text on gradient → slides thrown by a projector on a 3D basement/wallpapered wall (dust in the beam, gate weave, bulb flicker); c1f ends on the trapdoor slamming shut, c5e burns the slide and leaves a wall crack, c6e's bulb dies.
+- c7e: concentric squares → continuous fall through five stacked floors.
+- Transitions: scenes after a chapter card "land" (settle from scale + blur).
+
+**3D world kit** `v2/world.tsx`: procedural canvas textures (stone, brick, wood, wallpaper), 13×7 room with arched doorways and trapdoor shaft, ghost, coins, silhouette, corridor, floor map. All original; nothing taken from the game.
+
+**Audio** `audio-src/build_audio_v2.py`: re-executes the unchanged V1 audio script in a scratch dir (bit-identical V1 master verified), adds a V2 sound layer (trapdoor creaks/falls, cloth, chalk, projector hum/clicks, coin spill, red-room hits) and remixes to `master_v2.wav` / `master_v2.m4a` (−14.4 LUFS).
+`python build_audio_v2.py ../../../../public/productions/isaac/audio <scratch>`
+
+**Gameplay slot** `v2/footage.json` (empty): authorised gameplay could not be sourced here (no capture of the game is available in this environment and no reuse licence was established). Map a segment id to a clip you have the right to use (e.g. your own capture) and V2 shows it, labelled GAMEPLAY with its source, instead of the reconstruction. Record the licence in the entry.
+
+**Render (resumable)**
+`COMP=IsaacDarkestSecretsV2 OUTDIR=out/isaac-v2 MASTER=public/productions/isaac/audio/master_v2.wav NAME=the-darkest-secrets-of-the-binding-of-isaac-v2 bash scripts/isaac-render.sh`
+Review stills: `COMP=IsaacDarkestSecretsV2 node scripts/isaac-stills.mjs <dir> c3d+450 …` (after `npx remotion bundle --out-dir=build`).
