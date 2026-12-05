@@ -1,5 +1,7 @@
 # PlayStation Origins: 30-second documentary opening
 
+Final render: `renders/playstation-origins.mp4` (H.264 + AAC, -16 LUFS).
+
 Composition `PlayStationOrigins` (folder *PlayStation-Origins*), 1920×1080, 30 fps, 900 frames, no voiceover.
 
 ```bash
