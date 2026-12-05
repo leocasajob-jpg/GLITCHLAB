@@ -67,3 +67,15 @@ V1 files (`Isaac.tsx`, `scenes/`, `three.tsx`, `master.*`) are not modified; V2 
 Review stills: `COMP=IsaacDarkestSecretsV2 node scripts/isaac-stills.mjs <dir> c3d+450 …` (after `npx remotion bundle --out-dir=build`).
 
 **V2 render complete** (2026-12-05): `out/isaac-v2/the-darkest-secrets-of-the-binding-of-isaac-v2.mp4`, 630.37 s, 18,911 frames, H.264 1920×1080 30 fps + AAC 320k 48 kHz, 435 MB (gitignored; re-render with the command above).
+
+---
+
+## Final cut (V3) · publication-ready
+
+`out/isaac-v3/the-darkest-secrets-of-the-binding-of-isaac-final.mp4`: 10:51.87, 19,556 frames, H.264 1080p30 + AAC 320k, −14.5 LUFS, 313 MB.
+Built by `scripts/isaac-v3-assemble.sh` from the V2 render (no re-render): per-segment gamma lift for dark scenes (`v3/grade.json`, measured luma),
+GLITCHLAB intro inserted after the cold open (before the title crossfade, V2 frame 1081; audio faded 0.45 s into it), GLITCHLAB outro appended as end screen.
+Publishing: `publish/PUBLISHING_FINAL.md` (title, description, chapters for this cut, tags, end-screen placement). Thumbnail unchanged.
+Gameplay: none authorised; exact missing shots in `GAMEPLAY_SHOTLIST.md`; integration path via `v2/footage.json` (full / inset).
+Branding (reusable, also on main): `src/glitchlab/branding/`, renders in `exports/glitchlab/`.
+Licences: all imagery original (3D/procedural), music/SFX synthesised, narration Kokoro-82M (Apache-2.0), fonts via @remotion/google-fonts (OFL). No third-party media.
