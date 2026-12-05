@@ -3,6 +3,8 @@ import {Composition, Folder} from 'remotion';
 import {GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
 import {IsaacFilm, TIMELINE} from './productions/isaac/Isaac';
 import {IsaacThumbnail} from './productions/isaac/Thumbnail';
+import {IsaacShort, shortFrames} from './productions/isaac/shorts/Short';
+import {SHORTS} from './productions/isaac/shorts/config';
 import {IsaacFilmV2} from './productions/isaac/v2/IsaacV2';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
@@ -18,6 +20,9 @@ export const RemotionRoot: React.FC = () => (
 		<Folder name="Isaac">
 			<Composition id="IsaacDarkestSecrets" component={IsaacFilm} durationInFrames={TIMELINE.total} {...HD} defaultProps={{audio: true}} />
 			<Composition id="IsaacDarkestSecretsV2" component={IsaacFilmV2} durationInFrames={TIMELINE.total} {...HD} defaultProps={{audio: true}} />
+			{SHORTS.map((s) => (
+				<Composition key={s.id} id={`IsaacShort-${s.id}`} component={IsaacShort} durationInFrames={shortFrames(s.id)} fps={30} width={1080} height={1920} defaultProps={{id: s.id}} />
+			))}
 			<Composition id="IsaacThumbnail" component={IsaacThumbnail} durationInFrames={1} fps={30} width={1280} height={720} />
 		</Folder>
 		<Folder name="Lab">
