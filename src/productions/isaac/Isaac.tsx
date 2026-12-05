@@ -44,6 +44,6 @@ export const IsaacFilm: React.FC<{audio?: boolean}> = ({audio = true}) => (
 				);
 			})}
 		</Finish>
-		{audio ? <Audio src={staticFile('productions/isaac/audio/master.wav')} /> : null}
+		{audio ? <Audio src={staticFile('productions/isaac/audio/master.m4a')} /> : null}
 	</AbsoluteFill>
 );

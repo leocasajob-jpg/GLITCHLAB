@@ -277,8 +277,9 @@ export const HallScene: React.FC<{
 		<Stage bg="#060404" fog={[3, 13]} fov={42}>
 			<Rig keys={keys} hand={0.02} />
 			<ambientLight intensity={0.05} />
-			<pointLight position={[0, 2.35, -1]} intensity={3.2 * bulb} distance={6} color="#ffcf8a" />
-			<pointLight position={[0, 2.35, -6]} intensity={2.2 * bulb} distance={6} color="#ffcf8a" />
+			<pointLight position={[0, 2.35, -1]} intensity={6 * bulb} distance={7} color="#ffcf8a" />
+			<pointLight position={[0, 2.35, -6]} intensity={4.5 * bulb} distance={7} color="#ffcf8a" />
+			<hemisphereLight args={['#3a2a20', '#0a0605', 0.35]} />
 			<pointLight position={[-1.0, 1.0, -3.2]} intensity={9 * red + 2.5 * crackP} distance={5} color="#ff2a1a" />
 			{/* floor */}
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, -L / 2 + 2]}>
@@ -364,10 +365,12 @@ export const BasementScene: React.FC<{keys: Key[]; secret?: [number, number]; bl
 			: []),
 	];
 	return (
-		<Stage bg="#050303" fog={[6, 22]} fov={34}>
+		<Stage bg="#050303" fog={[10, 34]} fov={34}>
 			<Rig keys={keys} hand={0.03} />
-			<ambientLight intensity={0.12} />
-			<directionalLight position={[3, 8, 4]} intensity={0.5} color="#d9c7a8" />
+			<ambientLight intensity={0.35} />
+			<hemisphereLight args={['#6a5a48', '#100a08', 0.6]} />
+			<directionalLight position={[3, 8, 4]} intensity={1.4} color="#e6d2b0" />
+			<pointLight position={[0, 2.5, 0]} intensity={14} distance={9} color={P.tallow} />
 			<pointLight position={[secret[0] * W, 1.2, secret[1] * H]} intensity={40 * bp} distance={6} color="#ffd9a0" />
 			{roomList.map(({c, kind}, i) => {
 				const [cx, cz] = c;
@@ -442,7 +445,7 @@ export const LakeScene: React.FC<{keys: Key[]; pillars?: number[]; rise?: [numbe
 	const riseP = rise ? ip(f, rise, [0, 1], ease.inOut) : 0;
 	const names = 4;
 	return (
-		<Stage bg="#0b0302" fog={[6, 30]} fov={40}>
+		<Stage bg="#3a0d05" fog={[4, 34]} fov={40}>
 			<Rig keys={keys} hand={0.04} />
 			<ambientLight intensity={0.1} color="#ff8060" />
 			<pointLight position={[0, 6, -14]} intensity={60 + 30 * noise2D('lk', f * 0.05, 0)} distance={40} color="#ff4a1a" />
