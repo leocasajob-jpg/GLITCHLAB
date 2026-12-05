@@ -413,7 +413,20 @@ export const DustMotes: React.FC<{n?: number; box?: V3; center?: V3; color?: str
 	a.needsUpdate = true;
 	return (
 		<points geometry={geo}>
-			<pointsMaterial color={color} size={size} transparent opacity={opacity} blending={THREE.AdditiveBlending} depthWrite={false} sizeAttenuation />
+			<pointsMaterial
+				map={radial('mote', [
+					[0, 'rgba(255,255,255,1)'],
+					[0.4, 'rgba(255,255,255,0.5)'],
+					[1, 'rgba(255,255,255,0)'],
+				])}
+				color={color}
+				size={size * 1.8}
+				transparent
+				opacity={opacity}
+				blending={THREE.AdditiveBlending}
+				depthWrite={false}
+				sizeAttenuation
+			/>
 		</points>
 	);
 };
