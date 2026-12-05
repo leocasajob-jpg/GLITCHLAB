@@ -197,7 +197,11 @@ const CTA: React.FC<{start: number}> = ({start}) => {
 			<div style={{fontFamily: theme.font.display, fontSize: 60, letterSpacing: 4, color: P.bone, opacity: ip(f, [8, 18], [0, 1])}}>
 				GLITCH<span style={{color: theme.color.signal}}>LAB</span>
 			</div>
-			<div style={{fontFamily: theme.font.sans, fontSize: 34, color: P.boneDim, opacity: ip(f, [14, 24], [0, 1]), translate: `0 ${Math.sin(f * 0.25) * 6}px`}}>watch it on the channel ↑</div>
+			<div style={{fontFamily: theme.font.sans, fontSize: 34, color: P.boneDim, opacity: ip(f, [14, 24], [0, 1]), translate: `0 ${Math.sin(f * 0.25) * 6}px`}}>watch it on the channel{' '}
+				<svg width={26} height={30} viewBox="0 0 26 30" style={{verticalAlign: '-4px'}}>
+					<path d="M13 28V4M3 13l10-10 10 10" fill="none" stroke="currentColor" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" />
+				</svg>
+			</div>
 		</AbsoluteFill>
 	);
 };
