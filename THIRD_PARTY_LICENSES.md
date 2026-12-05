@@ -8,6 +8,8 @@
 | @paper-design/shaders-react | npm (used by Remocn shader backgrounds) | Apache-2.0 | npm |
 | three, @react-three/fiber, @react-three/drei | npm | MIT | npm |
 | Google Fonts (17 families) | `public/fonts/google/` | SIL Open Font License 1.1 / Apache-2.0 (per family) | fonts.google.com via @remotion/google-fonts |
+| Dreamcast hardware photos (Evan-Amos) | `public/dreamcast/img/` | Public domain | Wikimedia Commons |
+| Kokoro-82M TTS (narration synthesis, not bundled) | `public/dreamcast/audio/vo*.mp3` (output) | Apache-2.0 | npm `kokoro-q8-shards`, `kokoro-js` |
 
 Local patches to vendored code are marked `GLITCHLAB patch` (`src/vendor/remocn/lib/remocn/canvas-presentation.tsx`).
 
