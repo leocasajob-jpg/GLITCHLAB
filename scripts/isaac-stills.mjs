@@ -17,7 +17,7 @@ const browserExecutable = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-
 // Bundle first with the CLI so remotion.config.ts (self-hosted font aliases) applies: npx remotion bundle --out-dir=build
 const serveUrl = path.resolve('build');
 const inputProps = {audio: false};
-const composition = await selectComposition({serveUrl, id: 'IsaacDarkestSecrets', inputProps, browserExecutable, chromiumOptions: {gl: 'angle'}});
+const composition = await selectComposition({serveUrl, id: process.env.COMP ?? 'IsaacDarkestSecrets', inputProps, browserExecutable, chromiumOptions: {gl: 'angle'}});
 for (const s of frames) {
 	const frame = resolve(s);
 	const t0 = Date.now();
