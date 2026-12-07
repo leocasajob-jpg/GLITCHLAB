@@ -30,9 +30,21 @@ Editorial constraints kept: the UO ecology removal is placed in beta, following 
 | wow_zulgurub_2020_01/02/03.jpg | S13, Blizzard, World of Warcraft Classic 2020 | "World of Warcraft Classic · 2020 image · Blizzard" |
 | uo_tailor_menu2.jpg | S11, official UO wiki, uploaded 2015 | Shown as a 2015 menu, as modern context only |
 
-Not used: uo_tailor_menu.jpg, the S09 Titanomachy image (third-party creator), and any video by other creators.
+v2: gameplay inserts now cover every scene that showed br_image_1/2/3 (H01 L1, E04 L0, E04 L3), so none of the three appears on screen; the files stay in the project, unused. Not used: uo_tailor_menu.jpg, the S09 Titanomachy image (third-party creator), and any video by other creators.
 
 Everything else on screen is an original GLITCHLAB graphic: isometric world, food web, pet mechanism, city plan, sovereignty map, the 75-Titan grid, TiDi clocks and the checkbox. Schematics carry a "SCHEMATIC" / "RECONSTRUCTION" label and claim no geography, observed data or simulation.
+
+## Gameplay footage (v2; `public/apocalypse_gameplay/`, muted)
+
+Used intervals and episode times: `python3 scripts/apocalypse-gameplay-report.py`.
+
+Ultima Online archival demo (UO_01–03, **not delivered yet**, slots pending): "Contact Consortium: Demos of Content from Gravity, Space, Ultima Online at Avatars97 (Oct 1997)", Bruce Damer Collection / Contact Consortium, via Internet Archive (archive.org/details/avatars97demosgravityspaceultima). CC BY 3.0 US. Changes: extracts, audio removed, H.264/30 fps.
+
+World of Warcraft (WOW_01–07): "World of Warcraft: PVP -- Learn to PvP Raids Stormwind and Ironforge" and "World of Warcraft: Quest - Horde Trauma", How They Got Game Project, Stanford University / Preserving Virtual Worlds, 2008, via Internet Archive (archive.org/details/WoW_PvPStormwindIronforgeRaid, archive.org/details/WoW_HordeTrauma). CC BY 3.0 US (creativecommons.org/licenses/by/3.0/us/). Changes: selected extracts, original audio removed, H.264/30 fps. Illustrative; these recordings do not show Corrupted Blood in 2005. Underlying game imagery: World of Warcraft / Blizzard Entertainment.
+
+EVE Online (EVE_01–08): publisher-provided "Gameplay Updated EU", official Steam store page for EVE Online, app 8500 (store.steampowered.com/app/8500/EVE_Online/). Changes: selected extracts, audio omitted, 30 fps, and burned-in trailer captions cut around. Illustrative gameplay, not a recording of B-R5RB. This material is used with limited permission of CCP Games. No official affiliation or endorsement by CCP Games is stated or implied.
+
+The Creative Commons notices apply to those recordings only; they do not relicense the GLITCHLAB video or the underlying game IP.
 
 ## Audio
 

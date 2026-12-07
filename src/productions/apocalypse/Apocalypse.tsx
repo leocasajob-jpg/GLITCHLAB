@@ -12,6 +12,7 @@ import {U01, U02, U03, U04, U05, U06, U07, U08} from './scenes/Ultima';
 import {W01, W02, W03, W04, W05, W06, W07, W08} from './scenes/Warcraft';
 import {E01, E02, E03, E04, E05, E06, E07, E08} from './scenes/Eve';
 import {F01, F02} from './scenes/Finale';
+import {GameplayLayer} from './gameplay';
 
 export {TOTAL as APOCALYPSE_FRAMES} from './kit';
 
@@ -33,6 +34,7 @@ export const Apocalypse: React.FC<{audio: boolean}> = ({audio}) => (
 				<Sequence key={s.id} from={s.from} durationInFrames={s.dur} name={s.id} layout="absolute-fill">
 					<SegProvider seg={s}>
 						<Scene />
+						<GameplayLayer />
 						{NO_BUG.has(s.id) ? null : <Bug />}
 					</SegProvider>
 				</Sequence>

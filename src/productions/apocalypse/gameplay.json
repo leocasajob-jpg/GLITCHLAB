@@ -1,0 +1,61 @@
+{
+  "_doc": "Gameplay inserts for When Players Become the Apocalypse. Each insert covers its segment from a to b (narration line start {l}, optional word {w} and frame offset {off}; a missing a = segment start, missing b = segment end) with a muted clip from public/apocalypse_gameplay/, starting at 'in' seconds of the clip. 'pending': true = file not delivered yet; the insert is skipped until the file exists and the flag is removed. 'avoid' = source seconds with burned-in trailer captions. Check: python scripts/apocalypse-gameplay-report.py",
+  "clips": {
+    "UO_01": {"file": "UO_01_world_1997.mp4", "w": 360, "h": 240, "dur": 17.97, "kind": "archive", "label": "ARCHIVAL DEMO · 1997", "credit": "Bruce Damer Collection / Contact Consortium · CC BY 3.0"},
+    "UO_02": {"file": "UO_02_world_1997.mp4", "w": 360, "h": 240, "dur": 17.97, "kind": "archive", "label": "ARCHIVAL DEMO · 1997 · NOT THE ECOLOGY SIMULATION", "credit": "Bruce Damer Collection / Contact Consortium · CC BY 3.0"},
+    "UO_03": {"file": "UO_03_travel_1997.mp4", "w": 360, "h": 240, "dur": 17.97, "kind": "archive", "label": "ARCHIVAL DEMO · 1997", "credit": "Bruce Damer Collection / Contact Consortium · CC BY 3.0"},
+    "WOW_01": {"file": "WOW_01_stormwind_2008.mp4", "w": 1024, "h": 768, "dur": 20, "kind": "window", "label": "GAMEPLAY · 2008 · NOT THE 2005 OUTBREAK", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_02": {"file": "WOW_02_city_return_2008.mp4", "w": 320, "h": 240, "dur": 20, "kind": "archive", "label": "GAMEPLAY · 2008 · NOT THE 2005 OUTBREAK", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_03": {"file": "WOW_03_tram_2008.mp4", "w": 320, "h": 240, "dur": 20, "kind": "archive", "label": "GAMEPLAY · 2008 · NOT THE 2005 OUTBREAK", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_04": {"file": "WOW_04_ironforge_2008.mp4", "w": 320, "h": 240, "dur": 20, "kind": "archive", "label": "GAMEPLAY · 2008 · NOT THE 2005 OUTBREAK", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_05": {"file": "WOW_05_first_aid_2008.mp4", "w": 1280, "h": 800, "dur": 18, "kind": "window", "label": "FIRST AID QUEST · 2008 · ILLUSTRATIVE", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_06": {"file": "WOW_06_bandages_2008.mp4", "w": 1280, "h": 800, "dur": 18, "kind": "window", "label": "FIRST AID QUEST · 2008 · ILLUSTRATIVE", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "WOW_07": {"file": "WOW_07_wounded_2008.mp4", "w": 1280, "h": 800, "dur": 18, "kind": "window", "label": "FIRST AID QUEST · 2008 · ILLUSTRATIVE", "credit": "How They Got Game, Stanford University · CC BY 3.0"},
+    "EVE_01": {"file": "EVE_01_navigation.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video"},
+    "EVE_02": {"file": "EVE_02_ship_action.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video", "avoid": [[3.3, 7.3]]},
+    "EVE_03": {"file": "EVE_03_hangar_industry.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video", "avoid": [[0, 5.0]]},
+    "EVE_04": {"file": "EVE_04_structure.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video", "avoid": [[11.8, 16]]},
+    "EVE_05": {"file": "EVE_05_combat.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video"},
+    "EVE_06": {"file": "EVE_06_ship_interface.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video", "avoid": [[11.8, 16]]},
+    "EVE_07": {"file": "EVE_07_ship_combat.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video"},
+    "EVE_08": {"file": "EVE_08_fleet.mp4", "w": 1920, "h": 1080, "dur": 16, "kind": "full", "label": "OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB", "credit": "CCP Games · EVE Online gameplay video"}
+  },
+  "inserts": [
+    {"seg": "H01", "a": {"l": 1}, "b": {"l": 2}, "clip": "EVE_02", "in": 0, "why": "Twenty-one hours of fighting."},
+
+    {"seg": "H02", "a": {"l": 0}, "b": {"l": 1}, "clip": "UO_01", "in": 0, "pending": true, "why": "Imagine you are playing an online game."},
+    {"seg": "U01", "a": {"l": 3}, "clip": "UO_03", "in": 0, "pending": true, "why": "A forest could become part of a working system"},
+    {"seg": "U02", "a": {"l": 3}, "clip": "UO_02", "in": 0, "pending": true, "why": "the world keeps answering your actions"},
+    {"seg": "U06", "b": {"l": 1}, "clip": "UO_03", "in": 6.5, "pending": true, "why": "Now take the player's side."},
+    {"seg": "U08", "a": {"l": 3}, "clip": "UO_01", "in": 3.5, "pending": true, "why": "Keep that distinction in mind"},
+
+    {"seg": "W02", "a": {"l": 1}, "b": {"l": 3}, "clip": "WOW_02", "in": 0, "why": "The fight ends. You leave the dangerous place and return to a city."},
+    {"seg": "W02", "a": {"l": 4}, "b": {"l": 5}, "clip": "WOW_03", "in": 0, "why": "These actions belong to ordinary play."},
+    {"seg": "W02", "a": {"l": 5, "off": 90}, "clip": "WOW_02", "in": 5.2, "why": "...until other people start falling ill (after the boundary graphic)"},
+    {"seg": "W03", "b": {"l": 1}, "clip": "WOW_01", "in": 0, "why": "places where people had gathered to trade and meet"},
+    {"seg": "W03", "a": {"l": 2}, "b": {"l": 4}, "clip": "WOW_04", "in": 1.0, "why": "Some players avoided the cities. Others carried the effect into new crowds."},
+    {"seg": "W03", "a": {"l": 4}, "clip": "WOW_02", "in": 11.7, "cite": "SOURCE: BLIZZARD DEVELOPERS, PC GAMER, 2019", "why": "The developers' retrospective describes..."},
+    {"seg": "W04", "b": {"l": 1}, "clip": "WOW_05", "in": 0, "why": "There is another uncomfortable possibility."},
+    {"seg": "W04", "a": {"l": 3}, "clip": "WOW_06", "in": 0, "why": "a possibility they discuss, not a measured verdict"},
+    {"seg": "W05", "b": {"l": 1}, "clip": "WOW_07", "in": 0, "why": "Would you walk past somebody who needed help?"},
+    {"seg": "W05", "a": {"l": 1}, "b": {"l": 2}, "clip": "WOW_06", "in": 6.9, "why": "helping has one obvious result"},
+    {"seg": "W05", "a": {"l": 3}, "clip": "WOW_05", "in": 3.3, "why": "You can mean well... people you never meet."},
+    {"seg": "W06", "a": {"l": 1}, "b": {"l": 2}, "clip": "WOW_03", "in": 3.0, "why": "when players returned"},
+    {"seg": "W06", "a": {"l": 4}, "clip": "WOW_03", "in": 7.4, "why": "rather than expecting everybody to behave identically"},
+    {"seg": "W07", "a": {"l": 1}, "b": {"l": 2}, "clip": "WOW_04", "in": 7.0, "why": "an uncontrolled accident, with incomplete data"},
+    {"seg": "W07", "a": {"l": 3}, "clip": "WOW_01", "in": 5.4, "why": "one bug, followed by human reactions"},
+
+    {"seg": "E01", "a": {"l": 2}, "b": {"l": 3}, "clip": "EVE_01", "in": 0, "why": "In EVE Online, a system called B-R5RB..."},
+    {"seg": "E02", "a": {"l": 1}, "b": {"l": 2}, "clip": "EVE_04", "in": 3.1, "why": "a strategically important location and assets stored there"},
+    {"seg": "E03", "b": {"l": 1}, "clip": "EVE_06", "in": 1.4, "why": "Imagine you are defending that location."},
+    {"seg": "E03", "a": {"l": 3}, "b": {"l": 4}, "clip": "EVE_02", "in": 7.6, "why": "your opponent facing the same calculation"},
+    {"seg": "E03", "a": {"l": 4}, "clip": "EVE_08", "in": 0, "why": "Both sides can find a reason to commit more"},
+    {"seg": "E04", "b": {"l": 1}, "clip": "EVE_05", "in": 0, "cite": "SOURCE: CCP, \"THE BLOODBATH OF B-R5RB\", 2014", "why": "both sides continuing to bring in powerful ships"},
+    {"seg": "E04", "a": {"l": 3}, "clip": "EVE_07", "in": 3.1, "why": "Every reinforcement..."},
+    {"seg": "E05", "a": {"l": 3}, "b": {"l": 4}, "clip": "EVE_03", "in": 5.0, "why": "virtual assets and the effort behind them"},
+    {"seg": "E06", "a": {"l": 3}, "clip": "EVE_08", "in": 9.0, "why": "the scale of what the players had decided to do"},
+    {"seg": "E08", "b": {"l": 1}, "clip": "EVE_06", "in": 4.8, "why": "does not mean EVE stopped working"},
+
+    {"seg": "F02", "b": {"l": 0, "w": 16}, "clip": "WOW_01", "in": 13.3, "why": "a world full of monsters"}
+  ]
+}
