@@ -1,0 +1,866 @@
+{
+ "fps": 30,
+ "shorts": [
+  {
+   "id": "S1",
+   "slug": "uo-shirts-sheep",
+   "title": "Ultima Online Ran Out of Sheep Because of Shirts",
+   "total": 1515,
+   "sentences": [
+    {
+     "at": 6,
+     "dur": 78,
+     "text": "Ultima Online had a problem with shirts."
+    },
+    {
+     "at": 92,
+     "dur": 147,
+     "text": "In the game's early design, the world drew on a closed pool of resources."
+    },
+    {
+     "at": 247,
+     "dur": 138,
+     "text": "A sheep wasn't just an animal. It was wool, waiting to become something."
+    },
+    {
+     "at": 393,
+     "dur": 113,
+     "text": "Players turned that wool into clothing to train their tailoring skill."
+    },
+    {
+     "at": 514,
+     "dur": 49,
+     "text": "Then they kept the results."
+    },
+    {
+     "at": 571,
+     "dur": 113,
+     "text": "According to lead designer Raph Koster, that was the catch."
+    },
+    {
+     "at": 692,
+     "dur": 162,
+     "text": "Material tied up in stored objects wasn't available for spawning more creatures."
+    },
+    {
+     "at": 862,
+     "dur": 54,
+     "text": "So fewer sheep could appear."
+    },
+    {
+     "at": 924,
+     "dur": 138,
+     "text": "Nobody was trying to break the world. Everyone was just keeping their work."
+    },
+    {
+     "at": 1070,
+     "dur": 246,
+     "text": "Koster says the ecology was removed during beta, before launch, for this and for the cost of simulating creatures."
+    },
+    {
+     "at": 1324,
+     "dur": 137,
+     "text": "In a shared world, even a full storage chest has consequences."
+    }
+   ],
+   "cues": [
+    {
+     "start": 6,
+     "end": 91,
+     "text": "Ultima Online had a\nproblem with shirts.",
+     "s": 0
+    },
+    {
+     "start": 92,
+     "end": 145,
+     "text": "In the game's\nearly design,",
+     "s": 1
+    },
+    {
+     "start": 145,
+     "end": 246,
+     "text": "the world drew on a\nclosed pool of resources.",
+     "s": 1
+    },
+    {
+     "start": 247,
+     "end": 308,
+     "text": "A sheep wasn't\njust an animal.",
+     "s": 2
+    },
+    {
+     "start": 308,
+     "end": 392,
+     "text": "It was wool, waiting\nto become something.",
+     "s": 2
+    },
+    {
+     "start": 393,
+     "end": 455,
+     "text": "Players turned that\nwool into clothing",
+     "s": 3
+    },
+    {
+     "start": 455,
+     "end": 513,
+     "text": "to train their\ntailoring skill.",
+     "s": 3
+    },
+    {
+     "start": 514,
+     "end": 570,
+     "text": "Then they kept\nthe results.",
+     "s": 4
+    },
+    {
+     "start": 571,
+     "end": 646,
+     "text": "According to lead\ndesigner Raph Koster,",
+     "s": 5
+    },
+    {
+     "start": 646,
+     "end": 691,
+     "text": "that was the catch.",
+     "s": 5
+    },
+    {
+     "start": 692,
+     "end": 772,
+     "text": "Material tied up in\nstored objects wasn't",
+     "s": 6
+    },
+    {
+     "start": 772,
+     "end": 861,
+     "text": "available for spawning\nmore creatures.",
+     "s": 6
+    },
+    {
+     "start": 862,
+     "end": 923,
+     "text": "So fewer sheep\ncould appear.",
+     "s": 7
+    },
+    {
+     "start": 924,
+     "end": 991,
+     "text": "Nobody was trying\nto break the world.",
+     "s": 8
+    },
+    {
+     "start": 991,
+     "end": 1069,
+     "text": "Everyone was just\nkeeping their work.",
+     "s": 8
+    },
+    {
+     "start": 1070,
+     "end": 1170,
+     "text": "Koster says the ecology\nwas removed during beta,",
+     "s": 9
+    },
+    {
+     "start": 1170,
+     "end": 1235,
+     "text": "before launch,\nfor this and for",
+     "s": 9
+    },
+    {
+     "start": 1235,
+     "end": 1323,
+     "text": "the cost of\nsimulating creatures.",
+     "s": 9
+    },
+    {
+     "start": 1324,
+     "end": 1367,
+     "text": "In a shared world,",
+     "s": 10
+    },
+    {
+     "start": 1367,
+     "end": 1468,
+     "text": "even a full storage\nchest has consequences.",
+     "s": 10
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "slug": "wow-pet-corrupted-blood",
+   "title": "The Pet That Carried a Plague Out of a WoW Raid",
+   "total": 1341,
+   "sentences": [
+    {
+     "at": 6,
+     "dur": 135,
+     "text": "In 2005, a World of Warcraft raid boss started a plague."
+    },
+    {
+     "at": 149,
+     "dur": 73,
+     "text": "The boss was Hakkar, in Zul'Gurub."
+    },
+    {
+     "at": 230,
+     "dur": 141,
+     "text": "His Corrupted Blood effect jumped between characters standing close together."
+    },
+    {
+     "at": 379,
+     "dur": 69,
+     "text": "It was meant to stay inside the raid."
+    },
+    {
+     "at": 456,
+     "dur": 117,
+     "text": "Blizzard's developers later explained the escape route: a pet."
+    },
+    {
+     "at": 581,
+     "dur": 77,
+     "text": "Dismiss the pet, and it kept the effect."
+    },
+    {
+     "at": 666,
+     "dur": 133,
+     "text": "Travel back to a city, summon it, and the infection came back with it."
+    },
+    {
+     "at": 807,
+     "dur": 113,
+     "text": "Right into crowds of players who had never been near the raid."
+    },
+    {
+     "at": 928,
+     "dur": 74,
+     "text": "Low-level characters could die quickly."
+    },
+    {
+     "at": 1010,
+     "dur": 99,
+     "text": "Blizzard eventually stopped pets from carrying the effect."
+    },
+    {
+     "at": 1117,
+     "dur": 170,
+     "text": "One status that survived a dismiss had carried a dungeon mechanic across the world."
+    }
+   ],
+   "cues": [
+    {
+     "start": 6,
+     "end": 75,
+     "text": "In 2005, a World\nof Warcraft",
+     "s": 0
+    },
+    {
+     "start": 75,
+     "end": 148,
+     "text": "raid boss\nstarted a plague.",
+     "s": 0
+    },
+    {
+     "start": 149,
+     "end": 229,
+     "text": "The boss was Hakkar,\nin Zul'Gurub.",
+     "s": 1
+    },
+    {
+     "start": 230,
+     "end": 300,
+     "text": "His Corrupted Blood\neffect jumped between",
+     "s": 2
+    },
+    {
+     "start": 300,
+     "end": 378,
+     "text": "characters standing\nclose together.",
+     "s": 2
+    },
+    {
+     "start": 379,
+     "end": 455,
+     "text": "It was meant to stay\ninside the raid.",
+     "s": 3
+    },
+    {
+     "start": 456,
+     "end": 508,
+     "text": "Blizzard's\ndevelopers later",
+     "s": 4
+    },
+    {
+     "start": 508,
+     "end": 580,
+     "text": "explained the\nescape route: a pet.",
+     "s": 4
+    },
+    {
+     "start": 581,
+     "end": 665,
+     "text": "Dismiss the pet, and\nit kept the effect.",
+     "s": 5
+    },
+    {
+     "start": 666,
+     "end": 736,
+     "text": "Travel back to a\ncity, summon it,",
+     "s": 6
+    },
+    {
+     "start": 736,
+     "end": 806,
+     "text": "and the infection\ncame back with it.",
+     "s": 6
+    },
+    {
+     "start": 807,
+     "end": 866,
+     "text": "Right into crowds\nof players who",
+     "s": 7
+    },
+    {
+     "start": 866,
+     "end": 927,
+     "text": "had never been\nnear the raid.",
+     "s": 7
+    },
+    {
+     "start": 928,
+     "end": 1009,
+     "text": "Low-level characters\ncould die quickly.",
+     "s": 8
+    },
+    {
+     "start": 1010,
+     "end": 1057,
+     "text": "Blizzard\neventually stopped",
+     "s": 9
+    },
+    {
+     "start": 1057,
+     "end": 1116,
+     "text": "pets from carrying\nthe effect.",
+     "s": 9
+    },
+    {
+     "start": 1117,
+     "end": 1193,
+     "text": "One status that\nsurvived a dismiss had",
+     "s": 10
+    },
+    {
+     "start": 1193,
+     "end": 1294,
+     "text": "carried a dungeon\nmechanic across the world.",
+     "s": 10
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "slug": "wow-healers-contagion",
+   "title": "Could Helping Make a WoW Outbreak Worse?",
+   "total": 1424,
+   "sentences": [
+    {
+     "at": 6,
+     "dur": 73,
+     "text": "Could helping people make an outbreak worse?"
+    },
+    {
+     "at": 87,
+     "dur": 252,
+     "text": "In 2007, researchers Eric Lofgren and Nina Fefferman wrote about World of Warcraft's Corrupted Blood incident."
+    },
+    {
+     "at": 347,
+     "dur": 124,
+     "text": "They described healers moving towards affected areas to help."
+    },
+    {
+     "at": 479,
+     "dur": 161,
+     "text": "They suggested that keeping infected characters alive could have helped the effect spread."
+    },
+    {
+     "at": 648,
+     "dur": 90,
+     "text": "So could picking it up while moving between groups."
+    },
+    {
+     "at": 746,
+     "dur": 114,
+     "text": "That is a possibility they discuss, not a measured result."
+    },
+    {
+     "at": 868,
+     "dur": 80,
+     "text": "And nobody is calling healers the villains."
+    },
+    {
+     "at": 956,
+     "dur": 56,
+     "text": "The point is harder than that."
+    },
+    {
+     "at": 1020,
+     "dur": 131,
+     "text": "In a shared world, one kind action can have more than one consequence."
+    },
+    {
+     "at": 1159,
+     "dur": 211,
+     "text": "The researchers were careful about one more thing: a game accident cannot stand in for a real epidemic."
+    }
+   ],
+   "cues": [
+    {
+     "start": 6,
+     "end": 86,
+     "text": "Could helping people\nmake an outbreak worse?",
+     "s": 0
+    },
+    {
+     "start": 87,
+     "end": 166,
+     "text": "In 2007, researchers\nEric Lofgren and",
+     "s": 1
+    },
+    {
+     "start": 166,
+     "end": 255,
+     "text": "Nina Fefferman\nwrote about World of",
+     "s": 1
+    },
+    {
+     "start": 255,
+     "end": 346,
+     "text": "Warcraft's Corrupted\nBlood incident.",
+     "s": 1
+    },
+    {
+     "start": 347,
+     "end": 407,
+     "text": "They described\nhealers moving",
+     "s": 2
+    },
+    {
+     "start": 407,
+     "end": 478,
+     "text": "towards affected\nareas to help.",
+     "s": 2
+    },
+    {
+     "start": 479,
+     "end": 564,
+     "text": "They suggested that\nkeeping infected characters",
+     "s": 3
+    },
+    {
+     "start": 564,
+     "end": 647,
+     "text": "alive could have helped\nthe effect spread.",
+     "s": 3
+    },
+    {
+     "start": 648,
+     "end": 745,
+     "text": "So could picking it up\nwhile moving between groups.",
+     "s": 4
+    },
+    {
+     "start": 746,
+     "end": 813,
+     "text": "That is a possibility\nthey discuss,",
+     "s": 5
+    },
+    {
+     "start": 813,
+     "end": 867,
+     "text": "not a measured result.",
+     "s": 5
+    },
+    {
+     "start": 868,
+     "end": 955,
+     "text": "And nobody is calling\nhealers the villains.",
+     "s": 6
+    },
+    {
+     "start": 956,
+     "end": 1019,
+     "text": "The point is\nharder than that.",
+     "s": 7
+    },
+    {
+     "start": 1020,
+     "end": 1085,
+     "text": "In a shared world,\none kind action",
+     "s": 8
+    },
+    {
+     "start": 1085,
+     "end": 1158,
+     "text": "can have more than\none consequence.",
+     "s": 8
+    },
+    {
+     "start": 1159,
+     "end": 1272,
+     "text": "The researchers were careful\nabout one more thing:",
+     "s": 9
+    },
+    {
+     "start": 1272,
+     "end": 1377,
+     "text": "a game accident cannot stand\nin for a real epidemic.",
+     "s": 9
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "slug": "eve-missed-payment-b-r5rb",
+   "title": "The Missed Payment That Started EVE's Biggest Battle",
+   "total": 1619,
+   "sentences": [
+    {
+     "at": 6,
+     "dur": 116,
+     "text": "Seventy-five Titans were destroyed after one missed payment."
+    },
+    {
+     "at": 130,
+     "dur": 94,
+     "text": "January 2014, EVE Online."
+    },
+    {
+     "at": 232,
+     "dur": 260,
+     "text": "A system called B-R5RB was a staging point for Pandemic Legion, inside a war that was already running."
+    },
+    {
+     "at": 500,
+     "dur": 83,
+     "text": "Holding it depended on a sovereignty payment."
+    },
+    {
+     "at": 591,
+     "dur": 179,
+     "text": "According to CCP, the corporation holding it had left automatic payment unchecked."
+    },
+    {
+     "at": 778,
+     "dur": 84,
+     "text": "The bill went unpaid, and sovereignty dropped."
+    },
+    {
+     "at": 870,
+     "dur": 58,
+     "text": "Their opponents saw an opening."
+    },
+    {
+     "at": 936,
+     "dur": 148,
+     "text": "Both sides kept bringing in powerful ships, because both thought they could win."
+    },
+    {
+     "at": 1092,
+     "dur": 80,
+     "text": "The fighting lasted around twenty-one hours."
+    },
+    {
+     "at": 1180,
+     "dur": 236,
+     "text": "Seventy-five Titans were lost, with losses CCP put at roughly eleven trillion ISK, the game's currency."
+    },
+    {
+     "at": 1424,
+     "dur": 141,
+     "text": "The payment opened the door. The decisions afterwards built the graveyard."
+    }
+   ],
+   "cues": [
+    {
+     "start": 6,
+     "end": 80,
+     "text": "Seventy-five Titans\nwere destroyed",
+     "s": 0
+    },
+    {
+     "start": 80,
+     "end": 129,
+     "text": "after one missed payment.",
+     "s": 0
+    },
+    {
+     "start": 130,
+     "end": 231,
+     "text": "January 2014, EVE Online.",
+     "s": 1
+    },
+    {
+     "start": 232,
+     "end": 305,
+     "text": "A system called\nB-R5RB was a",
+     "s": 2
+    },
+    {
+     "start": 305,
+     "end": 393,
+     "text": "staging point for\nPandemic Legion,",
+     "s": 2
+    },
+    {
+     "start": 393,
+     "end": 499,
+     "text": "inside a war that\nwas already running.",
+     "s": 2
+    },
+    {
+     "start": 500,
+     "end": 590,
+     "text": "Holding it depended on\na sovereignty payment.",
+     "s": 3
+    },
+    {
+     "start": 591,
+     "end": 681,
+     "text": "According to CCP, the\ncorporation holding",
+     "s": 4
+    },
+    {
+     "start": 681,
+     "end": 777,
+     "text": "it had left automatic\npayment unchecked.",
+     "s": 4
+    },
+    {
+     "start": 778,
+     "end": 869,
+     "text": "The bill went unpaid,\nand sovereignty dropped.",
+     "s": 5
+    },
+    {
+     "start": 870,
+     "end": 935,
+     "text": "Their opponents\nsaw an opening.",
+     "s": 6
+    },
+    {
+     "start": 936,
+     "end": 1021,
+     "text": "Both sides kept bringing\nin powerful ships,",
+     "s": 7
+    },
+    {
+     "start": 1021,
+     "end": 1091,
+     "text": "because both thought\nthey could win.",
+     "s": 7
+    },
+    {
+     "start": 1092,
+     "end": 1179,
+     "text": "The fighting lasted\naround twenty-one hours.",
+     "s": 8
+    },
+    {
+     "start": 1180,
+     "end": 1296,
+     "text": "Seventy-five Titans were\nlost, with losses CCP put",
+     "s": 9
+    },
+    {
+     "start": 1296,
+     "end": 1423,
+     "text": "at roughly eleven trillion\nISK, the game's currency.",
+     "s": 9
+    },
+    {
+     "start": 1424,
+     "end": 1478,
+     "text": "The payment\nopened the door.",
+     "s": 10
+    },
+    {
+     "start": 1478,
+     "end": 1572,
+     "text": "The decisions afterwards\nbuilt the graveyard.",
+     "s": 10
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "slug": "eve-time-dilation",
+   "title": "Why EVE Online Slowed Time to 10 Percent",
+   "total": 1622,
+   "sentences": [
+    {
+     "at": 6,
+     "dur": 127,
+     "text": "During one battle in EVE Online, time slowed to a crawl."
+    },
+    {
+     "at": 141,
+     "dur": 178,
+     "text": "Each solar system in EVE is one shared space that the server has to simulate."
+    },
+    {
+     "at": 327,
+     "dur": 160,
+     "text": "When thousands of pilots crowd into a single system, the server falls behind."
+    },
+    {
+     "at": 495,
+     "dur": 122,
+     "text": "So in 2011, CCP introduced time dilation."
+    },
+    {
+     "at": 625,
+     "dur": 192,
+     "text": "Instead of failing, the game slows the simulation down, so every action can still be processed."
+    },
+    {
+     "at": 825,
+     "dur": 220,
+     "text": "At the battle of B-R5RB in 2014, time dilation reached ten percent of normal speed."
+    },
+    {
+     "at": 1053,
+     "dur": 112,
+     "text": "Ten seconds of real time became one second in the game."
+    },
+    {
+     "at": 1173,
+     "dur": 237,
+     "text": "CCP reported that around twenty-one hours of fighting added up to just over two hours of simulated battle."
+    },
+    {
+     "at": 1418,
+     "dur": 67,
+     "text": "The players did not break the server."
+    },
+    {
+     "at": 1493,
+     "dur": 75,
+     "text": "The server slowed time down to fit them in."
+    }
+   ],
+   "cues": [
+    {
+     "start": 6,
+     "end": 75,
+     "text": "During one battle\nin EVE Online,",
+     "s": 0
+    },
+    {
+     "start": 75,
+     "end": 140,
+     "text": "time slowed to a crawl.",
+     "s": 0
+    },
+    {
+     "start": 141,
+     "end": 230,
+     "text": "Each solar system\nin EVE is one shared",
+     "s": 1
+    },
+    {
+     "start": 230,
+     "end": 326,
+     "text": "space that the server\nhas to simulate.",
+     "s": 1
+    },
+    {
+     "start": 327,
+     "end": 430,
+     "text": "When thousands of pilots\ncrowd into a single system,",
+     "s": 2
+    },
+    {
+     "start": 430,
+     "end": 494,
+     "text": "the server falls behind.",
+     "s": 2
+    },
+    {
+     "start": 495,
+     "end": 624,
+     "text": "So in 2011, CCP\nintroduced time dilation.",
+     "s": 3
+    },
+    {
+     "start": 625,
+     "end": 737,
+     "text": "Instead of failing, the\ngame slows the simulation",
+     "s": 4
+    },
+    {
+     "start": 737,
+     "end": 824,
+     "text": "down, so every action\ncan still be processed.",
+     "s": 4
+    },
+    {
+     "start": 825,
+     "end": 911,
+     "text": "At the battle of\nB-R5RB in 2014,",
+     "s": 5
+    },
+    {
+     "start": 911,
+     "end": 1052,
+     "text": "time dilation reached ten\npercent of normal speed.",
+     "s": 5
+    },
+    {
+     "start": 1053,
+     "end": 1107,
+     "text": "Ten seconds of real time",
+     "s": 6
+    },
+    {
+     "start": 1107,
+     "end": 1172,
+     "text": "became one second\nin the game.",
+     "s": 6
+    },
+    {
+     "start": 1173,
+     "end": 1260,
+     "text": "CCP reported that\naround twenty-one",
+     "s": 7
+    },
+    {
+     "start": 1260,
+     "end": 1325,
+     "text": "hours of fighting\nadded up to just",
+     "s": 7
+    },
+    {
+     "start": 1325,
+     "end": 1417,
+     "text": "over two hours of\nsimulated battle.",
+     "s": 7
+    },
+    {
+     "start": 1418,
+     "end": 1492,
+     "text": "The players did not\nbreak the server.",
+     "s": 8
+    },
+    {
+     "start": 1493,
+     "end": 1575,
+     "text": "The server slowed time\ndown to fit them in.",
+     "s": 9
+    }
+   ]
+  }
+ ]
+}

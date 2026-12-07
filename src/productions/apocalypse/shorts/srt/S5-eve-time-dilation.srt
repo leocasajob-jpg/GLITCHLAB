@@ -1,0 +1,87 @@
+1
+00:00:00,200 --> 00:00:02,500
+During one battle
+in EVE Online,
+
+2
+00:00:02,500 --> 00:00:04,667
+time slowed to a crawl.
+
+3
+00:00:04,700 --> 00:00:07,667
+Each solar system
+in EVE is one shared
+
+4
+00:00:07,667 --> 00:00:10,867
+space that the server
+has to simulate.
+
+5
+00:00:10,900 --> 00:00:14,333
+When thousands of pilots
+crowd into a single system,
+
+6
+00:00:14,333 --> 00:00:16,467
+the server falls behind.
+
+7
+00:00:16,500 --> 00:00:20,800
+So in 2011, CCP
+introduced time dilation.
+
+8
+00:00:20,833 --> 00:00:24,567
+Instead of failing, the
+game slows the simulation
+
+9
+00:00:24,567 --> 00:00:27,467
+down, so every action
+can still be processed.
+
+10
+00:00:27,500 --> 00:00:30,367
+At the battle of
+B-R5RB in 2014,
+
+11
+00:00:30,367 --> 00:00:35,067
+time dilation reached ten
+percent of normal speed.
+
+12
+00:00:35,100 --> 00:00:36,900
+Ten seconds of real time
+
+13
+00:00:36,900 --> 00:00:39,067
+became one second
+in the game.
+
+14
+00:00:39,100 --> 00:00:42,000
+CCP reported that
+around twenty-one
+
+15
+00:00:42,000 --> 00:00:44,167
+hours of fighting
+added up to just
+
+16
+00:00:44,167 --> 00:00:47,233
+over two hours of
+simulated battle.
+
+17
+00:00:47,267 --> 00:00:49,733
+The players did not
+break the server.
+
+18
+00:00:49,767 --> 00:00:52,500
+The server slowed time
+down to fit them in.
+

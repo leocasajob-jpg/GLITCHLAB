@@ -2,9 +2,11 @@ import React from 'react';
 import {Composition, Folder} from 'remotion';
 import {GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
 import {Apocalypse, APOCALYPSE_FRAMES} from './productions/apocalypse/Apocalypse';
+import {ApocalypseShort, SHORT_COMPS} from './productions/apocalypse/shorts/Shorts';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
+const VERTICAL = {fps: 30, width: 1080, height: 1920} as const;
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -15,6 +17,11 @@ export const RemotionRoot: React.FC = () => (
 		</Folder>
 		<Folder name="Apocalypse">
 			<Composition id="WhenPlayersBecomeTheApocalypse" component={Apocalypse} durationInFrames={APOCALYPSE_FRAMES} {...HD} defaultProps={{audio: true}} />
+		</Folder>
+		<Folder name="Apocalypse-Shorts">
+			{SHORT_COMPS.map((c) => (
+				<Composition key={c.id} id={c.comp} component={ApocalypseShort} durationInFrames={c.total} {...VERTICAL} defaultProps={{id: c.id, audio: true}} />
+			))}
 		</Folder>
 		<Folder name="Lab">
 			<Composition id="LabEffects" component={LabEffects} durationInFrames={120} {...HD} />

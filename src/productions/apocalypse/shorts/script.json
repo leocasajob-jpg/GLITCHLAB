@@ -1,0 +1,95 @@
+[
+  {
+    "id": "S1",
+    "slug": "uo-shirts-sheep",
+    "title": "Ultima Online Ran Out of Sheep Because of Shirts",
+    "sources": "S02 Raph Koster (2024 update), S03/S04 Koster 2006",
+    "sentences": [
+      "Ultima Online had a problem with shirts.",
+      "In the game's early design, the world drew on a closed pool of resources.",
+      "A sheep wasn't just an animal. It was wool, waiting to become something.",
+      "Players turned that wool into clothing to train their tailoring skill.",
+      "Then they kept the results.",
+      "According to lead designer Raph Koster, that was the catch.",
+      "Material tied up in stored objects wasn't available for spawning more creatures.",
+      "So fewer sheep could appear.",
+      "Nobody was trying to break the world. Everyone was just keeping their work.",
+      "Koster says the ecology was removed during beta, before launch, for this and for the cost of simulating creatures.",
+      "In a shared world, even a full storage chest has consequences."
+    ]
+  },
+  {
+    "id": "S2",
+    "slug": "wow-pet-corrupted-blood",
+    "title": "The Pet That Carried a Plague Out of a WoW Raid",
+    "sources": "S05 Blizzard developers, PC Gamer 2019; S13 Blizzard Classic Zul'Gurub 2020",
+    "sentences": [
+      "In 2005, a World of Warcraft raid boss started a plague.",
+      "The boss was Hakkar, in Zul'Gurub.",
+      "His Corrupted Blood effect jumped between characters standing close together.",
+      "It was meant to stay inside the raid.",
+      "Blizzard's developers later explained the escape route: a pet.",
+      "Dismiss the pet, and it kept the effect.",
+      "Travel back to a city, summon it, and the infection came back with it.",
+      "Right into crowds of players who had never been near the raid.",
+      "Low-level characters could die quickly.",
+      "Blizzard eventually stopped pets from carrying the effect.",
+      "One status that survived a dismiss had carried a dungeon mechanic across the world."
+    ]
+  },
+  {
+    "id": "S3",
+    "slug": "wow-healers-contagion",
+    "title": "Could Helping Make a WoW Outbreak Worse?",
+    "sources": "S06 Lofgren & Fefferman, Lancet Infectious Diseases 2007",
+    "sentences": [
+      "Could helping people make an outbreak worse?",
+      "In 2007, researchers Eric Lofgren and Nina Fefferman wrote about World of Warcraft's Corrupted Blood incident.",
+      "They described healers moving towards affected areas to help.",
+      "They suggested that keeping infected characters alive could have helped the effect spread.",
+      "So could picking it up while moving between groups.",
+      "That is a possibility they discuss, not a measured result.",
+      "And nobody is calling healers the villains.",
+      "The point is harder than that.",
+      "In a shared world, one kind action can have more than one consequence.",
+      "The researchers were careful about one more thing: a game accident cannot stand in for a real epidemic."
+    ]
+  },
+  {
+    "id": "S4",
+    "slug": "eve-missed-payment-b-r5rb",
+    "title": "The Missed Payment That Started EVE's Biggest Battle",
+    "sources": "S07 CCP, The Bloodbath of B-R5RB, 2014",
+    "sentences": [
+      "Seventy-five Titans were destroyed after one missed payment.",
+      "January 2014, EVE Online.",
+      "A system called B-R5RB was a staging point for Pandemic Legion, inside a war that was already running.",
+      "Holding it depended on a sovereignty payment.",
+      "According to CCP, the corporation holding it had left automatic payment unchecked.",
+      "The bill went unpaid, and sovereignty dropped.",
+      "Their opponents saw an opening.",
+      "Both sides kept bringing in powerful ships, because both thought they could win.",
+      "The fighting lasted around twenty-one hours.",
+      "Seventy-five Titans were lost, with losses CCP put at roughly eleven trillion ISK, the game's currency.",
+      "The payment opened the door. The decisions afterwards built the graveyard."
+    ]
+  },
+  {
+    "id": "S5",
+    "slug": "eve-time-dilation",
+    "title": "Why EVE Online Slowed Time to 10 Percent",
+    "sources": "S12 CCP Veritas, Introducing Time Dilation, 2011; S07 CCP 2014",
+    "sentences": [
+      "During one battle in EVE Online, time slowed to a crawl.",
+      "Each solar system in EVE is one shared space that the server has to simulate.",
+      "When thousands of pilots crowd into a single system, the server falls behind.",
+      "So in 2011, CCP introduced time dilation.",
+      "Instead of failing, the game slows the simulation down, so every action can still be processed.",
+      "At the battle of B-R5RB in 2014, time dilation reached ten percent of normal speed.",
+      "Ten seconds of real time became one second in the game.",
+      "CCP reported that around twenty-one hours of fighting added up to just over two hours of simulated battle.",
+      "The players did not break the server.",
+      "The server slowed time down to fit them in."
+    ]
+  }
+]

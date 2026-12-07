@@ -54,3 +54,34 @@ scripts/apocalypse-render.sh
 - **Length** is 11:17 against the 10:03 estimate. Nothing was sped up; the read sets the length.
 - **br_image_1/2/3** (CCP report images with no stated author) no longer appear on screen in v2: gameplay inserts cover the scenes that used them.
 - **No publishing, no upload, no email.** Distribution is left to you.
+
+## Shorts (vertical, 1080×1920)
+
+Five separate compositions in Studio folder **Apocalypse-Shorts** (`ApocalypseShort-<id>-<slug>`); the long film is untouched.
+
+| Id | Proposed title | Length | Gameplay |
+|---|---|---|---|
+| S1 | Ultima Online Ran Out of Sheep Because of Shirts | 50.5 s | 0 % (no UO footage delivered) |
+| S2 | The Pet That Carried a Plague Out of a WoW Raid | 44.7 s | 53 %, 4 clips |
+| S3 | Could Helping Make a WoW Outbreak Worse? | 47.5 s | 53 %, 4 clips |
+| S4 | The Missed Payment That Started EVE's Biggest Battle | 54.0 s | 55 %, 7 clips |
+| S5 | Why EVE Online Slowed Time to 10 Percent | 54.1 s | 55 %, 6 clips |
+
+Files: `shorts/script.json` (English narration, titles, sources), `shorts/shots.json` (edit lists: clip, in point, framing, SFX, labels),
+`shorts/timeline.json` (built from the real WAVs), `shorts/srt/*.srt`, `shorts/{kit,anim,Shorts}.tsx`.
+Framing: EVE 16:9 is cropped to 9:16 following the action (`crop`, focus `fx`); WoW 2008 1024–1280 px footage is shown at 940 px height
+with the sides trimmed (`zoom`), the 320×240 files stay in an archive window (`archive`), stills keep their aspect (`fit`) where cropping cut the content.
+Every clip keeps its provenance label (2008 / NOT THE 2005 OUTBREAK; OFFICIAL GAMEPLAY · ILLUSTRATIVE · NOT B-R5RB).
+
+```bash
+python src/productions/apocalypse/audio-src/shorts_vo.py <vo_dir>             # per-sentence WAVs (same Kokoro voice)
+python src/productions/apocalypse/audio-src/build_shorts_timeline.py <vo_dir>  # timeline, subtitle cues, SRT
+python src/productions/apocalypse/audio-src/build_shorts_audio.py              # bed + SFX + master (-14 LUFS)
+python3 scripts/apocalypse-shorts-report.py                                     # checks clip ranges, caption windows, share
+npx remotion bundle --out-dir=build && node scripts/apocalypse-shorts-stills.mjs out/sst S4
+scripts/apocalypse-shorts-render.sh                                             # out/apocalypse/shorts/<id>-<slug>.mp4
+```
+
+Shorts limits: **S1 has no gameplay** (UO_01/02/03 never delivered): it is built from mechanism animations, the Koster source card and the
+official 2015 tailoring-menu image; swap clips into `shots.json` S1 once the files exist. The Shorts voice and mix have not been listened to
+by a person (measured only: −14 LUFS integrated, about −2.6 dBTP). Subtitles are burned in (max two lines) and also delivered as SRT.

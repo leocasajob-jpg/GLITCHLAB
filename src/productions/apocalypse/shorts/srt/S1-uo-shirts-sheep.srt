@@ -1,0 +1,98 @@
+1
+00:00:00,200 --> 00:00:03,033
+Ultima Online had a
+problem with shirts.
+
+2
+00:00:03,067 --> 00:00:04,833
+In the game's
+early design,
+
+3
+00:00:04,833 --> 00:00:08,200
+the world drew on a
+closed pool of resources.
+
+4
+00:00:08,233 --> 00:00:10,267
+A sheep wasn't
+just an animal.
+
+5
+00:00:10,267 --> 00:00:13,067
+It was wool, waiting
+to become something.
+
+6
+00:00:13,100 --> 00:00:15,167
+Players turned that
+wool into clothing
+
+7
+00:00:15,167 --> 00:00:17,100
+to train their
+tailoring skill.
+
+8
+00:00:17,133 --> 00:00:19,000
+Then they kept
+the results.
+
+9
+00:00:19,033 --> 00:00:21,533
+According to lead
+designer Raph Koster,
+
+10
+00:00:21,533 --> 00:00:23,033
+that was the catch.
+
+11
+00:00:23,067 --> 00:00:25,733
+Material tied up in
+stored objects wasn't
+
+12
+00:00:25,733 --> 00:00:28,700
+available for spawning
+more creatures.
+
+13
+00:00:28,733 --> 00:00:30,767
+So fewer sheep
+could appear.
+
+14
+00:00:30,800 --> 00:00:33,033
+Nobody was trying
+to break the world.
+
+15
+00:00:33,033 --> 00:00:35,633
+Everyone was just
+keeping their work.
+
+16
+00:00:35,667 --> 00:00:39,000
+Koster says the ecology
+was removed during beta,
+
+17
+00:00:39,000 --> 00:00:41,167
+before launch,
+for this and for
+
+18
+00:00:41,167 --> 00:00:44,100
+the cost of
+simulating creatures.
+
+19
+00:00:44,133 --> 00:00:45,567
+In a shared world,
+
+20
+00:00:45,567 --> 00:00:48,933
+even a full storage
+chest has consequences.
+

@@ -61,3 +61,12 @@ This material is used with limited permission of CCP Games. No official affiliat
 This project is not endorsed by or affiliated with EA or its licensors.
 
 World of Warcraft images are used under the Blizzard Video Policy. Blizzard does not endorse this video.
+
+## Shorts (vertical cut-downs)
+
+Same sources and footage as the long film; per-Short source ids are in `shorts/script.json` (`sources`):
+S1 Koster S02/S03/S04; S2 Blizzard developers via PC Gamer 2019 (S05), Blizzard Zul'Gurub 2020 (S13);
+S3 Lofgren & Fefferman, Lancet Infectious Diseases 2007 (S06), stated as a possibility the authors discuss, not a measurement;
+S4 CCP, The Bloodbath of B-R5RB, 2014 (S07); S5 CCP Veritas, Introducing Time Dilation, 2011 (S12) and S07.
+Clip intervals used per Short: `python3 scripts/apocalypse-shorts-report.py --md out/apocalypse/shorts-report.md`.
+Credits above apply to each Short's description.

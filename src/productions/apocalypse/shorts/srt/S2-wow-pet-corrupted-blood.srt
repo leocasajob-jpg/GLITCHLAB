@@ -1,0 +1,90 @@
+1
+00:00:00,200 --> 00:00:02,500
+In 2005, a World
+of Warcraft
+
+2
+00:00:02,500 --> 00:00:04,933
+raid boss
+started a plague.
+
+3
+00:00:04,967 --> 00:00:07,633
+The boss was Hakkar,
+in Zul'Gurub.
+
+4
+00:00:07,667 --> 00:00:10,000
+His Corrupted Blood
+effect jumped between
+
+5
+00:00:10,000 --> 00:00:12,600
+characters standing
+close together.
+
+6
+00:00:12,633 --> 00:00:15,167
+It was meant to stay
+inside the raid.
+
+7
+00:00:15,200 --> 00:00:16,933
+Blizzard's
+developers later
+
+8
+00:00:16,933 --> 00:00:19,333
+explained the
+escape route: a pet.
+
+9
+00:00:19,367 --> 00:00:22,167
+Dismiss the pet, and
+it kept the effect.
+
+10
+00:00:22,200 --> 00:00:24,533
+Travel back to a
+city, summon it,
+
+11
+00:00:24,533 --> 00:00:26,867
+and the infection
+came back with it.
+
+12
+00:00:26,900 --> 00:00:28,867
+Right into crowds
+of players who
+
+13
+00:00:28,867 --> 00:00:30,900
+had never been
+near the raid.
+
+14
+00:00:30,933 --> 00:00:33,633
+Low-level characters
+could die quickly.
+
+15
+00:00:33,667 --> 00:00:35,233
+Blizzard
+eventually stopped
+
+16
+00:00:35,233 --> 00:00:37,200
+pets from carrying
+the effect.
+
+17
+00:00:37,233 --> 00:00:39,767
+One status that
+survived a dismiss had
+
+18
+00:00:39,767 --> 00:00:43,133
+carried a dungeon
+mechanic across the world.
+

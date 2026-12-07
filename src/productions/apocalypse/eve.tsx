@@ -94,7 +94,7 @@ export const SovMap: React.FC<{open?: number; waves?: number; push?: number; lab
 };
 
 // ---------------------------------------------------------------- 75 Titans: five rows of fifteen
-const TitanGlyph: React.FC<{x: number; y: number; o: number; s: number}> = ({x, y, o, s}) => (
+export const TitanGlyph: React.FC<{x: number; y: number; o: number; s: number}> = ({x, y, o, s}) => (
 	<g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
 		<path d="M -38 -6 L 26 -10 L 40 0 L 26 10 L -38 6 L -44 12 L -44 -12 Z" fill={C.bone} />
 		<rect x={-30} y={-2} width={44} height={4} fill={C.eveDeep} opacity={0.6} />

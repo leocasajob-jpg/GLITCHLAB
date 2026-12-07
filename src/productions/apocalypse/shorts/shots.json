@@ -1,0 +1,88 @@
+{
+  "_doc": "Edit lists for the 5 vertical Shorts. A shot starts at sentence s (+ off frames) and runs until the next shot. v: clip (gameplay from public/apocalypse_gameplay; mode crop = 9:16 crop following fx (0-1 focus, start->end), fit = native aspect, archive = framed low-res window), still (public image), anim (Shorts/anim.tsx). Any prop given as {s, off} is turned into a frame offset from the shot start. sfx: [name, frame offset from shot start, gain]. tags: text labels over a clip [text, frame]. Check: python3 scripts/apocalypse-shorts-report.py",
+  "S1": {
+    "world": "uo",
+    "end": "STORED SHIRTS · MISSING SHEEP",
+    "shots": [
+      {"s": 0, "v": "anim", "name": "uoHook", "sfx": [["tock", 4, 0.8], ["tock", 26, 0.9]]},
+      {"s": 1, "v": "anim", "name": "uoPool", "sfx": [["tock", 24, 0.6], ["tock", 40, 0.6], ["tock", 56, 0.6]]},
+      {"s": 2, "v": "anim", "name": "uoWool", "sfx": [["tock", 64, 0.8]]},
+      {"s": 3, "v": "still", "src": "productions/apocalypse/img/uo_tailor_menu2.jpg", "mode": "fit", "label": "OFFICIAL UO WIKI · 2015 MENU · MODERN CONTEXT", "credit": "Ultima Online · EA / Broadsword", "sfx": [["paper", 2, 0.8]]},
+      {"s": 4, "v": "anim", "name": "uoKeep", "sfx": [["tock", 14, 0.8], ["lock", 36, 0.8]]},
+      {"s": 5, "v": "anim", "name": "uoCard", "sfx": [["paper", 2, 0.9]]},
+      {"s": 6, "v": "anim", "name": "uoLocked", "sfx": [["lock", 92, 0.9]]},
+      {"s": 7, "v": "anim", "name": "uoFewer", "sfx": [["soft", 12, 0.6], ["soft", 30, 0.6]]},
+      {"s": 8, "v": "anim", "name": "uoBags", "sfx": [["tock", 10, 0.4], ["tock", 22, 0.4], ["tock", 34, 0.4], ["tock", 46, 0.4], ["tock", 58, 0.4]]},
+      {"s": 9, "v": "anim", "name": "uoBeta", "props": {"causes": {"s": 9, "off": 120}}, "sfx": [["paper", 2, 0.7], ["tock", 60, 0.6]]},
+      {"s": 10, "v": "anim", "name": "uoEnd", "sfx": [["lock", 40, 0.8]]}
+    ]
+  },
+  "S2": {
+    "world": "wow",
+    "end": "ONE STATUS · ONE EXCEPTION",
+    "shots": [
+      {"s": 0, "v": "clip", "clip": "WOW_01", "in": 13.3, "mode": "zoom", "fx": [0.45, 0.5], "sfx": [["thrum", 30, 0.7]]},
+      {"s": 1, "v": "still", "src": "productions/apocalypse/img/wow_zulgurub_2020_02.jpg", "fx": [0.42, 0.46], "label": "WOW CLASSIC · 2020 IMAGE · ZUL'GURUB", "credit": "World of Warcraft Classic · Blizzard"},
+      {"s": 2, "v": "anim", "name": "wowSpread", "sfx": [["thrum", 14, 0.8], ["thrum", 46, 0.8], ["thrum", 78, 0.8]]},
+      {"s": 3, "v": "still", "src": "productions/apocalypse/img/wow_zulgurub_2020_03.jpg", "fx": [0.5, 0.56], "label": "WOW CLASSIC · 2020 IMAGE · ZUL'GURUB", "credit": "World of Warcraft Classic · Blizzard", "tags": [["MEANT TO STAY IN THE RAID", 6]]},
+      {"s": 4, "v": "anim", "name": "wowPet", "props": {"dismissAt": {"s": 5, "off": 10}}, "sfx": [["thrum", 30, 0.8], ["lock", {"s": 5, "off": 10}, 0.6]]},
+      {"s": 6, "v": "clip", "clip": "WOW_02", "in": 0, "mode": "archive", "sfx": [["thrum", 92, 0.8]]},
+      {"s": 7, "v": "clip", "clip": "WOW_03", "in": 0, "mode": "archive"},
+      {"s": 8, "v": "clip", "clip": "WOW_04", "in": 1.0, "mode": "archive"},
+      {"s": 9, "v": "anim", "name": "wowRule", "sfx": [["lock", 30, 0.8]]},
+      {"s": 10, "v": "clip", "clip": "WOW_01", "in": 0, "mode": "zoom", "fx": [0.5, 0.45]}
+    ]
+  },
+  "S3": {
+    "world": "wow",
+    "end": "ONE KIND ACTION · MORE THAN ONE CONSEQUENCE",
+    "shots": [
+      {"s": 0, "v": "clip", "clip": "WOW_06", "in": 0, "mode": "zoom", "fx": [0.5, 0.5]},
+      {"s": 1, "v": "anim", "name": "healCard", "sfx": [["paper", 2, 0.9]]},
+      {"s": 1, "off": 130, "v": "clip", "clip": "WOW_05", "in": 0, "mode": "zoom", "fx": [0.5, 0.5]},
+      {"s": 2, "v": "anim", "name": "healNet", "props": {"keep": {"s": 3}, "carry": {"s": 4}}, "sfx": [["heal", 20, 0.8], ["thrum", {"s": 3, "off": 40}, 0.6], ["thrum", {"s": 4, "off": 40}, 0.7]]},
+      {"s": 5, "v": "clip", "clip": "WOW_07", "in": 0, "mode": "zoom", "fx": [0.5, 0.5], "tags": [["POSSIBILITY · NOT A MEASUREMENT", 10]]},
+      {"s": 6, "v": "clip", "clip": "WOW_06", "in": 2.7, "mode": "zoom", "fx": [0.48, 0.52]},
+      {"s": 7, "v": "clip", "clip": "WOW_05", "in": 4.8, "mode": "zoom", "fx": [0.52, 0.48]},
+      {"s": 8, "v": "anim", "name": "healBranch", "sfx": [["heal", 6, 0.7], ["thrum", 60, 0.6]]},
+      {"s": 9, "v": "clip", "clip": "WOW_02", "in": 5.2, "mode": "archive", "tags": [["NOT AN EPIDEMIC MODEL", {"s": 9, "off": 80}]]}
+    ]
+  },
+  "S4": {
+    "world": "eve",
+    "end": "ONE MISSED PAYMENT",
+    "shots": [
+      {"s": 0, "v": "clip", "clip": "EVE_08", "in": 9.3, "mode": "crop", "fx": [0.5, 0.56], "sfx": [["impact", 2, 0.8]]},
+      {"s": 1, "v": "clip", "clip": "EVE_01", "in": 0, "mode": "crop", "fx": [0.46, 0.52], "tags": [["27-28 JANUARY 2014", 8]]},
+      {"s": 2, "v": "anim", "name": "eveSystem", "sfx": [["tock", 10, 0.6], ["tock", 60, 0.5]]},
+      {"s": 2, "off": 140, "v": "clip", "clip": "EVE_06", "in": 1.4, "mode": "crop", "fx": [0.55, 0.5], "tags": [["STAGING SYSTEM", 6]]},
+      {"s": 3, "v": "clip", "clip": "EVE_04", "in": 3.1, "mode": "crop", "fx": [0.5, 0.55], "tags": [["SOVEREIGNTY = A RECURRING BILL", 8]]},
+      {"s": 4, "v": "anim", "name": "eveCheckbox", "props": {"clickAt": 40}, "sfx": [["click", 40, 1.0]]},
+      {"s": 5, "v": "anim", "name": "eveSovDrop", "sfx": [["soft", 14, 0.8]]},
+      {"s": 6, "v": "clip", "clip": "EVE_02", "in": 7.6, "mode": "crop", "fx": [0.62, 0.48]},
+      {"s": 7, "v": "clip", "clip": "EVE_05", "in": 0, "mode": "crop", "fx": [0.45, 0.42], "sfx": [["soft", 40, 0.5], ["soft", 90, 0.6], ["soft", 130, 0.7]]},
+      {"s": 8, "v": "clip", "clip": "EVE_07", "in": 3.1, "mode": "crop", "fx": [0.5, 0.5], "tags": [["~21 HOURS", 6]]},
+      {"s": 9, "v": "anim", "name": "eveGrid", "sfx": [["impact", 78, 0.9]]},
+      {"s": 9, "off": 120, "v": "clip", "clip": "EVE_07", "in": 6.0, "mode": "crop", "fx": [0.45, 0.5], "tags": [["≈ 11 TRILLION ISK", 4], ["IN-GAME CURRENCY", 14]]},
+      {"s": 10, "v": "still", "src": "productions/apocalypse/img/Wreck_New_02.jpg", "mode": "fit", "label": "CCP GAMES · OFFICIAL WRECK MODEL", "credit": "EVE Online · CCP Games", "sfx": [["click", {"s": 10, "off": 150}, 0.9]]}
+    ]
+  },
+  "S5": {
+    "world": "eve",
+    "end": "21 HOURS · JUST OVER 2 HOURS OF SIMULATION",
+    "shots": [
+      {"s": 0, "v": "clip", "clip": "EVE_08", "in": 9.3, "mode": "crop", "fx": [0.52, 0.5], "sfx": [["impact", 2, 0.6]]},
+      {"s": 1, "v": "clip", "clip": "EVE_01", "in": 5.1, "mode": "crop", "fx": [0.55, 0.5]},
+      {"s": 2, "v": "anim", "name": "tidiLoad", "sfx": [["thrum", 90, 0.5]]},
+      {"s": 3, "v": "clip", "clip": "EVE_04", "in": 3.1, "mode": "crop", "fx": [0.5, 0.56], "tags": [["TIME DILATION · CCP, 2011", 10]]},
+      {"s": 4, "v": "anim", "name": "tidiGauge", "props": {"to": 0.1}, "sfx": [["soft", 90, 0.7]]},
+      {"s": 5, "v": "clip", "clip": "EVE_05", "in": 0, "mode": "crop", "fx": [0.45, 0.42]},
+      {"s": 5, "off": 120, "v": "anim", "name": "tidiGauge", "props": {"from": 0.1, "to": 0.1, "big": true}, "sfx": [["soft", 4, 0.6]]},
+      {"s": 6, "v": "anim", "name": "tidiClocks", "sfx": [["tick", 0, 0.7], ["tick", 30, 0.7], ["tick", 60, 0.7], ["tick", 90, 0.7], ["tick", 120, 0.7]]},
+      {"s": 7, "v": "anim", "name": "tidiBars", "sfx": [["tock", 46, 0.6], ["soft", 80, 0.7]]},
+      {"s": 7, "off": 126, "v": "clip", "clip": "EVE_07", "in": 7.0, "mode": "crop", "fx": [0.5, 0.45]},
+      {"s": 8, "v": "clip", "clip": "EVE_05", "in": 11.3, "mode": "crop", "fx": [0.5, 0.6]},
+      {"s": 9, "v": "clip", "clip": "EVE_02", "in": 11.7, "mode": "crop", "fx": [0.6, 0.5]}
+    ]
+  }
+}

@@ -23,6 +23,7 @@ files: audio-src/script_en.txt, script.json, SOURCES.md, README.md (limits), gam
 - [ ] UO_01/02/03 MP4s not delivered: copy into public/apocalypse_gameplay/, drop "pending" in gameplay.json (5 slots, 29 s), re-render
 - [ ] gameplay 159 s (2:39) vs 4:00 target: limited by the footage delivered (see README limits)
 - [ ] human listen: voice pronunciation, SFX levels, H02 click rhythm
+- Shorts S1–S5 done (README "Shorts"): out/apocalypse/shorts/*.mp4 + shorts/srt; S1 has no UO gameplay (files missing); Shorts audio unheard by a person
 
 ## Facts verified (claim: source)
 - 75 Titans (74 in system + 1 en route), N3/PL 59, CFC/DTF 16; ~21 h; 11 trillion ISK: S07
