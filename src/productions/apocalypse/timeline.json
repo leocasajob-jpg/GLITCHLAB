@@ -1,0 +1,1007 @@
+{
+ "fps": 30,
+ "total": 20306,
+ "segs": [
+  {
+   "id": "H01",
+   "from": 0,
+   "lines": [
+    {
+     "key": "H01_00",
+     "text": "Seventy-five Titans destroyed.",
+     "at": 44,
+     "dur": 63
+    },
+    {
+     "key": "H01_01",
+     "text": "Twenty-one hours of fighting.",
+     "at": 116,
+     "dur": 63
+    },
+    {
+     "key": "H01_02",
+     "text": "Somewhere behind this graveyard of spaceships is a very ordinary human mistake.",
+     "at": 188,
+     "dur": 165
+    },
+    {
+     "key": "H01_03",
+     "text": "We will come back to it.",
+     "at": 370,
+     "dur": 48
+    },
+    {
+     "key": "H01_04",
+     "text": "First, consider a much smaller problem: a sheep.",
+     "at": 427,
+     "dur": 96
+    }
+   ],
+   "dur": 541
+  },
+  {
+   "id": "H02",
+   "from": 541,
+   "lines": [
+    {
+     "key": "H02_00",
+     "text": "Imagine you are playing an online game.",
+     "at": 8,
+     "dur": 79
+    },
+    {
+     "key": "H02_01",
+     "text": "You gather something useful, make an item, and keep it.",
+     "at": 96,
+     "dur": 102
+    },
+    {
+     "key": "H02_02",
+     "text": "Perfectly reasonable.",
+     "at": 207,
+     "dur": 43
+    },
+    {
+     "key": "H02_03",
+     "text": "Now imagine thousands of people doing the same thing inside a world that has to remember all of it.",
+     "at": 269,
+     "dur": 207
+    },
+    {
+     "key": "H02_04",
+     "text": "Would you still make the same choice?",
+     "at": 485,
+     "dur": 65
+    }
+   ],
+   "dur": 592
+  },
+  {
+   "id": "H03",
+   "from": 1133,
+   "lines": [
+    {
+     "key": "H03_00",
+     "text": "These are three cases where ordinary play produced extraordinary consequences.",
+     "at": 8,
+     "dur": 159
+    },
+    {
+     "key": "H03_01",
+     "text": "Each begins with an action that makes sense to one person.",
+     "at": 176,
+     "dur": 106
+    },
+    {
+     "key": "H03_02",
+     "text": "Each becomes a different problem when everybody else gets involved.",
+     "at": 291,
+     "dur": 127
+    },
+    {
+     "key": "H03_03",
+     "text": "The first case even comes with a misleading legend.",
+     "at": 427,
+     "dur": 102
+    }
+   ],
+   "dur": 550
+  },
+  {
+   "id": "U01",
+   "from": 1683,
+   "lines": [
+    {
+     "key": "U01_00",
+     "text": "Ultima Online was built around an unusually ambitious idea.",
+     "at": 48,
+     "dur": 133
+    },
+    {
+     "key": "U01_01",
+     "text": "Objects could carry underlying resources: wood, metal, cloth, food.",
+     "at": 190,
+     "dur": 155
+    },
+    {
+     "key": "U01_02",
+     "text": "A world like that could connect making things, gathering things, and the behaviour of its creatures.",
+     "at": 354,
+     "dur": 188
+    },
+    {
+     "key": "U01_03",
+     "text": "A forest could become part of a working system, with consequences beyond the edge of your screen.",
+     "at": 551,
+     "dur": 180
+    }
+   ],
+   "dur": 737
+  },
+  {
+   "id": "U02",
+   "from": 2420,
+   "lines": [
+    {
+     "key": "U02_00",
+     "text": "In the early design, creatures searched for food and shelter.",
+     "at": 8,
+     "dur": 112
+    },
+    {
+     "key": "U02_01",
+     "text": "Rabbits could feed on grass; hungry predators could look for meat.",
+     "at": 129,
+     "dur": 126
+    },
+    {
+     "key": "U02_02",
+     "text": "Remove a food source and other creatures would have to search elsewhere.",
+     "at": 264,
+     "dur": 129
+    },
+    {
+     "key": "U02_03",
+     "text": "That is an appealing promise: the world keeps answering your actions, even when you were only trying to collect something.",
+     "at": 402,
+     "dur": 221
+    }
+   ],
+   "dur": 638
+  },
+  {
+   "id": "U03",
+   "from": 3058,
+   "lines": [
+    {
+     "key": "U03_00",
+     "text": "Richard Garriott later described players killing creatures faster than the team could replace them.",
+     "at": 8,
+     "dur": 187
+    },
+    {
+     "key": "U03_01",
+     "text": "The story is wonderfully easy to remember: developers build a delicate ecosystem, gamers arrive, everything gets harvested.",
+     "at": 204,
+     "dur": 267
+    },
+    {
+     "key": "U03_02",
+     "text": "It sounds like the perfect exhibit against us.",
+     "at": 480,
+     "dur": 88
+    },
+    {
+     "key": "U03_03",
+     "text": "There is a problem with treating that story as the whole explanation.",
+     "at": 587,
+     "dur": 121
+    }
+   ],
+   "dur": 735
+  },
+  {
+   "id": "U04",
+   "from": 3793,
+   "lines": [
+    {
+     "key": "U04_00",
+     "text": "Raph Koster, Ultima Online's original lead designer, gives a more specific account.",
+     "at": 8,
+     "dur": 182
+    },
+    {
+     "key": "U04_01",
+     "text": "He says the ecology was removed during beta, before release.",
+     "at": 205,
+     "dur": 127
+    },
+    {
+     "key": "U04_02",
+     "text": "He also separates two failures: an economy that could trap resources, and artificial intelligence that cost too much processing time.",
+     "at": 341,
+     "dur": 278
+    },
+    {
+     "key": "U04_03",
+     "text": "Blaming a worldwide rabbit massacre compresses several different problems into one punchline.",
+     "at": 628,
+     "dur": 186
+    }
+   ],
+   "dur": 838
+  },
+  {
+   "id": "U05",
+   "from": 4631,
+   "lines": [
+    {
+     "key": "U05_00",
+     "text": "His example is sheep, wool, and shirts.",
+     "at": 8,
+     "dur": 79
+    },
+    {
+     "key": "U05_01",
+     "text": "Players turned wool into clothing to advance their crafting, then held onto the results or sold them slowly.",
+     "at": 96,
+     "dur": 215
+    },
+    {
+     "key": "U05_02",
+     "text": "In the closed resource pool, material tied up in those objects was unavailable for spawning more sheep.",
+     "at": 320,
+     "dur": 205
+    },
+    {
+     "key": "U05_03",
+     "text": "The missing animals could be connected to what was sitting in somebody's storage.",
+     "at": 534,
+     "dur": 135
+    }
+   ],
+   "dur": 675
+  },
+  {
+   "id": "U06",
+   "from": 5306,
+   "lines": [
+    {
+     "key": "U06_00",
+     "text": "Now take the player's side.",
+     "at": 8,
+     "dur": 56
+    },
+    {
+     "key": "U06_01",
+     "text": "Imagine being asked to throw away the things you spent an evening making because an invisible system might need them.",
+     "at": 73,
+     "dur": 226
+    },
+    {
+     "key": "U06_02",
+     "text": "You cannot see that system.",
+     "at": 308,
+     "dur": 56
+    },
+    {
+     "key": "U06_03",
+     "text": "You can see your items.",
+     "at": 381,
+     "dur": 50
+    },
+    {
+     "key": "U06_04",
+     "text": "Keeping them feels sensible.",
+     "at": 440,
+     "dur": 58
+    },
+    {
+     "key": "U06_05",
+     "text": "A disastrous result does not require every participant to be trying to cause one.",
+     "at": 507,
+     "dur": 162
+    }
+   ],
+   "dur": 723
+  },
+  {
+   "id": "U07",
+   "from": 6029,
+   "lines": [
+    {
+     "key": "U07_00",
+     "text": "Koster also describes costly searches and pathfinding.",
+     "at": 8,
+     "dur": 113
+    },
+    {
+     "key": "U07_01",
+     "text": "One response was to put creatures to sleep when players were not nearby, undermining the idea of an ecology running across the whole world.",
+     "at": 130,
+     "dur": 288
+    },
+    {
+     "key": "U07_02",
+     "text": "The simulation had to fit inside the machines available.",
+     "at": 427,
+     "dur": 111
+    },
+    {
+     "key": "U07_03",
+     "text": "Players, resource rules, and technical compromises all belonged in the explanation.",
+     "at": 547,
+     "dur": 178
+    }
+   ],
+   "dur": 740
+  },
+  {
+   "id": "U08",
+   "from": 6769,
+   "lines": [
+    {
+     "key": "U08_00",
+     "text": "So the first verdict needs a little care.",
+     "at": 8,
+     "dur": 74
+    },
+    {
+     "key": "U08_01",
+     "text": "The players exposed weaknesses by playing at scale.",
+     "at": 91,
+     "dur": 94
+    },
+    {
+     "key": "U08_02",
+     "text": "The world also had rules and limits that made those weaknesses possible.",
+     "at": 194,
+     "dur": 139
+    },
+    {
+     "key": "U08_03",
+     "text": "Keep that distinction in mind, because the next case begins with a software mistake and ends with people making very different choices about it.",
+     "at": 342,
+     "dur": 272
+    }
+   ],
+   "dur": 632
+  },
+  {
+   "id": "W01",
+   "from": 7401,
+   "lines": [
+    {
+     "key": "W01_00",
+     "text": "In 2005, World of Warcraft introduced the Zul'Gurub raid.",
+     "at": 48,
+     "dur": 146
+    },
+    {
+     "key": "W01_01",
+     "text": "During the Hakkar encounter, a contagious effect called Corrupted Blood could damage characters near one another.",
+     "at": 203,
+     "dur": 217
+    },
+    {
+     "key": "W01_02",
+     "text": "Blizzard's developers later explained the escape route: a pet could retain the effect while dismissed.",
+     "at": 429,
+     "dur": 189
+    },
+    {
+     "key": "W01_03",
+     "text": "Summon it somewhere else, and the infection could appear there too.",
+     "at": 627,
+     "dur": 113
+    }
+   ],
+   "dur": 746
+  },
+  {
+   "id": "W02",
+   "from": 8147,
+   "lines": [
+    {
+     "key": "W02_00",
+     "text": "Picture the journey from the player's side.",
+     "at": 8,
+     "dur": 69
+    },
+    {
+     "key": "W02_01",
+     "text": "The fight ends.",
+     "at": 86,
+     "dur": 36
+    },
+    {
+     "key": "W02_02",
+     "text": "You leave the dangerous place and return to a city.",
+     "at": 131,
+     "dur": 103
+    },
+    {
+     "key": "W02_03",
+     "text": "You bring your companion back.",
+     "at": 243,
+     "dur": 55
+    },
+    {
+     "key": "W02_04",
+     "text": "These actions belong to ordinary play.",
+     "at": 319,
+     "dur": 81
+    },
+    {
+     "key": "W02_05",
+     "text": "A boundary you expected the game to enforce has failed, and you may not learn that until other people start falling around you.",
+     "at": 409,
+     "dur": 244
+    }
+   ],
+   "dur": 695
+  },
+  {
+   "id": "W03",
+   "from": 8842,
+   "lines": [
+    {
+     "key": "W03_00",
+     "text": "The result was an outbreak in places where people had gathered to trade and meet.",
+     "at": 8,
+     "dur": 145
+    },
+    {
+     "key": "W03_01",
+     "text": "Low-level characters could die quickly.",
+     "at": 162,
+     "dur": 74
+    },
+    {
+     "key": "W03_02",
+     "text": "Some players avoided the cities.",
+     "at": 245,
+     "dur": 63
+    },
+    {
+     "key": "W03_03",
+     "text": "Others deliberately carried the effect into new crowds.",
+     "at": 317,
+     "dur": 100
+    },
+    {
+     "key": "W03_04",
+     "text": "The developers' retrospective describes both the accidental route and the people who chose to keep the chaos moving.",
+     "at": 426,
+     "dur": 233
+    }
+   ],
+   "dur": 671
+  },
+  {
+   "id": "W04",
+   "from": 9513,
+   "lines": [
+    {
+     "key": "W04_00",
+     "text": "There is another uncomfortable possibility.",
+     "at": 8,
+     "dur": 81
+    },
+    {
+     "key": "W04_01",
+     "text": "Researchers Eric Lofgren and Nina Fefferman described healers moving towards affected areas to help.",
+     "at": 98,
+     "dur": 208
+    },
+    {
+     "key": "W04_02",
+     "text": "They suggested that keeping infected characters alive, or becoming infected while moving between groups, could also prolong transmission.",
+     "at": 315,
+     "dur": 273
+    },
+    {
+     "key": "W04_03",
+     "text": "That is a possibility they discuss, not a measured verdict that every healer made the outbreak worse.",
+     "at": 597,
+     "dur": 190
+    }
+   ],
+   "dur": 805
+  },
+  {
+   "id": "W05",
+   "from": 10318,
+   "lines": [
+    {
+     "key": "W05_00",
+     "text": "Would you walk past somebody who needed help?",
+     "at": 8,
+     "dur": 75
+    },
+    {
+     "key": "W05_01",
+     "text": "It is an easy question when helping has one obvious result.",
+     "at": 98,
+     "dur": 123
+    },
+    {
+     "key": "W05_02",
+     "text": "It gets harder when a shared world gives the same action several consequences.",
+     "at": 230,
+     "dur": 153
+    },
+    {
+     "key": "W05_03",
+     "text": "You can mean well, make a reasonable decision, and still change what happens to people you never meet.",
+     "at": 392,
+     "dur": 189
+    }
+   ],
+   "dur": 635
+  },
+  {
+   "id": "W06",
+   "from": 10953,
+   "lines": [
+    {
+     "key": "W06_00",
+     "text": "Their paper also describes non-player characters acting as persistent carriers.",
+     "at": 8,
+     "dur": 159
+    },
+    {
+     "key": "W06_01",
+     "text": "The city itself could help restart the problem when players returned.",
+     "at": 176,
+     "dur": 124
+    },
+    {
+     "key": "W06_02",
+     "text": "Shops, travel, pets, and healing all connected people.",
+     "at": 309,
+     "dur": 118
+    },
+    {
+     "key": "W06_03",
+     "text": "The outbreak exposed those connections.",
+     "at": 436,
+     "dur": 71
+    },
+    {
+     "key": "W06_04",
+     "text": "Changing the behaviour of the effect, rather than expecting everybody to behave identically, was essential to containing it.",
+     "at": 516,
+     "dur": 246
+    }
+   ],
+   "dur": 768
+  },
+  {
+   "id": "W07",
+   "from": 11721,
+   "lines": [
+    {
+     "key": "W07_00",
+     "text": "Blizzard eventually stopped pets from carrying the effect.",
+     "at": 8,
+     "dur": 100
+    },
+    {
+     "key": "W07_01",
+     "text": "The incident later interested researchers, but it was an uncontrolled accident, with incomplete data and players who could resurrect.",
+     "at": 117,
+     "dur": 271
+    },
+    {
+     "key": "W07_02",
+     "text": "It cannot stand in for a real epidemic.",
+     "at": 397,
+     "dur": 85
+    },
+    {
+     "key": "W07_03",
+     "text": "What it does give us is a striking game story: one bug, followed by human reactions pulling in different directions.",
+     "at": 491,
+     "dur": 232
+    }
+   ],
+   "dur": 741
+  },
+  {
+   "id": "W08",
+   "from": 12462,
+   "lines": [
+    {
+     "key": "W08_00",
+     "text": "The second verdict is shared too.",
+     "at": 8,
+     "dur": 58
+    },
+    {
+     "key": "W08_01",
+     "text": "A bug opened the route.",
+     "at": 75,
+     "dur": 50
+    },
+    {
+     "key": "W08_02",
+     "text": "Ordinary behaviour spread it, and some people deliberately exploited the situation.",
+     "at": 134,
+     "dur": 160
+    },
+    {
+     "key": "W08_03",
+     "text": "Then there were the people trying to help.",
+     "at": 303,
+     "dur": 70
+    },
+    {
+     "key": "W08_04",
+     "text": "Put all of them under the word players and you lose the most interesting part: they were responding to the same world with different intentions.",
+     "at": 382,
+     "dur": 269
+    }
+   ],
+   "dur": 666
+  },
+  {
+   "id": "E01",
+   "from": 13128,
+   "lines": [
+    {
+     "key": "E01_00",
+     "text": "Now return to the spaceships.",
+     "at": 48,
+     "dur": 60
+    },
+    {
+     "key": "E01_01",
+     "text": "January twenty-seventh, 2014.",
+     "at": 117,
+     "dur": 84
+    },
+    {
+     "key": "E01_02",
+     "text": "In EVE Online, a system called B-R5RB was already part of a larger war.",
+     "at": 210,
+     "dur": 201
+    },
+    {
+     "key": "E01_03",
+     "text": "It served as a staging point for Pandemic Legion.",
+     "at": 420,
+     "dur": 95
+    },
+    {
+     "key": "E01_04",
+     "text": "Control depended on a sovereignty payment.",
+     "at": 534,
+     "dur": 82
+    },
+    {
+     "key": "E01_05",
+     "text": "According to CCP's account, the corporation holding it had left automatic payment disabled.",
+     "at": 625,
+     "dur": 193
+    }
+   ],
+   "dur": 824
+  },
+  {
+   "id": "E02",
+   "from": 13952,
+   "lines": [
+    {
+     "key": "E02_00",
+     "text": "When the payment failed, sovereignty dropped.",
+     "at": 8,
+     "dur": 84
+    },
+    {
+     "key": "E02_01",
+     "text": "Opponents saw a chance to take a strategically important location and threaten assets stored there.",
+     "at": 101,
+     "dur": 187
+    },
+    {
+     "key": "E02_02",
+     "text": "A missed bill became an opening inside an existing conflict.",
+     "at": 297,
+     "dur": 130
+    },
+    {
+     "key": "E02_03",
+     "text": "Then came the human decision: how much would each side risk to seize it, or stop the other side taking it?",
+     "at": 436,
+     "dur": 207
+    }
+   ],
+   "dur": 661
+  },
+  {
+   "id": "E03",
+   "from": 14613,
+   "lines": [
+    {
+     "key": "E03_00",
+     "text": "Imagine you are defending that location.",
+     "at": 8,
+     "dur": 85
+    },
+    {
+     "key": "E03_01",
+     "text": "Pulling back might save the ships you have on the field.",
+     "at": 102,
+     "dur": 94
+    },
+    {
+     "key": "E03_02",
+     "text": "Staying might protect something your group needs for the wider war.",
+     "at": 205,
+     "dur": 116
+    },
+    {
+     "key": "E03_03",
+     "text": "Now imagine your opponent facing the same calculation.",
+     "at": 330,
+     "dur": 114
+    },
+    {
+     "key": "E03_04",
+     "text": "Both sides can find a reason to commit more, even while the bill for the fight keeps growing.",
+     "at": 453,
+     "dur": 177
+    }
+   ],
+   "dur": 687
+  },
+  {
+   "id": "E04",
+   "from": 15300,
+   "lines": [
+    {
+     "key": "E04_00",
+     "text": "CCP describes both sides continuing to bring in powerful ships because both thought they could win.",
+     "at": 8,
+     "dur": 209
+    },
+    {
+     "key": "E04_01",
+     "text": "That is the escalation.",
+     "at": 226,
+     "dur": 46
+    },
+    {
+     "key": "E04_02",
+     "text": "The missing payment explains the opportunity; the decisions afterwards explain why the opportunity became a battle on this scale.",
+     "at": 281,
+     "dur": 250
+    },
+    {
+     "key": "E04_03",
+     "text": "Every reinforcement gives somebody another reason to believe the next commitment might change the result.",
+     "at": 540,
+     "dur": 207
+    }
+   ],
+   "dur": 759
+  },
+  {
+   "id": "E05",
+   "from": 16059,
+   "lines": [
+    {
+     "key": "E05_00",
+     "text": "The fighting lasted around twenty-one hours.",
+     "at": 8,
+     "dur": 81
+    },
+    {
+     "key": "E05_01",
+     "text": "Seventy-five Titans were destroyed, along with other capital ships.",
+     "at": 106,
+     "dur": 130
+    },
+    {
+     "key": "E05_02",
+     "text": "CCP put the losses at roughly eleven trillion ISK, the game's currency.",
+     "at": 253,
+     "dur": 162
+    },
+    {
+     "key": "E05_03",
+     "text": "Those numbers describe virtual assets and the effort behind them.",
+     "at": 424,
+     "dur": 129
+    },
+    {
+     "key": "E05_04",
+     "text": "They should not be mistaken for a cash receipt showing what every participant personally paid.",
+     "at": 562,
+     "dur": 168
+    }
+   ],
+   "dur": 760
+  },
+  {
+   "id": "E06",
+   "from": 16819,
+   "lines": [
+    {
+     "key": "E06_00",
+     "text": "The game slowed its simulation to help handle the load.",
+     "at": 8,
+     "dur": 103
+    },
+    {
+     "key": "E06_01",
+     "text": "CCP reported time dilation reaching ten percent of normal speed.",
+     "at": 120,
+     "dur": 157
+    },
+    {
+     "key": "E06_02",
+     "text": "The fighting could stretch across an evening while the virtual world moved much more slowly.",
+     "at": 286,
+     "dur": 165
+    },
+    {
+     "key": "E06_03",
+     "text": "Even the server was negotiating with the scale of what the players had decided to do.",
+     "at": 460,
+     "dur": 171
+    }
+   ],
+   "dur": 646
+  },
+  {
+   "id": "E07",
+   "from": 17465,
+   "lines": [
+    {
+     "key": "E07_00",
+     "text": "Afterwards, CCP commemorated the battle with Titanomachy, a monument of wrecks in B-R5RB.",
+     "at": 8,
+     "dur": 224
+    },
+    {
+     "key": "E07_01",
+     "text": "The aftermath became a place players could visit.",
+     "at": 241,
+     "dur": 88
+    },
+    {
+     "key": "E07_02",
+     "text": "That changes the mood of the whole story.",
+     "at": 338,
+     "dur": 73
+    },
+    {
+     "key": "E07_03",
+     "text": "The same destruction that cost a fleet its ships also became part of the world's memory, worth keeping on the map.",
+     "at": 420,
+     "dur": 209
+    }
+   ],
+   "dur": 653
+  },
+  {
+   "id": "E08",
+   "from": 18118,
+   "lines": [
+    {
+     "key": "E08_00",
+     "text": "Calling this a disaster does not mean EVE stopped working.",
+     "at": 8,
+     "dur": 124
+    },
+    {
+     "key": "E08_01",
+     "text": "Rival groups fighting over a vulnerable system belongs to the kind of world it offers.",
+     "at": 141,
+     "dur": 167
+    },
+    {
+     "key": "E08_02",
+     "text": "The unexpected part was how far people took the opportunity.",
+     "at": 317,
+     "dur": 124
+    },
+    {
+     "key": "E08_03",
+     "text": "Here the players created a catastrophe that the game could turn into history.",
+     "at": 450,
+     "dur": 146
+    }
+   ],
+   "dur": 617
+  },
+  {
+   "id": "F01",
+   "from": 18735,
+   "lines": [
+    {
+     "key": "F01_00",
+     "text": "A stored shirt.",
+     "at": 8,
+     "dur": 41
+    },
+    {
+     "key": "F01_01",
+     "text": "A summoned pet.",
+     "at": 58,
+     "dur": 40
+    },
+    {
+     "key": "F01_02",
+     "text": "A missed payment.",
+     "at": 107,
+     "dur": 40
+    },
+    {
+     "key": "F01_03",
+     "text": "Three small actions, three very different chains of consequences.",
+     "at": 162,
+     "dur": 130
+    },
+    {
+     "key": "F01_04",
+     "text": "The causes matter.",
+     "at": 301,
+     "dur": 38
+    },
+    {
+     "key": "F01_05",
+     "text": "Sometimes players expose a weak rule.",
+     "at": 348,
+     "dur": 72
+    },
+    {
+     "key": "F01_06",
+     "text": "Sometimes somebody chooses to make a bad situation worse.",
+     "at": 429,
+     "dur": 118
+    },
+    {
+     "key": "F01_07",
+     "text": "Sometimes thousands of people turn a mistake into an event that outlives the fighting.",
+     "at": 556,
+     "dur": 156
+    }
+   ],
+   "dur": 730
+  },
+  {
+   "id": "F02",
+   "from": 19465,
+   "lines": [
+    {
+     "key": "F02_00",
+     "text": "You can build a world full of monsters and still find the most consequential action in somebody's inventory, at a city gate, or inside a routine account setting.",
+     "at": 8,
+     "dur": 331
+    },
+    {
+     "key": "F02_01",
+     "text": "Back at B-R5RB, the graveyard has a very small beginning.",
+     "at": 348,
+     "dur": 144
+    },
+    {
+     "key": "F02_02",
+     "text": "Seventy-five Titans.",
+     "at": 511,
+     "dur": 50
+    },
+    {
+     "key": "F02_03",
+     "text": "One missed payment.",
+     "at": 584,
+     "dur": 41
+    }
+   ],
+   "dur": 841
+  }
+ ]
+}

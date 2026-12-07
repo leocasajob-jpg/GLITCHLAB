@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition, Folder} from 'remotion';
 import {GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
+import {Apocalypse, APOCALYPSE_FRAMES} from './productions/apocalypse/Apocalypse';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -11,6 +12,9 @@ export const RemotionRoot: React.FC = () => (
 		<Folder name="GLITCHLAB">
 			<Composition id="GlitchlabIntro" component={GlitchlabIntro} durationInFrames={INTRO_FRAMES} {...HD} defaultProps={{sound: true}} />
 			<Composition id="GlitchlabOutro" component={GlitchlabOutro} durationInFrames={OUTRO_FRAMES} {...HD} defaultProps={{sound: true, guides: false}} />
+		</Folder>
+		<Folder name="Apocalypse">
+			<Composition id="WhenPlayersBecomeTheApocalypse" component={Apocalypse} durationInFrames={APOCALYPSE_FRAMES} {...HD} defaultProps={{audio: true}} />
 		</Folder>
 		<Folder name="Lab">
 			<Composition id="LabEffects" component={LabEffects} durationInFrames={120} {...HD} />
