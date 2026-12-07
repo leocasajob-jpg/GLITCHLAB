@@ -13,6 +13,9 @@ narrator and in the discreet title card.
 ```bash
 scripts/agent/quiet.sh npx remotion render NemesisYouTube out/nemesis/GLITCHLAB_Nemesis_YouTube.mp4 --codec=h264 --audio-codec=aac
 scripts/agent/quiet.sh npx remotion render NemesisShort out/nemesis/GLITCHLAB_Nemesis_Short.mp4 --codec=h264 --audio-codec=aac
+# audio master after each render: -14 LUFS, true peak <= -1 dBFS, video copied untouched
+scripts/nemesis/master.sh out/nemesis/GLITCHLAB_Nemesis_YouTube.mp4
+scripts/nemesis/master.sh out/nemesis/GLITCHLAB_Nemesis_Short.mp4
 ```
 
 **Description:** An original animated comedy inspired by the Nemesis System in Middle-earth: Shadow of Mordor.
