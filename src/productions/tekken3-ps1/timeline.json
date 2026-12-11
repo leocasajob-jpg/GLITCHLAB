@@ -1,0 +1,1715 @@
+{
+"fps": 60,
+"total": 33523,
+"chapters": [
+{
+"ch": 1,
+"from": 0,
+"title": null
+},
+{
+"ch": 2,
+"from": 1849,
+"title": "When Arcades Ruled Gaming"
+},
+{
+"ch": 3,
+"from": 6861,
+"title": "The Hardware Problem"
+},
+{
+"ch": 4,
+"from": 11364,
+"title": "Namco's Clever Compromises"
+},
+{
+"ch": 5,
+"from": 18047,
+"title": "What Namco Refused to Sacrifice"
+},
+{
+"ch": 6,
+"from": 22667,
+"title": "The Home Version Got More"
+},
+{
+"ch": 7,
+"from": 27902,
+"title": "A Port That Became a Legend"
+},
+{
+"ch": 8,
+"from": 31546,
+"title": "The Final Payoff"
+}
+],
+"beats": [
+{
+"id": "b01",
+"ch": 1,
+"from": 0,
+"dur": 596,
+"voAt": 144,
+"voDur": 434,
+"vo": "In 1997, Tekken 3 was one of the most advanced fighting games you could find in an arcade.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G01",
+"w": 1.3,
+"audio": "full",
+"from": 0,
+"dur": 267,
+"srcFrom": 0
+},
+{
+"k": "s3d",
+"scene": "arcade",
+"v": "pull",
+"w": 1.6,
+"id": "G01",
+"from": 267,
+"dur": 329,
+"srcFrom": 3.5
+}
+]
+},
+{
+"id": "b02",
+"ch": 1,
+"from": 596,
+"dur": 239,
+"voAt": 596,
+"voDur": 227,
+"vo": "Its hardware was more powerful than the original PlayStation.",
+"chapter": null,
+"shots": [
+{
+"k": "hw",
+"v": "intro",
+"w": 1,
+"from": 596,
+"dur": 239,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b03",
+"ch": 1,
+"from": 835,
+"dur": 492,
+"voAt": 841,
+"voDur": 474,
+"vo": "But just one year later, Namco brought it into people's living rooms, and somehow made it an even more memorable experience.",
+"chapter": null,
+"shots": [
+{
+"k": "s3d",
+"scene": "living",
+"v": "reveal",
+"w": 1.4,
+"id": "G02",
+"from": 835,
+"dur": 287,
+"srcFrom": 0
+},
+{
+"k": "vs",
+"a": "G01",
+"b": "G02",
+"w": 1,
+"from": 1122,
+"dur": 205,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b04",
+"ch": 1,
+"from": 1327,
+"dur": 306,
+"voAt": 1339,
+"voDur": 270,
+"vo": "So what did they sacrifice, what did they keep, and how did they pull it off?",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G02",
+"w": 0.55,
+"from": 1327,
+"dur": 168,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G20",
+"w": 0.45,
+"from": 1495,
+"dur": 138,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b05",
+"ch": 1,
+"from": 1633,
+"dur": 216,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "title",
+"w": 1,
+"from": 1633,
+"dur": 216,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b06",
+"ch": 2,
+"from": 1849,
+"dur": 491,
+"voAt": 1867,
+"voDur": 461,
+"vo": "In the mid-nineties, if you wanted to see where video games were heading, you didn't look at your television. You went to the arcade.",
+"chapter": "When Arcades Ruled Gaming",
+"shots": [
+{
+"k": "s3d",
+"scene": "arcade",
+"v": "aisle",
+"w": 1.2,
+"from": 1849,
+"dur": 268,
+"srcFrom": 0
+},
+{
+"k": "photo",
+"src": "hey-akihabara-shmup.jpg",
+"cap": "Game center culture \u00b7 Hey, Akihabara \u00b7 photo 2017",
+"w": 1,
+"from": 2117,
+"dur": 223,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b07",
+"ch": 2,
+"from": 2340,
+"dur": 687,
+"voAt": 2340,
+"voDur": 675,
+"vo": "Arcade boards were built around a handful of games, with custom hardware and a price no living room could justify. Home consoles were always playing catch-up.",
+"chapter": null,
+"shots": [
+{
+"k": "photo",
+"src": "astro-city-candy-cab.jpg",
+"cap": "Sega Astro City: a typical Japanese arcade cabinet of the era",
+"w": 1,
+"from": 2340,
+"dur": 327,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G05",
+"w": 1.1,
+"from": 2667,
+"dur": 360,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b07a",
+"ch": 2,
+"from": 3027,
+"dur": 532,
+"voAt": 3027,
+"voDur": 520,
+"vo": "Namco was one of the companies setting that pace, with Ridge Racer, Time Crisis and Soul Edge drawing crowds into game centers.",
+"chapter": null,
+"shots": [
+{
+"k": "photo",
+"src": "akihabara-arcade-2011a.jpg",
+"cap": "Game center, Akihabara \u00b7 photo 2011",
+"w": 1,
+"from": 3027,
+"dur": 532,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b08",
+"ch": 2,
+"from": 3559,
+"dur": 826,
+"voAt": 3559,
+"voDur": 814,
+"vo": "Namco knew both worlds. Its first two Tekken games ran on System 11, an arcade board built on PlayStation-based hardware. That shared foundation helped both home versions arrive smoothly.",
+"chapter": null,
+"shots": [
+{
+"k": "timeline",
+"v": "s11",
+"w": 1,
+"from": 3559,
+"dur": 413,
+"srcFrom": 0
+},
+{
+"k": "photo",
+"src": "namco-system11-pcb.gif",
+"cap": "Namco System 11 board \u00b7 used by Tekken and Tekken 2",
+"w": 1,
+"from": 3972,
+"dur": 413,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b09",
+"ch": 2,
+"from": 4385,
+"dur": 990,
+"voAt": 4385,
+"voDur": 978,
+"vo": "Tekken 3 changed the rules. It introduced a new generation of fighters, led by Jin Kazama. The animation was faster and more fluid, and the sidestep let fighters move in and out of the screen, instead of only back and forth.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G03",
+"w": 0.7,
+"from": 4385,
+"dur": 257,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G07",
+"w": 0.8,
+"from": 4642,
+"dur": 293,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G06",
+"w": 1.2,
+"from": 4935,
+"dur": 440,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b10",
+"ch": 2,
+"from": 5375,
+"dur": 960,
+"voAt": 5375,
+"voDur": 948,
+"vo": "To run all of that, Namco moved to a new arcade board: System 12. It still used a processor from the same family as the PlayStation's, but clocked at 48 megahertz instead of about 34, with twice the video memory.",
+"chapter": null,
+"shots": [
+{
+"k": "hw",
+"v": "specs",
+"w": 1,
+"from": 5375,
+"dur": 960,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b11",
+"ch": 2,
+"from": 6335,
+"dur": 526,
+"voAt": 6335,
+"voDur": 496,
+"vo": "In March 1997, Tekken 3 hit Japanese arcades. And it left Namco's home team with a problem.",
+"chapter": null,
+"shots": [
+{
+"k": "timeline",
+"v": "t3",
+"w": 0.8,
+"from": 6335,
+"dur": 234,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G32",
+"w": 1,
+"from": 6569,
+"dur": 292,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b12",
+"ch": 3,
+"from": 6861,
+"dur": 845,
+"voAt": 6879,
+"voDur": 815,
+"vo": "On paper, the two machines looked like relatives. In practice, a port is never just a copy. Every fighter, every move and every stage had been built for the arcade board's budget, not the PlayStation's.",
+"chapter": "The Hardware Problem",
+"shots": [
+{
+"k": "hw",
+"v": "face",
+"w": 1.3,
+"from": 6861,
+"dur": 478,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G09",
+"w": 1,
+"from": 7339,
+"dur": 367,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b13",
+"ch": 3,
+"from": 7706,
+"dur": 1088,
+"voAt": 7706,
+"voDur": 1076,
+"vo": "Start with memory. The arcade board kept its data on chips, ready to read. The PlayStation had to load from a CD into two megabytes of main memory, plus one megabyte for everything on screen. Whatever a fight needed had to fit inside that box, at the same time.",
+"chapter": null,
+"shots": [
+{
+"k": "photo",
+"src": "ps1-scph1000-motherboard.jpg",
+"cap": "PlayStation SCPH-1000 mainboard",
+"w": 1,
+"from": 7706,
+"dur": 453,
+"srcFrom": 0
+},
+{
+"k": "mem",
+"w": 1.4,
+"from": 8159,
+"dur": 635,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b14",
+"ch": 3,
+"from": 8794,
+"dur": 831,
+"voAt": 8794,
+"voDur": 819,
+"vo": "Then there's drawing. Two detailed fighters, a three-dimensional stage, lighting and effects, all redrawn many times every second. A slower processor means less time for every one of those jobs.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G09",
+"w": 1,
+"from": 8794,
+"dur": 416,
+"srcFrom": 4
+},
+{
+"k": "s3d",
+"scene": "bgtrick",
+"v": "wire",
+"w": 1,
+"from": 9210,
+"dur": 415,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b15",
+"ch": 3,
+"from": 9625,
+"dur": 881,
+"voAt": 9625,
+"voDur": 869,
+"vo": "And then there's the part players rarely think about: animation data. Every punch, every throw, every stumble is stored as motion. On the arcade board that data could be generous. On the PlayStation, it had to be small.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G15",
+"w": 1,
+"from": 9625,
+"dur": 400,
+"srcFrom": 0
+},
+{
+"k": "s3d",
+"scene": "compress",
+"v": "full",
+"w": 1.2,
+"from": 10025,
+"dur": 481,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b16",
+"ch": 3,
+"from": 10506,
+"dur": 858,
+"voAt": 10506,
+"voDur": 828,
+"vo": "Tekken and Tekken 2 had taken a short road home. The Tekken 3 conversion reportedly took about eight months, longer than either of them, because System 12 was no longer a close cousin of the console.",
+"chapter": null,
+"shots": [
+{
+"k": "timeline",
+"v": "port",
+"w": 1,
+"from": 10506,
+"dur": 429,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G04",
+"w": 1,
+"from": 10935,
+"dur": 429,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b17",
+"ch": 4,
+"from": 11364,
+"dur": 380,
+"voAt": 11382,
+"voDur": 350,
+"vo": "So Namco started choosing. And the first choice is the one you can see in almost every stage.",
+"chapter": "Namco's Clever Compromises",
+"shots": [
+{
+"k": "vs",
+"a": "G09",
+"b": "G10",
+"w": 1,
+"from": 11364,
+"dur": 380,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b18",
+"ch": 4,
+"from": 11744,
+"dur": 1122,
+"voAt": 11744,
+"voDur": 1110,
+"vo": "In the arcade, the arenas were built as three-dimensional scenery. On the PlayStation, the world behind the fighters became a panoramic image wrapped around the fight. The floor stays real geometry. The horizon is, essentially, a painting that turns as the camera turns.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G11",
+"w": 0.9,
+"zoom": true,
+"from": 11744,
+"dur": 404,
+"srcFrom": 0
+},
+{
+"k": "s3d",
+"scene": "bgtrick",
+"v": "flatten",
+"w": 1.6,
+"from": 12148,
+"dur": 718,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b19",
+"ch": 4,
+"from": 12866,
+"dur": 900,
+"voAt": 12866,
+"voDur": 888,
+"vo": "As long as the camera stays at fighter height and keeps circling the pair, your eye reads it as depth. GameSpot's review noticed that the backgrounds were two-dimensional, and not quite as sharp as the arcade's. But the illusion held.",
+"chapter": null,
+"shots": [
+{
+"k": "s3d",
+"scene": "bgtrick",
+"v": "orbit",
+"w": 1.1,
+"from": 12866,
+"dur": 471,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G10",
+"w": 1,
+"from": 13337,
+"dur": 429,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b19a",
+"ch": 4,
+"from": 13766,
+"dur": 156,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G10",
+"w": 1,
+"from": 13766,
+"audio": "full",
+"dur": 156,
+"srcFrom": 9
+}
+]
+},
+{
+"id": "b20",
+"ch": 4,
+"from": 13922,
+"dur": 963,
+"voAt": 13922,
+"voDur": 951,
+"vo": "The second choice was in the fighters themselves. GameSpot's review also suggested the polygon count had been slightly reduced. Fewer faces, simpler shapes, and textures doing more of the work. In motion, the silhouette survives.",
+"chapter": null,
+"shots": [
+{
+"k": "vs",
+"a": "G13",
+"b": "G12",
+"w": 0.9,
+"from": 13922,
+"dur": 413,
+"srcFrom": 0
+},
+{
+"k": "s3d",
+"scene": "models",
+"w": 1.2,
+"from": 14335,
+"dur": 550,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b21",
+"ch": 4,
+"from": 14885,
+"dur": 721,
+"voAt": 14885,
+"voDur": 703,
+"vo": "The third choice is the hardest one to see. Katsuhiro Harada, who would later lead the entire series, worked on that transfer. Years later, he told the PlayStation Blog this.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G17",
+"w": 1,
+"from": 14885,
+"dur": 401,
+"srcFrom": 0
+},
+{
+"k": "photo",
+"src": "ps1-scph1000-controller.jpg",
+"cap": "PlayStation SCPH-1000 (Japan, 1994)",
+"w": 0.8,
+"from": 15286,
+"dur": 320,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b22",
+"ch": 4,
+"from": 15606,
+"dur": 763,
+"voAt": 15618,
+"voDur": 715,
+"vo": "When I transferred the data from arcade to home version, I was mentally exhausted. If the arcade was one hundred percent, we had to compress it to eight to fifteen percent.",
+"chapter": null,
+"shots": [
+{
+"k": "quote",
+"w": 1,
+"from": 15606,
+"dur": 763,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b23",
+"ch": 4,
+"from": 16369,
+"dur": 1112,
+"voAt": 16369,
+"voDur": 1100,
+"vo": "Not reduced by fifteen percent. Reduced to it. That figure describes the arcade data being carried across, not the size of the finished disc. And there was no single switch for it: it meant deciding how much detail each piece could lose before a player would feel the difference.",
+"chapter": null,
+"shots": [
+{
+"k": "s3d",
+"scene": "compress",
+"v": "squeeze",
+"w": 1.6,
+"from": 16369,
+"dur": 741,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G14",
+"w": 0.8,
+"from": 17110,
+"dur": 371,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b24",
+"ch": 4,
+"from": 17481,
+"dur": 566,
+"voAt": 17481,
+"voDur": 542,
+"vo": "Panoramic backgrounds. Lighter models. Squeezed data. On paper, it sounds like a downgrade. Now watch what it looks like in motion.",
+"chapter": null,
+"shots": [
+{
+"k": "recap",
+"w": 1.1,
+"from": 17481,
+"dur": 311,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G02",
+"w": 0.9,
+"from": 17792,
+"dur": 255,
+"srcFrom": 6
+}
+]
+},
+{
+"id": "b25",
+"ch": 5,
+"from": 18047,
+"dur": 129,
+"voAt": 18065,
+"voDur": 105,
+"vo": "Because here's what didn't change.",
+"chapter": "What Namco Refused to Sacrifice",
+"shots": [
+{
+"k": "g",
+"id": "G14",
+"w": 1,
+"from": 18047,
+"dur": 129,
+"srcFrom": 3
+}
+]
+},
+{
+"id": "b26",
+"ch": 5,
+"from": 18176,
+"dur": 180,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G14",
+"w": 1,
+"from": 18176,
+"audio": "full",
+"dur": 180,
+"srcFrom": 5
+}
+]
+},
+{
+"id": "b27",
+"ch": 5,
+"from": 18356,
+"dur": 558,
+"voAt": 18356,
+"voDur": 546,
+"vo": "Eddy Gordo still flows through capoeira in long, rolling strings that are just as hard to read on a sofa as they were in an arcade.",
+"chapter": null,
+"shots": [
+{
+"k": "vs",
+"a": "G15",
+"b": "G14",
+"w": 1,
+"from": 18356,
+"dur": 558,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b28",
+"ch": 5,
+"from": 18914,
+"dur": 287,
+"voAt": 18914,
+"voDur": 281,
+"vo": "Hwoarang still switches stances and chains kicks with taekwondo speed.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G16",
+"w": 1,
+"from": 18914,
+"dur": 287,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b29",
+"ch": 5,
+"from": 19201,
+"dur": 144,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G16",
+"w": 1,
+"from": 19201,
+"audio": "full",
+"dur": 144,
+"srcFrom": 4
+}
+]
+},
+{
+"id": "b30",
+"ch": 5,
+"from": 19345,
+"dur": 284,
+"voAt": 19345,
+"voDur": 278,
+"vo": "Jin still strikes with the precision that made him the new face of the series.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G17",
+"w": 1,
+"from": 19345,
+"dur": 284,
+"srcFrom": 3
+}
+]
+},
+{
+"id": "b31",
+"ch": 5,
+"from": 19629,
+"dur": 341,
+"voAt": 19629,
+"voDur": 335,
+"vo": "King still grabs you, and then keeps grabbing: chain throws that depend on exact timing.",
+"chapter": null,
+"shots": [
+{
+"k": "vs",
+"a": "G19",
+"b": "G18",
+"w": 0.8,
+"from": 19629,
+"dur": 152,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G18",
+"w": 1,
+"from": 19781,
+"dur": 189,
+"srcFrom": 3
+}
+]
+},
+{
+"id": "b32",
+"ch": 5,
+"from": 19970,
+"dur": 156,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G18",
+"w": 1,
+"from": 19970,
+"audio": "full",
+"dur": 156,
+"srcFrom": 7
+}
+]
+},
+{
+"id": "b33",
+"ch": 5,
+"from": 20126,
+"dur": 771,
+"voAt": 20126,
+"voDur": 759,
+"vo": "And the sidestep still works. You step into the screen, the attack misses, and you punish. That single movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G20",
+"w": 1.2,
+"from": 20126,
+"dur": 421,
+"srcFrom": 2
+},
+{
+"k": "vs",
+"a": "G06",
+"b": "G20",
+"w": 1,
+"from": 20547,
+"dur": 350,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b33b",
+"ch": 5,
+"from": 20897,
+"dur": 144,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G20",
+"w": 1,
+"from": 20897,
+"audio": "full",
+"dur": 144,
+"srcFrom": 11
+}
+]
+},
+{
+"id": "b33a",
+"ch": 5,
+"from": 21041,
+"dur": 682,
+"voAt": 21041,
+"voDur": 670,
+"vo": "Yoshimitsu is still as strange as ever, spinning, sword first. And the final fight against Ogre, and its transformation into True Ogre, made the trip intact.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G21",
+"w": 1,
+"from": 21041,
+"dur": 325,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G22",
+"w": 1.1,
+"from": 21366,
+"dur": 357,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b34",
+"ch": 5,
+"from": 21723,
+"dur": 944,
+"voAt": 21723,
+"voDur": 914,
+"vo": "This was the real decision. Namco spent its limited budget on what your hands could feel: the responsiveness, the move lists, the timing, the rhythm of a fight. The world behind the fighters could become a painting. The fighters could not.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G16",
+"w": 1,
+"from": 21723,
+"dur": 326,
+"srcFrom": 9
+},
+{
+"k": "g",
+"id": "G20",
+"w": 1,
+"from": 22049,
+"dur": 326,
+"srcFrom": 8
+},
+{
+"k": "g",
+"id": "G17",
+"w": 0.9,
+"from": 22375,
+"dur": 292,
+"srcFrom": 8
+}
+]
+},
+{
+"id": "b35",
+"ch": 6,
+"from": 22667,
+"dur": 523,
+"voAt": 22685,
+"voDur": 493,
+"vo": "And then Namco did something unexpected. Having squeezed the arcade game onto a disc, it added things the arcade never had.",
+"chapter": "The Home Version Got More",
+"shots": [
+{
+"k": "g",
+"id": "G08",
+"w": 1,
+"from": 22667,
+"dur": 523,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b36",
+"ch": 6,
+"from": 23190,
+"dur": 515,
+"voAt": 23190,
+"voDur": 503,
+"vo": "Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through waves of enemies, stage after stage.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G23",
+"w": 1,
+"from": 23190,
+"dur": 515,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b37",
+"ch": 6,
+"from": 23705,
+"dur": 144,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G23",
+"w": 1,
+"from": 23705,
+"audio": "full",
+"dur": 144,
+"srcFrom": 6
+}
+]
+},
+{
+"id": "b38",
+"ch": 6,
+"from": 23849,
+"dur": 582,
+"voAt": 23849,
+"voDur": 570,
+"vo": "There were hidden fighters. Gon, a tiny dinosaur borrowed from a Japanese manga, who breathes fire and is small enough to slip under attacks.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G25",
+"w": 1,
+"from": 23849,
+"dur": 582,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b39",
+"ch": 6,
+"from": 24431,
+"dur": 691,
+"voAt": 24431,
+"voDur": 679,
+"vo": "And Doctor Bosconovitch, the scientist ally of Yoshimitsu, who fights while stumbling, falling over and getting back up. Hard to play seriously. Impossible to forget.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G26",
+"w": 1,
+"from": 24431,
+"dur": 691,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b40",
+"ch": 6,
+"from": 25122,
+"dur": 498,
+"voAt": 25122,
+"voDur": 486,
+"vo": "Every character had a computer-generated ending to unlock, and a Practice Mode let you learn the move lists at your own pace.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G28",
+"w": 1,
+"from": 25122,
+"dur": 277,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G27",
+"w": 0.8,
+"from": 25399,
+"dur": 221,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b40a",
+"ch": 6,
+"from": 25620,
+"dur": 168,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G28",
+"w": 1,
+"from": 25620,
+"audio": "full",
+"dur": 168,
+"srcFrom": 4
+}
+]
+},
+{
+"id": "b41",
+"ch": 6,
+"from": 25788,
+"dur": 326,
+"voAt": 25800,
+"voDur": 302,
+"vo": "And then there's Tekken Ball. Harada later admitted: Tekken Ball was my fault.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"w": 1,
+"from": 25788,
+"dur": 326,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b42",
+"ch": 6,
+"from": 26114,
+"dur": 953,
+"voAt": 26114,
+"voDur": 941,
+"vo": "He and a programmer had tried to build a mode for learning air combos, using a beach ball. As a lesson, it didn't work. It turned into a fighting game played with a beach ball instead, and to Harada's surprise, it became really popular.",
+"chapter": null,
+"shots": [
+{
+"k": "ball",
+"w": 1,
+"from": 26114,
+"dur": 433,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G24",
+"w": 1.2,
+"from": 26547,
+"dur": 520,
+"srcFrom": 5
+}
+]
+},
+{
+"id": "b43",
+"ch": 6,
+"from": 27067,
+"dur": 156,
+"voAt": null,
+"voDur": 0,
+"vo": null,
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"w": 1,
+"from": 27067,
+"audio": "full",
+"dur": 156,
+"srcFrom": 12
+}
+]
+},
+{
+"id": "b44",
+"ch": 6,
+"from": 27223,
+"dur": 679,
+"voAt": 27223,
+"voDur": 649,
+"vo": "The arcade had been the premium version. At home, you now got more game, and more reasons to keep playing long after an arcade machine would have taken your last coin.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G29",
+"w": 0.8,
+"from": 27223,
+"dur": 272,
+"srcFrom": 0
+},
+{
+"k": "s3d",
+"scene": "living",
+"v": "couch",
+"w": 1.2,
+"id": "G23",
+"from": 27495,
+"dur": 407,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b45",
+"ch": 7,
+"from": 27902,
+"dur": 1012,
+"voAt": 27920,
+"voDur": 982,
+"vo": "When the PlayStation version arrived in 1998, critics noticed. GameSpot gave it a 9.9 out of ten. The review acknowledged the flatter backgrounds, and still argued that very little stood between the game and a perfect score.",
+"chapter": "A Port That Became a Legend",
+"shots": [
+{
+"k": "review",
+"w": 1.3,
+"from": 27902,
+"dur": 658,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G10",
+"w": 0.7,
+"from": 28560,
+"dur": 354,
+"srcFrom": 5
+}
+]
+},
+{
+"id": "b46",
+"ch": 7,
+"from": 28914,
+"dur": 1112,
+"voAt": 28914,
+"voDur": 1100,
+"vo": "Players agreed. Tekken 3 is widely reported at around 8.3 million copies on PlayStation, one of the best-selling games on the console. Treat that as a reported figure: sources differ on whether they count copies shipped to stores or sold to players.",
+"chapter": null,
+"shots": [
+{
+"k": "sales",
+"w": 1.2,
+"from": 28914,
+"dur": 667,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G22",
+"w": 0.8,
+"from": 29581,
+"dur": 445,
+"srcFrom": 6
+}
+]
+},
+{
+"id": "b46a",
+"ch": 7,
+"from": 30026,
+"dur": 706,
+"voAt": 30026,
+"voDur": 694,
+"vo": "And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken 3. Their memories of it were made on a sofa, not in a game center.",
+"chapter": null,
+"shots": [
+{
+"k": "s3d",
+"scene": "living",
+"v": "couch",
+"w": 1,
+"id": "G02",
+"from": 30026,
+"dur": 392,
+"srcFrom": 20
+},
+{
+"k": "g",
+"id": "G28",
+"w": 0.8,
+"from": 30418,
+"dur": 314,
+"srcFrom": 8
+}
+]
+},
+{
+"id": "b47",
+"ch": 7,
+"from": 30732,
+"dur": 814,
+"voAt": 30732,
+"voDur": 778,
+"vo": "But the numbers aren't the lesson. The lesson is in what Namco chose to protect. A great port isn't a perfect copy. It's a translation. You keep the meaning, even when you have to change the words.",
+"chapter": null,
+"shots": [
+{
+"k": "vs",
+"a": "G13",
+"b": "G12",
+"w": 1,
+"from": 30732,
+"dur": 407,
+"srcFrom": 2
+},
+{
+"k": "s3d",
+"scene": "bgtrick",
+"v": "reverse",
+"w": 1,
+"from": 31139,
+"dur": 407,
+"srcFrom": 0
+}
+]
+},
+{
+"id": "b48",
+"ch": 8,
+"from": 31546,
+"dur": 523,
+"voAt": 31570,
+"voDur": 481,
+"vo": "Namco couldn't bring every polygon, every background, or every technical detail of the arcade into your living room.",
+"chapter": "The Final Payoff",
+"shots": [
+{
+"k": "s3d",
+"scene": "arcade",
+"v": "fade",
+"w": 1,
+"from": 31546,
+"dur": 291,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G01",
+"w": 0.8,
+"from": 31837,
+"dur": 232,
+"srcFrom": 5
+}
+]
+},
+{
+"id": "b49",
+"ch": 8,
+"from": 32069,
+"dur": 324,
+"voAt": 32069,
+"voDur": 306,
+"vo": "But it understood something far more important: what made Tekken feel like Tekken.",
+"chapter": null,
+"shots": [
+{
+"k": "g",
+"id": "G17",
+"w": 0.5,
+"from": 32069,
+"dur": 162,
+"srcFrom": 12
+},
+{
+"k": "g",
+"id": "G14",
+"w": 0.5,
+"from": 32231,
+"dur": 162,
+"srcFrom": 10
+}
+]
+},
+{
+"id": "b50",
+"ch": 8,
+"from": 32393,
+"dur": 293,
+"voAt": 32393,
+"voDur": 245,
+"vo": "And that is why, decades later, this port is still worth talking about.",
+"chapter": null,
+"shots": [
+{
+"k": "s3d",
+"scene": "living",
+"v": "final",
+"w": 1,
+"id": "G17",
+"from": 32393,
+"dur": 293,
+"srcFrom": 4
+}
+]
+},
+{
+"id": "b51",
+"ch": 8,
+"from": 32686,
+"dur": 837,
+"voAt": 32698,
+"voDur": 633,
+"vo": "What's the most impressive arcade-to-console port you've ever played? Tell me in the comments, and if you want more stories like this one, subscribe to GLITCHLAB.",
+"chapter": null,
+"shots": [
+{
+"k": "end",
+"w": 1,
+"from": 32686,
+"dur": 837,
+"srcFrom": 0
+}
+]
+}
+],
+"sfx": [
+{
+"at": 259,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 875,
+"kind": "crt",
+"gain": 0.55
+},
+{
+"at": 1118,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 1633,
+"kind": "impact",
+"gain": 0.9
+},
+{
+"at": 1841,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 1843,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 1849,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 3569,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 5367,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 6345,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 6853,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 6855,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 6861,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 8169,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 9202,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 10017,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 10516,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 11358,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 11360,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 11364,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 12140,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 13918,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 14327,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 15606,
+"kind": "sub",
+"gain": 0.6
+},
+{
+"at": 16361,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 17491,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 18041,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 18047,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 18352,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 19625,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 20543,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 22661,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 22667,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 27487,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 27896,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 27902,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 27912,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 28924,
+"kind": "blip",
+"gain": 0.3
+},
+{
+"at": 30018,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 30728,
+"kind": "swish",
+"gain": 0.35
+},
+{
+"at": 31131,
+"kind": "swish",
+"gain": 0.3
+},
+{
+"at": 31540,
+"kind": "whoosh",
+"gain": 0.5
+},
+{
+"at": 31546,
+"kind": "impact",
+"gain": 0.55
+},
+{
+"at": 32385,
+"kind": "swish",
+"gain": 0.3
+}
+]
+}
