@@ -60,7 +60,7 @@ for b in beats:
         continue
     words += len(b['vo'].split())
     shots = ', '.join((s.get('id') or s.get('scene') or s['k']) for s in b['shots'])
-    lines.append(f'- `{tc(b["from"] + b["voAt"])}` {b["vo"]}  *[{shots}]*')
+    lines.append(f'- `{tc(b["voAt"])}` {b["vo"]}  *[{shots}]*')
 lines += ['', f'Narration word count: {words}.']
 (EXP / 'SCRIPT.md').write_text('\n'.join(lines) + '\n')
 
@@ -94,7 +94,7 @@ srt, n = [], 0
 for b in beats:
     if not b['vo']:
         continue
-    start = b['from'] + b['voAt']
+    start = b['voAt']
     dur = b['voDur']
     cs = chunks(b['vo'])
     total_chars = sum(len(c) for c in cs)
@@ -120,7 +120,7 @@ for b in beats:
     data, sr = sf.read(ROOT / f'public/tekken3/vo/{b["id"]}.wav', dtype='float64', always_2d=True)
     assert sr == SR, (b['id'], sr)
     mono = data.mean(axis=1)
-    at = int(round((b['from'] + b['voAt']) / FPS * SR))
+    at = int(round(b['voAt'] / FPS * SR))
     end = min(total, at + len(mono))
     mix[at:end] += mono[: end - at]
 sf.write(OUT / 'narration.wav', mix.astype(np.float32), SR, subtype='PCM_24')
