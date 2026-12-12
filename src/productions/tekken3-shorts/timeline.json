@@ -1,0 +1,1603 @@
+{
+"fps": 60,
+"shorts": {
+"s1": {
+"title": "The Impossible PS1 Port",
+"total": 2880,
+"beats": [
+{
+"id": "s1-01",
+"mood": "excited",
+"dur": 253,
+"voAt": 7,
+"voDur": 228,
+"caption": true,
+"shots": [
+{
+"k": "hook",
+"cuts": [
+{
+"id": "G01",
+"from": 8.62
+},
+{
+"id": "G18",
+"from": 3.9
+},
+{
+"id": "G22",
+"from": 15.47
+},
+{
+"id": "G16",
+"from": 6
+},
+{
+"id": "G06",
+"from": 3.23
+},
+{
+"id": "G21",
+"from": 3.83
+},
+{
+"id": "G02",
+"from": 4.0
+},
+{
+"id": "G17",
+"from": 10
+}
+],
+"w": 1,
+"from": 0,
+"dur": 253,
+"src": 0
+}
+],
+"from": 0
+},
+{
+"id": "s1-02",
+"mood": "neutral",
+"dur": 537,
+"voAt": 263,
+"voDur": 509,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G33",
+"from": 253,
+"w": 0.9,
+"chip": "Arcade \u00b7 1997",
+"dur": 220,
+"src": 1
+},
+{
+"k": "spec",
+"v": "arcade",
+"w": 1.3,
+"from": 473,
+"dur": 317,
+"src": 0
+}
+],
+"from": 253
+},
+{
+"id": "s1-03",
+"mood": "neutral",
+"dur": 455,
+"voAt": 799,
+"voDur": 427,
+"caption": true,
+"shots": [
+{
+"k": "spec",
+"v": "versus",
+"w": 1.4,
+"from": 790,
+"dur": 318,
+"src": 0
+},
+{
+"k": "g",
+"id": "G12",
+"from": 1108,
+"w": 0.6,
+"chip": "PlayStation \u00b7 1998",
+"dur": 137,
+"src": 6
+}
+],
+"from": 790
+},
+{
+"id": "s1-04",
+"mood": "neutral",
+"dur": 285,
+"voAt": 1254,
+"voDur": 257,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G17",
+"from": 1245,
+"w": 1,
+"chip": "Katsuhiro Harada \u00b7 on the port team",
+"punch": {
+"s": 1.25,
+"cx": 0.5,
+"cy": 0.55
+},
+"dur": 285,
+"src": 4
+}
+],
+"from": 1245
+},
+{
+"id": "s1-05",
+"mood": "quote",
+"dur": 391,
+"voAt": 1539,
+"voDur": 364,
+"caption": false,
+"shots": [
+{
+"k": "quote",
+"text": "\u201cIf the arcade was 100%, we had to compress it to 8\u201315%.\u201d",
+"hi": "8\u201315%",
+"who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
+"under": {
+"file": "b23-0",
+"from": 2.5,
+"cx": 0.36,
+"cw": 1250
+},
+"w": 1,
+"from": 1530,
+"dur": 391,
+"src": 0
+}
+],
+"from": 1530
+},
+{
+"id": "s1-06",
+"mood": "excited",
+"dur": 500,
+"voAt": 1931,
+"voDur": 472,
+"caption": true,
+"shots": [
+{
+"k": "stack",
+"a": "G09",
+"b": "G10",
+"fromA": 3.5,
+"fromB": 0,
+"la": "3D scenery",
+"lb": "Painted panorama",
+"box": [
+0.5,
+0.3,
+0.92,
+0.34
+],
+"s": 1.6,
+"w": 1.2,
+"from": 1921,
+"dur": 158,
+"src": 0
+},
+{
+"k": "stack",
+"a": "G13",
+"b": "G12",
+"fromA": 0,
+"fromB": 0,
+"la": "Full-detail models",
+"lb": "Fewer polygons",
+"box": [
+0.5,
+0.62,
+0.62,
+0.6
+],
+"s": 1.45,
+"w": 1.1,
+"from": 2079,
+"dur": 144,
+"src": 0
+},
+{
+"k": "g",
+"id": "G16",
+"from": 2223,
+"w": 0.75,
+"chip": "Moves kept",
+"dur": 99,
+"src": 6
+},
+{
+"k": "g",
+"id": "G14",
+"from": 2322,
+"w": 0.75,
+"chip": "Timing kept",
+"dur": 99,
+"src": 3
+}
+],
+"from": 1921
+},
+{
+"id": "s1-07",
+"mood": "excited",
+"dur": 459,
+"voAt": 2430,
+"voDur": 407,
+"caption": true,
+"shots": [
+{
+"k": "score",
+"w": 0.9,
+"from": 2421,
+"dur": 196,
+"src": 0
+},
+{
+"k": "g",
+"id": "G02",
+"from": 2617,
+"w": 0.7,
+"dur": 153,
+"src": 12
+},
+{
+"k": "g",
+"id": "G01",
+"from": 2770,
+"w": 0.5,
+"dur": 110,
+"src": 8.0
+}
+],
+"from": 2421
+}
+],
+"words": [],
+"sfx": [
+{
+"at": 0,
+"name": "impact",
+"gain": 0.34
+},
+{
+"at": 31,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 63,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 94,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 126,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 158,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 189,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 221,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 253,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 261,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 473,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 790,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1108,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1116,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1245,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1253,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1530,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1530,
+"name": "sub",
+"gain": 0.35
+},
+{
+"at": 1921,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2079,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2223,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2231,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2322,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2330,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2421,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2441,
+"name": "impact",
+"gain": 0.3
+},
+{
+"at": 2617,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2770,
+"name": "swish",
+"gain": 0.16
+}
+]
+},
+"s2": {
+"title": "Tekken 3's Biggest Graphical Trick",
+"total": 2829,
+"beats": [
+{
+"id": "s2-01",
+"mood": "excited",
+"dur": 283,
+"voAt": 7,
+"voDur": 257,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G11",
+"from": 0,
+"w": 1,
+"punch": {
+"s": 1.35,
+"cx": 0.5,
+"cy": 0.32
+},
+"box": [
+0.5,
+0.3,
+0.96,
+0.34
+],
+"chip": "Look behind the fighters",
+"dur": 177,
+"src": 4.6
+},
+{
+"k": "g",
+"id": "G10",
+"from": 177,
+"w": 0.6,
+"box": [
+0.5,
+0.3,
+0.96,
+0.34
+],
+"dur": 106,
+"src": 6
+}
+],
+"from": 0
+},
+{
+"id": "s2-02",
+"mood": "neutral",
+"dur": 391,
+"voAt": 292,
+"voDur": 364,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G09",
+"from": 283,
+"w": 1,
+"chip": "Arcade \u00b7 real 3D scenery",
+"punch": {
+"s": 1.3,
+"cx": 0.5,
+"cy": 0.35
+},
+"dur": 196,
+"src": 9
+},
+{
+"k": "s3d",
+"file": "b14-1",
+"from": 479,
+"cx": 0.5,
+"cw": 1300,
+"w": 1,
+"label": "3D stage: every object redrawn",
+"dur": 195,
+"src": 1.0
+}
+],
+"from": 283
+},
+{
+"id": "s2-03",
+"mood": "neutral",
+"dur": 628,
+"voAt": 684,
+"voDur": 600,
+"caption": true,
+"shots": [
+{
+"k": "s3d",
+"file": "b18-1",
+"from": 674,
+"cx": 0.5,
+"cw": 1300,
+"w": 1.4,
+"label": "Floor + fighters: real geometry",
+"dur": 366,
+"src": 0.5
+},
+{
+"k": "s3d",
+"file": "b19-0",
+"from": 1040,
+"cx": 0.5,
+"cw": 1500,
+"w": 1,
+"label": "One image wrapped around the arena",
+"dur": 262,
+"src": 0.8
+}
+],
+"from": 674
+},
+{
+"id": "s2-04",
+"mood": "excited",
+"dur": 413,
+"voAt": 1312,
+"voDur": 386,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G11",
+"from": 1302,
+"w": 1.3,
+"box": [
+0.5,
+0.3,
+0.96,
+0.34
+],
+"punch": {
+"s": 1.4,
+"cx": 0.5,
+"cy": 0.33
+},
+"chip": "The horizon slides",
+"dur": 234,
+"src": 5.2
+},
+{
+"k": "stack",
+"a": "G09",
+"b": "G10",
+"fromA": 3.5,
+"fromB": 0,
+"la": "3D scenery",
+"lb": "Painted panorama",
+"box": [
+0.5,
+0.3,
+0.92,
+0.34
+],
+"s": 1.6,
+"w": 1,
+"from": 1536,
+"dur": 179,
+"src": 0
+}
+],
+"from": 1302
+},
+{
+"id": "s2-05",
+"mood": "neutral",
+"dur": 328,
+"voAt": 1725,
+"voDur": 300,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G20",
+"from": 1715,
+"w": 1,
+"chip": "Camera at fighter height",
+"dur": 328,
+"src": 14.3
+}
+],
+"from": 1715
+},
+{
+"id": "s2-06",
+"mood": "excited",
+"dur": 520,
+"voAt": 2053,
+"voDur": 493,
+"caption": true,
+"shots": [
+{
+"k": "score",
+"w": 1,
+"from": 2043,
+"dur": 260,
+"src": 0
+},
+{
+"k": "g",
+"id": "G18",
+"from": 2303,
+"w": 1,
+"chip": "Polygons on the fighters",
+"punch": {
+"s": 1.3,
+"cx": 0.5,
+"cy": 0.6
+},
+"dur": 260,
+"src": 5.8
+}
+],
+"from": 2043
+},
+{
+"id": "s2-07",
+"mood": "nostalgic",
+"dur": 266,
+"voAt": 2573,
+"voDur": 214,
+"caption": true,
+"shots": [
+{
+"k": "s3d",
+"file": "b47-1",
+"from": 2563,
+"cx": 0.5,
+"cw": 1300,
+"w": 0.7,
+"dur": 143,
+"src": 0.3
+},
+{
+"k": "g",
+"id": "G11",
+"from": 2706,
+"w": 0.6,
+"box": [
+0.5,
+0.3,
+0.96,
+0.34
+],
+"dur": 123,
+"src": 4.6
+}
+],
+"from": 2563
+}
+],
+"words": [],
+"sfx": [
+{
+"at": 8,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 177,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 283,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 291,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 479,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 674,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1040,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1302,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1310,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1536,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1715,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1723,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2043,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2063,
+"name": "impact",
+"gain": 0.3
+},
+{
+"at": 2303,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2311,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2563,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2706,
+"name": "swish",
+"gain": 0.16
+}
+]
+},
+"s3": {
+"title": "Why Tekken 3 Had a Volleyball Mode",
+"total": 2878,
+"beats": [
+{
+"id": "s3-01",
+"mood": "excited",
+"dur": 325,
+"voAt": 7,
+"voDur": 300,
+"caption": true,
+"shots": [
+{
+"k": "hook",
+"cuts": [
+{
+"id": "G01",
+"from": 8.62
+},
+{
+"id": "G18",
+"from": 3.9
+},
+{
+"id": "G22",
+"from": 15.47
+},
+{
+"id": "G16",
+"from": 6
+},
+{
+"id": "G06",
+"from": 3.23
+}
+],
+"w": 1.2,
+"from": 0,
+"dur": 177,
+"src": 0
+},
+{
+"k": "g",
+"id": "G24",
+"from": 177,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1,
+"dur": 148,
+"src": 27.0
+}
+],
+"from": 0
+},
+{
+"id": "s3-02",
+"mood": "neutral",
+"dur": 520,
+"voAt": 335,
+"voDur": 493,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G08",
+"from": 325,
+"w": 0.7,
+"box": [
+0.5,
+0.79,
+0.6,
+0.08
+],
+"chip": "PlayStation only",
+"dur": 140,
+"src": 2.2
+},
+{
+"k": "g",
+"id": "G24",
+"from": 465,
+"w": 0.7,
+"chip": "Ball select",
+"dur": 140,
+"src": 0.3
+},
+{
+"k": "g",
+"id": "G24",
+"from": 605,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1.2,
+"dur": 240,
+"src": 17.0
+}
+],
+"from": 325
+},
+{
+"id": "s3-03",
+"mood": "excited",
+"dur": 264,
+"voAt": 855,
+"voDur": 236,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"from": 845,
+"w": 1,
+"box": [
+0.5,
+0.72,
+0.5,
+0.17
+],
+"punch": {
+"s": 1.5,
+"cx": 0.5,
+"cy": 0.72
+},
+"chip": "Iron ball \u00b7 100% damage",
+"dur": 264,
+"src": 4.4
+}
+],
+"from": 845
+},
+{
+"id": "s3-04",
+"mood": "neutral",
+"dur": 263,
+"voAt": 1118,
+"voDur": 236,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"from": 1109,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1,
+"dur": 263,
+"src": 20.5
+}
+],
+"from": 1109
+},
+{
+"id": "s3-05",
+"mood": "quote",
+"dur": 135,
+"voAt": 1382,
+"voDur": 107,
+"caption": false,
+"shots": [
+{
+"k": "quote",
+"text": "\u201cTekken Ball was my fault.\u201d",
+"hi": "my fault.",
+"who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
+"w": 1,
+"from": 1372,
+"dur": 135,
+"src": 0
+}
+],
+"from": 1372
+},
+{
+"id": "s3-06",
+"mood": "neutral",
+"dur": 414,
+"voAt": 1517,
+"voDur": 386,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G01",
+"from": 1507,
+"w": 1,
+"chip": "Air combo",
+"punch": {
+"s": 1.3,
+"cx": 0.55,
+"cy": 0.45
+},
+"dur": 207,
+"src": 2.3
+},
+{
+"k": "g",
+"id": "G24",
+"from": 1714,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1,
+"dur": 207,
+"src": 23.5
+}
+],
+"from": 1507
+},
+{
+"id": "s3-07",
+"mood": "excited",
+"dur": 563,
+"voAt": 1930,
+"voDur": 536,
+"caption": true,
+"shots": [
+{
+"k": "steps",
+"w": 1.1,
+"from": 1921,
+"dur": 295,
+"src": 0
+},
+{
+"k": "g",
+"id": "G24",
+"from": 2216,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1,
+"dur": 268,
+"src": 26.5
+}
+],
+"from": 1921
+},
+{
+"id": "s3-08",
+"mood": "nostalgic",
+"dur": 394,
+"voAt": 2494,
+"voDur": 343,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"from": 2484,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 0.8,
+"dur": 186,
+"src": 30.0
+},
+{
+"k": "g",
+"id": "G08",
+"from": 2670,
+"w": 0.5,
+"box": [
+0.5,
+0.79,
+0.6,
+0.08
+],
+"dur": 115,
+"src": 2.2
+},
+{
+"k": "g",
+"id": "G01",
+"from": 2785,
+"w": 0.4,
+"dur": 93,
+"src": 8.0
+}
+],
+"from": 2484
+}
+],
+"words": [],
+"sfx": [
+{
+"at": 0,
+"name": "impact",
+"gain": 0.34
+},
+{
+"at": 35,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 70,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 106,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 141,
+"name": "impact",
+"gain": 0.22
+},
+{
+"at": 177,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 325,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 333,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 465,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 473,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 605,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 845,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 853,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1109,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1372,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1372,
+"name": "sub",
+"gain": 0.35
+},
+{
+"at": 1507,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1515,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1714,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1921,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2216,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2484,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2670,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2785,
+"name": "swish",
+"gain": 0.16
+}
+]
+},
+"s4": {
+"title": "The PS1 Version Had More Than the Arcade",
+"total": 2990,
+"beats": [
+{
+"id": "s4-01",
+"mood": "excited",
+"dur": 239,
+"voAt": 7,
+"voDur": 214,
+"caption": true,
+"shots": [
+{
+"k": "stack",
+"a": "G13",
+"b": "G12",
+"fromA": 0,
+"fromB": 0,
+"la": "Arcade",
+"lb": "PlayStation",
+"w": 1,
+"from": 0,
+"dur": 126,
+"src": 0
+},
+{
+"k": "g",
+"id": "G23",
+"from": 126,
+"w": 0.45,
+"dur": 57,
+"src": 4
+},
+{
+"k": "g",
+"id": "G26",
+"from": 183,
+"w": 0.45,
+"dur": 56,
+"src": 5
+}
+],
+"from": 0
+},
+{
+"id": "s4-02",
+"mood": "neutral",
+"dur": 306,
+"voAt": 249,
+"voDur": 278,
+"caption": true,
+"shots": [
+{
+"k": "stack",
+"a": "G09",
+"b": "G10",
+"fromA": 3.5,
+"fromB": 0,
+"la": "3D scenery",
+"lb": "Flatter backgrounds",
+"box": [
+0.5,
+0.3,
+0.92,
+0.34
+],
+"s": 1.6,
+"w": 1,
+"from": 239,
+"dur": 153,
+"src": 0
+},
+{
+"k": "stack",
+"a": "G13",
+"b": "G12",
+"fromA": 2,
+"fromB": 2,
+"la": "Full-detail models",
+"lb": "Fewer polygons",
+"box": [
+0.5,
+0.62,
+0.62,
+0.6
+],
+"s": 1.45,
+"w": 1,
+"from": 392,
+"dur": 153,
+"src": 0
+}
+],
+"from": 239
+},
+{
+"id": "s4-03",
+"mood": "excited",
+"dur": 264,
+"voAt": 555,
+"voDur": 236,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G08",
+"from": 545,
+"w": 1,
+"box": [
+0.5,
+0.8,
+0.6,
+0.1
+],
+"chip": "Not in the arcade",
+"dur": 264,
+"src": 2.2
+}
+],
+"from": 545
+},
+{
+"id": "s4-04",
+"mood": "neutral",
+"dur": 306,
+"voAt": 818,
+"voDur": 278,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G23",
+"from": 809,
+"w": 1,
+"chip": "Tekken Force",
+"dur": 153,
+"src": 2
+},
+{
+"k": "g",
+"id": "G23",
+"from": 962,
+"w": 1,
+"dur": 153,
+"src": 11
+}
+],
+"from": 809
+},
+{
+"id": "s4-05",
+"mood": "neutral",
+"dur": 327,
+"voAt": 1124,
+"voDur": 300,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G24",
+"from": 1115,
+"crop": [
+0,
+0.1,
+0.56,
+0.86
+],
+"w": 1,
+"chip": "Tekken Ball",
+"dur": 327,
+"src": 17.0
+}
+],
+"from": 1115
+},
+{
+"id": "s4-06",
+"mood": "excited",
+"dur": 521,
+"voAt": 1452,
+"voDur": 493,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G29",
+"from": 1442,
+"w": 0.8,
+"chip": "Unlocked",
+"dur": 190,
+"src": 1
+},
+{
+"k": "g",
+"id": "G26",
+"from": 1632,
+"w": 1.4,
+"chip": "Dr. Bosconovitch",
+"dur": 331,
+"src": 2
+}
+],
+"from": 1442
+},
+{
+"id": "s4-07",
+"mood": "neutral",
+"dur": 477,
+"voAt": 1972,
+"voDur": 450,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G28",
+"from": 1963,
+"w": 1,
+"chip": "CG endings",
+"dur": 217,
+"src": 4
+},
+{
+"k": "g",
+"id": "G34",
+"from": 2180,
+"w": 0.6,
+"box": [
+0.5,
+0.84,
+0.5,
+0.09
+],
+"chip": "Practice Mode",
+"dur": 130,
+"src": 0.2
+},
+{
+"k": "g",
+"id": "G28",
+"from": 2310,
+"w": 0.6,
+"dur": 130,
+"src": 10
+}
+],
+"from": 1963
+},
+{
+"id": "s4-08",
+"mood": "nostalgic",
+"dur": 550,
+"voAt": 2450,
+"voDur": 493,
+"caption": true,
+"shots": [
+{
+"k": "g",
+"id": "G02",
+"from": 2440,
+"w": 1,
+"dur": 239,
+"src": 20
+},
+{
+"k": "g",
+"id": "G17",
+"from": 2679,
+"w": 0.8,
+"txt": "A bigger game.",
+"dur": 192,
+"src": 16
+},
+{
+"k": "stack",
+"a": "G13",
+"b": "G12",
+"fromA": 0,
+"fromB": 0,
+"la": "Arcade",
+"lb": "PlayStation",
+"w": 0.5,
+"from": 2871,
+"dur": 119,
+"src": 0
+}
+],
+"from": 2440
+}
+],
+"words": [],
+"sfx": [
+{
+"at": 126,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 183,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 239,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 392,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 545,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 553,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 809,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 817,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 962,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1115,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1123,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1442,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1450,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1632,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1640,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 1963,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 1971,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2180,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2188,
+"name": "blip",
+"gain": 0.1
+},
+{
+"at": 2310,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2440,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2679,
+"name": "swish",
+"gain": 0.16
+},
+{
+"at": 2871,
+"name": "swish",
+"gain": 0.16
+}
+]
+}
+}
+}

@@ -1,0 +1,765 @@
+{
+ "s1-01": {
+  "pre": 0.12,
+  "shots": [
+   {
+    "k": "hook",
+    "cuts": [
+     {
+      "id": "G01",
+      "from": 8.62
+     },
+     {
+      "id": "G18",
+      "from": 3.9
+     },
+     {
+      "id": "G22",
+      "from": 15.47
+     },
+     {
+      "id": "G16",
+      "from": 6
+     },
+     {
+      "id": "G06",
+      "from": 3.23
+     },
+     {
+      "id": "G21",
+      "from": 3.83
+     },
+     {
+      "id": "G02",
+      "from": 4.0
+     },
+     {
+      "id": "G17",
+      "from": 10
+     }
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "s1-02": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G33",
+    "from": 1,
+    "w": 0.9,
+    "chip": "Arcade \u00b7 1997"
+   },
+   {
+    "k": "spec",
+    "v": "arcade",
+    "w": 1.3
+   }
+  ]
+ },
+ "s1-03": {
+  "shots": [
+   {
+    "k": "spec",
+    "v": "versus",
+    "w": 1.4
+   },
+   {
+    "k": "g",
+    "id": "G12",
+    "from": 6,
+    "w": 0.6,
+    "chip": "PlayStation \u00b7 1998"
+   }
+  ]
+ },
+ "s1-04": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G17",
+    "from": 4,
+    "w": 1,
+    "chip": "Katsuhiro Harada \u00b7 on the port team",
+    "punch": {
+     "s": 1.25,
+     "cx": 0.5,
+     "cy": 0.55
+    }
+   }
+  ]
+ },
+ "s1-05": {
+  "caption": false,
+  "shots": [
+   {
+    "k": "quote",
+    "text": "\u201cIf the arcade was 100%, we had to compress it to 8\u201315%.\u201d",
+    "hi": "8\u201315%",
+    "who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
+    "under": {
+     "file": "b23-0",
+     "from": 2.5,
+     "cx": 0.36,
+     "cw": 1250
+    },
+    "w": 1
+   }
+  ]
+ },
+ "s1-06": {
+  "shots": [
+   {
+    "k": "stack",
+    "a": "G09",
+    "b": "G10",
+    "fromA": 3.5,
+    "fromB": 0,
+    "la": "3D scenery",
+    "lb": "Painted panorama",
+    "box": [
+     0.5,
+     0.3,
+     0.92,
+     0.34
+    ],
+    "s": 1.6,
+    "w": 1.2
+   },
+   {
+    "k": "stack",
+    "a": "G13",
+    "b": "G12",
+    "fromA": 0,
+    "fromB": 0,
+    "la": "Full-detail models",
+    "lb": "Fewer polygons",
+    "box": [
+     0.5,
+     0.62,
+     0.62,
+     0.6
+    ],
+    "s": 1.45,
+    "w": 1.1
+   },
+   {
+    "k": "g",
+    "id": "G16",
+    "from": 6,
+    "w": 0.75,
+    "chip": "Moves kept"
+   },
+   {
+    "k": "g",
+    "id": "G14",
+    "from": 3,
+    "w": 0.75,
+    "chip": "Timing kept"
+   }
+  ]
+ },
+ "s1-07": {
+  "post": 0.7,
+  "shots": [
+   {
+    "k": "score",
+    "w": 0.9
+   },
+   {
+    "k": "g",
+    "id": "G02",
+    "from": 12,
+    "w": 0.7
+   },
+   {
+    "k": "g",
+    "id": "G01",
+    "from": 8.0,
+    "w": 0.5
+   }
+  ]
+ },
+ "s2-01": {
+  "pre": 0.12,
+  "shots": [
+   {
+    "k": "g",
+    "id": "G11",
+    "from": 4.6,
+    "w": 1,
+    "punch": {
+     "s": 1.35,
+     "cx": 0.5,
+     "cy": 0.32
+    },
+    "box": [
+     0.5,
+     0.3,
+     0.96,
+     0.34
+    ],
+    "chip": "Look behind the fighters"
+   },
+   {
+    "k": "g",
+    "id": "G10",
+    "from": 6,
+    "w": 0.6,
+    "box": [
+     0.5,
+     0.3,
+     0.96,
+     0.34
+    ]
+   }
+  ]
+ },
+ "s2-02": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G09",
+    "from": 9,
+    "w": 1,
+    "chip": "Arcade \u00b7 real 3D scenery",
+    "punch": {
+     "s": 1.3,
+     "cx": 0.5,
+     "cy": 0.35
+    }
+   },
+   {
+    "k": "s3d",
+    "file": "b14-1",
+    "from": 1.0,
+    "cx": 0.5,
+    "cw": 1300,
+    "w": 1,
+    "label": "3D stage: every object redrawn"
+   }
+  ]
+ },
+ "s2-03": {
+  "shots": [
+   {
+    "k": "s3d",
+    "file": "b18-1",
+    "from": 0.5,
+    "cx": 0.5,
+    "cw": 1300,
+    "w": 1.4,
+    "label": "Floor + fighters: real geometry"
+   },
+   {
+    "k": "s3d",
+    "file": "b19-0",
+    "from": 0.8,
+    "cx": 0.5,
+    "cw": 1500,
+    "w": 1,
+    "label": "One image wrapped around the arena"
+   }
+  ]
+ },
+ "s2-04": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G11",
+    "from": 5.2,
+    "w": 1.3,
+    "box": [
+     0.5,
+     0.3,
+     0.96,
+     0.34
+    ],
+    "punch": {
+     "s": 1.4,
+     "cx": 0.5,
+     "cy": 0.33
+    },
+    "chip": "The horizon slides"
+   },
+   {
+    "k": "stack",
+    "a": "G09",
+    "b": "G10",
+    "fromA": 3.5,
+    "fromB": 0,
+    "la": "3D scenery",
+    "lb": "Painted panorama",
+    "box": [
+     0.5,
+     0.3,
+     0.92,
+     0.34
+    ],
+    "s": 1.6,
+    "w": 1
+   }
+  ]
+ },
+ "s2-05": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G20",
+    "from": 14.3,
+    "w": 1,
+    "chip": "Camera at fighter height"
+   }
+  ]
+ },
+ "s2-06": {
+  "shots": [
+   {
+    "k": "score",
+    "w": 1
+   },
+   {
+    "k": "g",
+    "id": "G18",
+    "from": 5.8,
+    "w": 1,
+    "chip": "Polygons on the fighters",
+    "punch": {
+     "s": 1.3,
+     "cx": 0.5,
+     "cy": 0.6
+    }
+   }
+  ]
+ },
+ "s2-07": {
+  "post": 0.7,
+  "shots": [
+   {
+    "k": "s3d",
+    "file": "b47-1",
+    "from": 0.3,
+    "cx": 0.5,
+    "cw": 1300,
+    "w": 0.7
+   },
+   {
+    "k": "g",
+    "id": "G11",
+    "from": 4.6,
+    "w": 0.6,
+    "box": [
+     0.5,
+     0.3,
+     0.96,
+     0.34
+    ]
+   }
+  ]
+ },
+ "s3-01": {
+  "pre": 0.12,
+  "shots": [
+   {
+    "k": "hook",
+    "cuts": [
+     {
+      "id": "G01",
+      "from": 8.62
+     },
+     {
+      "id": "G18",
+      "from": 3.9
+     },
+     {
+      "id": "G22",
+      "from": 15.47
+     },
+     {
+      "id": "G16",
+      "from": 6
+     },
+     {
+      "id": "G06",
+      "from": 3.23
+     }
+    ],
+    "w": 1.2
+   },
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 27.0,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "s3-02": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G08",
+    "from": 2.2,
+    "w": 0.7,
+    "box": [
+     0.5,
+     0.79,
+     0.6,
+     0.08
+    ],
+    "chip": "PlayStation only"
+   },
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 0.3,
+    "w": 0.7,
+    "chip": "Ball select"
+   },
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 17.0,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1.2
+   }
+  ]
+ },
+ "s3-03": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 4.4,
+    "w": 1,
+    "box": [
+     0.5,
+     0.72,
+     0.5,
+     0.17
+    ],
+    "punch": {
+     "s": 1.5,
+     "cx": 0.5,
+     "cy": 0.72
+    },
+    "chip": "Iron ball \u00b7 100% damage"
+   }
+  ]
+ },
+ "s3-04": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 20.5,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "s3-05": {
+  "caption": false,
+  "shots": [
+   {
+    "k": "quote",
+    "text": "\u201cTekken Ball was my fault.\u201d",
+    "hi": "my fault.",
+    "who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
+    "w": 1
+   }
+  ]
+ },
+ "s3-06": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G01",
+    "from": 2.3,
+    "w": 1,
+    "chip": "Air combo",
+    "punch": {
+     "s": 1.3,
+     "cx": 0.55,
+     "cy": 0.45
+    }
+   },
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 23.5,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "s3-07": {
+  "shots": [
+   {
+    "k": "steps",
+    "w": 1.1
+   },
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 26.5,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1
+   }
+  ]
+ },
+ "s3-08": {
+  "post": 0.7,
+  "shots": [
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 30.0,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 0.8
+   },
+   {
+    "k": "g",
+    "id": "G08",
+    "from": 2.2,
+    "w": 0.5,
+    "box": [
+     0.5,
+     0.79,
+     0.6,
+     0.08
+    ]
+   },
+   {
+    "k": "g",
+    "id": "G01",
+    "from": 8.0,
+    "w": 0.4
+   }
+  ]
+ },
+ "s4-01": {
+  "pre": 0.12,
+  "shots": [
+   {
+    "k": "stack",
+    "a": "G13",
+    "b": "G12",
+    "fromA": 0,
+    "fromB": 0,
+    "la": "Arcade",
+    "lb": "PlayStation",
+    "w": 1
+   },
+   {
+    "k": "g",
+    "id": "G23",
+    "from": 4,
+    "w": 0.45
+   },
+   {
+    "k": "g",
+    "id": "G26",
+    "from": 5,
+    "w": 0.45
+   }
+  ]
+ },
+ "s4-02": {
+  "shots": [
+   {
+    "k": "stack",
+    "a": "G09",
+    "b": "G10",
+    "fromA": 3.5,
+    "fromB": 0,
+    "la": "3D scenery",
+    "lb": "Flatter backgrounds",
+    "box": [
+     0.5,
+     0.3,
+     0.92,
+     0.34
+    ],
+    "s": 1.6,
+    "w": 1
+   },
+   {
+    "k": "stack",
+    "a": "G13",
+    "b": "G12",
+    "fromA": 2,
+    "fromB": 2,
+    "la": "Full-detail models",
+    "lb": "Fewer polygons",
+    "box": [
+     0.5,
+     0.62,
+     0.62,
+     0.6
+    ],
+    "s": 1.45,
+    "w": 1
+   }
+  ]
+ },
+ "s4-03": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G08",
+    "from": 2.2,
+    "w": 1,
+    "box": [
+     0.5,
+     0.8,
+     0.6,
+     0.1
+    ],
+    "chip": "Not in the arcade"
+   }
+  ]
+ },
+ "s4-04": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G23",
+    "from": 2,
+    "w": 1,
+    "chip": "Tekken Force"
+   },
+   {
+    "k": "g",
+    "id": "G23",
+    "from": 11,
+    "w": 1
+   }
+  ]
+ },
+ "s4-05": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G24",
+    "from": 17.0,
+    "crop": [
+     0,
+     0.1,
+     0.56,
+     0.86
+    ],
+    "w": 1,
+    "chip": "Tekken Ball"
+   }
+  ]
+ },
+ "s4-06": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G29",
+    "from": 1,
+    "w": 0.8,
+    "chip": "Unlocked"
+   },
+   {
+    "k": "g",
+    "id": "G26",
+    "from": 2,
+    "w": 1.4,
+    "chip": "Dr. Bosconovitch"
+   }
+  ]
+ },
+ "s4-07": {
+  "shots": [
+   {
+    "k": "g",
+    "id": "G28",
+    "from": 4,
+    "w": 1,
+    "chip": "CG endings"
+   },
+   {
+    "k": "g",
+    "id": "G34",
+    "from": 0.2,
+    "w": 0.6,
+    "box": [
+     0.5,
+     0.84,
+     0.5,
+     0.09
+    ],
+    "chip": "Practice Mode"
+   },
+   {
+    "k": "g",
+    "id": "G28",
+    "from": 10,
+    "w": 0.6
+   }
+  ]
+ },
+ "s4-08": {
+  "post": 0.8,
+  "shots": [
+   {
+    "k": "g",
+    "id": "G02",
+    "from": 20,
+    "w": 1
+   },
+   {
+    "k": "g",
+    "id": "G17",
+    "from": 16,
+    "w": 0.8,
+    "txt": "A bigger game."
+   },
+   {
+    "k": "stack",
+    "a": "G13",
+    "b": "G12",
+    "fromA": 0,
+    "fromB": 0,
+    "la": "Arcade",
+    "lb": "PlayStation",
+    "w": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "s1-01": {
+  "chunks": [
+   {
+    "heard": "Tekken 3 was never supposed to look this good on the original PlayStation.",
+    "text": "Tekken Three was never supposed to look this good on the original PlayStation.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s1-02": {
+  "chunks": [
+   {
+    "heard": "In 1997, it ran in arcades on NANCO System 12 board, a 48 megahertz processor, with twice  the PlayStation's video memory.",
+    "text": "In nineteen ninety-seven, it ran in arcades on Namco's System Twelve board: a forty-eight megahertz processor, with twice the PlayStation's video memory.",
+    "tries": 1,
+    "wer": 0.042
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s1-03": {
+  "chunks": [
+   {
+    "heard": "The PlayStation had about 34 megahertz, one megabyte for graphics, and a CD.",
+    "text": "The PlayStation had about thirty-four megahertz, one megabyte for graphics, and a C.D.",
+    "tries": 1,
+    "wer": 0.133
+   },
+   {
+    "heard": "to load everything from.",
+    "text": "to load everything from.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s1-04": {
+  "chunks": [
+   {
+    "heard": "Katsuhiro Harada, who worked on the port, later put it this way.",
+    "text": "Katsuhiro Harada, who worked on the port, later put it this way.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s1-05": {
+  "chunks": [
+   {
+    "heard": "If the arcade was 100%, we had to compress it to 8 to 15%.",
+    "text": "If the arcade was one hundred percent, we had to compress it to eight to fifteen percent.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ }
+}

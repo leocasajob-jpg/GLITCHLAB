@@ -1,0 +1,240 @@
+{
+ "shorts": [
+  {
+   "id": "s1",
+   "title": "The Impossible PS1 Port",
+   "beats": [
+    "s1-01",
+    "s1-02",
+    "s1-03",
+    "s1-04",
+    "s1-05",
+    "s1-06",
+    "s1-07"
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Tekken 3's Biggest Graphical Trick",
+   "beats": [
+    "s2-01",
+    "s2-02",
+    "s2-03",
+    "s2-04",
+    "s2-05",
+    "s2-06",
+    "s2-07"
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Why Tekken 3 Had a Volleyball Mode",
+   "beats": [
+    "s3-01",
+    "s3-02",
+    "s3-03",
+    "s3-04",
+    "s3-05",
+    "s3-06",
+    "s3-07",
+    "s3-08"
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "The PS1 Version Had More Than the Arcade",
+   "beats": [
+    "s4-01",
+    "s4-02",
+    "s4-03",
+    "s4-04",
+    "s4-05",
+    "s4-06",
+    "s4-07",
+    "s4-08"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "s1-01",
+   "short": "s1",
+   "mood": "excited",
+   "vo": "Tekken 3 was never supposed to look this good on the original PlayStation."
+  },
+  {
+   "id": "s1-02",
+   "short": "s1",
+   "mood": "neutral",
+   "vo": "In 1997, it ran in arcades on Namco's System 12 board: a 48 megahertz processor, with twice the PlayStation's video memory."
+  },
+  {
+   "id": "s1-03",
+   "short": "s1",
+   "mood": "neutral",
+   "vo": "The PlayStation had about 34 megahertz, one megabyte for graphics, and a CD to load everything from."
+  },
+  {
+   "id": "s1-04",
+   "short": "s1",
+   "mood": "neutral",
+   "vo": "Katsuhiro Harada, who worked on the port, later put it this way."
+  },
+  {
+   "id": "s1-05",
+   "short": "s1",
+   "mood": "quote",
+   "vo": "If the arcade was one hundred percent, we had to compress it to eight to fifteen percent."
+  },
+  {
+   "id": "s1-06",
+   "short": "s1",
+   "mood": "excited",
+   "vo": "So Namco chose. The 3D backgrounds became painted panoramas. The models lost polygons. But the fighters kept their moves and their timing."
+  },
+  {
+   "id": "s1-07",
+   "short": "s1",
+   "mood": "excited",
+   "vo": "GameSpot gave it a 9.9 out of ten. Not bad for a game that was never supposed to fit."
+  },
+  {
+   "id": "s2-01",
+   "short": "s2",
+   "mood": "excited",
+   "vo": "Tekken 3 on PS1 was hiding a clever illusion in plain sight."
+  },
+  {
+   "id": "s2-02",
+   "short": "s2",
+   "mood": "neutral",
+   "vo": "In the arcade, every stage was real 3D scenery, redrawn by the hardware in every single frame."
+  },
+  {
+   "id": "s2-03",
+   "short": "s2",
+   "mood": "neutral",
+   "vo": "The PlayStation couldn't afford that. So Namco kept the floor and the fighters as real geometry, and turned everything else into one panoramic image, wrapped around the arena."
+  },
+  {
+   "id": "s2-04",
+   "short": "s2",
+   "mood": "excited",
+   "vo": "Watch the horizon as the camera turns. It doesn't move like a world. It slides like a painting."
+  },
+  {
+   "id": "s2-05",
+   "short": "s2",
+   "mood": "neutral",
+   "vo": "At fighter height, with the camera circling, your brain still reads it as depth."
+  },
+  {
+   "id": "s2-06",
+   "short": "s2",
+   "mood": "excited",
+   "vo": "GameSpot noticed the flat backgrounds in 1998, and still gave it a 9.9. The polygons went where your eyes were: on the fighters."
+  },
+  {
+   "id": "s2-07",
+   "short": "s2",
+   "mood": "nostalgic",
+   "vo": "And once you see the painting, you can't unsee it."
+  },
+  {
+   "id": "s3-01",
+   "short": "s3",
+   "mood": "excited",
+   "vo": "Why did one of the greatest fighting games ever made have a volleyball mode?"
+  },
+  {
+   "id": "s3-02",
+   "short": "s3",
+   "mood": "neutral",
+   "vo": "On the PlayStation, Tekken 3 came with Tekken Ball: a beach, a ball, and the same moves you'd use in a real fight."
+  },
+  {
+   "id": "s3-03",
+   "short": "s3",
+   "mood": "excited",
+   "vo": "You could even swap the beach ball for an iron one."
+  },
+  {
+   "id": "s3-04",
+   "short": "s3",
+   "mood": "neutral",
+   "vo": "So whose idea was this? Katsuhiro Harada told the PlayStation Blog."
+  },
+  {
+   "id": "s3-05",
+   "short": "s3",
+   "mood": "quote",
+   "vo": "Tekken Ball was my fault."
+  },
+  {
+   "id": "s3-06",
+   "short": "s3",
+   "mood": "neutral",
+   "vo": "He and a programmer were trying to build a mode for learning air combos, using a beach ball."
+  },
+  {
+   "id": "s3-07",
+   "short": "s3",
+   "mood": "excited",
+   "vo": "It didn't work as a lesson. It turned into a fighting game played with a beach ball, and to Harada's surprise, it became really popular."
+  },
+  {
+   "id": "s3-08",
+   "short": "s3",
+   "mood": "nostalgic",
+   "vo": "A failed tutorial that players loved anyway. That's why a fighting game has a volleyball mode."
+  },
+  {
+   "id": "s4-01",
+   "short": "s4",
+   "mood": "excited",
+   "vo": "The weaker version of Tekken 3 actually gave players more."
+  },
+  {
+   "id": "s4-02",
+   "short": "s4",
+   "mood": "neutral",
+   "vo": "On paper, the PlayStation port was the downgrade: flatter backgrounds and fewer polygons."
+  },
+  {
+   "id": "s4-03",
+   "short": "s4",
+   "mood": "excited",
+   "vo": "But Namco filled the disc with things the arcade never had."
+  },
+  {
+   "id": "s4-04",
+   "short": "s4",
+   "mood": "neutral",
+   "vo": "Tekken Force turned the fighting engine into a side-scrolling brawler, wave after wave."
+  },
+  {
+   "id": "s4-05",
+   "short": "s4",
+   "mood": "neutral",
+   "vo": "Tekken Ball turned it into a beach ball game, played with real fighting moves."
+  },
+  {
+   "id": "s4-06",
+   "short": "s4",
+   "mood": "excited",
+   "vo": "Clear Tekken Force enough times, and you could unlock Doctor Bosconovitch, a scientist who fights while stumbling, falling over and getting back up."
+  },
+  {
+   "id": "s4-07",
+   "short": "s4",
+   "mood": "neutral",
+   "vo": "Every fighter had a computer-generated ending to unlock, and Practice Mode let you learn the move lists at your own pace."
+  },
+  {
+   "id": "s4-08",
+   "short": "s4",
+   "mood": "nostalgic",
+   "vo": "The arcade wanted your next coin. The PlayStation wanted your whole weekend. It wasn't a smaller arcade game. It was a bigger one."
+  }
+ ]
+}
