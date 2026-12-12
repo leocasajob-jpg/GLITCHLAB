@@ -1,0 +1,316 @@
+{
+"clips": {
+"G01": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G02": {
+"probe": {
+"dur": 32.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G03": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G04": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": [
+[
+11.7451,
+12.1788
+],
+[
+12.4458,
+12.646
+]
+]
+},
+"issues": []
+},
+"G05": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G06": {
+"probe": {
+"dur": 16.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G07": {
+"probe": {
+"dur": 16.01
+},
+"scan": {
+"black": [
+[
+2.18333,
+2.38333
+],
+[
+3.5,
+3.7
+]
+]
+},
+"issues": []
+},
+"G08": {
+"probe": {
+"dur": 10.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G09": {
+"probe": {
+"dur": 22.02
+},
+"scan": {
+"black": [
+[
+3.05,
+3.18333
+]
+]
+},
+"issues": []
+},
+"G10": {
+"probe": {
+"dur": 22.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G11": {
+"probe": {
+"dur": 16.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G12": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G13": {
+"probe": {
+"dur": 14.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G14": {
+"probe": {
+"dur": 30.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G15": {
+"probe": {
+"dur": 24.03
+},
+"scan": {
+"black": [
+[
+1.05,
+1.18333
+]
+]
+},
+"issues": []
+},
+"G16": {
+"probe": {
+"dur": 30.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G17": {
+"probe": {
+"dur": 30.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G18": {
+"probe": {
+"dur": 17.0
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G20": {
+"probe": {
+"dur": 26.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G21": {
+"probe": {
+"dur": 16.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G22": {
+"probe": {
+"dur": 70.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G23": {
+"probe": {
+"dur": 40.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G24": {
+"probe": {
+"dur": 56.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G25": {
+"probe": {
+"dur": 40.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G26": {
+"probe": {
+"dur": 30.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G28": {
+"probe": {
+"dur": 40.01
+},
+"scan": {
+"black": [
+[
+1.38472,
+2.03537
+],
+[
+24.5579,
+25.0917
+]
+]
+},
+"issues": []
+},
+"G29": {
+"probe": {
+"dur": 8.01
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G32": {
+"probe": {
+"dur": 45.02
+},
+"scan": {
+"black": [
+[
+0.75,
+0.9
+]
+]
+},
+"issues": []
+},
+"G33": {
+"probe": {
+"dur": 20.02
+},
+"scan": {
+"black": []
+},
+"issues": []
+},
+"G34": {
+"probe": {
+"dur": 4.2
+},
+"scan": {
+"black": []
+},
+"issues": []
+}
+}
+}

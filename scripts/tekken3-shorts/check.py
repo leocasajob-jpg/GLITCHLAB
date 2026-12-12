@@ -57,5 +57,14 @@ for sid, sh in TL['shorts'].items():
                 src = s['src'] if s['k'] == 's3d' else s['under']['from']
                 use(sid, w, os.path.join(ROOT, 'public/tekken3/prerender', PR[f]['file']), src, s['dur'])
 json.dump(cache, open(CACHE, 'w'))
+# clips.qc.json for the generic tools (check_shots.py / preflight.py), from the same black scan
+qc = {'clips': {}}
+for cid in sorted({c['id'] for c in json.load(open(os.path.join(ROOT, 'scripts/tekken3-shorts/clips.json')))['clips']}):
+    p = os.path.join(ROOT, f'public/tekken3/footage/{cid}.mp4')
+    if os.path.exists(p):
+        sp = black(p)
+        qc['clips'][cid] = {'probe': {'dur': sp[-1][0] + 0.02}, 'scan': {'black': sp[:-1]}, 'issues': []}
+json.dump(cache, open(CACHE, 'w'))
+json.dump(qc, open(os.path.join(ROOT, 'scripts/tekken3-shorts/clips.qc.json'), 'w'), indent=0)
 print('\n'.join(bad) if bad else 'black check: OK')
 sys.exit(1 if bad else 0)

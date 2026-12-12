@@ -35,26 +35,33 @@ PLAT = {'s1': 'Darius320 (Arcade) and Spazbo4 (PlayStation)', 's2': 'Darius320 (
         's3': 'Spazbo4 (PlayStation) and Darius320 (Arcade)', 's4': 'Darius320 (Arcade) and Spazbo4 (PlayStation)'}
 
 
-def paginate(words):  # same rules as src/productions/tekken3-shorts/Captions.tsx
-    pages, cur = [], []
-    def flush():
-        nonlocal cur
-        if cur:
-            pages.append(dict(words=cur, s=cur[0]['s'], e=cur[-1]['e']))
+def paginate(caps, combine_ms=1100, max_chars=26):
+    """Same pages as ShortsCaptions (createTikTokStyleCaptions + maxChars split), in ms."""
+    pages = []
+    for c in caps:
+        if not pages or (c['text'].startswith(' ') and c['startMs'] - pages[-1][0]['startMs'] > combine_ms):
+            pages.append([c])
+        else:
+            pages[-1].append(c)
+    out = []
+    for p in pages:
         cur = []
-    for i, w in enumerate(words):
-        prev = words[i - 1] if i else None
-        chars = sum(len(x['w']) + 1 for x in cur) + len(w['w'])
-        if cur and (len(cur) >= 6 or chars > 28 or w['b'] != prev['b'] or w['s'] - prev['e'] > 21):
-            flush()
-        cur.append(w)
-        if re.search(r'[.?!:]$', w['w']) or (w['w'].endswith(',') and len(cur) >= 3):
-            flush()
-    flush()
-    for i, p in enumerate(pages):
-        nxt = pages[i + 1]['s'] if i + 1 < len(pages) else p['e'] + 30
-        p['e'] = min(nxt, p['e'] + 30)
-    return pages
+        for c in p:
+            if cur and sum(len(x['text']) for x in cur) + len(c['text']) > max_chars:
+                out.append(cur); cur = []
+            cur.append(c)
+        if cur:
+            out.append(cur)
+    res = []
+    for i, p in enumerate(out):
+        nxt = out[i + 1][0]['startMs'] if i + 1 < len(out) else p[-1]['endMs'] + 400
+        res.append((p[0]['startMs'], min(nxt, p[-1]['endMs'] + 600), ''.join(x['text'] for x in p).strip().rstrip(',;:')))
+    return res
+
+
+def ms(v):
+    h, v = divmod(int(v), 3600000); m, v = divmod(v, 60000); s_, v = divmod(v, 1000)
+    return f'{h:02d}:{m:02d}:{s_:02d},{v:03d}'
 
 
 def ts(fr):
@@ -66,15 +73,15 @@ for n, (sid, sh) in enumerate(TL['shorts'].items(), 1):
     m = META[sid]
     base = os.path.join(OUT, f'tekken3-short{n}-{m["slug"]}')
     # SRT: caption pages, plus the quote beats (their words are on the quote card, not in the captions)
-    cues = [(p['s'], p['e'], ' '.join(w['w'] for w in p['words'])) for p in paginate(sh['words'])]
+    cues = paginate(sh['captions'])
     for b in sh['beats']:
         if not b['caption']:
             line = next(x['vo'] for x in SCRIPT['beats'] if x['id'] == b['id'])
-            cues.append((b['voAt'], b['voAt'] + b['voDur'], line))
+            cues.append((b['voAt'] * 1000 // FPS, (b['voAt'] + b['voDur']) * 1000 // FPS, line))
     cues.sort()
     with open(base + '.srt', 'w') as f:
         for i, (a, e, t) in enumerate(cues, 1):
-            f.write(f'{i}\n{ts(a)} --> {ts(e)}\n{t}\n\n')
+            f.write(f'{i}\n{ms(a)} --> {ms(e)}\n{t}\n\n')
     narration = ' '.join(next(x['vo'] for x in SCRIPT['beats'] if x['id'] == b['id']) for b in sh['beats'])
     with open(base + '.md', 'w') as f:
         f.write(f'# Short {n}: {sh["title"]}\n\n')

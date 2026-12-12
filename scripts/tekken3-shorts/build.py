@@ -58,6 +58,10 @@ for sh in SCRIPT['shorts']:
             b = f(start + (end - start) * acc / W)
             shot = dict(s); shot['from'] = a; shot['dur'] = b - a
             shot['src'] = s.get('from', 0)
+            if s['k'] == 'g':
+                shot['srcFrom'] = shot['src']
+            if s['k'] == 'stack':
+                shot['srcFrom'], shot['fromB'] = s.get('fromA', 0), s.get('fromB', 0)
             beat['shots'].append(shot)
             if i or beats:
                 sfx.append(dict(at=a, name='swish', gain=0.16))
@@ -77,9 +81,12 @@ for sh in SCRIPT['shorts']:
             ws = WORDS.get(bid, [])
             for i, w in enumerate(ws):
                 nxt = ws[i + 1]['w'] if i + 1 < len(ws) else ''
-                words.append(dict(w=w['w'], s=f(voAt + w['s']), e=f(voAt + w['e']), t=tag(w['w'], nxt), b=bid))
+                a_ms, e_ms = round((voAt + w['s']) * 1000), round((voAt + w['e']) * 1000)
+                words.append(dict(text=(' ' if words else '') + w['w'], startMs=a_ms, endMs=e_ms, timestampMs=(a_ms + e_ms) // 2, confidence=None, tone=tag(w['w'], nxt)))
         t = end
     total = f(t)
-    out['shorts'][sh['id']] = dict(title=sh['title'], total=total, beats=beats, words=words, sfx=sfx)
-    print(sh['id'], round(t, 2), 's', total, 'frames', len(words), 'caption words')
+    out['shorts'][sh['id']] = dict(title=sh['title'], total=total, beats=beats, sfx=sfx,
+                                 captions=[{k: v for k, v in w.items() if k != 'tone'} for w in words], tones=[w['tone'] for w in words])
+    print(sh['id'], round(t, 2), 's', total, 'frames', len(words), 'caption words')  # captions: Remotion Caption[] for ShortsCaptions
+out['beats'] = [dict(b, id=b['id']) for sh in out['shorts'].values() for b in sh['beats']]  # flat view for scripts/production tools
 json.dump(out, open(os.path.join(PROD, 'timeline.json'), 'w'), indent=0)

@@ -1,0 +1,271 @@
+{
+ "_doc": "Sources and clips for this production. One sources entry per downloaded file, one clips entry per cut. Credits, the asset manifest and clips.gen.ts are generated from this file. See glitchlab-production-standards.",
+ "game": "Tekken 3",
+ "platforms": [
+  "PS1",
+  "ARCADE"
+ ],
+ "output": {
+  "w": 640,
+  "h": 480
+ },
+ "sources": {
+  "LP": {
+   "file": "lp-deint.mp4",
+   "title": "Tekken 3 (PlayStation) longplay, deinterlaced file",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=21&longplay_id=1052",
+   "download": "https://archive.org/download/PSX_Longplay_Tekken_3v2/PSX_Longplay_Tekken_3-Deinterlaced.mp4",
+   "platform": "PS1",
+   "notes": "US PlayStation version, 640x480, 59.94 fps. Arcade Mode played as King, Tekken Force as Law.",
+   "terms": "World of Longplays FAQ: reuse in other edited videos allowed with credit to the website, channel and longplayer in the video and its description; no plain re-uploads, no AI training. Bandai Namco video policy (26 Jan 2022) allows individual posting.",
+   "terms_checked": "2026-12-12 (Tekken 3 documentary production)",
+   "version_verified": "US PlayStation version: title screen, copyright line, PS1 menus and HUD checked on picture (Tekken 3 documentary, Dec 2026).",
+   "region": "US"
+  },
+  "AR": {
+   "file": "arcade.mkv",
+   "title": "Tekken 3 (Arcade, Namco System 12) longplay",
+   "longplayer": "Darius320",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=1143&longplay_id=9110",
+   "download": "https://archive.org/download/Arcade_Longplay_939_Tekken_3/Arcade_Longplay_933_Tekken_3.mkv",
+   "platform": "ARCADE",
+   "notes": "Arcade (System 12) version, 640x480, 60 fps, played as Jin. Recorded on an emulator, as all World of Longplays videos are.",
+   "terms": "World of Longplays FAQ: reuse in other edited videos allowed with credit to the website, channel and longplayer in the video and its description; no plain re-uploads, no AI training. Bandai Namco video policy (26 Jan 2022) allows individual posting.",
+   "terms_checked": "2026-12-12 (Tekken 3 documentary production)",
+   "version_verified": "Arcade (Namco System 12) version: attract mode, arcade HUD with INSERT COIN/CREDIT checked on picture (Tekken 3 documentary, Dec 2026).",
+   "region": "JP/World arcade"
+  },
+  "P5": {
+   "file": "ps5.ia.mp4",
+   "title": "Tekken 3 (PS1 Classic on PlayStation 5) longplay, archive.org h.264 derivative",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=1113&longplay_id=17028",
+   "download": "https://archive.org/download/ps-5-longplay-tekken-3/PS5_Longplay_Tekken_3.ia.mp4",
+   "platform": "PS1",
+   "crop": "658:480:12:0",
+   "notes": "The PlayStation game running as a PS1 Classic on PS5 (same PS1 software). 686x480 derivative, cropped to the 4:3 picture, 59.94 fps.",
+   "terms": "World of Longplays FAQ: reuse in other edited videos allowed with credit to the website, channel and longplayer in the video and its description; no plain re-uploads, no AI training. Bandai Namco video policy (26 Jan 2022) allows individual posting.",
+   "terms_checked": "2026-12-12 (Tekken 3 documentary production)",
+   "version_verified": "PS1 Classic on PS5 running the PS1 software: menus, HUD and modes matched to the US PS1 version frame for frame (Tekken 3 documentary, Dec 2026).",
+   "region": "US"
+  }
+ },
+ "clips": [
+  {
+   "id": "G01",
+   "src": "AR",
+   "start": 123.5,
+   "dur": 14,
+   "what": "Arcade: Jin launches King and juggles him, King's stage"
+  },
+  {
+   "id": "G02",
+   "src": "P5",
+   "start": 518,
+   "dur": 32,
+   "what": "PS1: Jin vs King, King's stage (match for G01)"
+  },
+  {
+   "id": "G03",
+   "src": "AR",
+   "start": 7,
+   "dur": 14,
+   "what": "Arcade attract mode (Hwoarang, Paul, Xiaoyu demo)"
+  },
+  {
+   "id": "G04",
+   "src": "LP",
+   "start": 88,
+   "dur": 14,
+   "what": "PS1 opening FMV into the title screen"
+  },
+  {
+   "id": "G05",
+   "src": "AR",
+   "start": 272,
+   "dur": 14,
+   "what": "Arcade: Jin vs Nina"
+  },
+  {
+   "id": "G06",
+   "src": "AR",
+   "start": 216,
+   "dur": 16,
+   "what": "Arcade: Jin vs Law, fighters moving around the 3D arena"
+  },
+  {
+   "id": "G07",
+   "src": "AR",
+   "start": 62,
+   "dur": 16,
+   "what": "Arcade character select screen"
+  },
+  {
+   "id": "G08",
+   "src": "P5",
+   "start": 8307.8,
+   "dur": 10,
+   "what": "PS1 main menu scrolling to the home-only modes (Tekken Ball, Tekken Force), then the Tekken Ball select screen"
+  },
+  {
+   "id": "G09",
+   "src": "AR",
+   "start": 162,
+   "dur": 22,
+   "what": "Arcade: Jin vs Eddy, jungle stage, round start"
+  },
+  {
+   "id": "G10",
+   "src": "LP",
+   "start": 403,
+   "dur": 22,
+   "what": "PS1: King vs Eddy, same jungle stage as G09"
+  },
+  {
+   "id": "G11",
+   "src": "LP",
+   "start": 298,
+   "dur": 16,
+   "what": "PS1: King vs Law, camera turns and the backdrop turns with it"
+  },
+  {
+   "id": "G12",
+   "src": "P5",
+   "start": 532,
+   "dur": 14,
+   "what": "PS1: Jin vs King, King's stage (side-by-side with G13)"
+  },
+  {
+   "id": "G13",
+   "src": "AR",
+   "start": 129,
+   "dur": 14,
+   "what": "Arcade: Jin vs King, King's stage (side-by-side with G12)"
+  },
+  {
+   "id": "G14",
+   "src": "P5",
+   "start": 2995,
+   "dur": 30,
+   "what": "PS1: Eddy Gordo (player) capoeira"
+  },
+  {
+   "id": "G15",
+   "src": "AR",
+   "start": 164,
+   "dur": 24,
+   "what": "Arcade: Eddy Gordo (CPU) vs Jin, jungle stage"
+  },
+  {
+   "id": "G16",
+   "src": "P5",
+   "start": 2620,
+   "dur": 30,
+   "what": "PS1: Hwoarang (player) kick chains"
+  },
+  {
+   "id": "G17",
+   "src": "P5",
+   "start": 280,
+   "dur": 30,
+   "what": "PS1: Jin (player) vs Yoshimitsu"
+  },
+  {
+   "id": "G18",
+   "src": "LP",
+   "start": 458,
+   "dur": 17,
+   "what": "PS1: King vs Paul, King grabs and throws"
+  },
+  {
+   "id": "G20",
+   "src": "P5",
+   "start": 380,
+   "dur": 26,
+   "what": "PS1: Jin vs Law, movement around the arena"
+  },
+  {
+   "id": "G21",
+   "src": "P5",
+   "start": 1500,
+   "dur": 16,
+   "what": "PS1: Yoshimitsu (player) sword moves"
+  },
+  {
+   "id": "G22",
+   "src": "LP",
+   "start": 615,
+   "dur": 70,
+   "what": "PS1: Ogre, transformation, True Ogre"
+  },
+  {
+   "id": "G23",
+   "src": "LP",
+   "start": 1695,
+   "dur": 40,
+   "what": "PS1: Tekken Force (Law), stage 2"
+  },
+  {
+   "id": "G24",
+   "src": "P5",
+   "start": 8312,
+   "dur": 56,
+   "what": "PS1: Tekken Ball (Paul vs Gon)"
+  },
+  {
+   "id": "G25",
+   "src": "P5",
+   "start": 9320,
+   "dur": 40,
+   "what": "PS1: Gon (player)"
+  },
+  {
+   "id": "G26",
+   "src": "P5",
+   "start": 8860,
+   "dur": 30,
+   "what": "PS1: Dr. Bosconovitch (player)"
+  },
+  {
+   "id": "G28",
+   "src": "LP",
+   "start": 1045,
+   "dur": 40,
+   "what": "PS1: Lei Wulong CG ending"
+  },
+  {
+   "id": "G29",
+   "src": "LP",
+   "start": 2038,
+   "dur": 8,
+   "what": "PS1: Tekken Force result, 'You saved Dr. Boskonovitch!' (unlocks him)"
+  },
+  {
+   "id": "G32",
+   "src": "AR",
+   "start": 620,
+   "dur": 45,
+   "what": "Arcade: Ogre and True Ogre"
+  },
+  {
+   "id": "G33",
+   "src": "AR",
+   "start": 24,
+   "dur": 20,
+   "what": "Arcade attract-mode demo fights (System 12 cabinet footage)"
+  },
+  {
+   "id": "G34",
+   "src": "P5",
+   "start": 8364.6,
+   "dur": 4.2,
+   "what": "PS1 main menu listing Tekken Force, Practice Mode and Theater Mode"
+  }
+ ],
+ "title": "Tekken 3 Vertical Content",
+ "_reuse": "Reuses the verified Tekken 3 documentary footage (scripts/tekken3/clips.json, public/tekken3/footage; public/tekken3-shorts/footage is a symlink to it). Nothing was downloaded again."
+}

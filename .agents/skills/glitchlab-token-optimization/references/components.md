@@ -62,7 +62,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **Scanlines** `src/glitchlab/effects/Overlays.tsx`
   opacity?: number = 0.18; pitch?: number = 3
 - **ShortsCaptions** `src/glitchlab/typography/ShortsCaptions.tsx`
-  captions: Caption[]; combineMs?: number = 900; y?: number = 0.68; size?: number = 84; accent?: string = theme.color.acid
+  captions: Caption[]; combineMs?: number = 900; y?: number = 0.68; size?: number = 84; accent?: string = theme.color.acid; tones?: CaptionTone[]; toneColors?: { k: string; n: string; } = {k: '#FFD23F', n: '#FF7…; maxChars?: number; activeBg?: string; centered?: boolean; maxWidth?: number
 - **SignalField** `src/glitchlab/branding/Brand.tsx`
   intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
@@ -74,7 +74,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   strength?: number = 0.7
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, GameClip, GlitchlabTheme, MaskShape
+- Types: CaptionTone, FinishProps, GameClip, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 

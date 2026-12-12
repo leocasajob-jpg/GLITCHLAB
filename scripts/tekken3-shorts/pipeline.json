@@ -1,0 +1,35 @@
+{
+ "slug": "tekken3-shorts",
+ "stages": {
+  "sources": {
+   "done": true,
+   "at": "2026-12-12",
+   "note": "Facts reused from exports/tekken3-ps1/SOURCES.md (PlayStation Blog 2017, GameSpot 1998, hardware listings)"
+  },
+  "gameplay": {
+   "done": true,
+   "at": "2026-12-12",
+   "note": "Reused verified Tekken 3 footage (31 clips, World of Longplays); public/tekken3-shorts/footage -> ../tekken3/footage; no new downloads"
+  },
+  "script": {
+   "done": true,
+   "at": "2026-12-12",
+   "note": "scripts/tekken3-shorts/script.json, 4 Shorts, mood-tagged"
+  },
+  "narration": {
+   "done": false
+  },
+  "clips": {
+   "done": false
+  },
+  "edit": {
+   "done": false
+  },
+  "qa": {
+   "done": false
+  },
+  "render": {
+   "done": false
+  }
+ }
+}

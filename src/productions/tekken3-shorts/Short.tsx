@@ -4,9 +4,10 @@ import {AbsoluteFill, interpolate, Sequence, staticFile, useCurrentFrame} from '
 import {Platform} from '../tekken3-ps1/footage';
 import {P} from '../tekken3-ps1/palette';
 import timeline from './timeline.json';
-import {Captions, paginate, Word} from './Captions';
+import type {Caption} from '@remotion/captions';
+import {CaptionTone, ShortsCaptions} from '../../glitchlab';
 import {QuoteCard, ScoreCard, SpecCard, StepsCard} from './Cards';
-import {cachedHeight, CAPTION_Y, Chip, CROP_BOX, Illustrative, platformOf, Punch, SINGLE, STACK_A, STACK_B, VBackdrop, VCached, VCredit, VGame, VKinetic, VTag, Watermark, YELLOW} from './Vertical';
+import {cachedHeight, CAPTION_Y, Chip, CROP_BOX, Illustrative, platformOf, Punch, SINGLE, STACK_A, STACK_B, VBackdrop, VH, VCached, VCredit, VGame, VKinetic, VTag, Watermark, YELLOW} from './Vertical';
 
 export type VShot = {
 	k: 'g' | 'stack' | 's3d' | 'spec' | 'quote' | 'score' | 'steps' | 'hook';
@@ -39,7 +40,7 @@ export type VShot = {
 	sub?: string;
 };
 type VBeat = {id: string; mood: string; from: number; dur: number; voAt: number; voDur: number; caption: boolean; shots: VShot[]};
-type VShortTL = {title: string; total: number; beats: VBeat[]; words: Word[]; sfx: {at: number; name: string; gain: number}[]};
+type VShortTL = {title: string; total: number; beats: VBeat[]; captions: Caption[]; tones: CaptionTone[]; sfx: {at: number; name: string; gain: number}[]};
 export const SHORTS = (timeline as unknown as {fps: number; shorts: Record<string, VShortTL>}).shorts;
 
 /** 0..1 voice activity per frame, with 8-frame ramps (drives ducking of music, game audio and SFX). */
@@ -140,7 +141,6 @@ export const VShort: React.FC<{sid: string}> = ({sid}) => {
 	const sh = SHORTS[sid];
 	const frame = useCurrentFrame();
 	const voice = useMemo(() => voiceCurve(sh), [sh]);
-	const pages = useMemo(() => paginate(sh.words), [sh]);
 	const V = (f: number) => voice[Math.max(0, Math.min(sh.total, Math.round(f)))];
 	const shots = sh.beats.flatMap((b) => b.shots);
 	const cur = shots.find((s) => frame >= s.from && frame < s.from + s.dur) ?? shots[shots.length - 1];
@@ -163,7 +163,8 @@ export const VShort: React.FC<{sid: string}> = ({sid}) => {
 				<span style={{color: P.red}}>TEKKEN 3 ·</span> {sh.title.toUpperCase()}
 			</div>
 			<Watermark />
-			<Captions pages={pages} y={capY} />
+			{/* captions off on quote beats: the card carries the words */}
+			<ShortsCaptions captions={sh.captions} tones={sh.tones} y={capY / VH} centered size={88} maxChars={26} combineMs={1100} activeBg="rgba(216,38,28,0.92)" accent="#FFFFFF" />
 			{/* audio: voice on top, music and game sound ducked under it */}
 			{sh.beats.map((b) => (
 				<Sequence key={b.id} from={b.voAt} durationInFrames={b.voDur + 6} layout="none">
