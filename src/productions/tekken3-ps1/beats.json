@@ -2,9 +2,43 @@
  "_doc": "Single source of truth for narration, timing and shots. vo=null beats are gameplay breaths (dur in seconds). Shot weights split a beat's duration. Gameplay ids map to public/tekken3/footage/<id>.mp4 (see FOOTAGE.md).",
  "beats": [
   {
+   "id": "b00",
+   "ch": 1,
+   "vo": null,
+   "dur": 2.75,
+   "shots": [
+    {
+     "k": "hook",
+     "w": 1,
+     "cuts": [
+      {
+       "id": "G01",
+       "from": 8.62
+      },
+      {
+       "id": "G06",
+       "from": 3.23
+      },
+      {
+       "id": "G18",
+       "from": 3.9
+      },
+      {
+       "id": "G21",
+       "from": 3.83
+      },
+      {
+       "id": "G22",
+       "from": 15.47
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "b01",
    "ch": 1,
-   "pre": 2.4,
+   "pre": 0.7,
    "post": 0.3,
    "vo": "In 1997, Tekken 3 was one of the most advanced fighting games you could find in an arcade.",
    "shots": [
@@ -13,7 +47,9 @@
      "id": "G01",
      "w": 1.3,
      "from": 1.5,
-     "audio": "full"
+     "audio": "full",
+     "txt": "1997",
+     "sub": "The arcade"
     },
     {
      "k": "s3d",
@@ -23,7 +59,8 @@
      "id": "G01",
      "from": 6
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b02",
@@ -37,7 +74,8 @@
      "v": "intro",
      "w": 1
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b03",
@@ -51,15 +89,23 @@
      "scene": "living",
      "v": "reveal",
      "w": 1.4,
-     "id": "G02"
+     "id": "G02",
+     "txt": "1998",
+     "sub": "The living room"
     },
     {
      "k": "vs",
      "a": "G01",
      "b": "G02",
-     "w": 1
+     "w": 1,
+     "notes": {
+      "la": "1997 · Arcade",
+      "lb": "1998 · Living room",
+      "at": 0.6
+     }
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b04",
@@ -71,16 +117,26 @@
     {
      "k": "g",
      "id": "G02",
-     "w": 0.55,
-     "from": 4
+     "w": 0.36,
+     "from": 4,
+     "txt": "Sacrifice?"
     },
     {
      "k": "g",
      "id": "G20",
-     "w": 0.45,
-     "from": 0
+     "w": 0.3,
+     "from": 0,
+     "txt": "Keep?"
+    },
+    {
+     "k": "g",
+     "id": "G16",
+     "w": 0.34,
+     "from": 6,
+     "txt": "How?"
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b05",
@@ -120,7 +176,8 @@
      "cap": "Game center culture · Hey, Akihabara · photo 2017",
      "w": 0.6
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b07",
@@ -141,7 +198,8 @@
      "w": 1.4,
      "from": 0
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b07a",
@@ -156,7 +214,8 @@
      "cap": "Game center, Akihabara · photo 2011",
      "w": 1
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b08",
@@ -176,7 +235,8 @@
      "cap": "Namco System 11 board · used by Tekken and Tekken 2",
      "w": 1
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b09",
@@ -195,7 +255,7 @@
      "k": "g",
      "id": "G07",
      "w": 0.8,
-     "from": 3.5
+     "from": 3.8
     },
     {
      "k": "g",
@@ -203,7 +263,8 @@
      "w": 1.2,
      "from": 0
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b10",
@@ -223,7 +284,8 @@
      "w": 1,
      "from": 2.5
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b11",
@@ -243,7 +305,8 @@
      "w": 1.3,
      "from": 2
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b12",
@@ -264,7 +327,8 @@
      "w": 1.2,
      "from": 3.5
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b13",
@@ -289,7 +353,8 @@
      "w": 1.1,
      "from": 0
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b14",
@@ -310,7 +375,8 @@
      "v": "wire",
      "w": 0.85
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b15",
@@ -331,7 +397,8 @@
      "v": "full",
      "w": 1.1
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b16",
@@ -348,10 +415,17 @@
     {
      "k": "g",
      "id": "G04",
-     "w": 1.3,
-     "from": 2
+     "w": 0.95,
+     "from": 1.2
+    },
+    {
+     "k": "g",
+     "id": "G12",
+     "w": 0.35,
+     "from": 6
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b17",
@@ -367,9 +441,22 @@
      "b": "G10",
      "w": 1,
      "from": 3.5,
-     "fromB": 0
+     "fromB": 0,
+     "notes": {
+      "la": "3D scenery",
+      "lb": "Painted panorama",
+      "box": [
+       0.5,
+       0.3,
+       0.92,
+       0.34
+      ],
+      "s": 1.6,
+      "at": 1.6
+     }
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b18",
@@ -390,7 +477,8 @@
      "v": "flatten",
      "w": 1.4
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b19",
@@ -411,7 +499,8 @@
      "w": 1.2,
      "from": 6
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b19a",
@@ -440,14 +529,27 @@
      "a": "G13",
      "b": "G12",
      "w": 1.5,
-     "from": 0
+     "from": 0,
+     "notes": {
+      "la": "Full-detail models",
+      "lb": "Fewer polygons",
+      "box": [
+       0.5,
+       0.62,
+       0.62,
+       0.6
+      ],
+      "s": 1.45,
+      "at": 2.0
+     }
     },
     {
      "k": "s3d",
      "scene": "models",
      "w": 0.8
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b21",
@@ -468,7 +570,8 @@
      "cap": "PlayStation SCPH-1000 (Japan, 1994)",
      "w": 0.5
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b22",
@@ -482,7 +585,8 @@
      "k": "quote",
      "w": 1
     }
-   ]
+   ],
+   "mood": "quote"
   },
   {
    "id": "b23",
@@ -503,7 +607,8 @@
      "w": 1.0,
      "from": 0
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b24",
@@ -522,7 +627,8 @@
      "w": 1.4,
      "from": 12
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b25",
@@ -538,7 +644,8 @@
      "w": 1,
      "from": 3
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b26",
@@ -568,9 +675,22 @@
      "b": "G14",
      "w": 1,
      "from": 3,
-     "fromB": 12
+     "fromB": 12,
+     "notes": {
+      "la": "Same capoeira",
+      "lb": "Same capoeira",
+      "box": [
+       0.55,
+       0.62,
+       0.6,
+       0.62
+      ],
+      "s": 1.35,
+      "at": 1.2
+     }
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b28",
@@ -584,7 +704,8 @@
      "id": "G16",
      "w": 1
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b29",
@@ -614,7 +735,8 @@
      "w": 1,
      "from": 10
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b31",
@@ -629,7 +751,8 @@
      "w": 1,
      "from": 5.8
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b32",
@@ -659,7 +782,19 @@
      "b": "G11",
      "w": 1.1,
      "from": 5.5,
-     "fromB": 5
+     "fromB": 5,
+     "notes": {
+      "la": "Sidestep",
+      "lb": "Sidestep",
+      "box": [
+       0.5,
+       0.68,
+       0.75,
+       0.5
+      ],
+      "s": 1.3,
+      "at": 1.0
+     }
     },
     {
      "k": "g",
@@ -667,7 +802,8 @@
      "w": 0.9,
      "from": 14.3
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b33b",
@@ -703,7 +839,8 @@
      "w": 1.1,
      "from": 2
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b34",
@@ -730,7 +867,8 @@
      "w": 0.9,
      "from": 16
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b35",
@@ -746,7 +884,8 @@
      "w": 1,
      "from": 0
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b36",
@@ -761,7 +900,8 @@
      "w": 1,
      "from": 2
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b37",
@@ -791,7 +931,8 @@
      "w": 1,
      "from": 1
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b39",
@@ -806,7 +947,8 @@
      "w": 1,
      "from": 2
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b40",
@@ -827,7 +969,8 @@
      "w": 0.8,
      "from": 0.2
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b40a",
@@ -857,7 +1000,8 @@
      "w": 1,
      "from": 0
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b42",
@@ -876,7 +1020,8 @@
      "w": 1.5,
      "from": 20
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b43",
@@ -903,18 +1048,19 @@
     {
      "k": "g",
      "id": "G29",
-     "w": 0.8,
+     "w": 0.9,
      "from": 1
     },
     {
-     "k": "s3d",
-     "scene": "living",
-     "v": "couch",
-     "w": 1.2,
+     "k": "g",
      "id": "G23",
-     "from": 20
+     "w": 1.1,
+     "from": 20,
+     "txt": "More game",
+     "sub": "Only at home"
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b45",
@@ -934,7 +1080,8 @@
      "w": 1.3,
      "from": 2
     }
-   ]
+   ],
+   "mood": "excited"
   },
   {
    "id": "b46",
@@ -953,7 +1100,8 @@
      "w": 1.4,
      "from": 38
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b46a",
@@ -963,11 +1111,9 @@
    "vo": "And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken 3. Their memories of it were made on a sofa, not in a game center.",
    "shots": [
     {
-     "k": "s3d",
-     "scene": "living",
-     "v": "couch",
-     "w": 1,
+     "k": "g",
      "id": "G02",
+     "w": 1,
      "from": 20
     },
     {
@@ -976,7 +1122,8 @@
      "w": 0.8,
      "from": 26
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b47",
@@ -991,7 +1138,12 @@
      "b": "G02",
      "w": 1.35,
      "from": 5,
-     "fromB": 12
+     "fromB": 12,
+     "notes": {
+      "la": "The original",
+      "lb": "The translation",
+      "at": 0.8
+     }
     },
     {
      "k": "s3d",
@@ -999,7 +1151,8 @@
      "v": "reverse",
      "w": 0.75
     }
-   ]
+   ],
+   "mood": "neutral"
   },
   {
    "id": "b48",
@@ -1021,7 +1174,8 @@
      "from": 5
     }
    ],
-   "chapter": "The Final Payoff"
+   "chapter": "The Final Payoff",
+   "mood": "nostalgic"
   },
   {
    "id": "b49",
@@ -1034,15 +1188,18 @@
      "k": "g",
      "id": "G17",
      "w": 0.5,
-     "from": 20
+     "from": 20,
+     "rate": 0.5
     },
     {
      "k": "g",
      "id": "G14",
      "w": 0.5,
-     "from": 10
+     "from": 10,
+     "rate": 0.5
     }
-   ]
+   ],
+   "mood": "nostalgic"
   },
   {
    "id": "b50",
@@ -1059,6 +1216,21 @@
      "id": "G17",
      "from": 4
     }
+   ],
+   "mood": "nostalgic"
+  },
+  {
+   "id": "b50a",
+   "ch": 8,
+   "vo": null,
+   "dur": 6.6,
+   "shots": [
+    {
+     "k": "outro",
+     "id": "G17",
+     "w": 1,
+     "from": 22
+    }
    ]
   },
   {
@@ -1072,7 +1244,8 @@
      "k": "end",
      "w": 1
     }
-   ]
+   ],
+   "mood": "cta"
   }
  ]
 }

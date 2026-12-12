@@ -240,11 +240,16 @@ def q(t):  # quantize a start time to the bar grid from 0
 
 
 # CH1 hook: tension drone + metal hits, title drop at b05
+bt = {b['id']: b for b in TL['beats']}
+hook_end = (bt['b00']['from'] + bt['b00']['dur']) / TL['fps'] if 'b00' in bt else 0.0
 drone(mus, 0, ch[2] + 1, m=26, gain=0.16)
-pad(mus, 2.4, ch[2], PROG_DARK, gain=0.08, cutoff=900)
-title_at = next(b['from'] for b in TL['beats'] if b['id'] == 'b05') / TL['fps']
+if hook_end:  # cold open: hard break under the montage, then drop to the tension bed when the voice comes in
+    drums(drm, 0, hook_end, 'break', vel=1.0, fill_last=False)
+    bassline(mus, 0, hook_end, BASS_DARK, gain=0.3)
+pad(mus, hook_end + 0.2, ch[2], PROG_DARK, gain=0.08, cutoff=900)
+title_at = bt['b05']['from'] / TL['fps']
 place(mus, riser(2.2), title_at - 2.2)
-drums(drm, 2.4, title_at, 'pulse', vel=0.7, fill_last=False)
+drums(drm, hook_end + 2.4, title_at, 'pulse', vel=0.7, fill_last=False)
 # CH2 arcade groove
 s2 = q(ch[2]); e2 = ends[2]
 drums(drm, s2, e2, 'break', vel=0.75)
@@ -283,9 +288,14 @@ drums(drm, s7 + 4 * bar, e7, 'half', vel=0.55, fill_last=False)
 bassline(mus, s7, e7, BASS_BRIGHT, gain=0.17, rhythm='x.......x...x...')
 # CH8 payoff: swell then resolve
 s8 = q(ch[8]); e8 = total
-pad(mus, s8, e8 + 1.5, PROG_DARK, gain=0.1, cutoff=2200, bars_per_chord=2)
-arp(mus, s8, e8 - 4, PROG_DARK, gain=0.03, octave=36)
+outro = bt['b50a']['from'] / TL['fps'] if 'b50a' in bt else e8 - 8
+pad(mus, s8, outro + 1.0, PROG_DARK, gain=0.1, cutoff=2200, bars_per_chord=2)
+arp(mus, s8, outro, PROG_DARK, gain=0.03, octave=36)
 drone(mus, s8, e8 + 1.5, m=38, gain=0.1)
+# emotional resolve: the harmony turns bright and swells under the callback, then holds over the end card
+pad(mus, outro - 2.0, e8 + 1.5, PROG_BRIGHT, gain=0.17, cutoff=3200, bars_per_chord=2)
+place(mus, riser(1.8) * 0.8, outro + (54 + 104) / TL['fps'] - 1.8)
+bassline(mus, outro + (54 + 104) / TL['fps'], e8, BASS_BRIGHT, gain=0.16, rhythm='x...............')
 
 mix = verb(mus, 0.28) + verb(drm, 0.08)
 mix = hp(mix, 30, 2)

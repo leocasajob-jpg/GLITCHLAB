@@ -159,7 +159,7 @@ export const BgTrickScene: React.FC<{v: string}> = ({v}) => {
 	const panoOpacity = interpolate(flat, [0.35, 0.9], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	const geo = useMemo(() => new THREE.CylinderGeometry(R, R, 7, 96, 1, true), []);
 	const label = (text: string, show: number, color: string, x: string, y: string) => (
-		<div style={{position: 'absolute', left: x, top: y, opacity: show, fontFamily: P.font.mono, fontSize: 24, letterSpacing: 4, color: P.bone, display: 'flex', alignItems: 'center', gap: 14, textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>
+		<div style={{position: 'absolute', left: x, top: y, opacity: show, fontFamily: P.font.mono, fontSize: 30, letterSpacing: 4, color: P.bone, display: 'flex', alignItems: 'center', gap: 14, textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>
 			<div style={{width: 14, height: 14, background: color}} />
 			{text}
 		</div>

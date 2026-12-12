@@ -14,12 +14,12 @@ export const Backdrop: React.FC<{accent?: string; children?: React.ReactNode}> =
 	const f = useCurrentFrame();
 	const dx = noise2D('bd', f / 400, 0) * 60;
 	return (
-		<AbsoluteFill style={{background: P.black}}>
-			<AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${30 + dx / 20}% 35%, ${accent}22, transparent 70%)`}} />
-			<AbsoluteFill style={{background: `radial-gradient(ellipse 50% 50% at 85% 90%, ${P.blue}14, transparent 70%)`}} />
+		<AbsoluteFill style={{background: 'linear-gradient(160deg, #17181e 0%, #0e0f13 55%, #0a0a0d 100%)'}}>
+			<AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${30 + dx / 20}% 35%, ${accent}3a, transparent 70%)`}} />
+			<AbsoluteFill style={{background: `radial-gradient(ellipse 50% 50% at 85% 90%, ${P.blue}26, transparent 70%)`}} />
 			<AbsoluteFill
 				style={{
-					backgroundImage: 'linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px)',
+					backgroundImage: 'linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)',
 					backgroundSize: '80px 80px',
 					transform: `translate(${dx}px, 0)`,
 				}}
@@ -30,7 +30,7 @@ export const Backdrop: React.FC<{accent?: string; children?: React.ReactNode}> =
 };
 
 export const ReconTag: React.FC<{text?: string}> = ({text = 'Illustrative visualization'}) => (
-	<div style={{position: 'absolute', right: 56, top: 44, fontFamily: P.font.mono, fontSize: 16, letterSpacing: 3, color: P.dim, textTransform: 'uppercase', display: 'flex', gap: 12, alignItems: 'center'}}>
+	<div style={{position: 'absolute', right: 56, top: 44, fontFamily: P.font.mono, fontSize: 22, letterSpacing: 3, color: P.dim, textTransform: 'uppercase', display: 'flex', gap: 12, alignItems: 'center'}}>
 		<div style={{width: 10, height: 10, border: `2px solid ${P.orange}`}} />
 		{text}
 	</div>
@@ -48,7 +48,7 @@ export const TitleCard: React.FC = () => {
 		<Backdrop accent={P.orange}>
 			<AbsoluteFill style={{background: `linear-gradient(100deg, transparent ${sweep - 12}%, ${P.orange}18 ${sweep}%, transparent ${sweep + 12}%)`}} />
 			<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', flexDirection: 'column', opacity: out}}>
-				<div style={{fontFamily: P.font.mono, fontSize: 24, letterSpacing: 10, color: P.orange, opacity: a, marginBottom: 18}}>NAMCO · 1997 → 1998</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 30, letterSpacing: 10, color: P.orange, opacity: a, marginBottom: 18}}>NAMCO · 1997 → 1998</div>
 				<div style={{fontFamily: P.font.display, fontSize: 170, color: P.bone, lineHeight: 0.95, transform: `translateY(${(1 - a) * 30}px)`, opacity: a, letterSpacing: 2}}>
 					TEKKEN 3 ON PS1
 				</div>
@@ -77,7 +77,7 @@ export const ChapterLabel: React.FC<{index: number; title: string}> = ({index, t
 	const out = interpolate(f, [durationInFrames - 18, durationInFrames], [1, 0], clamp);
 	return (
 		<div style={{position: 'absolute', left: 64, bottom: 64, opacity: out}}>
-			<div style={{fontFamily: P.font.mono, fontSize: 22, color: P.orange, letterSpacing: 6, opacity: inn}}>CHAPTER {String(index).padStart(2, '0')}</div>
+			<div style={{fontFamily: P.font.mono, fontSize: 28, color: P.orange, letterSpacing: 6, opacity: inn}}>CHAPTER {String(index).padStart(2, '0')}</div>
 			<div
 				style={{
 					marginTop: 8,
@@ -131,15 +131,15 @@ export const PhotoShot: React.FC<{src: string; cap: string}> = ({src, cap}) => {
 			) : (
 				<Backdrop accent={P.steel}>
 					<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', flexDirection: 'column', gap: 16}}>
-						<div style={{fontFamily: P.font.mono, fontSize: 24, letterSpacing: 6, color: P.orange}}>ARCHIVE PHOTO PENDING</div>
+						<div style={{fontFamily: P.font.mono, fontSize: 30, letterSpacing: 6, color: P.orange}}>ARCHIVE PHOTO PENDING</div>
 						<div style={{fontFamily: P.font.sans, fontSize: 40, color: P.bone, maxWidth: 1200, textAlign: 'center'}}>{meta?.title ?? src}</div>
-						<div style={{fontFamily: P.font.mono, fontSize: 20, color: P.dim}}>public/{archivePath(src)} · {meta?.url}</div>
+						<div style={{fontFamily: P.font.mono, fontSize: 26, color: P.dim}}>public/{archivePath(src)} · {meta?.url}</div>
 					</AbsoluteFill>
 				</Backdrop>
 			)}
-			<div style={{position: 'absolute', left: 64, bottom: 56, fontFamily: P.font.mono, color: P.bone, fontSize: 20, letterSpacing: 2.5, textTransform: 'uppercase', opacity: ease(f, 6, 24)}}>
+			<div style={{position: 'absolute', left: 64, bottom: 56, fontFamily: P.font.mono, color: P.bone, fontSize: 26, letterSpacing: 2.5, textTransform: 'uppercase', opacity: ease(f, 6, 24)}}>
 				{cap}
-				<div style={{fontSize: 15, color: P.dim, marginTop: 8, letterSpacing: 1.5, textTransform: 'none'}}>{credit}</div>
+				<div style={{fontSize: 21, color: P.dim, marginTop: 8, letterSpacing: 1.5, textTransform: 'none'}}>{credit}</div>
 			</div>
 		</AbsoluteFill>
 	);
@@ -165,7 +165,7 @@ export const QuoteCard: React.FC<{text: string; voFrom: number; voDur: number; w
 						);
 					})}
 				</div>
-				<div style={{marginTop: 46, fontFamily: P.font.mono, fontSize: 24, letterSpacing: 3, color: P.dim, opacity: ease(f, 20, 40)}}>
+				<div style={{marginTop: 46, fontFamily: P.font.mono, fontSize: 30, letterSpacing: 3, color: P.dim, opacity: ease(f, 20, 40)}}>
 					— {who}
 					<span style={{color: P.steel}}> · </span>
 					{source}
@@ -187,25 +187,25 @@ export const TimelineCard: React.FC<{v: string}> = ({v}) => {
 	return (
 		<Backdrop accent={v === 's11' ? P.blue : P.orange}>
 			<AbsoluteFill style={{padding: '0 150px', justifyContent: 'center', gap: 34}}>
-				<div style={{fontFamily: P.font.mono, fontSize: 22, letterSpacing: 6, color: P.dim, opacity: ease(f, 0, 14)}}>ARCADE BOARD → HOME VERSION</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 28, letterSpacing: 6, color: P.dim, opacity: ease(f, 0, 14)}}>ARCADE BOARD → HOME VERSION</div>
 				{ROWS.map((r, i) => {
 					const a = ease(f, 6 + i * 8, 26 + i * 8);
 					const focus = v === 's11' ? r.key === 's11' : r.key === 't3';
 					const col = r.board === 'System 12' ? P.orange : P.blue;
 					return (
 						<div key={r.game} style={{display: 'flex', alignItems: 'center', gap: 40, opacity: a * (focus ? 1 : 0.32), transform: `translateX(${(1 - a) * -40}px)`}}>
-							<div style={{fontFamily: P.font.mono, fontSize: 26, color: P.dim, width: 170}}>{r.year}</div>
+							<div style={{fontFamily: P.font.mono, fontSize: 32, color: P.dim, width: 170}}>{r.year}</div>
 							<div style={{fontFamily: P.font.display, fontSize: 76, color: P.bone, width: 420}}>{r.game.toUpperCase()}</div>
-							<div style={{fontFamily: P.font.mono, fontSize: 28, color: col, border: `2px solid ${col}`, padding: '8px 18px', width: 210, textAlign: 'center'}}>{r.board}</div>
+							<div style={{fontFamily: P.font.mono, fontSize: 34, color: col, border: `2px solid ${col}`, padding: '8px 18px', width: 210, textAlign: 'center'}}>{r.board}</div>
 							<div style={{height: 2, flex: 1, background: `linear-gradient(90deg, ${col}, ${P.steel})`, transform: `scaleX(${a})`, transformOrigin: 'left'}} />
-							<div style={{fontFamily: P.font.mono, fontSize: 28, color: P.bone, width: 220, textAlign: 'right'}}>{r.home}</div>
+							<div style={{fontFamily: P.font.mono, fontSize: 34, color: P.bone, width: 220, textAlign: 'right'}}>{r.home}</div>
 						</div>
 					);
 				})}
 				{v === 'port' ? (
 					<div style={{marginTop: 20, display: 'flex', gap: 24, alignItems: 'baseline', opacity: ease(f, 30, 50)}}>
 						<div style={{fontFamily: P.font.display, fontSize: 96, color: P.orange}}>~8 MONTHS</div>
-						<div style={{fontFamily: P.font.mono, fontSize: 24, color: P.dim, letterSpacing: 2}}>REPORTED CONVERSION TIME FOR TEKKEN 3 · LONGER THAN TEKKEN AND TEKKEN 2</div>
+						<div style={{fontFamily: P.font.mono, fontSize: 30, color: P.dim, letterSpacing: 2}}>REPORTED CONVERSION TIME FOR TEKKEN 3 · LONGER THAN TEKKEN AND TEKKEN 2</div>
 					</div>
 				) : null}
 			</AbsoluteFill>
@@ -223,7 +223,7 @@ export const SpecsCard: React.FC = () => {
 	return (
 		<Backdrop accent={P.orange}>
 			<AbsoluteFill style={{padding: '0 170px', justifyContent: 'center', gap: 70}}>
-				<div style={{display: 'flex', gap: 60, fontFamily: P.font.mono, fontSize: 24, letterSpacing: 4}}>
+				<div style={{display: 'flex', gap: 60, fontFamily: P.font.mono, fontSize: 30, letterSpacing: 4}}>
 					<span style={{color: P.orange}}>■ NAMCO SYSTEM 12 (ARCADE)</span>
 					<span style={{color: P.blue}}>■ PLAYSTATION</span>
 				</div>
@@ -232,7 +232,7 @@ export const SpecsCard: React.FC = () => {
 					return (
 						<div key={r.label}>
 							<div style={{fontFamily: P.font.display, fontSize: 54, color: P.bone, letterSpacing: 1}}>
-								{r.label} <span style={{fontFamily: P.font.mono, fontSize: 22, color: P.dim, letterSpacing: 2}}>{r.note}</span>
+								{r.label} <span style={{fontFamily: P.font.mono, fontSize: 28, color: P.dim, letterSpacing: 2}}>{r.note}</span>
 							</div>
 							{[
 								{v: r.a, c: P.orange},
@@ -248,7 +248,7 @@ export const SpecsCard: React.FC = () => {
 						</div>
 					);
 				})}
-				<div style={{fontFamily: P.font.mono, fontSize: 17, color: P.dim, letterSpacing: 1.5}}>Published hardware specifications. Clock speed and memory alone do not measure performance.</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 23, color: P.dim, letterSpacing: 1.5}}>Published hardware specifications. Clock speed and memory alone do not measure performance.</div>
 			</AbsoluteFill>
 		</Backdrop>
 	);
@@ -282,7 +282,7 @@ export const MemCard: React.FC = () => {
 							alignItems: 'center',
 							paddingLeft: 22,
 							fontFamily: P.font.mono,
-							fontSize: 26,
+							fontSize: 32,
 							color: P.bone,
 							letterSpacing: 2,
 						}}
@@ -295,7 +295,7 @@ export const MemCard: React.FC = () => {
 	);
 	return (
 		<Backdrop accent={P.blue}>
-			<div style={{position: 'absolute', left: 150, top: 110, fontFamily: P.font.mono, fontSize: 22, color: P.dim, letterSpacing: 5}}>PLAYSTATION · EVERYTHING ONE FIGHT NEEDS, AT ONCE</div>
+			<div style={{position: 'absolute', left: 150, top: 110, fontFamily: P.font.mono, fontSize: 28, color: P.dim, letterSpacing: 5}}>PLAYSTATION · EVERYTHING ONE FIGHT NEEDS, AT ONCE</div>
 			{box('MAIN RAM · 2 MB', 150, 900, ['GAME CODE', 'FIGHTER 1', 'FIGHTER 2', 'MOTION DATA', 'STAGE'], P.blue, 6)}
 			{box('VIDEO RAM · 1 MB', 1170, 600, ['FRAME BUFFER', 'TEXTURES', 'BACKDROP'], P.orange, 20)}
 			<ReconTag text="Illustrative allocation · not to scale" />
@@ -310,9 +310,9 @@ export const ReviewCard: React.FC = () => {
 		<Backdrop accent={P.orange}>
 			<AbsoluteFill style={{flexDirection: 'row', alignItems: 'center', padding: '0 170px', gap: 110}}>
 				<div>
-					<div style={{fontFamily: P.font.mono, fontSize: 24, color: P.dim, letterSpacing: 5}}>GAMESPOT · 30 MARCH 1998</div>
+					<div style={{fontFamily: P.font.mono, fontSize: 30, color: P.dim, letterSpacing: 5}}>GAMESPOT · 30 MARCH 1998</div>
 					<div style={{fontFamily: P.font.display, fontSize: 330, color: P.bone, lineHeight: 1}}>{n.toFixed(1)}</div>
-					<div style={{fontFamily: P.font.mono, fontSize: 26, color: P.orange, letterSpacing: 4}}>OUT OF 10 · PLAYSTATION VERSION</div>
+					<div style={{fontFamily: P.font.mono, fontSize: 32, color: P.orange, letterSpacing: 4}}>OUT OF 10 · PLAYSTATION VERSION</div>
 				</div>
 				<div style={{display: 'flex', flexDirection: 'column', gap: 30, maxWidth: 760}}>
 					{['Backgrounds are 2D, and not quite as sharp as the arcade', 'Polygon count possibly slightly reduced', 'Little stands between it and a perfect score'].map((t, i) => (
@@ -320,7 +320,7 @@ export const ReviewCard: React.FC = () => {
 							{t}
 						</div>
 					))}
-					<div style={{fontFamily: P.font.mono, fontSize: 17, color: P.dim, opacity: ease(f, 70, 90)}}>Paraphrased from GameSpot&apos;s original Tekken 3 (PlayStation) review</div>
+					<div style={{fontFamily: P.font.mono, fontSize: 23, color: P.dim, opacity: ease(f, 70, 90)}}>Paraphrased from GameSpot&apos;s original Tekken 3 (PlayStation) review</div>
 				</div>
 			</AbsoluteFill>
 		</Backdrop>
@@ -333,12 +333,12 @@ export const SalesCard: React.FC = () => {
 	return (
 		<Backdrop accent={P.red}>
 			<AbsoluteFill style={{justifyContent: 'center', padding: '0 170px'}}>
-				<div style={{fontFamily: P.font.mono, fontSize: 24, color: P.dim, letterSpacing: 5}}>TEKKEN 3 · PLAYSTATION · WORLDWIDE</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 30, color: P.dim, letterSpacing: 5}}>TEKKEN 3 · PLAYSTATION · WORLDWIDE</div>
 				<div style={{fontFamily: P.font.display, fontSize: 300, color: P.bone, lineHeight: 1}}>
 					≈{n.toFixed(1)}<span style={{fontSize: 150, color: P.red}}> MILLION</span>
 				</div>
 				<div style={{fontFamily: P.font.sans, fontSize: 40, color: P.bone, opacity: ease(f, 30, 50)}}>copies, as widely reported</div>
-				<div style={{marginTop: 34, fontFamily: P.font.mono, fontSize: 20, color: P.dim, maxWidth: 1300, lineHeight: 1.6, opacity: ease(f, 50, 70)}}>
+				<div style={{marginTop: 34, fontFamily: P.font.mono, fontSize: 26, color: P.dim, maxWidth: 1300, lineHeight: 1.6, opacity: ease(f, 50, 70)}}>
 					REPORTED FIGURE, NOT AN AUDITED TOTAL. SOURCES DIFFER ON SHIPPED-TO-RETAIL VS. SOLD-TO-PLAYERS.
 				</div>
 			</AbsoluteFill>
@@ -395,7 +395,7 @@ export const BallCard: React.FC = () => {
 			<AbsoluteFill style={{justifyContent: 'center', padding: '0 170px', gap: 60}}>
 				<div style={{fontFamily: P.font.sans, fontWeight: 500, fontSize: 84, color: P.bone, opacity: ease(f, 0, 16)}}>
 					“Tekken Ball was <span style={{color: P.orange}}>my fault.</span>”
-					<div style={{fontFamily: P.font.mono, fontSize: 22, color: P.dim, letterSpacing: 3, marginTop: 14}}>— KATSUHIRO HARADA · PLAYSTATION BLOG, 2017</div>
+					<div style={{fontFamily: P.font.mono, fontSize: 28, color: P.dim, letterSpacing: 3, marginTop: 14}}>— KATSUHIRO HARADA · PLAYSTATION BLOG, 2017</div>
 				</div>
 				<div style={{display: 'flex', alignItems: 'center', gap: 30}}>
 					{steps.map((s, i) => {
@@ -427,9 +427,9 @@ export const EndCard: React.FC = () => {
 				<div style={{opacity: ease(f, 4.5 * fps, 5.2 * fps)}}>
 					<Wordmark size={110} glitch={g} />
 				</div>
-				<div style={{fontFamily: P.font.mono, fontSize: 26, letterSpacing: 8, color: P.dim, opacity: ease(f, 5 * fps, 5.6 * fps)}}>SUBSCRIBE FOR MORE STORIES FROM INSIDE THE MACHINE</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 32, letterSpacing: 8, color: P.dim, opacity: ease(f, 5 * fps, 5.6 * fps)}}>SUBSCRIBE FOR MORE STORIES FROM INSIDE THE MACHINE</div>
 			</AbsoluteFill>
-			<div style={{position: 'absolute', left: 0, right: 0, bottom: 64, textAlign: 'center', fontFamily: P.font.mono, fontSize: 19, letterSpacing: 3, lineHeight: 1.6, color: 'rgba(238,233,224,0.62)', opacity: ease(f, 1 * fps, 1.6 * fps)}}>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 64, textAlign: 'center', fontFamily: P.font.mono, fontSize: 25, letterSpacing: 3, lineHeight: 1.6, color: 'rgba(238,233,224,0.62)', opacity: ease(f, 1 * fps, 1.6 * fps)}}>
 				GAMEPLAY FOOTAGE: WORLD OF LONGPLAYS · LONGPLAYS.ORG · LONGPLAYERS SPAZBO4 (PLAYSTATION) AND DARIUS320 (ARCADE)
 				<br />
 				TEKKEN 3 © BANDAI NAMCO ENTERTAINMENT · INDEPENDENT DOCUMENTARY, NOT AFFILIATED OR ENDORSED
@@ -440,7 +440,7 @@ export const EndCard: React.FC = () => {
 
 /** Discreet watermark, bottom-right. */
 export const Watermark: React.FC<{opacity: number}> = ({opacity}) => (
-	<div style={{position: 'absolute', right: 46, bottom: 36, fontFamily: P.font.display, fontSize: 26, letterSpacing: 2, opacity}}>
+	<div style={{position: 'absolute', right: 46, bottom: 36, fontFamily: P.font.display, fontSize: 32, letterSpacing: 2, opacity}}>
 		<span style={{color: P.bone}}>GLITCH</span>
 		<span style={{color: P.red}}>LAB</span>
 	</div>

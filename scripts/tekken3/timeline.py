@@ -30,6 +30,12 @@ for c in chapters[1:]:
 prev = None
 for b in out:
     for s in b['shots']:
+        if s['k'] == 'hook':
+            n = len(s['cuts']); cd = s['dur'] // n
+            for j in range(n): sfx.append({'at': s['from'] + j * cd, 'kind': 'impact', 'gain': 0.32 + 0.06 * j})
+        if s['k'] == 'outro':  # CRT switch-off, then the hit on "It did."
+            sfx.append({'at': s['from'] + 52, 'kind': 'crt', 'gain': 0.5})
+            sfx.append({'at': s['from'] + 54 + 104, 'kind': 'impact', 'gain': 0.7})
         if s['k'] == 'title': sfx.append({'at': s['from'], 'kind': 'impact', 'gain': 0.9})
         if s['k'] == 'quote': sfx.append({'at': s['from'], 'kind': 'sub', 'gain': 0.6})
         if s['k'] == 'vs' and prev != 'vs': sfx.append({'at': s['from'] - 4, 'kind': 'swish', 'gain': 0.35})

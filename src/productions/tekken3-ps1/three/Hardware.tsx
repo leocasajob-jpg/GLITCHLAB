@@ -91,23 +91,23 @@ export const HardwareScene: React.FC<{v: string}> = ({v}) => {
 				<Glow pos={[0.75, 0.8, -0.6]} size={2.5} color={P.blue} opacity={0.12} />
 			</Stage3D>
 			{CHIPS.map((ch, i) => (
-				<div key={ch.label} style={{position: 'absolute', left: pts[i][0], top: pts[i][1], transform: 'translate(-50%, -140%)', opacity: lab(i), fontFamily: P.font.mono, textAlign: 'center', color: P.bone, fontSize: 19, letterSpacing: 2, textShadow: '0 2px 10px #000', whiteSpace: 'nowrap'}}>
-					<div style={{color: P.orange, fontSize: 24}}>{ch.label}</div>
-					<div style={{fontSize: 16, color: P.bone}}>{ch.sub}</div>
+				<div key={ch.label} style={{position: 'absolute', left: pts[i][0], top: pts[i][1], transform: 'translate(-50%, -140%)', opacity: lab(i), fontFamily: P.font.mono, textAlign: 'center', color: P.bone, fontSize: 25, letterSpacing: 2, textShadow: '0 2px 10px #000', whiteSpace: 'nowrap'}}>
+					<div style={{color: P.orange, fontSize: 30}}>{ch.label}</div>
+					<div style={{fontSize: 22, color: P.bone}}>{ch.sub}</div>
 				</div>
 			))}
 			<div style={{position: 'absolute', left: pts[5][0], top: pts[5][1], transform: 'translate(-50%, -100%)', fontFamily: P.font.display, fontSize: 46, color: P.bone, whiteSpace: 'nowrap', textAlign: 'center'}}>
 				NAMCO SYSTEM 12
-				<div style={{fontFamily: P.font.mono, fontSize: 16, color: P.orange, letterSpacing: 3}}>ARCADE · SCHEMATIC, NOT TO SCALE</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 22, color: P.orange, letterSpacing: 3}}>ARCADE · SCHEMATIC, NOT TO SCALE</div>
 			</div>
 			<div style={{position: 'absolute', left: pts[6][0], top: pts[6][1], transform: 'translate(-50%, -100%)', fontFamily: P.font.display, fontSize: 46, color: P.bone, whiteSpace: 'nowrap', textAlign: 'center'}}>
 				PLAYSTATION
-				<div style={{fontFamily: P.font.mono, fontSize: 16, color: P.blue, letterSpacing: 3}}>R3000A · 33.87 MHz · 2 MB RAM · 1 MB VRAM</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 22, color: P.blue, letterSpacing: 3}}>R3000A · 33.87 MHz · 2 MB RAM · 1 MB VRAM</div>
 			</div>
 			{famLine > 0 ? (
 				<svg style={{position: 'absolute', inset: 0}} width={width} height={height}>
 					<line x1={pts[0][0]} y1={pts[0][1]} x2={pts[0][0] + (pts[7][0] - pts[0][0]) * famLine} y2={pts[0][1] + (pts[7][1] - pts[0][1]) * famLine} stroke={P.red} strokeWidth={3} strokeDasharray="10 8" />
-					<text x={(pts[0][0] + pts[7][0]) / 2} y={Math.min(pts[5][1], pts[6][1]) + 70} fill={P.bone} opacity={famLine} fontFamily={P.font.mono} fontSize={22} letterSpacing={4} textAnchor="middle">
+					<text x={(pts[0][0] + pts[7][0]) / 2} y={Math.min(pts[5][1], pts[6][1]) + 70} fill={P.bone} opacity={famLine} fontFamily={P.font.mono} fontSize={28} letterSpacing={4} textAnchor="middle">
 						SAME CPU FAMILY · DIFFERENT BUDGET
 					</text>
 				</svg>

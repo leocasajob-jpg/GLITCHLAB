@@ -21,8 +21,9 @@ export const CamRig: React.FC<{pose: CamPose}> = ({pose}) => {
 	return null;
 };
 
-/** Cinematic canvas: ACES tone mapping, sRGB output, fog colour = background. */
-export const Stage3D: React.FC<{pose: CamPose; bg: string; fog?: [number, number]; children: React.ReactNode}> = ({pose, bg, fog, children}) => {
+/** Cinematic canvas: ACES tone mapping, sRGB output, fog colour = background.
+ * A soft sky/ground fill keeps every reconstruction readable on small, dim phone screens. */
+export const Stage3D: React.FC<{pose: CamPose; bg: string; fog?: [number, number]; exposure?: number; fill?: number; children: React.ReactNode}> = ({pose, bg, fog, exposure = 1.4, fill = 0.55, children}) => {
 	const {width, height} = useVideoConfig();
 	return (
 		<ThreeCanvas
@@ -30,11 +31,12 @@ export const Stage3D: React.FC<{pose: CamPose; bg: string; fog?: [number, number
 			height={height}
 			style={{backgroundColor: bg}}
 			dpr={1}
-			gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05, outputColorSpace: THREE.SRGBColorSpace}}
+			gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: exposure, outputColorSpace: THREE.SRGBColorSpace}}
 			camera={{fov: pose.fov, position: pose.pos}}
 		>
 			<color attach="background" args={[bg]} />
 			{fog ? <fog attach="fog" args={[bg, fog[0], fog[1]]} /> : null}
+			{fill > 0 ? <hemisphereLight args={['#c9d4ff', '#3a2618', fill]} /> : null}
 			<CamRig pose={pose} />
 			{children}
 		</ThreeCanvas>
@@ -118,7 +120,9 @@ export const ContactShadow: React.FC<{pos: V3; w: number; d: number; opacity?: n
 	);
 };
 
-/** Mannequin fighter (deliberately generic: illustrative, never a game model). `detail` controls tessellation. */
+/** Mannequin fighter (deliberately generic: an artist's posing figure, never a game model).
+ * Glossy shell segments with darker ball joints read clearly at any size; `detail` controls tessellation
+ * (low detail + flat = the faceted "fewer polygons" look). */
 export type Pose = {lean?: number; armL?: number; armR?: number; elbowL?: number; elbowR?: number; kneeL?: number; kneeR?: number; hipL?: number; hipR?: number; turn?: number};
 export const Mannequin: React.FC<{
 	pos: V3;
@@ -129,32 +133,40 @@ export const Mannequin: React.FC<{
 	pose?: Pose;
 	scale?: number;
 	emissive?: string;
-}> = ({pos, color, detail = 24, flat = false, wire = false, pose = {}, scale = 1, emissive = '#000000'}) => {
-	const mat = <meshStandardMaterial color={color} roughness={0.5} metalness={0.08} flatShading={flat} wireframe={wire} emissive={emissive} emissiveIntensity={0.6} />;
+	joint?: string;
+}> = ({pos, color, detail = 24, flat = false, wire = false, pose = {}, scale = 1, emissive = '#000000', joint}) => {
+	const mat = wire ? (
+		<meshBasicMaterial color={color} wireframe transparent opacity={0.9} />
+	) : (
+		<meshPhysicalMaterial color={color} roughness={flat ? 0.55 : 0.32} metalness={0.04} clearcoat={flat ? 0 : 0.7} clearcoatRoughness={0.25} flatShading={flat} emissive={emissive} emissiveIntensity={0.6} />
+	);
+	const jmat = wire ? mat : <meshPhysicalMaterial color={joint ?? '#26272c'} roughness={0.28} metalness={0.35} clearcoat={0.8} flatShading={flat} />;
 	const seg = Math.max(3, Math.round(detail));
 	const cap = Math.max(1, Math.round(seg / 6));
 	const limb = (len: number, r: number) => <capsuleGeometry args={[r, len, cap, seg]} />;
 	const ball = (r: number) => <sphereGeometry args={[r, seg, Math.max(2, Math.round(seg * 0.7))]} />;
 	const {lean = 0, armL = 0.9, armR = 0.7, elbowL = 1.6, elbowR = 1.7, kneeL = 0.25, kneeR = 0.25, hipL = -0.2, hipR = 0.15, turn = 0} = pose;
 	const arm = (side: 1 | -1, sh: number, el: number) => (
-		<group position={[0.2 * side, 0.5, 0]} rotation={[-sh, 0, 0.12 * side]}>
-			<mesh>{ball(0.065)}{mat}</mesh>
-			<mesh position={[0, -0.14, 0]}>{limb(0.18, 0.052)}{mat}</mesh>
+		<group position={[0.21 * side, 0.52, 0]} rotation={[-sh, 0, 0.12 * side]}>
+			<mesh>{ball(0.068)}{jmat}</mesh>
+			<mesh position={[0, -0.14, 0]}>{limb(0.17, 0.054)}{mat}</mesh>
 			<group position={[0, -0.28, 0]} rotation={[-el, 0, 0]}>
-				<mesh>{ball(0.048)}{mat}</mesh>
-				<mesh position={[0, -0.12, 0]}>{limb(0.16, 0.045)}{mat}</mesh>
-				<mesh position={[0, -0.25, 0]}>{ball(0.055)}{mat}</mesh>
+				<mesh>{ball(0.05)}{jmat}</mesh>
+				<mesh position={[0, -0.12, 0]}>{limb(0.15, 0.046)}{mat}</mesh>
+				<mesh position={[0, -0.255, 0]} scale={[0.85, 1.15, 0.7]}>{ball(0.056)}{mat}</mesh>
 			</group>
 		</group>
 	);
 	return (
 		<group position={pos} scale={scale} rotation={[0, turn, 0]}>
 			{/* pelvis */}
-			<mesh position={[0, 0.98, 0]} rotation={[0, 0, Math.PI / 2]}>{limb(0.12, 0.1)}{mat}</mesh>
+			<mesh position={[0, 0.98, 0]} rotation={[0, 0, Math.PI / 2]} scale={[1, 1.1, 0.85]}>{limb(0.12, 0.1)}{mat}</mesh>
+			<mesh position={[0, 1.06, 0]}>{ball(0.07)}{jmat}</mesh>
 			<group position={[0, 1.0, 0]} rotation={[0.08, 0, lean]}>
-				<mesh position={[0, 0.27, 0]}>{limb(0.26, 0.15)}{mat}</mesh>
-				<mesh position={[0, 0.58, 0]}>{limb(0.03, 0.045)}{mat}</mesh>
-				<mesh position={[0, 0.72, 0.01]}>{ball(0.11)}{mat}</mesh>
+				{/* chest: broad shoulders, flatter front to back */}
+				<mesh position={[0, 0.3, 0]} scale={[1.18, 1, 0.78]}>{limb(0.24, 0.15)}{mat}</mesh>
+				<mesh position={[0, 0.58, 0]}>{limb(0.04, 0.042)}{jmat}</mesh>
+				<mesh position={[0, 0.73, 0.012]} scale={[0.92, 1.14, 0.98]}>{ball(0.108)}{mat}</mesh>
 				{arm(1, armR, elbowR)}
 				{arm(-1, armL, elbowL)}
 			</group>
@@ -163,12 +175,14 @@ export const Mannequin: React.FC<{
 				{x: -0.1, hip: hipL, knee: kneeL},
 			].map((l, i) => (
 				<group key={i} position={[l.x, 0.95, 0]} rotation={[l.hip, 0, 0]}>
-					<mesh position={[0, -0.22, 0]}>{limb(0.3, 0.075)}{mat}</mesh>
+					<mesh>{ball(0.07)}{jmat}</mesh>
+					<mesh position={[0, -0.22, 0]}>{limb(0.29, 0.077)}{mat}</mesh>
 					<group position={[0, -0.45, 0]} rotation={[l.knee, 0, 0]}>
-						<mesh>{ball(0.06)}{mat}</mesh>
-						<mesh position={[0, -0.22, 0]}>{limb(0.3, 0.06)}{mat}</mesh>
-						<mesh position={[0, -0.47, 0.05]}>
-							<boxGeometry args={[0.09, 0.05, 0.2]} />
+						<mesh>{ball(0.062)}{jmat}</mesh>
+						<mesh position={[0, -0.22, 0]}>{limb(0.29, 0.06)}{mat}</mesh>
+						<mesh position={[0, -0.45, 0]}>{ball(0.045)}{jmat}</mesh>
+						<mesh position={[0, -0.475, 0.05]} scale={[1, 0.55, 1]}>
+							<capsuleGeometry args={[0.048, 0.12, cap, seg]} />
 							{mat}
 						</mesh>
 					</group>

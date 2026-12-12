@@ -4,7 +4,7 @@ import {AbsoluteFill, Sequence, staticFile} from 'remotion';
 import {Finish, Prerendered, prerenderAvailable} from '../../glitchlab';
 import {ShotDuration} from './shot';
 import timeline from './timeline.json';
-import {FullGameplay, GameCredit, VsSplit} from './Gameplay';
+import {FullGameplay, GameCredit, HookCut, HookMontage, KineticText, OutroCallback, VsNotes, VsSplit} from './Gameplay';
 import {clipSpec, footageSrc, hasFootage} from './footage';
 import prerender from './prerender.json';
 import {
@@ -29,7 +29,7 @@ import {CompressScene} from './three/Compress';
 import {ModelsScene} from './three/Models';
 import {HardwareScene} from './three/Hardware';
 
-export type Shot = {k: string; from: number; dur: number; srcFrom: number; w: number; id?: string; a?: string; b?: string; v?: string; scene?: string; src?: string; cap?: string; audio?: string; zoom?: boolean; fromB?: number};
+export type Shot = {k: string; from: number; dur: number; srcFrom: number; w: number; id?: string; a?: string; b?: string; v?: string; scene?: string; src?: string; cap?: string; audio?: string; zoom?: boolean; fromB?: number; notes?: VsNotes; txt?: string; sub?: string; cuts?: HookCut[]; rate?: number};
 export type Beat = {id: string; ch: number; from: number; dur: number; voAt: number | null; voDur: number; vo: string | null; chapter: string | null; shots: Shot[]};
 type Cue = {at: number; kind: string; gain: number};
 export const TL = timeline as unknown as {fps: number; total: number; chapters: {ch: number; from: number; title: string | null}[]; beats: Beat[]; sfx: Cue[]};
@@ -72,9 +72,13 @@ export const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
 	const gameVol = s.audio === 'full' ? (f: number) => 0.9 - 0.68 * near(s.from + f, VO_SPANS, 10, 20) : 0.22;
 	switch (s.k) {
 		case 'g':
-			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} creditDelay={creditDelay(s)} />;
+			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} creditDelay={creditDelay(s)} rate={s.rate} />;
 		case 'vs':
-			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} srcFromB={s.fromB} volume={gameVol} creditDelay={creditDelay(s)} />;
+			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} srcFromB={s.fromB} volume={gameVol} creditDelay={creditDelay(s)} notes={s.notes} />;
+		case 'outro':
+			return <OutroCallback id={s.id!} srcFrom={s.srcFrom} />;
+		case 'hook':
+			return <HookMontage cuts={s.cuts!} cutDur={Math.floor(s.dur / s.cuts!.length)} />;
 		case 'title':
 			return <TitleCard />;
 		case 'end':
@@ -117,7 +121,7 @@ export const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
 	}
 };
 
-const isGameplay = (k: string) => k === 'g' || k === 'vs';
+const isGameplay = (k: string) => k === 'g' || k === 'vs' || k === 'hook';
 
 // ---------- 3D render cache (scripts/tekken3/prerender.py) ----------
 const PRERENDER_DIR = 'tekken3/prerender';
@@ -161,7 +165,7 @@ export const Tekken3Doc: React.FC = () => {
 							{isGameplay(s.k) ? (
 								<ShotView s={s} beat={b} />
 							) : (
-								<Finish grain={0.05} vignette={0.45} grade="none">
+								<Finish grain={0.05} vignette={0.3} grade="none">
 									{isCachedShot(s) ? (
 										<Prerendered dir={PRERENDER_DIR} file={cacheFile(b, i, s)}>
 											<ShotView s={s} beat={b} />
@@ -171,6 +175,7 @@ export const Tekken3Doc: React.FC = () => {
 									)}
 								</Finish>
 							)}
+							{s.txt ? <KineticText txt={s.txt} sub={s.sub} /> : null}
 							{isCachedShot(s) && prerenderAvailable(PRERENDER_DIR, cacheFile(b, i, s)) ? <ScreenAudio s={s} /> : null}
 							{s.k === 's3d' && s.id && hasFootage(s.id) ? (
 								<GameCredit platforms={[clipSpec(s.id).platform]} size={16} delay={creditDelay(s)} style={{left: 56, bottom: 44}} />

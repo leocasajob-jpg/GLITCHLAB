@@ -91,16 +91,16 @@ export const CompressScene: React.FC<{v: string}> = ({v}) => {
 			</Stage3D>
 			{/* data meter */}
 			<div style={{position: 'absolute', right: 120, top: 200, width: 420}}>
-				<div style={{fontFamily: P.font.mono, fontSize: 22, letterSpacing: 4, color: P.dim}}>MOTION SAMPLES KEPT</div>
+				<div style={{fontFamily: P.font.mono, fontSize: 28, letterSpacing: 4, color: P.dim}}>MOTION SAMPLES KEPT</div>
 				<div style={{fontFamily: P.font.display, fontSize: 120, color: squeeze > 0.5 ? P.orange : P.bone, lineHeight: 1.05}}>{Math.round(pct)}%</div>
 				<div style={{height: 520, width: 90, border: `2px solid ${P.steel}`, position: 'relative', marginTop: 20}}>
 					<div style={{position: 'absolute', left: 6, right: 6, bottom: 6, height: `${(pct / 100) * 504}px`, background: squeeze > 0.5 ? P.orange : P.blue}} />
-					<div style={{position: 'absolute', left: 100, bottom: 6 + 0.08 * 504, height: 0.07 * 504, borderLeft: `3px solid ${P.red}`, paddingLeft: 14, width: 300, opacity: squeeze, fontFamily: P.font.mono, fontSize: 20, color: P.bone, display: 'flex', alignItems: 'center'}}>
+					<div style={{position: 'absolute', left: 100, bottom: 6 + 0.08 * 504, height: 0.07 * 504, borderLeft: `3px solid ${P.red}`, paddingLeft: 14, width: 300, opacity: squeeze, fontFamily: P.font.mono, fontSize: 26, color: P.bone, display: 'flex', alignItems: 'center'}}>
 						8–15% · HARADA&apos;S RANGE
 					</div>
 				</div>
 			</div>
-			<div style={{position: 'absolute', left: 120, top: 120, fontFamily: P.font.mono, fontSize: 24, letterSpacing: 4, color: P.bone}}>
+			<div style={{position: 'absolute', left: 120, top: 120, fontFamily: P.font.mono, fontSize: 30, letterSpacing: 4, color: P.bone}}>
 				{v === 'squeeze' ? 'KEEP THE KEY POSES · REBUILD THE REST' : 'EVERY MOVE IS STORED AS MOTION'}
 			</div>
 			<ReconTag text="Illustrative only · one common reduction technique, not Namco's documented method" />
