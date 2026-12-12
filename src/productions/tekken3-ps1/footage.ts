@@ -2,44 +2,43 @@ import {getStaticFiles, staticFile} from 'remotion';
 
 /**
  * Footage and archive manifest for "Tekken 3 on PS1 Shouldn't Have Worked".
- * Gameplay must be the user's own capture (or publisher-authorised). Drop each clip at
- * public/tekken3/footage/<id>.mp4 (original frame rate, original aspect, game audio kept).
- * Until a file exists, the edit shows a clearly labelled slate instead: never fake gameplay.
+ * Gameplay: authentic Tekken 3 footage from World of Longplays (credited on screen), cut by
+ * scripts/tekken3/extract_clips.py from the list in scripts/tekken3/clips.json into
+ * public/tekken3/footage/<id>.mp4. If a file is missing, the edit shows a labelled slate: never fake gameplay.
  */
 export type Platform = 'ARCADE' | 'PS1';
 export type ClipSpec = {id: string; platform: Platform; what: string; minSec: number; aspect?: number};
 
 export const CLIPS: ClipSpec[] = [
-	{id: 'G01', platform: 'ARCADE', what: 'Jin Kazama fight: clean launcher or big hit (cold open, match cut to G02)', minSec: 10},
-	{id: 'G02', platform: 'PS1', what: 'Jin Kazama fight, same stage/moment as G01 if possible (match cut)', minSec: 12},
-	{id: 'G03', platform: 'ARCADE', what: 'Attract mode / title screen (System 12)', minSec: 5},
-	{id: 'G04', platform: 'PS1', what: 'PS1 opening FMV or title screen', minSec: 8},
-	{id: 'G05', platform: 'ARCADE', what: 'General arcade match, any two fighters', minSec: 8},
-	{id: 'G06', platform: 'ARCADE', what: 'Sidestep demonstration: step into the screen, attack whiffs', minSec: 8},
-	{id: 'G07', platform: 'ARCADE', what: 'Character select screen (arcade roster)', minSec: 6},
-	{id: 'G08', platform: 'PS1', what: 'Character select screen (PS1, with Gon / Dr. B unlocked if possible)', minSec: 6},
-	{id: 'G09', platform: 'ARCADE', what: 'A stage with full 3D background; round-start camera sweep', minSec: 12},
-	{id: 'G10', platform: 'PS1', what: 'SAME stage as G09 on PS1 (2D panoramic backdrop)', minSec: 14},
-	{id: 'G11', platform: 'PS1', what: 'Camera rotating around fighters showing the backdrop turning (for zoom)', minSec: 8},
-	{id: 'G12', platform: 'PS1', what: 'Close-up of a fighter (win pose), PS1', minSec: 6},
-	{id: 'G13', platform: 'ARCADE', what: 'Same fighter close-up / win pose on arcade', minSec: 6},
-	{id: 'G14', platform: 'PS1', what: 'Eddy Gordo capoeira strings', minSec: 14},
-	{id: 'G15', platform: 'ARCADE', what: 'Eddy Gordo capoeira on arcade (move comparison with G14)', minSec: 8},
-	{id: 'G16', platform: 'PS1', what: 'Hwoarang stance switching and kick chains', minSec: 12},
-	{id: 'G17', platform: 'PS1', what: 'Jin Kazama combo', minSec: 14},
-	{id: 'G18', platform: 'PS1', what: 'King chain throw (full multi-part sequence)', minSec: 11},
-	{id: 'G19', platform: 'ARCADE', what: 'King throw on arcade (comparison)', minSec: 6},
-	{id: 'G20', platform: 'PS1', what: 'Sidestep into punish, PS1', minSec: 14},
-	{id: 'G21', platform: 'PS1', what: 'Yoshimitsu fight (spins, sword moves)', minSec: 8},
-	{id: 'G22', platform: 'PS1', what: 'Ogre and True Ogre (final boss fight / transformation)', minSec: 12},
-	{id: 'G23', platform: 'PS1', what: 'Tekken Force mode', minSec: 12},
-	{id: 'G24', platform: 'PS1', what: 'Tekken Ball', minSec: 16},
-	{id: 'G25', platform: 'PS1', what: 'Gon fighting (fire breath, ducking under attacks)', minSec: 8},
-	{id: 'G26', platform: 'PS1', what: 'Dr. Bosconovitch fighting (falling, getting up)', minSec: 8},
-	{id: 'G27', platform: 'PS1', what: 'Practice Mode', minSec: 6},
-	{id: 'G28', platform: 'PS1', what: 'A character CG ending (FMV)', minSec: 12},
-	{id: 'G29', platform: 'PS1', what: 'Unlock / new challenger screen', minSec: 5},
-	{id: 'G32', platform: 'ARCADE', what: 'Ogre on arcade', minSec: 6},
+	{id: 'G01', platform: 'ARCADE', what: 'Arcade: Jin launches King and juggles him, King\'s stage', minSec: 6},
+	{id: 'G02', platform: 'PS1', what: 'PS1: Jin vs King, King\'s stage (match for G01)', minSec: 6},
+	{id: 'G03', platform: 'ARCADE', what: 'Arcade attract mode (Hwoarang, Paul, Xiaoyu demo)', minSec: 6},
+	{id: 'G04', platform: 'PS1', what: 'PS1 opening FMV into the title screen', minSec: 6},
+	{id: 'G05', platform: 'ARCADE', what: 'Arcade: Jin vs Nina', minSec: 6},
+	{id: 'G06', platform: 'ARCADE', what: 'Arcade: Jin vs Law, fighters moving around the 3D arena', minSec: 6},
+	{id: 'G07', platform: 'ARCADE', what: 'Arcade character select screen', minSec: 6},
+	{id: 'G08', platform: 'PS1', what: 'PS1 character select with the full home roster (Gon highlighted), then Gon vs Jin', minSec: 6},
+	{id: 'G09', platform: 'ARCADE', what: 'Arcade: Jin vs Eddy, jungle stage, round start', minSec: 6},
+	{id: 'G10', platform: 'PS1', what: 'PS1: King vs Eddy, same jungle stage as G09', minSec: 6},
+	{id: 'G11', platform: 'PS1', what: 'PS1: King vs Law, camera turns and the backdrop turns with it', minSec: 6},
+	{id: 'G12', platform: 'PS1', what: 'PS1: Jin vs King, King\'s stage (side-by-side with G13)', minSec: 6},
+	{id: 'G13', platform: 'ARCADE', what: 'Arcade: Jin vs King, King\'s stage (side-by-side with G12)', minSec: 6},
+	{id: 'G14', platform: 'PS1', what: 'PS1: Eddy Gordo (player) capoeira', minSec: 6},
+	{id: 'G15', platform: 'ARCADE', what: 'Arcade: Eddy Gordo (CPU) vs Jin, jungle stage', minSec: 6},
+	{id: 'G16', platform: 'PS1', what: 'PS1: Hwoarang (player) kick chains', minSec: 6},
+	{id: 'G17', platform: 'PS1', what: 'PS1: Jin (player) vs Yoshimitsu', minSec: 6},
+	{id: 'G18', platform: 'PS1', what: 'PS1: King vs Paul, King grabs and throws', minSec: 6},
+	{id: 'G20', platform: 'PS1', what: 'PS1: Jin vs Law, movement around the arena', minSec: 6},
+	{id: 'G21', platform: 'PS1', what: 'PS1: Yoshimitsu (player) sword moves', minSec: 6},
+	{id: 'G22', platform: 'PS1', what: 'PS1: Ogre, transformation, True Ogre', minSec: 6},
+	{id: 'G23', platform: 'PS1', what: 'PS1: Tekken Force (Law), stage 2', minSec: 6},
+	{id: 'G24', platform: 'PS1', what: 'PS1: Tekken Ball (Paul vs Gon)', minSec: 6},
+	{id: 'G25', platform: 'PS1', what: 'PS1: Gon (player)', minSec: 6},
+	{id: 'G26', platform: 'PS1', what: 'PS1: Dr. Bosconovitch (player)', minSec: 6},
+	{id: 'G28', platform: 'PS1', what: 'PS1: Lei Wulong CG ending', minSec: 6},
+	{id: 'G29', platform: 'PS1', what: 'PS1: Tekken Force result, \'You saved Dr. Boskonovitch!\' (unlocks him)', minSec: 6},
+	{id: 'G32', platform: 'ARCADE', what: 'Arcade: Ogre and True Ogre', minSec: 6},
+	{id: 'G33', platform: 'ARCADE', what: 'Arcade attract-mode demo fights (System 12 cabinet footage)', minSec: 6},
 ];
 
 export const ARCHIVE: Record<string, {title: string; author: string; license: string; url: string}> = {

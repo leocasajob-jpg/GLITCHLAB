@@ -429,6 +429,11 @@ export const EndCard: React.FC = () => {
 				</div>
 				<div style={{fontFamily: P.font.mono, fontSize: 26, letterSpacing: 8, color: P.dim, opacity: ease(f, 5 * fps, 5.6 * fps)}}>SUBSCRIBE FOR MORE STORIES FROM INSIDE THE MACHINE</div>
 			</AbsoluteFill>
+			<div style={{position: 'absolute', left: 0, right: 0, bottom: 64, textAlign: 'center', fontFamily: P.font.mono, fontSize: 19, letterSpacing: 3, lineHeight: 1.6, color: 'rgba(238,233,224,0.62)', opacity: ease(f, 1 * fps, 1.6 * fps)}}>
+				GAMEPLAY FOOTAGE: WORLD OF LONGPLAYS · LONGPLAYS.ORG · LONGPLAYERS SPAZBO4 (PLAYSTATION) AND DARIUS320 (ARCADE)
+				<br />
+				TEKKEN 3 © BANDAI NAMCO ENTERTAINMENT · INDEPENDENT DOCUMENTARY, NOT AFFILIATED OR ENDORSED
+			</div>
 		</Backdrop>
 	);
 };

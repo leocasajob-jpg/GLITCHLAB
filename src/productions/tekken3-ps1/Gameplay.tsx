@@ -36,6 +36,19 @@ export const PlatformTag: React.FC<{platform: Platform; style?: React.CSSPropert
 	</div>
 );
 
+/** Credit required by World of Longplays: longplayer + site/channel on every frame that shows their footage. */
+export const LONGPLAYER: Record<Platform, string> = {ARCADE: 'Darius320', PS1: 'Spazbo4'};
+export const GameCredit: React.FC<{platforms: Platform[]; style?: React.CSSProperties; size?: number}> = ({platforms, style, size = 15}) => {
+	const names = Array.from(new Set(platforms.map((p) => LONGPLAYER[p])));
+	return (
+		<div style={{position: 'absolute', fontFamily: P.font.mono, fontSize: size, letterSpacing: size * 0.12, color: 'rgba(238,233,224,0.62)', textTransform: 'uppercase', lineHeight: 1.45, textShadow: '0 1px 6px #000', ...style}}>
+			Gameplay: {names.join(' & ')}
+			<br />
+			World of Longplays · longplays.org
+		</div>
+	);
+};
+
 /** Clearly labelled stand-in for a gameplay clip that has not been supplied yet. */
 const Slate: React.FC<{id: string; w: number; srcFrom: number}> = ({id, w, srcFrom}) => {
 	const frame = useCurrentFrame();
@@ -127,7 +140,7 @@ export const FullGameplay: React.FC<{id: string; srcFrom?: number; volume?: Volu
 };
 
 /** Synchronised arcade vs PlayStation comparison. Opens on the left picture full-frame, then splits (match cut). */
-export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; volume?: VolumeFn}> = ({a, b, srcFrom = 0, volume}) => {
+export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; srcFromB?: number; volume?: VolumeFn}> = ({a, b, srcFrom = 0, srcFromB, volume}) => {
 	const frame = useCurrentFrame();
 	const {width, height} = useVideoConfig();
 	const t = interpolate(frame, [6, 26], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: P.ease.inOut});
@@ -141,14 +154,15 @@ export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; volume?:
 	return (
 		<AbsoluteFill style={{background: P.black}}>
 			<div style={{opacity: t, position: 'absolute', inset: 0}}>
-				<GameFrame id={b} box={boxB} srcFrom={srcFrom} volume={volume} />
+				<GameFrame id={b} box={boxB} srcFrom={srcFromB ?? srcFrom} volume={volume} />
 			</div>
 			<GameFrame id={a} box={boxA} srcFrom={srcFrom} muted />
 			<div style={{position: 'absolute', left: width / 2 - 1, top: 150, width: 2, height: (half / ASPECT) * t, background: P.red, opacity: t}} />
 			<div style={{opacity: t}}>
 				<PlatformTag platform={specA.platform} size={22} style={{left: gap, top: labelY}} />
 				<PlatformTag platform={specB.platform} size={22} style={{left: boxB.x, top: labelY}} />
-				<div style={{position: 'absolute', right: gap, top: labelY, fontFamily: P.font.mono, fontSize: 18, color: P.dim, letterSpacing: 3}}>SYNCED COMPARISON</div>
+				<div style={{position: 'absolute', right: gap, top: labelY, fontFamily: P.font.mono, fontSize: 18, color: P.dim, letterSpacing: 3}}>SIDE BY SIDE · SEPARATE PLAYTHROUGHS</div>
+					{hasFootage(a) || hasFootage(b) ? <GameCredit platforms={[specA.platform, specB.platform]} size={14} style={{left: gap, bottom: 44}} /> : null}
 			</div>
 		</AbsoluteFill>
 	);

@@ -4,7 +4,8 @@ import {AbsoluteFill, Sequence, staticFile} from 'remotion';
 import {Finish} from '../../glitchlab';
 import {ShotDuration} from './shot';
 import timeline from './timeline.json';
-import {FullGameplay, VsSplit} from './Gameplay';
+import {FullGameplay, GameCredit, VsSplit} from './Gameplay';
+import {clipSpec, hasFootage} from './footage';
 import {
 	BallCard,
 	ChapterLabel,
@@ -27,7 +28,7 @@ import {CompressScene} from './three/Compress';
 import {ModelsScene} from './three/Models';
 import {HardwareScene} from './three/Hardware';
 
-export type Shot = {k: string; from: number; dur: number; srcFrom: number; w: number; id?: string; a?: string; b?: string; v?: string; scene?: string; src?: string; cap?: string; audio?: string; zoom?: boolean};
+export type Shot = {k: string; from: number; dur: number; srcFrom: number; w: number; id?: string; a?: string; b?: string; v?: string; scene?: string; src?: string; cap?: string; audio?: string; zoom?: boolean; fromB?: number};
 type Beat = {id: string; ch: number; from: number; dur: number; voAt: number | null; voDur: number; vo: string | null; chapter: string | null; shots: Shot[]};
 type Cue = {at: number; kind: string; gain: number};
 const TL = timeline as unknown as {fps: number; total: number; chapters: {ch: number; from: number; title: string | null}[]; beats: Beat[]; sfx: Cue[]};
@@ -63,7 +64,7 @@ const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
 		case 'g':
 			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} />;
 		case 'vs':
-			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} volume={gameVol} />;
+			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} srcFromB={s.fromB} volume={gameVol} />;
 		case 'title':
 			return <TitleCard />;
 		case 'end':
@@ -124,6 +125,9 @@ export const Tekken3Doc: React.FC = () => {
 									<ShotView s={s} beat={b} />
 								</Finish>
 							)}
+							{s.k === 's3d' && s.id && hasFootage(s.id) ? (
+								<GameCredit platforms={[clipSpec(s.id).platform]} size={14} style={{right: 56, bottom: 44, textAlign: 'right'}} />
+							) : null}
 						</ShotDuration.Provider>
 					</Sequence>
 				)),

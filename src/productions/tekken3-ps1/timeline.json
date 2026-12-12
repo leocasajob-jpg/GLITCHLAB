@@ -58,10 +58,10 @@
 "k": "g",
 "id": "G01",
 "w": 1.3,
-"audio": "full",
 "from": 0,
+"audio": "full",
 "dur": 267,
-"srcFrom": 0
+"srcFrom": 1.5
 },
 {
 "k": "s3d",
@@ -71,7 +71,7 @@
 "id": "G01",
 "from": 267,
 "dur": 329,
-"srcFrom": 3.5
+"srcFrom": 6
 }
 ]
 },
@@ -142,7 +142,7 @@
 "w": 0.55,
 "from": 1327,
 "dur": 168,
-"srcFrom": 0
+"srcFrom": 4
 },
 {
 "k": "g",
@@ -187,18 +187,26 @@
 "k": "s3d",
 "scene": "arcade",
 "v": "aisle",
-"w": 1.2,
+"w": 0.7,
 "from": 1849,
-"dur": 268,
+"dur": 135,
 "srcFrom": 0
+},
+{
+"k": "g",
+"id": "G33",
+"w": 1.25,
+"from": 1984,
+"dur": 241,
+"srcFrom": 1
 },
 {
 "k": "photo",
 "src": "hey-akihabara-shmup.jpg",
 "cap": "Game center culture \u00b7 Hey, Akihabara \u00b7 photo 2017",
-"w": 1,
-"from": 2117,
-"dur": 223,
+"w": 0.6,
+"from": 2225,
+"dur": 115,
 "srcFrom": 0
 }
 ]
@@ -217,17 +225,17 @@
 "k": "photo",
 "src": "astro-city-candy-cab.jpg",
 "cap": "Sega Astro City: a typical Japanese arcade cabinet of the era",
-"w": 1,
+"w": 0.6,
 "from": 2340,
-"dur": 327,
+"dur": 206,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G05",
-"w": 1.1,
-"from": 2667,
-"dur": 360,
+"w": 1.4,
+"from": 2546,
+"dur": 481,
 "srcFrom": 0
 }
 ]
@@ -306,7 +314,7 @@
 "w": 0.8,
 "from": 4642,
 "dur": 293,
-"srcFrom": 0
+"srcFrom": 3.5
 },
 {
 "k": "g",
@@ -331,10 +339,18 @@
 {
 "k": "hw",
 "v": "specs",
-"w": 1,
+"w": 0.49,
 "from": 5375,
-"dur": 960,
+"dur": 316,
 "srcFrom": 0
+},
+{
+"k": "g",
+"id": "G03",
+"w": 1,
+"from": 5691,
+"dur": 644,
+"srcFrom": 2.5
 }
 ]
 },
@@ -351,18 +367,18 @@
 {
 "k": "timeline",
 "v": "t3",
-"w": 0.8,
+"w": 0.5,
 "from": 6335,
-"dur": 234,
+"dur": 146,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G32",
-"w": 1,
-"from": 6569,
-"dur": 292,
-"srcFrom": 0
+"w": 1.3,
+"from": 6481,
+"dur": 380,
+"srcFrom": 2
 }
 ]
 },
@@ -379,18 +395,18 @@
 {
 "k": "hw",
 "v": "face",
-"w": 1.3,
+"w": 0.68,
 "from": 6861,
-"dur": 478,
+"dur": 306,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G09",
-"w": 1,
-"from": 7339,
-"dur": 367,
-"srcFrom": 0
+"w": 1.2,
+"from": 7167,
+"dur": 539,
+"srcFrom": 3.5
 }
 ]
 },
@@ -408,16 +424,24 @@
 "k": "photo",
 "src": "ps1-scph1000-motherboard.jpg",
 "cap": "PlayStation SCPH-1000 mainboard",
-"w": 1,
+"w": 0.5,
 "from": 7706,
-"dur": 453,
+"dur": 209,
 "srcFrom": 0
 },
 {
 "k": "mem",
-"w": 1.4,
-"from": 8159,
-"dur": 635,
+"w": 1.0,
+"from": 7915,
+"dur": 418,
+"srcFrom": 0
+},
+{
+"k": "g",
+"id": "G12",
+"w": 1.1,
+"from": 8333,
+"dur": 461,
 "srcFrom": 0
 }
 ]
@@ -435,18 +459,18 @@
 {
 "k": "g",
 "id": "G09",
-"w": 1,
+"w": 1.2,
 "from": 8794,
-"dur": 416,
-"srcFrom": 4
+"dur": 486,
+"srcFrom": 9
 },
 {
 "k": "s3d",
 "scene": "bgtrick",
 "v": "wire",
-"w": 1,
-"from": 9210,
-"dur": 415,
+"w": 0.85,
+"from": 9280,
+"dur": 345,
 "srcFrom": 0
 }
 ]
@@ -464,18 +488,18 @@
 {
 "k": "g",
 "id": "G15",
-"w": 1,
+"w": 1.1,
 "from": 9625,
-"dur": 400,
-"srcFrom": 0
+"dur": 440,
+"srcFrom": 3
 },
 {
 "k": "s3d",
 "scene": "compress",
 "v": "full",
-"w": 1.2,
-"from": 10025,
-"dur": 481,
+"w": 1.1,
+"from": 10065,
+"dur": 441,
 "srcFrom": 0
 }
 ]
@@ -493,18 +517,18 @@
 {
 "k": "timeline",
 "v": "port",
-"w": 1,
+"w": 0.5,
 "from": 10506,
-"dur": 429,
+"dur": 238,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G04",
-"w": 1,
-"from": 10935,
-"dur": 429,
-"srcFrom": 0
+"w": 1.3,
+"from": 10744,
+"dur": 620,
+"srcFrom": 2
 }
 ]
 },
@@ -524,8 +548,9 @@
 "b": "G10",
 "w": 1,
 "from": 11364,
+"fromB": 0,
 "dur": 380,
-"srcFrom": 0
+"srcFrom": 3.5
 }
 ]
 },
@@ -542,19 +567,19 @@
 {
 "k": "g",
 "id": "G11",
-"w": 0.9,
+"w": 1.1,
 "zoom": true,
 "from": 11744,
-"dur": 404,
+"dur": 494,
 "srcFrom": 0
 },
 {
 "k": "s3d",
 "scene": "bgtrick",
 "v": "flatten",
-"w": 1.6,
-"from": 12148,
-"dur": 718,
+"w": 1.4,
+"from": 12238,
+"dur": 628,
 "srcFrom": 0
 }
 ]
@@ -573,18 +598,18 @@
 "k": "s3d",
 "scene": "bgtrick",
 "v": "orbit",
-"w": 1.1,
+"w": 0.8,
 "from": 12866,
-"dur": 471,
+"dur": 360,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G10",
-"w": 1,
-"from": 13337,
-"dur": 429,
-"srcFrom": 0
+"w": 1.2,
+"from": 13226,
+"dur": 540,
+"srcFrom": 6
 }
 ]
 },
@@ -605,7 +630,7 @@
 "from": 13766,
 "audio": "full",
 "dur": 156,
-"srcFrom": 9
+"srcFrom": 14
 }
 ]
 },
@@ -623,17 +648,17 @@
 "k": "vs",
 "a": "G13",
 "b": "G12",
-"w": 0.9,
+"w": 1.5,
 "from": 13922,
-"dur": 413,
+"dur": 628,
 "srcFrom": 0
 },
 {
 "k": "s3d",
 "scene": "models",
-"w": 1.2,
-"from": 14335,
-"dur": 550,
+"w": 0.8,
+"from": 14550,
+"dur": 335,
 "srcFrom": 0
 }
 ]
@@ -651,18 +676,18 @@
 {
 "k": "g",
 "id": "G17",
-"w": 1,
+"w": 1.55,
 "from": 14885,
-"dur": 401,
-"srcFrom": 0
+"dur": 545,
+"srcFrom": 4
 },
 {
 "k": "photo",
 "src": "ps1-scph1000-controller.jpg",
 "cap": "PlayStation SCPH-1000 (Japan, 1994)",
-"w": 0.8,
-"from": 15286,
-"dur": 320,
+"w": 0.5,
+"from": 15430,
+"dur": 176,
 "srcFrom": 0
 }
 ]
@@ -700,17 +725,17 @@
 "k": "s3d",
 "scene": "compress",
 "v": "squeeze",
-"w": 1.6,
+"w": 1.3,
 "from": 16369,
-"dur": 741,
+"dur": 629,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G14",
-"w": 0.8,
-"from": 17110,
-"dur": 371,
+"w": 1.0,
+"from": 16998,
+"dur": 483,
 "srcFrom": 0
 }
 ]
@@ -727,18 +752,18 @@
 "shots": [
 {
 "k": "recap",
-"w": 1.1,
+"w": 0.6,
 "from": 17481,
-"dur": 311,
+"dur": 170,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G02",
-"w": 0.9,
-"from": 17792,
-"dur": 255,
-"srcFrom": 6
+"w": 1.4,
+"from": 17651,
+"dur": 396,
+"srcFrom": 12
 }
 ]
 },
@@ -799,8 +824,9 @@
 "b": "G14",
 "w": 1,
 "from": 18356,
+"fromB": 12,
 "dur": 558,
-"srcFrom": 0
+"srcFrom": 3
 }
 ]
 },
@@ -861,7 +887,7 @@
 "w": 1,
 "from": 19345,
 "dur": 284,
-"srcFrom": 3
+"srcFrom": 10
 }
 ]
 },
@@ -876,21 +902,12 @@
 "chapter": null,
 "shots": [
 {
-"k": "vs",
-"a": "G19",
-"b": "G18",
-"w": 0.8,
-"from": 19629,
-"dur": 152,
-"srcFrom": 0
-},
-{
 "k": "g",
 "id": "G18",
 "w": 1,
-"from": 19781,
-"dur": 189,
-"srcFrom": 3
+"from": 19629,
+"dur": 341,
+"srcFrom": 2
 }
 ]
 },
@@ -911,7 +928,7 @@
 "from": 19970,
 "audio": "full",
 "dur": 156,
-"srcFrom": 7
+"srcFrom": 7.7
 }
 ]
 },
@@ -939,8 +956,9 @@
 "b": "G20",
 "w": 1,
 "from": 20547,
+"fromB": 13,
 "dur": 350,
-"srcFrom": 0
+"srcFrom": 6
 }
 ]
 },
@@ -989,7 +1007,7 @@
 "w": 1.1,
 "from": 21366,
 "dur": 357,
-"srcFrom": 0
+"srcFrom": 2
 }
 ]
 },
@@ -1009,7 +1027,7 @@
 "w": 1,
 "from": 21723,
 "dur": 326,
-"srcFrom": 9
+"srcFrom": 24
 },
 {
 "k": "g",
@@ -1017,7 +1035,7 @@
 "w": 1,
 "from": 22049,
 "dur": 326,
-"srcFrom": 8
+"srcFrom": 14
 },
 {
 "k": "g",
@@ -1025,7 +1043,7 @@
 "w": 0.9,
 "from": 22375,
 "dur": 292,
-"srcFrom": 8
+"srcFrom": 16
 }
 ]
 },
@@ -1065,7 +1083,7 @@
 "w": 1,
 "from": 23190,
 "dur": 515,
-"srcFrom": 0
+"srcFrom": 2
 }
 ]
 },
@@ -1086,7 +1104,7 @@
 "from": 23705,
 "audio": "full",
 "dur": 144,
-"srcFrom": 6
+"srcFrom": 12
 }
 ]
 },
@@ -1126,7 +1144,7 @@
 "w": 1,
 "from": 24431,
 "dur": 691,
-"srcFrom": 0
+"srcFrom": 2
 }
 ]
 },
@@ -1145,16 +1163,8 @@
 "id": "G28",
 "w": 1,
 "from": 25122,
-"dur": 277,
-"srcFrom": 0
-},
-{
-"k": "g",
-"id": "G27",
-"w": 0.8,
-"from": 25399,
-"dur": 221,
-"srcFrom": 0
+"dur": 498,
+"srcFrom": 4
 }
 ]
 },
@@ -1175,7 +1185,7 @@
 "from": 25620,
 "audio": "full",
 "dur": 168,
-"srcFrom": 4
+"srcFrom": 10
 }
 ]
 },
@@ -1211,18 +1221,18 @@
 "shots": [
 {
 "k": "ball",
-"w": 1,
+"w": 0.5,
 "from": 26114,
-"dur": 433,
+"dur": 217,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G24",
-"w": 1.2,
-"from": 26547,
-"dur": 520,
-"srcFrom": 5
+"w": 1.7,
+"from": 26331,
+"dur": 736,
+"srcFrom": 16
 }
 ]
 },
@@ -1243,7 +1253,7 @@
 "from": 27067,
 "audio": "full",
 "dur": 156,
-"srcFrom": 12
+"srcFrom": 30
 }
 ]
 },
@@ -1263,7 +1273,7 @@
 "w": 0.8,
 "from": 27223,
 "dur": 272,
-"srcFrom": 0
+"srcFrom": 1
 },
 {
 "k": "s3d",
@@ -1273,7 +1283,7 @@
 "id": "G23",
 "from": 27495,
 "dur": 407,
-"srcFrom": 0
+"srcFrom": 20
 }
 ]
 },
@@ -1289,18 +1299,18 @@
 "shots": [
 {
 "k": "review",
-"w": 1.3,
+"w": 0.7,
 "from": 27902,
-"dur": 658,
+"dur": 354,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G10",
-"w": 0.7,
-"from": 28560,
-"dur": 354,
-"srcFrom": 5
+"w": 1.3,
+"from": 28256,
+"dur": 658,
+"srcFrom": 2
 }
 ]
 },
@@ -1316,18 +1326,18 @@
 "shots": [
 {
 "k": "sales",
-"w": 1.2,
+"w": 0.6,
 "from": 28914,
-"dur": 667,
+"dur": 334,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G22",
-"w": 0.8,
-"from": 29581,
-"dur": 445,
-"srcFrom": 6
+"w": 1.4,
+"from": 29248,
+"dur": 778,
+"srcFrom": 38
 }
 ]
 },
@@ -1357,7 +1367,7 @@
 "w": 0.8,
 "from": 30418,
 "dur": 314,
-"srcFrom": 8
+"srcFrom": 26
 }
 ]
 },
@@ -1373,20 +1383,21 @@
 "shots": [
 {
 "k": "vs",
-"a": "G13",
-"b": "G12",
-"w": 1,
+"a": "G01",
+"b": "G02",
+"w": 1.35,
 "from": 30732,
-"dur": 407,
-"srcFrom": 2
+"fromB": 12,
+"dur": 523,
+"srcFrom": 5
 },
 {
 "k": "s3d",
 "scene": "bgtrick",
 "v": "reverse",
-"w": 1,
-"from": 31139,
-"dur": 407,
+"w": 0.75,
+"from": 31255,
+"dur": 291,
 "srcFrom": 0
 }
 ]
@@ -1405,17 +1416,17 @@
 "k": "s3d",
 "scene": "arcade",
 "v": "fade",
-"w": 1,
+"w": 0.8,
 "from": 31546,
-"dur": 291,
+"dur": 232,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G01",
-"w": 0.8,
-"from": 31837,
-"dur": 232,
+"w": 1.0,
+"from": 31778,
+"dur": 291,
 "srcFrom": 5
 }
 ]
@@ -1436,7 +1447,7 @@
 "w": 0.5,
 "from": 32069,
 "dur": 162,
-"srcFrom": 12
+"srcFrom": 20
 },
 {
 "k": "g",
@@ -1557,17 +1568,17 @@
 "gain": 0.55
 },
 {
-"at": 8169,
+"at": 7925,
 "kind": "blip",
 "gain": 0.3
 },
 {
-"at": 9202,
+"at": 9272,
 "kind": "swish",
 "gain": 0.3
 },
 {
-"at": 10017,
+"at": 10057,
 "kind": "swish",
 "gain": 0.3
 },
@@ -1592,7 +1603,7 @@
 "gain": 0.55
 },
 {
-"at": 12140,
+"at": 12230,
 "kind": "swish",
 "gain": 0.3
 },
@@ -1602,7 +1613,7 @@
 "gain": 0.35
 },
 {
-"at": 14327,
+"at": 14542,
 "kind": "swish",
 "gain": 0.3
 },
@@ -1633,11 +1644,6 @@
 },
 {
 "at": 18352,
-"kind": "swish",
-"gain": 0.35
-},
-{
-"at": 19625,
 "kind": "swish",
 "gain": 0.35
 },
@@ -1692,7 +1698,7 @@
 "gain": 0.35
 },
 {
-"at": 31131,
+"at": 31247,
 "kind": "swish",
 "gain": 0.3
 },
