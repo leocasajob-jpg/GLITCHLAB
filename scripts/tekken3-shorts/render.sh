@@ -7,7 +7,7 @@ D=out/tekken3-shorts; mkdir -p $D
 python3 scripts/tekken3-shorts/check.py
 SLUG=(x impossible-ps1-port biggest-graphical-trick volleyball-mode ps1-had-more)
 for n in ${@:-1 2 3 4}; do
-  raw=$D/short$n-raw.mp4
+  raw=$D/short$n-raw.mkv
   scripts/agent/quiet.sh npx remotion render T3-Short$n $raw --codec=h264 --crf=17 --audio-codec=pcm-16 --pixel-format=yuv420p --concurrency=4 --gl=angle --log=error
   ffmpeg -loglevel error -y -i $raw -vn -c:a pcm_s24le $D/short$n-mix.wav
   J=$(ffmpeg -hide_banner -i $D/short$n-mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
