@@ -31,7 +31,7 @@ Sources
 Sales figures are reported estimates; sources differ on shipped vs sold.
 
 3D sequences are illustrative reconstructions, not Namco's documented methods or hardware photos.
-Narration voice: Kokoro-82M (open-source TTS). Music and sound design: original.
+Narration voice: GLITCHLAB synthetic narrator (open-source Chatterbox TTS, MIT). Music and sound design: original.
 
 Photo credits (Wikimedia Commons)
 - "Japanese shmup arcade" by TarkusAB, CC BY-SA 4.0

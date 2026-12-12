@@ -110,7 +110,7 @@ The CC BY-SA images need the attribution kept in the YouTube description as well
 | Graphics: title, chapter labels, quote, timeline, specs, memory, review, sales, recap, end cards, watermark | React/Remotion, `Graphics.tsx` | Original |
 | Music score (`public/tekken3/audio/score.wav`) | Synthesised in Python/numpy (`scripts/tekken3/music.py`). 100 BPM breakbeat / industrial / synth in D minor, one section per chapter. No samples, no Tekken OST | Original |
 | SFX (`public/tekken3/sfx/*.wav`): whoosh, swish, impact, sub, crt, blip, click, coin, arcade_room | Synthesised in the same script | Original |
-| Narration (`public/tekken3/vo/*.wav`) | Local TTS: Kokoro-82M (Apache-2.0), voice `am_michael`, run offline through kokoro-onnx (`scripts/tekken3/tts.py`). No paid service | Model Apache-2.0; output usable commercially |
+| Narration (`public/tekken3/vo/*.wav`) | GLITCHLAB channel voice: Chatterbox TTS (Resemble AI, MIT), run locally on CPU (`scripts/agent/voice/narrate.py`), speaker reference `scripts/agent/voice/glitchlab-narrator-ref.wav`, which is itself synthetic (Kokoro-82M, Apache-2.0, am_michael 0.6 + am_onyx 0.4; no real person cloned). Each chunk was checked with Whisper. No paid service | MIT / Apache-2.0; output usable commercially. Chatterbox embeds an inaudible Perth watermark identifying AI audio |
 | Fonts | Theme fonts from `src/glitchlab` (Google Fonts, OFL) | OFL |
 
 ## 4. Not used, on purpose
