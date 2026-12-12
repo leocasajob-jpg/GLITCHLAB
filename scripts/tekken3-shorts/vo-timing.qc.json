@@ -82,5 +82,335 @@
    }
   ],
   "mood": "excited"
+ },
+ "s1-07": {
+  "chunks": [
+   {
+    "heard": "GameSpot gave it a 9.9 out of 10.",
+    "text": "GameSpot gave it a nine point nine out of ten.",
+    "tries": 1,
+    "wer": 0.1
+   },
+   {
+    "heard": "Not bad for a game that was never supposed to fit.",
+    "text": "Not bad for a game that was never supposed to fit.",
+    "tries": 2,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s2-01": {
+  "chunks": [
+   {
+    "heard": "Tekken 3 on PS1 was hiding a clever illusion in plain sight.",
+    "text": "Tekken Three on P S One was hiding a clever illusion in plain sight.",
+    "tries": 1,
+    "wer": 0.214
+   }
+  ],
+  "mood": "excited"
+ },
+ "s2-02": {
+  "chunks": [
+   {
+    "heard": "In the arcade, every stage was real 3D scenery, redrawn by the hardware in every single frame.",
+    "text": "In the arcade, every stage was real three-D scenery, redrawn by the hardware in every single frame.",
+    "tries": 2,
+    "wer": 0.111
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s2-03": {
+  "chunks": [
+   {
+    "heard": "The PlayStation couldn't afford that.",
+    "text": "The PlayStation couldn't afford that.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "So Namco kept the floor and the fighters as real geometry and turned everything else into  one panoramic image wrapped around the arena.",
+    "text": "So Namco kept the floor and the fighters as real geometry, and turned everything else into one panoramic image, wrapped around the arena.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s2-04": {
+  "chunks": [
+   {
+    "heard": "Watch the horizon as the camera turns.",
+    "text": "Watch the horizon as the camera turns.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It doesn't move like a world.",
+    "text": "It doesn't move like a world.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It slides like a painting.",
+    "text": "It slides like a painting.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s2-05": {
+  "chunks": [
+   {
+    "heard": "At fighter height, with the camera circling, your brain still reads it as depth.",
+    "text": "At fighter height, with the camera circling, your brain still reads it as depth.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s2-06": {
+  "chunks": [
+   {
+    "heard": "GameSpot noticed the flat backgrounds in 1998 and still gave it a 9.9.",
+    "text": "GameSpot noticed the flat backgrounds in nineteen ninety-eight, and still gave it a nine point nine.",
+    "tries": 1,
+    "wer": 0.059
+   },
+   {
+    "heard": "The polygons went where your eyes were, on the fighters.",
+    "text": "The polygons went where your eyes were: on the fighters.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s2-07": {
+  "chunks": [
+   {
+    "heard": "And once you see the painting, you can't unsee it.",
+    "text": "And once you see the painting, you can't unsee it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "s3-01": {
+  "chunks": [
+   {
+    "heard": "Why did one of the greatest fighting games ever made have a volleyball mode?",
+    "text": "Why did one of the greatest fighting games ever made have a volleyball mode?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s3-02": {
+  "chunks": [
+   {
+    "heard": "On the PlayStation, Tekken 3 came with Tekken Ball, a beach, a ball, and the same moves  you'd use in a real fight.",
+    "text": "On the PlayStation, Tekken Three came with Tekken Ball: a beach, a ball, and the same moves you'd use in a real fight.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s3-03": {
+  "chunks": [
+   {
+    "heard": "You could even swap the beach ball for an iron one.",
+    "text": "You could even swap the beach ball for an iron one.",
+    "tries": 4,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s3-04": {
+  "chunks": [
+   {
+    "heard": "So whose idea was this?",
+    "text": "So whose idea was this?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Katsuhiro Harada told the PlayStation blog.",
+    "text": "Katsuhiro Harada told the PlayStation Blog.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s3-05": {
+  "chunks": [
+   {
+    "heard": "Tekkenball was my fault.",
+    "text": "Tekken Ball was my fault.",
+    "tries": 1,
+    "wer": 0.4
+   }
+  ],
+  "mood": "quote"
+ },
+ "s3-06": {
+  "chunks": [
+   {
+    "heard": "He and a programmer were trying to build a mode for learning air combos using a beach ball.",
+    "text": "He and a programmer were trying to build a mode for learning air combos, using a beach ball.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s3-07": {
+  "chunks": [
+   {
+    "heard": "It didn't work as a lesson.",
+    "text": "It didn't work as a lesson.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It turned into a fighting game played with a beach ball, and to Harada's surprise, it  became really popular.",
+    "text": "It turned into a fighting game played with a beach ball, and to Harada's surprise, it became really popular.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s3-08": {
+  "chunks": [
+   {
+    "heard": "a failed tutorial that players loved anyway.",
+    "text": "A failed tutorial that players loved anyway.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That's why a fighting game has a volleyball mode.",
+    "text": "That's why a fighting game has a volleyball mode.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "s4-01": {
+  "chunks": [
+   {
+    "heard": "The weaker version of Tekken 3 actually gave players more.",
+    "text": "The weaker version of Tekken Three actually gave players more.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s4-02": {
+  "chunks": [
+   {
+    "heard": "On paper, the PlayStation port was the downgrade, flatter backgrounds and fewer polygons.",
+    "text": "On paper, the PlayStation port was the downgrade: flatter backgrounds and fewer polygons.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s4-03": {
+  "chunks": [
+   {
+    "heard": "but Namco filled the disk with things the arcade never had.",
+    "text": "But Namco filled the disc with things the arcade never had.",
+    "tries": 1,
+    "wer": 0.091
+   }
+  ],
+  "mood": "excited"
+ },
+ "s4-04": {
+  "chunks": [
+   {
+    "heard": "Tekken Force turned the fighting engine into a side-scrolling brawler, wave after wave.",
+    "text": "Tekken Force turned the fighting engine into a side-scrolling brawler, wave after wave.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s4-05": {
+  "chunks": [
+   {
+    "heard": "Tekken Ball turned it into a beach ball game, played with real fighting moves.",
+    "text": "Tekken Ball turned it into a beach ball game, played with real fighting moves.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s4-06": {
+  "chunks": [
+   {
+    "heard": "clear Tekken force enough times and you could unlock Dr. Boskinovich, a scientist who fights  while stumbling, falling over and getting back up.",
+    "text": "Clear Tekken Force enough times, and you could unlock Doctor Boskonovitch, a scientist who fights while stumbling, falling over and getting back up.",
+    "tries": 2,
+    "wer": 0.087
+   }
+  ],
+  "mood": "excited"
+ },
+ "s4-07": {
+  "chunks": [
+   {
+    "heard": "Every fighter had a computer-generated ending to unlock, and Practice Mode let you learn  the move lists at your own pace.",
+    "text": "Every fighter had a computer-generated ending to unlock, and Practice Mode let you learn the move lists at your own pace.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s4-08": {
+  "chunks": [
+   {
+    "heard": "The arcade wanted your next coin.",
+    "text": "The arcade wanted your next coin.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The PlayStation wanted your whole weekend.",
+    "text": "The PlayStation wanted your whole weekend.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It wasn't a smaller arcade game.",
+    "text": "It wasn't a smaller arcade game.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It was a bigger one.",
+    "text": "It was a bigger one.",
+    "tries": 3,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
  }
 }

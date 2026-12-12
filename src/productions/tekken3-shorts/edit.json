@@ -235,7 +235,7 @@
     "file": "b14-1",
     "from": 1.0,
     "cx": 0.5,
-    "cw": 1300,
+    "cw": 1440,
     "w": 1,
     "label": "3D stage: every object redrawn"
    }
@@ -248,16 +248,16 @@
     "file": "b18-1",
     "from": 0.5,
     "cx": 0.5,
-    "cw": 1300,
+    "cw": 1440,
     "w": 1.4,
     "label": "Floor + fighters: real geometry"
    },
    {
     "k": "s3d",
     "file": "b19-0",
-    "from": 0.8,
+    "from": 0.0,
     "cx": 0.5,
-    "cw": 1500,
+    "cw": 1440,
     "w": 1,
     "label": "One image wrapped around the arena"
    }
@@ -341,7 +341,7 @@
     "file": "b47-1",
     "from": 0.3,
     "cx": 0.5,
-    "cw": 1300,
+    "cw": 1440,
     "w": 0.7
    },
    {
@@ -426,7 +426,7 @@
    {
     "k": "g",
     "id": "G24",
-    "from": 17.0,
+    "from": 19.5,
     "crop": [
      0,
      0.1,
@@ -640,7 +640,7 @@
    {
     "k": "g",
     "id": "G08",
-    "from": 2.2,
+    "from": 0.0,
     "w": 1,
     "box": [
      0.5,
@@ -674,7 +674,7 @@
    {
     "k": "g",
     "id": "G24",
-    "from": 17.0,
+    "from": 19.5,
     "crop": [
      0,
      0.1,
@@ -709,7 +709,7 @@
    {
     "k": "g",
     "id": "G28",
-    "from": 4,
+    "from": 10,
     "w": 1,
     "chip": "CG endings"
    },
@@ -729,7 +729,7 @@
    {
     "k": "g",
     "id": "G28",
-    "from": 10,
+    "from": 26,
     "w": 0.6
    }
   ]
@@ -747,8 +747,7 @@
     "k": "g",
     "id": "G17",
     "from": 16,
-    "w": 0.8,
-    "txt": "A bigger game."
+    "w": 0.8
    },
    {
     "k": "stack",

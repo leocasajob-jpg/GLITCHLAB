@@ -17,16 +17,24 @@
    "note": "scripts/tekken3-shorts/script.json, 4 Shorts, mood-tagged"
   },
   "narration": {
-   "done": false
+   "done": true,
+   "at": "2026-12-12",
+   "note": "30 lines, Chatterbox channel voice; QC flags reviewed: s1-03, s1-06, s2-01, s3-05 are digit/spelling transcription differences only (heard text correct); s2-01 regenerated without 'P.S.' pause"
   },
   "clips": {
-   "done": false
+   "done": true,
+   "at": "2026-12-12",
+   "note": "No new cuts: reuses the extracted Tekken 3 clips; clips.qc.json from the shared black scan"
   },
   "edit": {
-   "done": false
+   "done": true,
+   "at": "2026-12-12",
+   "note": "4 vertical compositions; check.py + check_shots.py OK; credits.py OK"
   },
   "qa": {
-   "done": false
+   "done": true,
+   "at": "2026-12-12",
+   "note": "Targeted stills per shot (out/tekken3-shorts/qa3, qa4); no full previews"
   },
   "render": {
    "done": false

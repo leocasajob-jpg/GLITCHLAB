@@ -47,9 +47,11 @@ def paginate(caps, combine_ms=1100, max_chars=26):
     for p in pages:
         cur = []
         for c in p:
-            if cur and sum(len(x['text']) for x in cur) + len(c['text']) > max_chars:
+            if cur and sum(len(x['text']) for x in cur) + len(c['text']) > max_chars + (3 if len(c['text'].strip()) <= 2 else 0):
                 out.append(cur); cur = []
             cur.append(c)
+            if re.search(r'[.?!]$', c['text']):
+                out.append(cur); cur = []
         if cur:
             out.append(cur)
     res = []

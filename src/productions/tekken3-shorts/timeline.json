@@ -3,7 +3,7 @@
 "shorts": {
 "s1": {
 "title": "The Impossible PS1 Port",
-"total": 2865,
+"total": 2817,
 "beats": [
 {
 "id": "s1-01",
@@ -244,33 +244,33 @@
 {
 "id": "s1-07",
 "mood": "excited",
-"dur": 459,
+"dur": 411,
 "voAt": 2416,
-"voDur": 407,
+"voDur": 359,
 "caption": true,
 "shots": [
 {
 "k": "score",
 "w": 0.9,
 "from": 2406,
-"dur": 197,
+"dur": 176,
 "src": 0
 },
 {
 "k": "g",
 "id": "G02",
-"from": 2603,
+"from": 2582,
 "w": 0.7,
-"dur": 153,
+"dur": 137,
 "src": 12,
 "srcFrom": 12
 },
 {
 "k": "g",
 "id": "G01",
-"from": 2756,
+"from": 2719,
 "w": 0.5,
-"dur": 109,
+"dur": 98,
 "src": 8.0,
 "srcFrom": 8.0
 }
@@ -410,29 +410,863 @@
 "gain": 0.3
 },
 {
-"at": 2603,
+"at": 2582,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2756,
+"at": 2719,
 "name": "swish",
 "gain": 0.16
 }
 ],
-"captions": [],
-"tones": []
+"captions": [
+{
+"text": "Tekken",
+"startMs": 120,
+"endMs": 460,
+"timestampMs": 290,
+"confidence": null
+},
+{
+"text": " 3",
+"startMs": 460,
+"endMs": 680,
+"timestampMs": 570,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 680,
+"endMs": 900,
+"timestampMs": 790,
+"confidence": null
+},
+{
+"text": " never",
+"startMs": 900,
+"endMs": 1260,
+"timestampMs": 1080,
+"confidence": null
+},
+{
+"text": " supposed",
+"startMs": 1260,
+"endMs": 1640,
+"timestampMs": 1450,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 1640,
+"endMs": 1860,
+"timestampMs": 1750,
+"confidence": null
+},
+{
+"text": " look",
+"startMs": 1860,
+"endMs": 2020,
+"timestampMs": 1940,
+"confidence": null
+},
+{
+"text": " this",
+"startMs": 2020,
+"endMs": 2220,
+"timestampMs": 2120,
+"confidence": null
+},
+{
+"text": " good",
+"startMs": 2220,
+"endMs": 2440,
+"timestampMs": 2330,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 2440,
+"endMs": 2580,
+"timestampMs": 2510,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 2580,
+"endMs": 2700,
+"timestampMs": 2640,
+"confidence": null
+},
+{
+"text": " original",
+"startMs": 2700,
+"endMs": 3040,
+"timestampMs": 2870,
+"confidence": null
+},
+{
+"text": " PlayStation.",
+"startMs": 3040,
+"endMs": 3520,
+"timestampMs": 3280,
+"confidence": null
+},
+{
+"text": " In",
+"startMs": 4380,
+"endMs": 4560,
+"timestampMs": 4470,
+"confidence": null
+},
+{
+"text": " 1997,",
+"startMs": 4560,
+"endMs": 5280,
+"timestampMs": 4920,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 5900,
+"endMs": 5960,
+"timestampMs": 5930,
+"confidence": null
+},
+{
+"text": " ran",
+"startMs": 5960,
+"endMs": 6140,
+"timestampMs": 6050,
+"confidence": null
+},
+{
+"text": " in",
+"startMs": 6140,
+"endMs": 6300,
+"timestampMs": 6220,
+"confidence": null
+},
+{
+"text": " arcades",
+"startMs": 6300,
+"endMs": 6820,
+"timestampMs": 6560,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 6820,
+"endMs": 6980,
+"timestampMs": 6900,
+"confidence": null
+},
+{
+"text": " Namco's",
+"startMs": 6980,
+"endMs": 7380,
+"timestampMs": 7180,
+"confidence": null
+},
+{
+"text": " System",
+"startMs": 7380,
+"endMs": 7680,
+"timestampMs": 7530,
+"confidence": null
+},
+{
+"text": " 12",
+"startMs": 7680,
+"endMs": 8140,
+"timestampMs": 7910,
+"confidence": null
+},
+{
+"text": " board:",
+"startMs": 8140,
+"endMs": 8480,
+"timestampMs": 8310,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 8860,
+"endMs": 8920,
+"timestampMs": 8890,
+"confidence": null
+},
+{
+"text": " 48",
+"startMs": 8920,
+"endMs": 9340,
+"timestampMs": 9130,
+"confidence": null
+},
+{
+"text": " megahertz",
+"startMs": 9340,
+"endMs": 9980,
+"timestampMs": 9660,
+"confidence": null
+},
+{
+"text": " processor,",
+"startMs": 9980,
+"endMs": 10440,
+"timestampMs": 10210,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 10660,
+"endMs": 10840,
+"timestampMs": 10750,
+"confidence": null
+},
+{
+"text": " twice",
+"startMs": 10840,
+"endMs": 11140,
+"timestampMs": 10990,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 11140,
+"endMs": 11380,
+"timestampMs": 11260,
+"confidence": null
+},
+{
+"text": " PlayStation's",
+"startMs": 11380,
+"endMs": 12120,
+"timestampMs": 11750,
+"confidence": null
+},
+{
+"text": " video",
+"startMs": 12120,
+"endMs": 12280,
+"timestampMs": 12200,
+"confidence": null
+},
+{
+"text": " memory.",
+"startMs": 12280,
+"endMs": 12640,
+"timestampMs": 12460,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 13322,
+"endMs": 13462,
+"timestampMs": 13392,
+"confidence": null
+},
+{
+"text": " PlayStation",
+"startMs": 13462,
+"endMs": 13902,
+"timestampMs": 13682,
+"confidence": null
+},
+{
+"text": " had",
+"startMs": 13902,
+"endMs": 14282,
+"timestampMs": 14092,
+"confidence": null
+},
+{
+"text": " about",
+"startMs": 14282,
+"endMs": 14502,
+"timestampMs": 14392,
+"confidence": null
+},
+{
+"text": " 34",
+"startMs": 14502,
+"endMs": 15122,
+"timestampMs": 14812,
+"confidence": null
+},
+{
+"text": " megahertz,",
+"startMs": 15122,
+"endMs": 15762,
+"timestampMs": 15442,
+"confidence": null
+},
+{
+"text": " one",
+"startMs": 16022,
+"endMs": 16202,
+"timestampMs": 16112,
+"confidence": null
+},
+{
+"text": " megabyte",
+"startMs": 16202,
+"endMs": 16782,
+"timestampMs": 16492,
+"confidence": null
+},
+{
+"text": " for",
+"startMs": 16782,
+"endMs": 16942,
+"timestampMs": 16862,
+"confidence": null
+},
+{
+"text": " graphics,",
+"startMs": 16942,
+"endMs": 17342,
+"timestampMs": 17142,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 17342,
+"endMs": 17722,
+"timestampMs": 17532,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 17722,
+"endMs": 17862,
+"timestampMs": 17792,
+"confidence": null
+},
+{
+"text": " CD",
+"startMs": 17862,
+"endMs": 18182,
+"timestampMs": 18022,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 18602,
+"endMs": 18982,
+"timestampMs": 18792,
+"confidence": null
+},
+{
+"text": " load",
+"startMs": 18982,
+"endMs": 19282,
+"timestampMs": 19132,
+"confidence": null
+},
+{
+"text": " everything",
+"startMs": 19282,
+"endMs": 19922,
+"timestampMs": 19602,
+"confidence": null
+},
+{
+"text": " from.",
+"startMs": 19922,
+"endMs": 20302,
+"timestampMs": 20112,
+"confidence": null
+},
+{
+"text": " Katsuhiro",
+"startMs": 20902,
+"endMs": 21622,
+"timestampMs": 21262,
+"confidence": null
+},
+{
+"text": " Harada,",
+"startMs": 21622,
+"endMs": 22102,
+"timestampMs": 21862,
+"confidence": null
+},
+{
+"text": " who",
+"startMs": 22382,
+"endMs": 22422,
+"timestampMs": 22402,
+"confidence": null
+},
+{
+"text": " worked",
+"startMs": 22422,
+"endMs": 22642,
+"timestampMs": 22532,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 22642,
+"endMs": 22822,
+"timestampMs": 22732,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 22822,
+"endMs": 22942,
+"timestampMs": 22882,
+"confidence": null
+},
+{
+"text": " port,",
+"startMs": 22942,
+"endMs": 23182,
+"timestampMs": 23062,
+"confidence": null
+},
+{
+"text": " later",
+"startMs": 23442,
+"endMs": 23562,
+"timestampMs": 23502,
+"confidence": null
+},
+{
+"text": " put",
+"startMs": 23562,
+"endMs": 23802,
+"timestampMs": 23682,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 23802,
+"endMs": 23962,
+"timestampMs": 23882,
+"confidence": null
+},
+{
+"text": " this",
+"startMs": 23962,
+"endMs": 24102,
+"timestampMs": 24032,
+"confidence": null
+},
+{
+"text": " way.",
+"startMs": 24102,
+"endMs": 24362,
+"timestampMs": 24232,
+"confidence": null
+},
+{
+"text": " So",
+"startMs": 30314,
+"endMs": 30714,
+"timestampMs": 30514,
+"confidence": null
+},
+{
+"text": " Namco",
+"startMs": 31054,
+"endMs": 31394,
+"timestampMs": 31224,
+"confidence": null
+},
+{
+"text": " chose.",
+"startMs": 31394,
+"endMs": 31674,
+"timestampMs": 31534,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 32094,
+"endMs": 32234,
+"timestampMs": 32164,
+"confidence": null
+},
+{
+"text": " 3D",
+"startMs": 32234,
+"endMs": 32594,
+"timestampMs": 32414,
+"confidence": null
+},
+{
+"text": " backgrounds",
+"startMs": 32594,
+"endMs": 33074,
+"timestampMs": 32834,
+"confidence": null
+},
+{
+"text": " became",
+"startMs": 33074,
+"endMs": 33474,
+"timestampMs": 33274,
+"confidence": null
+},
+{
+"text": " painted",
+"startMs": 33474,
+"endMs": 33954,
+"timestampMs": 33714,
+"confidence": null
+},
+{
+"text": " panoramas.",
+"startMs": 33954,
+"endMs": 34654,
+"timestampMs": 34304,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 35294,
+"endMs": 35414,
+"timestampMs": 35354,
+"confidence": null
+},
+{
+"text": " models",
+"startMs": 35414,
+"endMs": 35754,
+"timestampMs": 35584,
+"confidence": null
+},
+{
+"text": " lost",
+"startMs": 35754,
+"endMs": 36154,
+"timestampMs": 35954,
+"confidence": null
+},
+{
+"text": " polygons.",
+"startMs": 36154,
+"endMs": 36994,
+"timestampMs": 36574,
+"confidence": null
+},
+{
+"text": " But",
+"startMs": 37414,
+"endMs": 37634,
+"timestampMs": 37524,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 37634,
+"endMs": 37754,
+"timestampMs": 37694,
+"confidence": null
+},
+{
+"text": " fighters",
+"startMs": 37754,
+"endMs": 38034,
+"timestampMs": 37894,
+"confidence": null
+},
+{
+"text": " kept",
+"startMs": 38034,
+"endMs": 38314,
+"timestampMs": 38174,
+"confidence": null
+},
+{
+"text": " their",
+"startMs": 38314,
+"endMs": 38514,
+"timestampMs": 38414,
+"confidence": null
+},
+{
+"text": " moves",
+"startMs": 38514,
+"endMs": 38894,
+"timestampMs": 38704,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 38894,
+"endMs": 39134,
+"timestampMs": 39014,
+"confidence": null
+},
+{
+"text": " their",
+"startMs": 39134,
+"endMs": 39274,
+"timestampMs": 39204,
+"confidence": null
+},
+{
+"text": " timing.",
+"startMs": 39274,
+"endMs": 39574,
+"timestampMs": 39424,
+"confidence": null
+},
+{
+"text": " GameSpot",
+"startMs": 40265,
+"endMs": 40845,
+"timestampMs": 40555,
+"confidence": null
+},
+{
+"text": " gave",
+"startMs": 40845,
+"endMs": 41105,
+"timestampMs": 40975,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 41105,
+"endMs": 41225,
+"timestampMs": 41165,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 41225,
+"endMs": 41345,
+"timestampMs": 41285,
+"confidence": null
+},
+{
+"text": " 9.9",
+"startMs": 41345,
+"endMs": 42245,
+"timestampMs": 41795,
+"confidence": null
+},
+{
+"text": " out",
+"startMs": 42245,
+"endMs": 42365,
+"timestampMs": 42305,
+"confidence": null
+},
+{
+"text": " of",
+"startMs": 42365,
+"endMs": 42525,
+"timestampMs": 42445,
+"confidence": null
+},
+{
+"text": " ten.",
+"startMs": 42525,
+"endMs": 42845,
+"timestampMs": 42685,
+"confidence": null
+},
+{
+"text": " Not",
+"startMs": 43445,
+"endMs": 43645,
+"timestampMs": 43545,
+"confidence": null
+},
+{
+"text": " bad",
+"startMs": 43645,
+"endMs": 43985,
+"timestampMs": 43815,
+"confidence": null
+},
+{
+"text": " for",
+"startMs": 43985,
+"endMs": 44225,
+"timestampMs": 44105,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 44225,
+"endMs": 44405,
+"timestampMs": 44315,
+"confidence": null
+},
+{
+"text": " game",
+"startMs": 44405,
+"endMs": 44585,
+"timestampMs": 44495,
+"confidence": null
+},
+{
+"text": " that",
+"startMs": 44585,
+"endMs": 44805,
+"timestampMs": 44695,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 44805,
+"endMs": 44925,
+"timestampMs": 44865,
+"confidence": null
+},
+{
+"text": " never",
+"startMs": 44925,
+"endMs": 45225,
+"timestampMs": 45075,
+"confidence": null
+},
+{
+"text": " supposed",
+"startMs": 45225,
+"endMs": 45565,
+"timestampMs": 45395,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 45565,
+"endMs": 45825,
+"timestampMs": 45695,
+"confidence": null
+},
+{
+"text": " fit.",
+"startMs": 45825,
+"endMs": 46045,
+"timestampMs": 45935,
+"confidence": null
+}
+],
+"tones": [
+"k",
+"n",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"n",
+"",
+"",
+"",
+"k",
+"",
+"k",
+"k",
+"n",
+"",
+"",
+"n",
+"n",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"n",
+"n",
+"",
+"n",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"n",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"n",
+"",
+"",
+"n",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+""
+]
 },
 "s2": {
 "title": "Tekken 3's Biggest Graphical Trick",
-"total": 2829,
+"total": 2844,
 "beats": [
 {
 "id": "s2-01",
 "mood": "excited",
-"dur": 283,
+"dur": 277,
 "voAt": 7,
-"voDur": 257,
+"voDur": 251,
 "caption": true,
 "shots": [
 {
@@ -452,14 +1286,14 @@
 0.34
 ],
 "chip": "Look behind the fighters",
-"dur": 177,
+"dur": 173,
 "src": 4.6,
 "srcFrom": 4.6
 },
 {
 "k": "g",
 "id": "G10",
-"from": 177,
+"from": 173,
 "w": 0.6,
 "box": [
 0.5,
@@ -467,7 +1301,7 @@
 0.96,
 0.34
 ],
-"dur": 106,
+"dur": 104,
 "src": 6,
 "srcFrom": 6
 }
@@ -477,15 +1311,15 @@
 {
 "id": "s2-02",
 "mood": "neutral",
-"dur": 391,
-"voAt": 292,
-"voDur": 364,
+"dur": 421,
+"voAt": 286,
+"voDur": 394,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G09",
-"from": 283,
+"from": 277,
 "w": 1,
 "chip": "Arcade \u00b7 real 3D scenery",
 "punch": {
@@ -493,69 +1327,69 @@
 "cx": 0.5,
 "cy": 0.35
 },
-"dur": 196,
+"dur": 210,
 "src": 9,
 "srcFrom": 9
 },
 {
 "k": "s3d",
 "file": "b14-1",
-"from": 479,
+"from": 487,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 1,
 "label": "3D stage: every object redrawn",
-"dur": 195,
+"dur": 211,
 "src": 1.0
 }
 ],
-"from": 283
+"from": 277
 },
 {
 "id": "s2-03",
 "mood": "neutral",
-"dur": 628,
-"voAt": 684,
-"voDur": 600,
+"dur": 671,
+"voAt": 707,
+"voDur": 644,
 "caption": true,
 "shots": [
 {
 "k": "s3d",
 "file": "b18-1",
-"from": 674,
+"from": 698,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 1.4,
 "label": "Floor + fighters: real geometry",
-"dur": 366,
+"dur": 391,
 "src": 0.5
 },
 {
 "k": "s3d",
 "file": "b19-0",
-"from": 1040,
+"from": 1089,
 "cx": 0.5,
-"cw": 1500,
+"cw": 1440,
 "w": 1,
 "label": "One image wrapped around the arena",
-"dur": 262,
-"src": 0.8
+"dur": 280,
+"src": 0.0
 }
 ],
-"from": 674
+"from": 698
 },
 {
 "id": "s2-04",
 "mood": "excited",
-"dur": 413,
-"voAt": 1312,
-"voDur": 386,
+"dur": 394,
+"voAt": 1379,
+"voDur": 366,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G11",
-"from": 1302,
+"from": 1369,
 "w": 1.3,
 "box": [
 0.5,
@@ -569,7 +1403,7 @@
 "cy": 0.33
 },
 "chip": "The horizon slides",
-"dur": 234,
+"dur": 223,
 "src": 5.2,
 "srcFrom": 5.2
 },
@@ -589,54 +1423,54 @@
 ],
 "s": 1.6,
 "w": 1,
-"from": 1536,
-"dur": 179,
+"from": 1592,
+"dur": 171,
 "src": 0,
 "srcFrom": 3.5
 }
 ],
-"from": 1302
+"from": 1369
 },
 {
 "id": "s2-05",
 "mood": "neutral",
-"dur": 328,
-"voAt": 1725,
-"voDur": 300,
+"dur": 272,
+"voAt": 1773,
+"voDur": 244,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G20",
-"from": 1715,
+"from": 1763,
 "w": 1,
 "chip": "Camera at fighter height",
-"dur": 328,
+"dur": 272,
 "src": 14.3,
 "srcFrom": 14.3
 }
 ],
-"from": 1715
+"from": 1763
 },
 {
 "id": "s2-06",
 "mood": "excited",
-"dur": 520,
-"voAt": 2053,
-"voDur": 493,
+"dur": 558,
+"voAt": 2044,
+"voDur": 531,
 "caption": true,
 "shots": [
 {
 "k": "score",
 "w": 1,
-"from": 2043,
-"dur": 260,
+"from": 2035,
+"dur": 279,
 "src": 0
 },
 {
 "k": "g",
 "id": "G18",
-"from": 2303,
+"from": 2314,
 "w": 1,
 "chip": "Polygons on the fighters",
 "punch": {
@@ -644,35 +1478,35 @@
 "cx": 0.5,
 "cy": 0.6
 },
-"dur": 260,
+"dur": 279,
 "src": 5.8,
 "srcFrom": 5.8
 }
 ],
-"from": 2043
+"from": 2035
 },
 {
 "id": "s2-07",
 "mood": "nostalgic",
-"dur": 266,
-"voAt": 2573,
-"voDur": 214,
+"dur": 251,
+"voAt": 2603,
+"voDur": 199,
 "caption": true,
 "shots": [
 {
 "k": "s3d",
 "file": "b47-1",
-"from": 2563,
+"from": 2593,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 0.7,
-"dur": 143,
+"dur": 135,
 "src": 0.3
 },
 {
 "k": "g",
 "id": "G11",
-"from": 2706,
+"from": 2728,
 "w": 0.6,
 "box": [
 0.5,
@@ -680,12 +1514,12 @@
 0.96,
 0.34
 ],
-"dur": 123,
+"dur": 116,
 "src": 4.6,
 "srcFrom": 4.6
 }
 ],
-"from": 2563
+"from": 2593
 }
 ],
 "sfx": [
@@ -695,104 +1529,1082 @@
 "gain": 0.1
 },
 {
-"at": 177,
+"at": 173,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 283,
+"at": 277,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 291,
+"at": 285,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 479,
+"at": 487,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 674,
+"at": 698,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1040,
+"at": 1089,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1302,
+"at": 1369,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1310,
+"at": 1377,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1536,
+"at": 1592,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1715,
+"at": 1763,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1723,
+"at": 1771,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 2043,
+"at": 2035,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2063,
+"at": 2055,
 "name": "impact",
 "gain": 0.3
 },
 {
-"at": 2303,
+"at": 2314,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2311,
+"at": 2322,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 2563,
+"at": 2593,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2706,
+"at": 2728,
 "name": "swish",
 "gain": 0.16
 }
 ],
-"captions": [],
-"tones": []
+"captions": [
+{
+"text": "Tekken",
+"startMs": 120,
+"endMs": 480,
+"timestampMs": 300,
+"confidence": null
+},
+{
+"text": " 3",
+"startMs": 480,
+"endMs": 700,
+"timestampMs": 590,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 700,
+"endMs": 880,
+"timestampMs": 790,
+"confidence": null
+},
+{
+"text": " PS1",
+"startMs": 880,
+"endMs": 1640,
+"timestampMs": 1260,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 1640,
+"endMs": 1980,
+"timestampMs": 1810,
+"confidence": null
+},
+{
+"text": " hiding",
+"startMs": 1980,
+"endMs": 2300,
+"timestampMs": 2140,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 2300,
+"endMs": 2520,
+"timestampMs": 2410,
+"confidence": null
+},
+{
+"text": " clever",
+"startMs": 2520,
+"endMs": 2800,
+"timestampMs": 2660,
+"confidence": null
+},
+{
+"text": " illusion",
+"startMs": 2800,
+"endMs": 3300,
+"timestampMs": 3050,
+"confidence": null
+},
+{
+"text": " in",
+"startMs": 3300,
+"endMs": 3520,
+"timestampMs": 3410,
+"confidence": null
+},
+{
+"text": " plain",
+"startMs": 3520,
+"endMs": 3780,
+"timestampMs": 3650,
+"confidence": null
+},
+{
+"text": " sight.",
+"startMs": 3780,
+"endMs": 4160,
+"timestampMs": 3970,
+"confidence": null
+},
+{
+"text": " In",
+"startMs": 4769,
+"endMs": 4929,
+"timestampMs": 4849,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 4929,
+"endMs": 5069,
+"timestampMs": 4999,
+"confidence": null
+},
+{
+"text": " arcade,",
+"startMs": 5069,
+"endMs": 5449,
+"timestampMs": 5259,
+"confidence": null
+},
+{
+"text": " every",
+"startMs": 5869,
+"endMs": 6069,
+"timestampMs": 5969,
+"confidence": null
+},
+{
+"text": " stage",
+"startMs": 6069,
+"endMs": 6449,
+"timestampMs": 6259,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 6449,
+"endMs": 6689,
+"timestampMs": 6569,
+"confidence": null
+},
+{
+"text": " real",
+"startMs": 6689,
+"endMs": 7029,
+"timestampMs": 6859,
+"confidence": null
+},
+{
+"text": " 3D",
+"startMs": 7029,
+"endMs": 7549,
+"timestampMs": 7289,
+"confidence": null
+},
+{
+"text": " scenery,",
+"startMs": 7549,
+"endMs": 7989,
+"timestampMs": 7769,
+"confidence": null
+},
+{
+"text": " redrawn",
+"startMs": 7989,
+"endMs": 8769,
+"timestampMs": 8379,
+"confidence": null
+},
+{
+"text": " by",
+"startMs": 8769,
+"endMs": 9049,
+"timestampMs": 8909,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 9049,
+"endMs": 9169,
+"timestampMs": 9109,
+"confidence": null
+},
+{
+"text": " hardware",
+"startMs": 9169,
+"endMs": 9609,
+"timestampMs": 9389,
+"confidence": null
+},
+{
+"text": " in",
+"startMs": 9609,
+"endMs": 9909,
+"timestampMs": 9759,
+"confidence": null
+},
+{
+"text": " every",
+"startMs": 9909,
+"endMs": 10329,
+"timestampMs": 10119,
+"confidence": null
+},
+{
+"text": " single",
+"startMs": 10329,
+"endMs": 10689,
+"timestampMs": 10509,
+"confidence": null
+},
+{
+"text": " frame.",
+"startMs": 10689,
+"endMs": 11069,
+"timestampMs": 10879,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 11788,
+"endMs": 11968,
+"timestampMs": 11878,
+"confidence": null
+},
+{
+"text": " PlayStation",
+"startMs": 11968,
+"endMs": 12368,
+"timestampMs": 12168,
+"confidence": null
+},
+{
+"text": " couldn't",
+"startMs": 12368,
+"endMs": 12948,
+"timestampMs": 12658,
+"confidence": null
+},
+{
+"text": " afford",
+"startMs": 12948,
+"endMs": 13228,
+"timestampMs": 13088,
+"confidence": null
+},
+{
+"text": " that.",
+"startMs": 13228,
+"endMs": 13628,
+"timestampMs": 13428,
+"confidence": null
+},
+{
+"text": " So",
+"startMs": 14248,
+"endMs": 14348,
+"timestampMs": 14298,
+"confidence": null
+},
+{
+"text": " Namco",
+"startMs": 14348,
+"endMs": 14968,
+"timestampMs": 14658,
+"confidence": null
+},
+{
+"text": " kept",
+"startMs": 14968,
+"endMs": 15248,
+"timestampMs": 15108,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 15248,
+"endMs": 15448,
+"timestampMs": 15348,
+"confidence": null
+},
+{
+"text": " floor",
+"startMs": 15448,
+"endMs": 15768,
+"timestampMs": 15608,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 15768,
+"endMs": 16108,
+"timestampMs": 15938,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 16108,
+"endMs": 16228,
+"timestampMs": 16168,
+"confidence": null
+},
+{
+"text": " fighters",
+"startMs": 16228,
+"endMs": 16568,
+"timestampMs": 16398,
+"confidence": null
+},
+{
+"text": " as",
+"startMs": 16568,
+"endMs": 16828,
+"timestampMs": 16698,
+"confidence": null
+},
+{
+"text": " real",
+"startMs": 16828,
+"endMs": 17188,
+"timestampMs": 17008,
+"confidence": null
+},
+{
+"text": " geometry,",
+"startMs": 17188,
+"endMs": 17688,
+"timestampMs": 17438,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 17688,
+"endMs": 18308,
+"timestampMs": 17998,
+"confidence": null
+},
+{
+"text": " turned",
+"startMs": 18308,
+"endMs": 18548,
+"timestampMs": 18428,
+"confidence": null
+},
+{
+"text": " everything",
+"startMs": 18548,
+"endMs": 19048,
+"timestampMs": 18798,
+"confidence": null
+},
+{
+"text": " else",
+"startMs": 19048,
+"endMs": 19288,
+"timestampMs": 19168,
+"confidence": null
+},
+{
+"text": " into",
+"startMs": 19288,
+"endMs": 19528,
+"timestampMs": 19408,
+"confidence": null
+},
+{
+"text": " one",
+"startMs": 19528,
+"endMs": 19908,
+"timestampMs": 19718,
+"confidence": null
+},
+{
+"text": " panoramic",
+"startMs": 19908,
+"endMs": 20568,
+"timestampMs": 20238,
+"confidence": null
+},
+{
+"text": " image,",
+"startMs": 20568,
+"endMs": 20948,
+"timestampMs": 20758,
+"confidence": null
+},
+{
+"text": " wrapped",
+"startMs": 20948,
+"endMs": 21488,
+"timestampMs": 21218,
+"confidence": null
+},
+{
+"text": " around",
+"startMs": 21488,
+"endMs": 21828,
+"timestampMs": 21658,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 21828,
+"endMs": 21968,
+"timestampMs": 21898,
+"confidence": null
+},
+{
+"text": " arena.",
+"startMs": 21968,
+"endMs": 22248,
+"timestampMs": 22108,
+"confidence": null
+},
+{
+"text": " Watch",
+"startMs": 22977,
+"endMs": 23217,
+"timestampMs": 23097,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 23217,
+"endMs": 23417,
+"timestampMs": 23317,
+"confidence": null
+},
+{
+"text": " horizon",
+"startMs": 23417,
+"endMs": 23757,
+"timestampMs": 23587,
+"confidence": null
+},
+{
+"text": " as",
+"startMs": 23757,
+"endMs": 24017,
+"timestampMs": 23887,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 24017,
+"endMs": 24157,
+"timestampMs": 24087,
+"confidence": null
+},
+{
+"text": " camera",
+"startMs": 24157,
+"endMs": 24417,
+"timestampMs": 24287,
+"confidence": null
+},
+{
+"text": " turns.",
+"startMs": 24417,
+"endMs": 24797,
+"timestampMs": 24607,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 25377,
+"endMs": 25517,
+"timestampMs": 25447,
+"confidence": null
+},
+{
+"text": " doesn't",
+"startMs": 25517,
+"endMs": 25837,
+"timestampMs": 25677,
+"confidence": null
+},
+{
+"text": " move",
+"startMs": 25837,
+"endMs": 26017,
+"timestampMs": 25927,
+"confidence": null
+},
+{
+"text": " like",
+"startMs": 26017,
+"endMs": 26277,
+"timestampMs": 26147,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 26277,
+"endMs": 26417,
+"timestampMs": 26347,
+"confidence": null
+},
+{
+"text": " world.",
+"startMs": 26417,
+"endMs": 26737,
+"timestampMs": 26577,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 27317,
+"endMs": 27457,
+"timestampMs": 27387,
+"confidence": null
+},
+{
+"text": " slides",
+"startMs": 27457,
+"endMs": 27897,
+"timestampMs": 27677,
+"confidence": null
+},
+{
+"text": " like",
+"startMs": 27897,
+"endMs": 28377,
+"timestampMs": 28137,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 28377,
+"endMs": 28557,
+"timestampMs": 28467,
+"confidence": null
+},
+{
+"text": " painting.",
+"startMs": 28557,
+"endMs": 28817,
+"timestampMs": 28687,
+"confidence": null
+},
+{
+"text": " At",
+"startMs": 29543,
+"endMs": 29683,
+"timestampMs": 29613,
+"confidence": null
+},
+{
+"text": " fighter",
+"startMs": 29683,
+"endMs": 29983,
+"timestampMs": 29833,
+"confidence": null
+},
+{
+"text": " height,",
+"startMs": 29983,
+"endMs": 30243,
+"timestampMs": 30113,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 30383,
+"endMs": 30503,
+"timestampMs": 30443,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 30503,
+"endMs": 30623,
+"timestampMs": 30563,
+"confidence": null
+},
+{
+"text": " camera",
+"startMs": 30623,
+"endMs": 30863,
+"timestampMs": 30743,
+"confidence": null
+},
+{
+"text": " circling,",
+"startMs": 30863,
+"endMs": 31323,
+"timestampMs": 31093,
+"confidence": null
+},
+{
+"text": " your",
+"startMs": 31783,
+"endMs": 31863,
+"timestampMs": 31823,
+"confidence": null
+},
+{
+"text": " brain",
+"startMs": 31863,
+"endMs": 32123,
+"timestampMs": 31993,
+"confidence": null
+},
+{
+"text": " still",
+"startMs": 32123,
+"endMs": 32423,
+"timestampMs": 32273,
+"confidence": null
+},
+{
+"text": " reads",
+"startMs": 32423,
+"endMs": 32763,
+"timestampMs": 32593,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 32763,
+"endMs": 32903,
+"timestampMs": 32833,
+"confidence": null
+},
+{
+"text": " as",
+"startMs": 32903,
+"endMs": 33063,
+"timestampMs": 32983,
+"confidence": null
+},
+{
+"text": " depth.",
+"startMs": 33063,
+"endMs": 33343,
+"timestampMs": 33203,
+"confidence": null
+},
+{
+"text": " GameSpot",
+"startMs": 34070,
+"endMs": 34810,
+"timestampMs": 34440,
+"confidence": null
+},
+{
+"text": " noticed",
+"startMs": 34810,
+"endMs": 35150,
+"timestampMs": 34980,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 35150,
+"endMs": 35430,
+"timestampMs": 35290,
+"confidence": null
+},
+{
+"text": " flat",
+"startMs": 35430,
+"endMs": 35730,
+"timestampMs": 35580,
+"confidence": null
+},
+{
+"text": " backgrounds",
+"startMs": 35730,
+"endMs": 36270,
+"timestampMs": 36000,
+"confidence": null
+},
+{
+"text": " in",
+"startMs": 36270,
+"endMs": 36530,
+"timestampMs": 36400,
+"confidence": null
+},
+{
+"text": " 1998,",
+"startMs": 36530,
+"endMs": 37210,
+"timestampMs": 36870,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 37210,
+"endMs": 37650,
+"timestampMs": 37430,
+"confidence": null
+},
+{
+"text": " still",
+"startMs": 37650,
+"endMs": 37970,
+"timestampMs": 37810,
+"confidence": null
+},
+{
+"text": " gave",
+"startMs": 37970,
+"endMs": 38210,
+"timestampMs": 38090,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 38210,
+"endMs": 38370,
+"timestampMs": 38290,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 38370,
+"endMs": 38510,
+"timestampMs": 38440,
+"confidence": null
+},
+{
+"text": " 9.9.",
+"startMs": 38510,
+"endMs": 39370,
+"timestampMs": 38940,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 39810,
+"endMs": 40030,
+"timestampMs": 39920,
+"confidence": null
+},
+{
+"text": " polygons",
+"startMs": 40030,
+"endMs": 40550,
+"timestampMs": 40290,
+"confidence": null
+},
+{
+"text": " went",
+"startMs": 40550,
+"endMs": 40810,
+"timestampMs": 40680,
+"confidence": null
+},
+{
+"text": " where",
+"startMs": 40810,
+"endMs": 41010,
+"timestampMs": 40910,
+"confidence": null
+},
+{
+"text": " your",
+"startMs": 41010,
+"endMs": 41150,
+"timestampMs": 41080,
+"confidence": null
+},
+{
+"text": " eyes",
+"startMs": 41150,
+"endMs": 41490,
+"timestampMs": 41320,
+"confidence": null
+},
+{
+"text": " were:",
+"startMs": 41490,
+"endMs": 41790,
+"timestampMs": 41640,
+"confidence": null
+},
+{
+"text": " on",
+"startMs": 41790,
+"endMs": 42110,
+"timestampMs": 41950,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 42110,
+"endMs": 42250,
+"timestampMs": 42180,
+"confidence": null
+},
+{
+"text": " fighters.",
+"startMs": 42250,
+"endMs": 42590,
+"timestampMs": 42420,
+"confidence": null
+},
+{
+"text": " And",
+"startMs": 43377,
+"endMs": 43597,
+"timestampMs": 43487,
+"confidence": null
+},
+{
+"text": " once",
+"startMs": 43597,
+"endMs": 43837,
+"timestampMs": 43717,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 43837,
+"endMs": 43997,
+"timestampMs": 43917,
+"confidence": null
+},
+{
+"text": " see",
+"startMs": 43997,
+"endMs": 44157,
+"timestampMs": 44077,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 44157,
+"endMs": 44297,
+"timestampMs": 44227,
+"confidence": null
+},
+{
+"text": " painting,",
+"startMs": 44297,
+"endMs": 44677,
+"timestampMs": 44487,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 45177,
+"endMs": 45277,
+"timestampMs": 45227,
+"confidence": null
+},
+{
+"text": " can't",
+"startMs": 45277,
+"endMs": 45677,
+"timestampMs": 45477,
+"confidence": null
+},
+{
+"text": " unsee",
+"startMs": 45677,
+"endMs": 46117,
+"timestampMs": 45897,
+"confidence": null
+},
+{
+"text": " it.",
+"startMs": 46117,
+"endMs": 46317,
+"timestampMs": 46217,
+"confidence": null
+}
+],
+"tones": [
+"k",
+"n",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"n",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"n",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"",
+"",
+"n",
+"",
+"",
+"",
+"",
+"",
+"n",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+""
+]
 },
 "s3": {
 "title": "Why Tekken 3 Had a Volleyball Mode",
-"total": 2878,
+"total": 2497,
 "beats": [
 {
 "id": "s3-01",
 "mood": "excited",
-"dur": 325,
+"dur": 251,
 "voAt": 7,
-"voDur": 300,
+"voDur": 225,
 "caption": true,
 "shots": [
 {
@@ -821,13 +2633,13 @@
 ],
 "w": 1.2,
 "from": 0,
-"dur": 177,
+"dur": 137,
 "src": 0
 },
 {
 "k": "g",
 "id": "G24",
-"from": 177,
+"from": 137,
 "crop": [
 0,
 0.1,
@@ -835,7 +2647,7 @@
 0.86
 ],
 "w": 1,
-"dur": 148,
+"dur": 114,
 "src": 27.0,
 "srcFrom": 27.0
 }
@@ -845,15 +2657,15 @@
 {
 "id": "s3-02",
 "mood": "neutral",
-"dur": 520,
-"voAt": 335,
-"voDur": 493,
+"dur": 419,
+"voAt": 260,
+"voDur": 392,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G08",
-"from": 325,
+"from": 251,
 "w": 0.7,
 "box": [
 0.5,
@@ -862,24 +2674,24 @@
 0.08
 ],
 "chip": "PlayStation only",
-"dur": 140,
+"dur": 112,
 "src": 2.2,
 "srcFrom": 2.2
 },
 {
 "k": "g",
 "id": "G24",
-"from": 465,
+"from": 363,
 "w": 0.7,
 "chip": "Ball select",
-"dur": 140,
+"dur": 113,
 "src": 0.3,
 "srcFrom": 0.3
 },
 {
 "k": "g",
 "id": "G24",
-"from": 605,
+"from": 476,
 "crop": [
 0,
 0.1,
@@ -887,25 +2699,25 @@
 0.86
 ],
 "w": 1.2,
-"dur": 240,
-"src": 17.0,
-"srcFrom": 17.0
+"dur": 194,
+"src": 19.5,
+"srcFrom": 19.5
 }
 ],
-"from": 325
+"from": 251
 },
 {
 "id": "s3-03",
 "mood": "excited",
-"dur": 264,
-"voAt": 855,
-"voDur": 236,
+"dur": 171,
+"voAt": 679,
+"voDur": 144,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 845,
+"from": 670,
 "w": 1,
 "box": [
 0.5,
@@ -919,25 +2731,25 @@
 "cy": 0.72
 },
 "chip": "Iron ball \u00b7 100% damage",
-"dur": 264,
+"dur": 171,
 "src": 4.4,
 "srcFrom": 4.4
 }
 ],
-"from": 845
+"from": 670
 },
 {
 "id": "s3-04",
 "mood": "neutral",
-"dur": 263,
-"voAt": 1118,
-"voDur": 236,
+"dur": 320,
+"voAt": 851,
+"voDur": 292,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 1109,
+"from": 841,
 "crop": [
 0,
 0.1,
@@ -945,19 +2757,19 @@
 0.86
 ],
 "w": 1,
-"dur": 263,
+"dur": 320,
 "src": 20.5,
 "srcFrom": 20.5
 }
 ],
-"from": 1109
+"from": 841
 },
 {
 "id": "s3-05",
 "mood": "quote",
-"dur": 135,
-"voAt": 1382,
-"voDur": 107,
+"dur": 130,
+"voAt": 1171,
+"voDur": 103,
 "caption": false,
 "shots": [
 {
@@ -966,25 +2778,25 @@
 "hi": "my fault.",
 "who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
 "w": 1,
-"from": 1372,
-"dur": 135,
+"from": 1161,
+"dur": 130,
 "src": 0
 }
 ],
-"from": 1372
+"from": 1161
 },
 {
 "id": "s3-06",
 "mood": "neutral",
-"dur": 414,
-"voAt": 1517,
-"voDur": 386,
+"dur": 348,
+"voAt": 1301,
+"voDur": 320,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G01",
-"from": 1507,
+"from": 1291,
 "w": 1,
 "chip": "Air combo",
 "punch": {
@@ -992,14 +2804,14 @@
 "cx": 0.55,
 "cy": 0.45
 },
-"dur": 207,
+"dur": 174,
 "src": 2.3,
 "srcFrom": 2.3
 },
 {
 "k": "g",
 "id": "G24",
-"from": 1714,
+"from": 1465,
 "crop": [
 0,
 0.1,
@@ -1007,32 +2819,32 @@
 0.86
 ],
 "w": 1,
-"dur": 207,
+"dur": 174,
 "src": 23.5,
 "srcFrom": 23.5
 }
 ],
-"from": 1507
+"from": 1291
 },
 {
 "id": "s3-07",
 "mood": "excited",
-"dur": 563,
-"voAt": 1930,
-"voDur": 536,
+"dur": 459,
+"voAt": 1649,
+"voDur": 431,
 "caption": true,
 "shots": [
 {
 "k": "steps",
 "w": 1.1,
-"from": 1921,
-"dur": 295,
+"from": 1639,
+"dur": 240,
 "src": 0
 },
 {
 "k": "g",
 "id": "G24",
-"from": 2216,
+"from": 1879,
 "crop": [
 0,
 0.1,
@@ -1040,25 +2852,25 @@
 0.86
 ],
 "w": 1,
-"dur": 268,
+"dur": 219,
 "src": 26.5,
 "srcFrom": 26.5
 }
 ],
-"from": 1921
+"from": 1639
 },
 {
 "id": "s3-08",
 "mood": "nostalgic",
-"dur": 394,
-"voAt": 2494,
-"voDur": 343,
+"dur": 399,
+"voAt": 2107,
+"voDur": 348,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 2484,
+"from": 2098,
 "crop": [
 0,
 0.1,
@@ -1066,14 +2878,14 @@
 0.86
 ],
 "w": 0.8,
-"dur": 186,
+"dur": 188,
 "src": 30.0,
 "srcFrom": 30.0
 },
 {
 "k": "g",
 "id": "G08",
-"from": 2670,
+"from": 2286,
 "w": 0.5,
 "box": [
 0.5,
@@ -1081,21 +2893,21 @@
 0.6,
 0.08
 ],
-"dur": 115,
+"dur": 117,
 "src": 2.2,
 "srcFrom": 2.2
 },
 {
 "k": "g",
 "id": "G01",
-"from": 2785,
+"from": 2403,
 "w": 0.4,
-"dur": 93,
+"dur": 94,
 "src": 8.0,
 "srcFrom": 8.0
 }
 ],
-"from": 2484
+"from": 2098
 }
 ],
 "sfx": [
@@ -1105,134 +2917,1080 @@
 "gain": 0.34
 },
 {
-"at": 35,
+"at": 27,
 "name": "impact",
 "gain": 0.22
 },
 {
-"at": 70,
+"at": 54,
 "name": "impact",
 "gain": 0.22
 },
 {
-"at": 106,
+"at": 82,
 "name": "impact",
 "gain": 0.22
 },
 {
-"at": 141,
+"at": 109,
 "name": "impact",
 "gain": 0.22
 },
 {
-"at": 177,
+"at": 137,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 325,
+"at": 251,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 333,
+"at": 259,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 465,
+"at": 363,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 473,
+"at": 371,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 605,
+"at": 476,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 845,
+"at": 670,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 853,
+"at": 678,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1109,
+"at": 841,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1372,
+"at": 1161,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1372,
+"at": 1161,
 "name": "sub",
 "gain": 0.35
 },
 {
-"at": 1507,
+"at": 1291,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1515,
+"at": 1299,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1714,
+"at": 1465,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1921,
+"at": 1639,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2216,
+"at": 1879,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2484,
+"at": 2098,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2670,
+"at": 2286,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2785,
+"at": 2403,
 "name": "swish",
 "gain": 0.16
 }
 ],
-"captions": [],
-"tones": []
+"captions": [
+{
+"text": "Why",
+"startMs": 120,
+"endMs": 320,
+"timestampMs": 220,
+"confidence": null
+},
+{
+"text": " did",
+"startMs": 320,
+"endMs": 420,
+"timestampMs": 370,
+"confidence": null
+},
+{
+"text": " one",
+"startMs": 420,
+"endMs": 600,
+"timestampMs": 510,
+"confidence": null
+},
+{
+"text": " of",
+"startMs": 600,
+"endMs": 700,
+"timestampMs": 650,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 700,
+"endMs": 800,
+"timestampMs": 750,
+"confidence": null
+},
+{
+"text": " greatest",
+"startMs": 800,
+"endMs": 1100,
+"timestampMs": 950,
+"confidence": null
+},
+{
+"text": " fighting",
+"startMs": 1100,
+"endMs": 1460,
+"timestampMs": 1280,
+"confidence": null
+},
+{
+"text": " games",
+"startMs": 1460,
+"endMs": 1860,
+"timestampMs": 1660,
+"confidence": null
+},
+{
+"text": " ever",
+"startMs": 1860,
+"endMs": 2180,
+"timestampMs": 2020,
+"confidence": null
+},
+{
+"text": " made",
+"startMs": 2180,
+"endMs": 2560,
+"timestampMs": 2370,
+"confidence": null
+},
+{
+"text": " have",
+"startMs": 2560,
+"endMs": 2780,
+"timestampMs": 2670,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 2780,
+"endMs": 2900,
+"timestampMs": 2840,
+"confidence": null
+},
+{
+"text": " volleyball",
+"startMs": 2900,
+"endMs": 3320,
+"timestampMs": 3110,
+"confidence": null
+},
+{
+"text": " mode?",
+"startMs": 3320,
+"endMs": 3660,
+"timestampMs": 3490,
+"confidence": null
+},
+{
+"text": " On",
+"startMs": 4337,
+"endMs": 4497,
+"timestampMs": 4417,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 4497,
+"endMs": 4597,
+"timestampMs": 4547,
+"confidence": null
+},
+{
+"text": " PlayStation,",
+"startMs": 4597,
+"endMs": 5017,
+"timestampMs": 4807,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 5437,
+"endMs": 5697,
+"timestampMs": 5567,
+"confidence": null
+},
+{
+"text": " 3",
+"startMs": 5697,
+"endMs": 5957,
+"timestampMs": 5827,
+"confidence": null
+},
+{
+"text": " came",
+"startMs": 5957,
+"endMs": 6277,
+"timestampMs": 6117,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 6277,
+"endMs": 6497,
+"timestampMs": 6387,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 6497,
+"endMs": 6877,
+"timestampMs": 6687,
+"confidence": null
+},
+{
+"text": " Ball:",
+"startMs": 6877,
+"endMs": 7077,
+"timestampMs": 6977,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 7337,
+"endMs": 7377,
+"timestampMs": 7357,
+"confidence": null
+},
+{
+"text": " beach,",
+"startMs": 7377,
+"endMs": 7617,
+"timestampMs": 7497,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 7957,
+"endMs": 7977,
+"timestampMs": 7967,
+"confidence": null
+},
+{
+"text": " ball,",
+"startMs": 7977,
+"endMs": 8277,
+"timestampMs": 8127,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 8477,
+"endMs": 8517,
+"timestampMs": 8497,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 8517,
+"endMs": 8677,
+"timestampMs": 8597,
+"confidence": null
+},
+{
+"text": " same",
+"startMs": 8677,
+"endMs": 8897,
+"timestampMs": 8787,
+"confidence": null
+},
+{
+"text": " moves",
+"startMs": 8897,
+"endMs": 9317,
+"timestampMs": 9107,
+"confidence": null
+},
+{
+"text": " you'd",
+"startMs": 9317,
+"endMs": 9577,
+"timestampMs": 9447,
+"confidence": null
+},
+{
+"text": " use",
+"startMs": 9577,
+"endMs": 9817,
+"timestampMs": 9697,
+"confidence": null
+},
+{
+"text": " in",
+"startMs": 9817,
+"endMs": 9997,
+"timestampMs": 9907,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 9997,
+"endMs": 10097,
+"timestampMs": 10047,
+"confidence": null
+},
+{
+"text": " real",
+"startMs": 10097,
+"endMs": 10297,
+"timestampMs": 10197,
+"confidence": null
+},
+{
+"text": " fight.",
+"startMs": 10297,
+"endMs": 10657,
+"timestampMs": 10477,
+"confidence": null
+},
+{
+"text": " You",
+"startMs": 11323,
+"endMs": 11443,
+"timestampMs": 11383,
+"confidence": null
+},
+{
+"text": " could",
+"startMs": 11443,
+"endMs": 11563,
+"timestampMs": 11503,
+"confidence": null
+},
+{
+"text": " even",
+"startMs": 11563,
+"endMs": 11743,
+"timestampMs": 11653,
+"confidence": null
+},
+{
+"text": " swap",
+"startMs": 11743,
+"endMs": 12023,
+"timestampMs": 11883,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 12023,
+"endMs": 12183,
+"timestampMs": 12103,
+"confidence": null
+},
+{
+"text": " beach",
+"startMs": 12183,
+"endMs": 12383,
+"timestampMs": 12283,
+"confidence": null
+},
+{
+"text": " ball",
+"startMs": 12383,
+"endMs": 12643,
+"timestampMs": 12513,
+"confidence": null
+},
+{
+"text": " for",
+"startMs": 12643,
+"endMs": 12883,
+"timestampMs": 12763,
+"confidence": null
+},
+{
+"text": " an",
+"startMs": 12883,
+"endMs": 12983,
+"timestampMs": 12933,
+"confidence": null
+},
+{
+"text": " iron",
+"startMs": 12983,
+"endMs": 13283,
+"timestampMs": 13133,
+"confidence": null
+},
+{
+"text": " one.",
+"startMs": 13283,
+"endMs": 13563,
+"timestampMs": 13423,
+"confidence": null
+},
+{
+"text": " So",
+"startMs": 14180,
+"endMs": 14460,
+"timestampMs": 14320,
+"confidence": null
+},
+{
+"text": " whose",
+"startMs": 14460,
+"endMs": 14820,
+"timestampMs": 14640,
+"confidence": null
+},
+{
+"text": " idea",
+"startMs": 14820,
+"endMs": 15220,
+"timestampMs": 15020,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 15220,
+"endMs": 15480,
+"timestampMs": 15350,
+"confidence": null
+},
+{
+"text": " this?",
+"startMs": 15480,
+"endMs": 16020,
+"timestampMs": 15750,
+"confidence": null
+},
+{
+"text": " Katsuhiro",
+"startMs": 16660,
+"endMs": 17100,
+"timestampMs": 16880,
+"confidence": null
+},
+{
+"text": " Harada",
+"startMs": 17100,
+"endMs": 17540,
+"timestampMs": 17320,
+"confidence": null
+},
+{
+"text": " told",
+"startMs": 17540,
+"endMs": 17800,
+"timestampMs": 17670,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 17800,
+"endMs": 17980,
+"timestampMs": 17890,
+"confidence": null
+},
+{
+"text": " PlayStation",
+"startMs": 17980,
+"endMs": 18340,
+"timestampMs": 18160,
+"confidence": null
+},
+{
+"text": " Blog.",
+"startMs": 18340,
+"endMs": 18780,
+"timestampMs": 18560,
+"confidence": null
+},
+{
+"text": " He",
+"startMs": 21682,
+"endMs": 21962,
+"timestampMs": 21822,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 21962,
+"endMs": 22222,
+"timestampMs": 22092,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 22222,
+"endMs": 22362,
+"timestampMs": 22292,
+"confidence": null
+},
+{
+"text": " programmer",
+"startMs": 22362,
+"endMs": 22762,
+"timestampMs": 22562,
+"confidence": null
+},
+{
+"text": " were",
+"startMs": 22762,
+"endMs": 23202,
+"timestampMs": 22982,
+"confidence": null
+},
+{
+"text": " trying",
+"startMs": 23202,
+"endMs": 23502,
+"timestampMs": 23352,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 23502,
+"endMs": 23682,
+"timestampMs": 23592,
+"confidence": null
+},
+{
+"text": " build",
+"startMs": 23682,
+"endMs": 23882,
+"timestampMs": 23782,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 23882,
+"endMs": 24062,
+"timestampMs": 23972,
+"confidence": null
+},
+{
+"text": " mode",
+"startMs": 24062,
+"endMs": 24322,
+"timestampMs": 24192,
+"confidence": null
+},
+{
+"text": " for",
+"startMs": 24322,
+"endMs": 24582,
+"timestampMs": 24452,
+"confidence": null
+},
+{
+"text": " learning",
+"startMs": 24582,
+"endMs": 24862,
+"timestampMs": 24722,
+"confidence": null
+},
+{
+"text": " air",
+"startMs": 24862,
+"endMs": 25162,
+"timestampMs": 25012,
+"confidence": null
+},
+{
+"text": " combos,",
+"startMs": 25162,
+"endMs": 25642,
+"timestampMs": 25402,
+"confidence": null
+},
+{
+"text": " using",
+"startMs": 25642,
+"endMs": 26222,
+"timestampMs": 25932,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 26222,
+"endMs": 26382,
+"timestampMs": 26302,
+"confidence": null
+},
+{
+"text": " beach",
+"startMs": 26382,
+"endMs": 26542,
+"timestampMs": 26462,
+"confidence": null
+},
+{
+"text": " ball.",
+"startMs": 26542,
+"endMs": 26822,
+"timestampMs": 26682,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 27476,
+"endMs": 27636,
+"timestampMs": 27556,
+"confidence": null
+},
+{
+"text": " didn't",
+"startMs": 27636,
+"endMs": 27936,
+"timestampMs": 27786,
+"confidence": null
+},
+{
+"text": " work",
+"startMs": 27936,
+"endMs": 28056,
+"timestampMs": 27996,
+"confidence": null
+},
+{
+"text": " as",
+"startMs": 28056,
+"endMs": 28216,
+"timestampMs": 28136,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 28216,
+"endMs": 28356,
+"timestampMs": 28286,
+"confidence": null
+},
+{
+"text": " lesson.",
+"startMs": 28356,
+"endMs": 28596,
+"timestampMs": 28476,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 29156,
+"endMs": 29296,
+"timestampMs": 29226,
+"confidence": null
+},
+{
+"text": " turned",
+"startMs": 29296,
+"endMs": 29496,
+"timestampMs": 29396,
+"confidence": null
+},
+{
+"text": " into",
+"startMs": 29496,
+"endMs": 29756,
+"timestampMs": 29626,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 29756,
+"endMs": 29916,
+"timestampMs": 29836,
+"confidence": null
+},
+{
+"text": " fighting",
+"startMs": 29916,
+"endMs": 30196,
+"timestampMs": 30056,
+"confidence": null
+},
+{
+"text": " game",
+"startMs": 30196,
+"endMs": 30536,
+"timestampMs": 30366,
+"confidence": null
+},
+{
+"text": " played",
+"startMs": 30536,
+"endMs": 30756,
+"timestampMs": 30646,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 30756,
+"endMs": 30936,
+"timestampMs": 30846,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 30936,
+"endMs": 31076,
+"timestampMs": 31006,
+"confidence": null
+},
+{
+"text": " beach",
+"startMs": 31076,
+"endMs": 31336,
+"timestampMs": 31206,
+"confidence": null
+},
+{
+"text": " ball,",
+"startMs": 31336,
+"endMs": 31636,
+"timestampMs": 31486,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 31636,
+"endMs": 31936,
+"timestampMs": 31786,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 31936,
+"endMs": 32076,
+"timestampMs": 32006,
+"confidence": null
+},
+{
+"text": " Harada's",
+"startMs": 32076,
+"endMs": 32596,
+"timestampMs": 32336,
+"confidence": null
+},
+{
+"text": " surprise,",
+"startMs": 32596,
+"endMs": 32956,
+"timestampMs": 32776,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 33316,
+"endMs": 33376,
+"timestampMs": 33346,
+"confidence": null
+},
+{
+"text": " became",
+"startMs": 33376,
+"endMs": 33636,
+"timestampMs": 33506,
+"confidence": null
+},
+{
+"text": " really",
+"startMs": 33636,
+"endMs": 33976,
+"timestampMs": 33806,
+"confidence": null
+},
+{
+"text": " popular.",
+"startMs": 33976,
+"endMs": 34396,
+"timestampMs": 34186,
+"confidence": null
+},
+{
+"text": " A",
+"startMs": 35123,
+"endMs": 35263,
+"timestampMs": 35193,
+"confidence": null
+},
+{
+"text": " failed",
+"startMs": 35263,
+"endMs": 35583,
+"timestampMs": 35423,
+"confidence": null
+},
+{
+"text": " tutorial",
+"startMs": 35583,
+"endMs": 36103,
+"timestampMs": 35843,
+"confidence": null
+},
+{
+"text": " that",
+"startMs": 36103,
+"endMs": 36343,
+"timestampMs": 36223,
+"confidence": null
+},
+{
+"text": " players",
+"startMs": 36343,
+"endMs": 36643,
+"timestampMs": 36493,
+"confidence": null
+},
+{
+"text": " loved",
+"startMs": 36643,
+"endMs": 37103,
+"timestampMs": 36873,
+"confidence": null
+},
+{
+"text": " anyway.",
+"startMs": 37103,
+"endMs": 37623,
+"timestampMs": 37363,
+"confidence": null
+},
+{
+"text": " That's",
+"startMs": 38363,
+"endMs": 38603,
+"timestampMs": 38483,
+"confidence": null
+},
+{
+"text": " why",
+"startMs": 38603,
+"endMs": 38843,
+"timestampMs": 38723,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 38843,
+"endMs": 39043,
+"timestampMs": 38943,
+"confidence": null
+},
+{
+"text": " fighting",
+"startMs": 39043,
+"endMs": 39223,
+"timestampMs": 39133,
+"confidence": null
+},
+{
+"text": " game",
+"startMs": 39223,
+"endMs": 39603,
+"timestampMs": 39413,
+"confidence": null
+},
+{
+"text": " has",
+"startMs": 39603,
+"endMs": 39843,
+"timestampMs": 39723,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 39843,
+"endMs": 40003,
+"timestampMs": 39923,
+"confidence": null
+},
+{
+"text": " volleyball",
+"startMs": 40003,
+"endMs": 40383,
+"timestampMs": 40193,
+"confidence": null
+},
+{
+"text": " mode.",
+"startMs": 40383,
+"endMs": 40743,
+"timestampMs": 40563,
+"confidence": null
+}
+],
+"tones": [
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"k",
+"k",
+"n",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k"
+]
 },
 "s4": {
 "title": "The PS1 Version Had More Than the Arcade",
-"total": 2990,
+"total": 3113,
 "beats": [
 {
 "id": "s4-01",
 "mood": "excited",
-"dur": 239,
+"dur": 232,
 "voAt": 7,
-"voDur": 214,
+"voDur": 206,
 "caption": true,
 "shots": [
 {
@@ -1245,25 +4003,25 @@
 "lb": "PlayStation",
 "w": 1,
 "from": 0,
-"dur": 126,
+"dur": 122,
 "src": 0,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G23",
-"from": 126,
+"from": 122,
 "w": 0.45,
-"dur": 57,
+"dur": 55,
 "src": 4,
 "srcFrom": 4
 },
 {
 "k": "g",
 "id": "G26",
-"from": 183,
+"from": 177,
 "w": 0.45,
-"dur": 56,
+"dur": 55,
 "src": 5,
 "srcFrom": 5
 }
@@ -1273,9 +4031,9 @@
 {
 "id": "s4-02",
 "mood": "neutral",
-"dur": 306,
-"voAt": 249,
-"voDur": 278,
+"dur": 379,
+"voAt": 241,
+"voDur": 352,
 "caption": true,
 "shots": [
 {
@@ -1294,8 +4052,8 @@
 ],
 "s": 1.6,
 "w": 1,
-"from": 239,
-"dur": 153,
+"from": 232,
+"dur": 190,
 "src": 0,
 "srcFrom": 3.5
 },
@@ -1315,26 +4073,26 @@
 ],
 "s": 1.45,
 "w": 1,
-"from": 392,
-"dur": 153,
+"from": 422,
+"dur": 189,
 "src": 0,
 "srcFrom": 2
 }
 ],
-"from": 239
+"from": 232
 },
 {
 "id": "s4-03",
 "mood": "excited",
-"dur": 264,
-"voAt": 555,
-"voDur": 236,
+"dur": 253,
+"voAt": 621,
+"voDur": 225,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G08",
-"from": 545,
+"from": 611,
 "w": 1,
 "box": [
 0.5,
@@ -1343,55 +4101,55 @@
 0.1
 ],
 "chip": "Not in the arcade",
-"dur": 264,
-"src": 2.2,
-"srcFrom": 2.2
+"dur": 253,
+"src": 0.0,
+"srcFrom": 0.0
 }
 ],
-"from": 545
+"from": 611
 },
 {
 "id": "s4-04",
 "mood": "neutral",
-"dur": 306,
-"voAt": 818,
-"voDur": 278,
+"dur": 358,
+"voAt": 874,
+"voDur": 331,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G23",
-"from": 809,
+"from": 864,
 "w": 1,
 "chip": "Tekken Force",
-"dur": 153,
+"dur": 179,
 "src": 2,
 "srcFrom": 2
 },
 {
 "k": "g",
 "id": "G23",
-"from": 962,
+"from": 1043,
 "w": 1,
-"dur": 153,
+"dur": 179,
 "src": 11,
 "srcFrom": 11
 }
 ],
-"from": 809
+"from": 864
 },
 {
 "id": "s4-05",
 "mood": "neutral",
-"dur": 327,
-"voAt": 1124,
-"voDur": 300,
+"dur": 289,
+"voAt": 1232,
+"voDur": 261,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 1115,
+"from": 1222,
 "crop": [
 0,
 0.1,
@@ -1400,66 +4158,66 @@
 ],
 "w": 1,
 "chip": "Tekken Ball",
-"dur": 327,
-"src": 17.0,
-"srcFrom": 17.0
+"dur": 289,
+"src": 19.5,
+"srcFrom": 19.5
 }
 ],
-"from": 1115
+"from": 1222
 },
 {
 "id": "s4-06",
 "mood": "excited",
-"dur": 521,
-"voAt": 1452,
-"voDur": 493,
+"dur": 546,
+"voAt": 1521,
+"voDur": 518,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G29",
-"from": 1442,
+"from": 1511,
 "w": 0.8,
 "chip": "Unlocked",
-"dur": 190,
+"dur": 198,
 "src": 1,
 "srcFrom": 1
 },
 {
 "k": "g",
 "id": "G26",
-"from": 1632,
+"from": 1709,
 "w": 1.4,
 "chip": "Dr. Bosconovitch",
-"dur": 331,
+"dur": 348,
 "src": 2,
 "srcFrom": 2
 }
 ],
-"from": 1442
+"from": 1511
 },
 {
 "id": "s4-07",
 "mood": "neutral",
-"dur": 477,
-"voAt": 1972,
-"voDur": 450,
+"dur": 446,
+"voAt": 2067,
+"voDur": 419,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G28",
-"from": 1963,
+"from": 2057,
 "w": 1,
 "chip": "CG endings",
-"dur": 217,
-"src": 4,
-"srcFrom": 4
+"dur": 203,
+"src": 10,
+"srcFrom": 10
 },
 {
 "k": "g",
 "id": "G34",
-"from": 2180,
+"from": 2260,
 "w": 0.6,
 "box": [
 0.5,
@@ -1468,46 +4226,45 @@
 0.09
 ],
 "chip": "Practice Mode",
-"dur": 130,
+"dur": 121,
 "src": 0.2,
 "srcFrom": 0.2
 },
 {
 "k": "g",
 "id": "G28",
-"from": 2310,
+"from": 2381,
 "w": 0.6,
-"dur": 130,
-"src": 10,
-"srcFrom": 10
+"dur": 122,
+"src": 26,
+"srcFrom": 26
 }
 ],
-"from": 1963
+"from": 2057
 },
 {
 "id": "s4-08",
 "mood": "nostalgic",
-"dur": 550,
-"voAt": 2450,
-"voDur": 493,
+"dur": 610,
+"voAt": 2513,
+"voDur": 552,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G02",
-"from": 2440,
+"from": 2503,
 "w": 1,
-"dur": 239,
+"dur": 265,
 "src": 20,
 "srcFrom": 20
 },
 {
 "k": "g",
 "id": "G17",
-"from": 2679,
+"from": 2768,
 "w": 0.8,
-"txt": "A bigger game.",
-"dur": 192,
+"dur": 212,
 "src": 16,
 "srcFrom": 16
 },
@@ -1520,134 +4277,1160 @@
 "la": "Arcade",
 "lb": "PlayStation",
 "w": 0.5,
-"from": 2871,
-"dur": 119,
+"from": 2980,
+"dur": 133,
 "src": 0,
 "srcFrom": 0
 }
 ],
-"from": 2440
+"from": 2503
 }
 ],
 "sfx": [
 {
-"at": 126,
+"at": 122,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 183,
+"at": 177,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 239,
+"at": 232,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 392,
+"at": 422,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 545,
+"at": 611,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 553,
+"at": 619,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 809,
+"at": 864,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 817,
+"at": 872,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 962,
+"at": 1043,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1115,
+"at": 1222,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1123,
+"at": 1230,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1442,
+"at": 1511,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1450,
+"at": 1519,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1632,
+"at": 1709,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1640,
+"at": 1717,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 1963,
+"at": 2057,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 1971,
+"at": 2065,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 2180,
+"at": 2260,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2188,
+"at": 2268,
 "name": "blip",
 "gain": 0.1
 },
 {
-"at": 2310,
+"at": 2381,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2440,
+"at": 2503,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2679,
+"at": 2768,
 "name": "swish",
 "gain": 0.16
 },
 {
-"at": 2871,
+"at": 2980,
 "name": "swish",
 "gain": 0.16
 }
 ],
-"captions": [],
-"tones": []
+"captions": [
+{
+"text": "The",
+"startMs": 120,
+"endMs": 240,
+"timestampMs": 180,
+"confidence": null
+},
+{
+"text": " weaker",
+"startMs": 240,
+"endMs": 520,
+"timestampMs": 380,
+"confidence": null
+},
+{
+"text": " version",
+"startMs": 520,
+"endMs": 860,
+"timestampMs": 690,
+"confidence": null
+},
+{
+"text": " of",
+"startMs": 860,
+"endMs": 1020,
+"timestampMs": 940,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 1020,
+"endMs": 1340,
+"timestampMs": 1180,
+"confidence": null
+},
+{
+"text": " 3",
+"startMs": 1340,
+"endMs": 1600,
+"timestampMs": 1470,
+"confidence": null
+},
+{
+"text": " actually",
+"startMs": 1600,
+"endMs": 2180,
+"timestampMs": 1890,
+"confidence": null
+},
+{
+"text": " gave",
+"startMs": 2180,
+"endMs": 2540,
+"timestampMs": 2360,
+"confidence": null
+},
+{
+"text": " players",
+"startMs": 2540,
+"endMs": 2940,
+"timestampMs": 2740,
+"confidence": null
+},
+{
+"text": " more.",
+"startMs": 2940,
+"endMs": 3420,
+"timestampMs": 3180,
+"confidence": null
+},
+{
+"text": " On",
+"startMs": 4020,
+"endMs": 4220,
+"timestampMs": 4120,
+"confidence": null
+},
+{
+"text": " paper,",
+"startMs": 4220,
+"endMs": 4560,
+"timestampMs": 4390,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 4960,
+"endMs": 5000,
+"timestampMs": 4980,
+"confidence": null
+},
+{
+"text": " PlayStation",
+"startMs": 5000,
+"endMs": 5400,
+"timestampMs": 5200,
+"confidence": null
+},
+{
+"text": " port",
+"startMs": 5400,
+"endMs": 5860,
+"timestampMs": 5630,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 5860,
+"endMs": 6100,
+"timestampMs": 5980,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 6100,
+"endMs": 6300,
+"timestampMs": 6200,
+"confidence": null
+},
+{
+"text": " downgrade:",
+"startMs": 6300,
+"endMs": 6920,
+"timestampMs": 6610,
+"confidence": null
+},
+{
+"text": " flatter",
+"startMs": 7220,
+"endMs": 7500,
+"timestampMs": 7360,
+"confidence": null
+},
+{
+"text": " backgrounds",
+"startMs": 7500,
+"endMs": 8160,
+"timestampMs": 7830,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 8160,
+"endMs": 8520,
+"timestampMs": 8340,
+"confidence": null
+},
+{
+"text": " fewer",
+"startMs": 8520,
+"endMs": 8880,
+"timestampMs": 8700,
+"confidence": null
+},
+{
+"text": " polygons.",
+"startMs": 8880,
+"endMs": 9620,
+"timestampMs": 9250,
+"confidence": null
+},
+{
+"text": " But",
+"startMs": 10350,
+"endMs": 10530,
+"timestampMs": 10440,
+"confidence": null
+},
+{
+"text": " Namco",
+"startMs": 10530,
+"endMs": 11070,
+"timestampMs": 10800,
+"confidence": null
+},
+{
+"text": " filled",
+"startMs": 11070,
+"endMs": 11450,
+"timestampMs": 11260,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 11450,
+"endMs": 11650,
+"timestampMs": 11550,
+"confidence": null
+},
+{
+"text": " disc",
+"startMs": 11650,
+"endMs": 11890,
+"timestampMs": 11770,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 11890,
+"endMs": 12150,
+"timestampMs": 12020,
+"confidence": null
+},
+{
+"text": " things",
+"startMs": 12150,
+"endMs": 12430,
+"timestampMs": 12290,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 12430,
+"endMs": 12630,
+"timestampMs": 12530,
+"confidence": null
+},
+{
+"text": " arcade",
+"startMs": 12630,
+"endMs": 13010,
+"timestampMs": 12820,
+"confidence": null
+},
+{
+"text": " never",
+"startMs": 13010,
+"endMs": 13510,
+"timestampMs": 13260,
+"confidence": null
+},
+{
+"text": " had.",
+"startMs": 13510,
+"endMs": 13930,
+"timestampMs": 13720,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 14562,
+"endMs": 15002,
+"timestampMs": 14782,
+"confidence": null
+},
+{
+"text": " Force",
+"startMs": 15002,
+"endMs": 15262,
+"timestampMs": 15132,
+"confidence": null
+},
+{
+"text": " turned",
+"startMs": 15262,
+"endMs": 15662,
+"timestampMs": 15462,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 15662,
+"endMs": 15882,
+"timestampMs": 15772,
+"confidence": null
+},
+{
+"text": " fighting",
+"startMs": 15882,
+"endMs": 16202,
+"timestampMs": 16042,
+"confidence": null
+},
+{
+"text": " engine",
+"startMs": 16202,
+"endMs": 16522,
+"timestampMs": 16362,
+"confidence": null
+},
+{
+"text": " into",
+"startMs": 16522,
+"endMs": 16862,
+"timestampMs": 16692,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 16862,
+"endMs": 17062,
+"timestampMs": 16962,
+"confidence": null
+},
+{
+"text": " side-scrolling",
+"startMs": 17062,
+"endMs": 17962,
+"timestampMs": 17512,
+"confidence": null
+},
+{
+"text": " brawler,",
+"startMs": 17962,
+"endMs": 18442,
+"timestampMs": 18202,
+"confidence": null
+},
+{
+"text": " wave",
+"startMs": 18742,
+"endMs": 19122,
+"timestampMs": 18932,
+"confidence": null
+},
+{
+"text": " after",
+"startMs": 19122,
+"endMs": 19442,
+"timestampMs": 19282,
+"confidence": null
+},
+{
+"text": " wave.",
+"startMs": 19442,
+"endMs": 19902,
+"timestampMs": 19672,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 20531,
+"endMs": 20931,
+"timestampMs": 20731,
+"confidence": null
+},
+{
+"text": " Ball",
+"startMs": 20931,
+"endMs": 21191,
+"timestampMs": 21061,
+"confidence": null
+},
+{
+"text": " turned",
+"startMs": 21191,
+"endMs": 21531,
+"timestampMs": 21361,
+"confidence": null
+},
+{
+"text": " it",
+"startMs": 21531,
+"endMs": 21691,
+"timestampMs": 21611,
+"confidence": null
+},
+{
+"text": " into",
+"startMs": 21691,
+"endMs": 21951,
+"timestampMs": 21821,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 21951,
+"endMs": 22111,
+"timestampMs": 22031,
+"confidence": null
+},
+{
+"text": " beach",
+"startMs": 22111,
+"endMs": 22271,
+"timestampMs": 22191,
+"confidence": null
+},
+{
+"text": " ball",
+"startMs": 22271,
+"endMs": 22571,
+"timestampMs": 22421,
+"confidence": null
+},
+{
+"text": " game,",
+"startMs": 22571,
+"endMs": 22951,
+"timestampMs": 22761,
+"confidence": null
+},
+{
+"text": " played",
+"startMs": 23131,
+"endMs": 23411,
+"timestampMs": 23271,
+"confidence": null
+},
+{
+"text": " with",
+"startMs": 23411,
+"endMs": 23591,
+"timestampMs": 23501,
+"confidence": null
+},
+{
+"text": " real",
+"startMs": 23591,
+"endMs": 23871,
+"timestampMs": 23731,
+"confidence": null
+},
+{
+"text": " fighting",
+"startMs": 23871,
+"endMs": 24231,
+"timestampMs": 24051,
+"confidence": null
+},
+{
+"text": " moves.",
+"startMs": 24231,
+"endMs": 24551,
+"timestampMs": 24391,
+"confidence": null
+},
+{
+"text": " Clear",
+"startMs": 25342,
+"endMs": 25662,
+"timestampMs": 25502,
+"confidence": null
+},
+{
+"text": " Tekken",
+"startMs": 25662,
+"endMs": 26102,
+"timestampMs": 25882,
+"confidence": null
+},
+{
+"text": " Force",
+"startMs": 26102,
+"endMs": 26342,
+"timestampMs": 26222,
+"confidence": null
+},
+{
+"text": " enough",
+"startMs": 26342,
+"endMs": 26682,
+"timestampMs": 26512,
+"confidence": null
+},
+{
+"text": " times,",
+"startMs": 26682,
+"endMs": 27162,
+"timestampMs": 26922,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 27162,
+"endMs": 27562,
+"timestampMs": 27362,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 27562,
+"endMs": 27682,
+"timestampMs": 27622,
+"confidence": null
+},
+{
+"text": " could",
+"startMs": 27682,
+"endMs": 27842,
+"timestampMs": 27762,
+"confidence": null
+},
+{
+"text": " unlock",
+"startMs": 27842,
+"endMs": 28202,
+"timestampMs": 28022,
+"confidence": null
+},
+{
+"text": " Doctor",
+"startMs": 28202,
+"endMs": 28595,
+"timestampMs": 28398,
+"confidence": null
+},
+{
+"text": " Bosconovitch,",
+"startMs": 28595,
+"endMs": 29382,
+"timestampMs": 28988,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 29762,
+"endMs": 29942,
+"timestampMs": 29852,
+"confidence": null
+},
+{
+"text": " scientist",
+"startMs": 29942,
+"endMs": 30302,
+"timestampMs": 30122,
+"confidence": null
+},
+{
+"text": " who",
+"startMs": 30302,
+"endMs": 30682,
+"timestampMs": 30492,
+"confidence": null
+},
+{
+"text": " fights",
+"startMs": 30682,
+"endMs": 31002,
+"timestampMs": 30842,
+"confidence": null
+},
+{
+"text": " while",
+"startMs": 31002,
+"endMs": 31282,
+"timestampMs": 31142,
+"confidence": null
+},
+{
+"text": " stumbling,",
+"startMs": 31282,
+"endMs": 31842,
+"timestampMs": 31562,
+"confidence": null
+},
+{
+"text": " falling",
+"startMs": 32162,
+"endMs": 32482,
+"timestampMs": 32322,
+"confidence": null
+},
+{
+"text": " over",
+"startMs": 32482,
+"endMs": 32862,
+"timestampMs": 32672,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 32862,
+"endMs": 33062,
+"timestampMs": 32962,
+"confidence": null
+},
+{
+"text": " getting",
+"startMs": 33062,
+"endMs": 33242,
+"timestampMs": 33152,
+"confidence": null
+},
+{
+"text": " back",
+"startMs": 33242,
+"endMs": 33522,
+"timestampMs": 33382,
+"confidence": null
+},
+{
+"text": " up.",
+"startMs": 33522,
+"endMs": 33802,
+"timestampMs": 33662,
+"confidence": null
+},
+{
+"text": " Every",
+"startMs": 34442,
+"endMs": 34742,
+"timestampMs": 34592,
+"confidence": null
+},
+{
+"text": " fighter",
+"startMs": 34742,
+"endMs": 35162,
+"timestampMs": 34952,
+"confidence": null
+},
+{
+"text": " had",
+"startMs": 35162,
+"endMs": 35422,
+"timestampMs": 35292,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 35422,
+"endMs": 35602,
+"timestampMs": 35512,
+"confidence": null
+},
+{
+"text": " computer-generated",
+"startMs": 35602,
+"endMs": 36522,
+"timestampMs": 36062,
+"confidence": null
+},
+{
+"text": " ending",
+"startMs": 36522,
+"endMs": 36982,
+"timestampMs": 36752,
+"confidence": null
+},
+{
+"text": " to",
+"startMs": 36982,
+"endMs": 37262,
+"timestampMs": 37122,
+"confidence": null
+},
+{
+"text": " unlock,",
+"startMs": 37262,
+"endMs": 37582,
+"timestampMs": 37422,
+"confidence": null
+},
+{
+"text": " and",
+"startMs": 37902,
+"endMs": 38202,
+"timestampMs": 38052,
+"confidence": null
+},
+{
+"text": " Practice",
+"startMs": 38202,
+"endMs": 38602,
+"timestampMs": 38402,
+"confidence": null
+},
+{
+"text": " Mode",
+"startMs": 38602,
+"endMs": 38902,
+"timestampMs": 38752,
+"confidence": null
+},
+{
+"text": " let",
+"startMs": 38902,
+"endMs": 39102,
+"timestampMs": 39002,
+"confidence": null
+},
+{
+"text": " you",
+"startMs": 39102,
+"endMs": 39302,
+"timestampMs": 39202,
+"confidence": null
+},
+{
+"text": " learn",
+"startMs": 39302,
+"endMs": 39502,
+"timestampMs": 39402,
+"confidence": null
+},
+{
+"text": " the",
+"startMs": 39502,
+"endMs": 39702,
+"timestampMs": 39602,
+"confidence": null
+},
+{
+"text": " move",
+"startMs": 39702,
+"endMs": 39942,
+"timestampMs": 39822,
+"confidence": null
+},
+{
+"text": " lists",
+"startMs": 39942,
+"endMs": 40242,
+"timestampMs": 40092,
+"confidence": null
+},
+{
+"text": " at",
+"startMs": 40242,
+"endMs": 40542,
+"timestampMs": 40392,
+"confidence": null
+},
+{
+"text": " your",
+"startMs": 40542,
+"endMs": 40682,
+"timestampMs": 40612,
+"confidence": null
+},
+{
+"text": " own",
+"startMs": 40682,
+"endMs": 40842,
+"timestampMs": 40762,
+"confidence": null
+},
+{
+"text": " pace.",
+"startMs": 40842,
+"endMs": 41122,
+"timestampMs": 40982,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 41878,
+"endMs": 42058,
+"timestampMs": 41968,
+"confidence": null
+},
+{
+"text": " arcade",
+"startMs": 42058,
+"endMs": 42378,
+"timestampMs": 42218,
+"confidence": null
+},
+{
+"text": " wanted",
+"startMs": 42378,
+"endMs": 42738,
+"timestampMs": 42558,
+"confidence": null
+},
+{
+"text": " your",
+"startMs": 42738,
+"endMs": 42958,
+"timestampMs": 42848,
+"confidence": null
+},
+{
+"text": " next",
+"startMs": 42958,
+"endMs": 43198,
+"timestampMs": 43078,
+"confidence": null
+},
+{
+"text": " coin.",
+"startMs": 43198,
+"endMs": 43538,
+"timestampMs": 43368,
+"confidence": null
+},
+{
+"text": " The",
+"startMs": 44378,
+"endMs": 44438,
+"timestampMs": 44408,
+"confidence": null
+},
+{
+"text": " PlayStation",
+"startMs": 44438,
+"endMs": 44798,
+"timestampMs": 44618,
+"confidence": null
+},
+{
+"text": " wanted",
+"startMs": 44798,
+"endMs": 45318,
+"timestampMs": 45058,
+"confidence": null
+},
+{
+"text": " your",
+"startMs": 45318,
+"endMs": 45558,
+"timestampMs": 45438,
+"confidence": null
+},
+{
+"text": " whole",
+"startMs": 45558,
+"endMs": 45838,
+"timestampMs": 45698,
+"confidence": null
+},
+{
+"text": " weekend.",
+"startMs": 45838,
+"endMs": 46298,
+"timestampMs": 46068,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 47098,
+"endMs": 47298,
+"timestampMs": 47198,
+"confidence": null
+},
+{
+"text": " wasn't",
+"startMs": 47298,
+"endMs": 47658,
+"timestampMs": 47478,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 47658,
+"endMs": 47818,
+"timestampMs": 47738,
+"confidence": null
+},
+{
+"text": " smaller",
+"startMs": 47818,
+"endMs": 48218,
+"timestampMs": 48018,
+"confidence": null
+},
+{
+"text": " arcade",
+"startMs": 48218,
+"endMs": 48698,
+"timestampMs": 48458,
+"confidence": null
+},
+{
+"text": " game.",
+"startMs": 48698,
+"endMs": 49018,
+"timestampMs": 48858,
+"confidence": null
+},
+{
+"text": " It",
+"startMs": 49718,
+"endMs": 49878,
+"timestampMs": 49798,
+"confidence": null
+},
+{
+"text": " was",
+"startMs": 49878,
+"endMs": 50178,
+"timestampMs": 50028,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 50178,
+"endMs": 50478,
+"timestampMs": 50328,
+"confidence": null
+},
+{
+"text": " bigger",
+"startMs": 50478,
+"endMs": 50718,
+"timestampMs": 50598,
+"confidence": null
+},
+{
+"text": " one.",
+"startMs": 50718,
+"endMs": 50978,
+"timestampMs": 50848,
+"confidence": null
+}
+],
+"tones": [
+"",
+"",
+"",
+"",
+"k",
+"n",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"k",
+"k",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"k",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+"",
+"",
+"",
+"",
+"k",
+""
+]
 }
 },
 "beats": [
@@ -1890,33 +5673,33 @@
 {
 "id": "s1-07",
 "mood": "excited",
-"dur": 459,
+"dur": 411,
 "voAt": 2416,
-"voDur": 407,
+"voDur": 359,
 "caption": true,
 "shots": [
 {
 "k": "score",
 "w": 0.9,
 "from": 2406,
-"dur": 197,
+"dur": 176,
 "src": 0
 },
 {
 "k": "g",
 "id": "G02",
-"from": 2603,
+"from": 2582,
 "w": 0.7,
-"dur": 153,
+"dur": 137,
 "src": 12,
 "srcFrom": 12
 },
 {
 "k": "g",
 "id": "G01",
-"from": 2756,
+"from": 2719,
 "w": 0.5,
-"dur": 109,
+"dur": 98,
 "src": 8.0,
 "srcFrom": 8.0
 }
@@ -1926,9 +5709,9 @@
 {
 "id": "s2-01",
 "mood": "excited",
-"dur": 283,
+"dur": 277,
 "voAt": 7,
-"voDur": 257,
+"voDur": 251,
 "caption": true,
 "shots": [
 {
@@ -1948,14 +5731,14 @@
 0.34
 ],
 "chip": "Look behind the fighters",
-"dur": 177,
+"dur": 173,
 "src": 4.6,
 "srcFrom": 4.6
 },
 {
 "k": "g",
 "id": "G10",
-"from": 177,
+"from": 173,
 "w": 0.6,
 "box": [
 0.5,
@@ -1963,7 +5746,7 @@
 0.96,
 0.34
 ],
-"dur": 106,
+"dur": 104,
 "src": 6,
 "srcFrom": 6
 }
@@ -1973,15 +5756,15 @@
 {
 "id": "s2-02",
 "mood": "neutral",
-"dur": 391,
-"voAt": 292,
-"voDur": 364,
+"dur": 421,
+"voAt": 286,
+"voDur": 394,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G09",
-"from": 283,
+"from": 277,
 "w": 1,
 "chip": "Arcade \u00b7 real 3D scenery",
 "punch": {
@@ -1989,69 +5772,69 @@
 "cx": 0.5,
 "cy": 0.35
 },
-"dur": 196,
+"dur": 210,
 "src": 9,
 "srcFrom": 9
 },
 {
 "k": "s3d",
 "file": "b14-1",
-"from": 479,
+"from": 487,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 1,
 "label": "3D stage: every object redrawn",
-"dur": 195,
+"dur": 211,
 "src": 1.0
 }
 ],
-"from": 283
+"from": 277
 },
 {
 "id": "s2-03",
 "mood": "neutral",
-"dur": 628,
-"voAt": 684,
-"voDur": 600,
+"dur": 671,
+"voAt": 707,
+"voDur": 644,
 "caption": true,
 "shots": [
 {
 "k": "s3d",
 "file": "b18-1",
-"from": 674,
+"from": 698,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 1.4,
 "label": "Floor + fighters: real geometry",
-"dur": 366,
+"dur": 391,
 "src": 0.5
 },
 {
 "k": "s3d",
 "file": "b19-0",
-"from": 1040,
+"from": 1089,
 "cx": 0.5,
-"cw": 1500,
+"cw": 1440,
 "w": 1,
 "label": "One image wrapped around the arena",
-"dur": 262,
-"src": 0.8
+"dur": 280,
+"src": 0.0
 }
 ],
-"from": 674
+"from": 698
 },
 {
 "id": "s2-04",
 "mood": "excited",
-"dur": 413,
-"voAt": 1312,
-"voDur": 386,
+"dur": 394,
+"voAt": 1379,
+"voDur": 366,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G11",
-"from": 1302,
+"from": 1369,
 "w": 1.3,
 "box": [
 0.5,
@@ -2065,7 +5848,7 @@
 "cy": 0.33
 },
 "chip": "The horizon slides",
-"dur": 234,
+"dur": 223,
 "src": 5.2,
 "srcFrom": 5.2
 },
@@ -2085,54 +5868,54 @@
 ],
 "s": 1.6,
 "w": 1,
-"from": 1536,
-"dur": 179,
+"from": 1592,
+"dur": 171,
 "src": 0,
 "srcFrom": 3.5
 }
 ],
-"from": 1302
+"from": 1369
 },
 {
 "id": "s2-05",
 "mood": "neutral",
-"dur": 328,
-"voAt": 1725,
-"voDur": 300,
+"dur": 272,
+"voAt": 1773,
+"voDur": 244,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G20",
-"from": 1715,
+"from": 1763,
 "w": 1,
 "chip": "Camera at fighter height",
-"dur": 328,
+"dur": 272,
 "src": 14.3,
 "srcFrom": 14.3
 }
 ],
-"from": 1715
+"from": 1763
 },
 {
 "id": "s2-06",
 "mood": "excited",
-"dur": 520,
-"voAt": 2053,
-"voDur": 493,
+"dur": 558,
+"voAt": 2044,
+"voDur": 531,
 "caption": true,
 "shots": [
 {
 "k": "score",
 "w": 1,
-"from": 2043,
-"dur": 260,
+"from": 2035,
+"dur": 279,
 "src": 0
 },
 {
 "k": "g",
 "id": "G18",
-"from": 2303,
+"from": 2314,
 "w": 1,
 "chip": "Polygons on the fighters",
 "punch": {
@@ -2140,35 +5923,35 @@
 "cx": 0.5,
 "cy": 0.6
 },
-"dur": 260,
+"dur": 279,
 "src": 5.8,
 "srcFrom": 5.8
 }
 ],
-"from": 2043
+"from": 2035
 },
 {
 "id": "s2-07",
 "mood": "nostalgic",
-"dur": 266,
-"voAt": 2573,
-"voDur": 214,
+"dur": 251,
+"voAt": 2603,
+"voDur": 199,
 "caption": true,
 "shots": [
 {
 "k": "s3d",
 "file": "b47-1",
-"from": 2563,
+"from": 2593,
 "cx": 0.5,
-"cw": 1300,
+"cw": 1440,
 "w": 0.7,
-"dur": 143,
+"dur": 135,
 "src": 0.3
 },
 {
 "k": "g",
 "id": "G11",
-"from": 2706,
+"from": 2728,
 "w": 0.6,
 "box": [
 0.5,
@@ -2176,19 +5959,19 @@
 0.96,
 0.34
 ],
-"dur": 123,
+"dur": 116,
 "src": 4.6,
 "srcFrom": 4.6
 }
 ],
-"from": 2563
+"from": 2593
 },
 {
 "id": "s3-01",
 "mood": "excited",
-"dur": 325,
+"dur": 251,
 "voAt": 7,
-"voDur": 300,
+"voDur": 225,
 "caption": true,
 "shots": [
 {
@@ -2217,13 +6000,13 @@
 ],
 "w": 1.2,
 "from": 0,
-"dur": 177,
+"dur": 137,
 "src": 0
 },
 {
 "k": "g",
 "id": "G24",
-"from": 177,
+"from": 137,
 "crop": [
 0,
 0.1,
@@ -2231,7 +6014,7 @@
 0.86
 ],
 "w": 1,
-"dur": 148,
+"dur": 114,
 "src": 27.0,
 "srcFrom": 27.0
 }
@@ -2241,15 +6024,15 @@
 {
 "id": "s3-02",
 "mood": "neutral",
-"dur": 520,
-"voAt": 335,
-"voDur": 493,
+"dur": 419,
+"voAt": 260,
+"voDur": 392,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G08",
-"from": 325,
+"from": 251,
 "w": 0.7,
 "box": [
 0.5,
@@ -2258,24 +6041,24 @@
 0.08
 ],
 "chip": "PlayStation only",
-"dur": 140,
+"dur": 112,
 "src": 2.2,
 "srcFrom": 2.2
 },
 {
 "k": "g",
 "id": "G24",
-"from": 465,
+"from": 363,
 "w": 0.7,
 "chip": "Ball select",
-"dur": 140,
+"dur": 113,
 "src": 0.3,
 "srcFrom": 0.3
 },
 {
 "k": "g",
 "id": "G24",
-"from": 605,
+"from": 476,
 "crop": [
 0,
 0.1,
@@ -2283,25 +6066,25 @@
 0.86
 ],
 "w": 1.2,
-"dur": 240,
-"src": 17.0,
-"srcFrom": 17.0
+"dur": 194,
+"src": 19.5,
+"srcFrom": 19.5
 }
 ],
-"from": 325
+"from": 251
 },
 {
 "id": "s3-03",
 "mood": "excited",
-"dur": 264,
-"voAt": 855,
-"voDur": 236,
+"dur": 171,
+"voAt": 679,
+"voDur": 144,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 845,
+"from": 670,
 "w": 1,
 "box": [
 0.5,
@@ -2315,25 +6098,25 @@
 "cy": 0.72
 },
 "chip": "Iron ball \u00b7 100% damage",
-"dur": 264,
+"dur": 171,
 "src": 4.4,
 "srcFrom": 4.4
 }
 ],
-"from": 845
+"from": 670
 },
 {
 "id": "s3-04",
 "mood": "neutral",
-"dur": 263,
-"voAt": 1118,
-"voDur": 236,
+"dur": 320,
+"voAt": 851,
+"voDur": 292,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 1109,
+"from": 841,
 "crop": [
 0,
 0.1,
@@ -2341,19 +6124,19 @@
 0.86
 ],
 "w": 1,
-"dur": 263,
+"dur": 320,
 "src": 20.5,
 "srcFrom": 20.5
 }
 ],
-"from": 1109
+"from": 841
 },
 {
 "id": "s3-05",
 "mood": "quote",
-"dur": 135,
-"voAt": 1382,
-"voDur": 107,
+"dur": 130,
+"voAt": 1171,
+"voDur": 103,
 "caption": false,
 "shots": [
 {
@@ -2362,25 +6145,25 @@
 "hi": "my fault.",
 "who": "Katsuhiro Harada \u00b7 PlayStation Blog, 2017",
 "w": 1,
-"from": 1372,
-"dur": 135,
+"from": 1161,
+"dur": 130,
 "src": 0
 }
 ],
-"from": 1372
+"from": 1161
 },
 {
 "id": "s3-06",
 "mood": "neutral",
-"dur": 414,
-"voAt": 1517,
-"voDur": 386,
+"dur": 348,
+"voAt": 1301,
+"voDur": 320,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G01",
-"from": 1507,
+"from": 1291,
 "w": 1,
 "chip": "Air combo",
 "punch": {
@@ -2388,14 +6171,14 @@
 "cx": 0.55,
 "cy": 0.45
 },
-"dur": 207,
+"dur": 174,
 "src": 2.3,
 "srcFrom": 2.3
 },
 {
 "k": "g",
 "id": "G24",
-"from": 1714,
+"from": 1465,
 "crop": [
 0,
 0.1,
@@ -2403,32 +6186,32 @@
 0.86
 ],
 "w": 1,
-"dur": 207,
+"dur": 174,
 "src": 23.5,
 "srcFrom": 23.5
 }
 ],
-"from": 1507
+"from": 1291
 },
 {
 "id": "s3-07",
 "mood": "excited",
-"dur": 563,
-"voAt": 1930,
-"voDur": 536,
+"dur": 459,
+"voAt": 1649,
+"voDur": 431,
 "caption": true,
 "shots": [
 {
 "k": "steps",
 "w": 1.1,
-"from": 1921,
-"dur": 295,
+"from": 1639,
+"dur": 240,
 "src": 0
 },
 {
 "k": "g",
 "id": "G24",
-"from": 2216,
+"from": 1879,
 "crop": [
 0,
 0.1,
@@ -2436,25 +6219,25 @@
 0.86
 ],
 "w": 1,
-"dur": 268,
+"dur": 219,
 "src": 26.5,
 "srcFrom": 26.5
 }
 ],
-"from": 1921
+"from": 1639
 },
 {
 "id": "s3-08",
 "mood": "nostalgic",
-"dur": 394,
-"voAt": 2494,
-"voDur": 343,
+"dur": 399,
+"voAt": 2107,
+"voDur": 348,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 2484,
+"from": 2098,
 "crop": [
 0,
 0.1,
@@ -2462,14 +6245,14 @@
 0.86
 ],
 "w": 0.8,
-"dur": 186,
+"dur": 188,
 "src": 30.0,
 "srcFrom": 30.0
 },
 {
 "k": "g",
 "id": "G08",
-"from": 2670,
+"from": 2286,
 "w": 0.5,
 "box": [
 0.5,
@@ -2477,28 +6260,28 @@
 0.6,
 0.08
 ],
-"dur": 115,
+"dur": 117,
 "src": 2.2,
 "srcFrom": 2.2
 },
 {
 "k": "g",
 "id": "G01",
-"from": 2785,
+"from": 2403,
 "w": 0.4,
-"dur": 93,
+"dur": 94,
 "src": 8.0,
 "srcFrom": 8.0
 }
 ],
-"from": 2484
+"from": 2098
 },
 {
 "id": "s4-01",
 "mood": "excited",
-"dur": 239,
+"dur": 232,
 "voAt": 7,
-"voDur": 214,
+"voDur": 206,
 "caption": true,
 "shots": [
 {
@@ -2511,25 +6294,25 @@
 "lb": "PlayStation",
 "w": 1,
 "from": 0,
-"dur": 126,
+"dur": 122,
 "src": 0,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G23",
-"from": 126,
+"from": 122,
 "w": 0.45,
-"dur": 57,
+"dur": 55,
 "src": 4,
 "srcFrom": 4
 },
 {
 "k": "g",
 "id": "G26",
-"from": 183,
+"from": 177,
 "w": 0.45,
-"dur": 56,
+"dur": 55,
 "src": 5,
 "srcFrom": 5
 }
@@ -2539,9 +6322,9 @@
 {
 "id": "s4-02",
 "mood": "neutral",
-"dur": 306,
-"voAt": 249,
-"voDur": 278,
+"dur": 379,
+"voAt": 241,
+"voDur": 352,
 "caption": true,
 "shots": [
 {
@@ -2560,8 +6343,8 @@
 ],
 "s": 1.6,
 "w": 1,
-"from": 239,
-"dur": 153,
+"from": 232,
+"dur": 190,
 "src": 0,
 "srcFrom": 3.5
 },
@@ -2581,26 +6364,26 @@
 ],
 "s": 1.45,
 "w": 1,
-"from": 392,
-"dur": 153,
+"from": 422,
+"dur": 189,
 "src": 0,
 "srcFrom": 2
 }
 ],
-"from": 239
+"from": 232
 },
 {
 "id": "s4-03",
 "mood": "excited",
-"dur": 264,
-"voAt": 555,
-"voDur": 236,
+"dur": 253,
+"voAt": 621,
+"voDur": 225,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G08",
-"from": 545,
+"from": 611,
 "w": 1,
 "box": [
 0.5,
@@ -2609,55 +6392,55 @@
 0.1
 ],
 "chip": "Not in the arcade",
-"dur": 264,
-"src": 2.2,
-"srcFrom": 2.2
+"dur": 253,
+"src": 0.0,
+"srcFrom": 0.0
 }
 ],
-"from": 545
+"from": 611
 },
 {
 "id": "s4-04",
 "mood": "neutral",
-"dur": 306,
-"voAt": 818,
-"voDur": 278,
+"dur": 358,
+"voAt": 874,
+"voDur": 331,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G23",
-"from": 809,
+"from": 864,
 "w": 1,
 "chip": "Tekken Force",
-"dur": 153,
+"dur": 179,
 "src": 2,
 "srcFrom": 2
 },
 {
 "k": "g",
 "id": "G23",
-"from": 962,
+"from": 1043,
 "w": 1,
-"dur": 153,
+"dur": 179,
 "src": 11,
 "srcFrom": 11
 }
 ],
-"from": 809
+"from": 864
 },
 {
 "id": "s4-05",
 "mood": "neutral",
-"dur": 327,
-"voAt": 1124,
-"voDur": 300,
+"dur": 289,
+"voAt": 1232,
+"voDur": 261,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G24",
-"from": 1115,
+"from": 1222,
 "crop": [
 0,
 0.1,
@@ -2666,66 +6449,66 @@
 ],
 "w": 1,
 "chip": "Tekken Ball",
-"dur": 327,
-"src": 17.0,
-"srcFrom": 17.0
+"dur": 289,
+"src": 19.5,
+"srcFrom": 19.5
 }
 ],
-"from": 1115
+"from": 1222
 },
 {
 "id": "s4-06",
 "mood": "excited",
-"dur": 521,
-"voAt": 1452,
-"voDur": 493,
+"dur": 546,
+"voAt": 1521,
+"voDur": 518,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G29",
-"from": 1442,
+"from": 1511,
 "w": 0.8,
 "chip": "Unlocked",
-"dur": 190,
+"dur": 198,
 "src": 1,
 "srcFrom": 1
 },
 {
 "k": "g",
 "id": "G26",
-"from": 1632,
+"from": 1709,
 "w": 1.4,
 "chip": "Dr. Bosconovitch",
-"dur": 331,
+"dur": 348,
 "src": 2,
 "srcFrom": 2
 }
 ],
-"from": 1442
+"from": 1511
 },
 {
 "id": "s4-07",
 "mood": "neutral",
-"dur": 477,
-"voAt": 1972,
-"voDur": 450,
+"dur": 446,
+"voAt": 2067,
+"voDur": 419,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G28",
-"from": 1963,
+"from": 2057,
 "w": 1,
 "chip": "CG endings",
-"dur": 217,
-"src": 4,
-"srcFrom": 4
+"dur": 203,
+"src": 10,
+"srcFrom": 10
 },
 {
 "k": "g",
 "id": "G34",
-"from": 2180,
+"from": 2260,
 "w": 0.6,
 "box": [
 0.5,
@@ -2734,46 +6517,45 @@
 0.09
 ],
 "chip": "Practice Mode",
-"dur": 130,
+"dur": 121,
 "src": 0.2,
 "srcFrom": 0.2
 },
 {
 "k": "g",
 "id": "G28",
-"from": 2310,
+"from": 2381,
 "w": 0.6,
-"dur": 130,
-"src": 10,
-"srcFrom": 10
+"dur": 122,
+"src": 26,
+"srcFrom": 26
 }
 ],
-"from": 1963
+"from": 2057
 },
 {
 "id": "s4-08",
 "mood": "nostalgic",
-"dur": 550,
-"voAt": 2450,
-"voDur": 493,
+"dur": 610,
+"voAt": 2513,
+"voDur": 552,
 "caption": true,
 "shots": [
 {
 "k": "g",
 "id": "G02",
-"from": 2440,
+"from": 2503,
 "w": 1,
-"dur": 239,
+"dur": 265,
 "src": 20,
 "srcFrom": 20
 },
 {
 "k": "g",
 "id": "G17",
-"from": 2679,
+"from": 2768,
 "w": 0.8,
-"txt": "A bigger game.",
-"dur": 192,
+"dur": 212,
 "src": 16,
 "srcFrom": 16
 },
@@ -2786,13 +6568,13 @@
 "la": "Arcade",
 "lb": "PlayStation",
 "w": 0.5,
-"from": 2871,
-"dur": 119,
+"from": 2980,
+"dur": 133,
 "src": 0,
 "srcFrom": 0
 }
 ],
-"from": 2440
+"from": 2503
 }
 ]
 }

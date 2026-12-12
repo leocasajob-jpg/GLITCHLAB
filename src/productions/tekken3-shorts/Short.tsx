@@ -59,7 +59,7 @@ const shotPlatforms = (s: VShot): Platform[] => {
 
 const HookCut: React.FC<{id: string; src: number; vol: (f: number) => number}> = ({id, src, vol}) => {
 	const f = useCurrentFrame();
-	const flash = interpolate(f, [0, 4], [0.5, 0], {extrapolateRight: 'clamp'});
+	const flash = interpolate(f, [0, 4], [0.32, 0], {extrapolateRight: 'clamp'});
 	const s = interpolate(f, [0, 9], [1.14, 1], {extrapolateRight: 'clamp', easing: P.ease.out});
 	return (
 		<>
@@ -159,8 +159,9 @@ export const VShort: React.FC<{sid: string}> = ({sid}) => {
 			{/* credit for the footage on screen */}
 			{platforms.length ? <VCredit platforms={platforms} style={cur.k === 'stack' ? {left: STACK_B.x, top: STACK_B.y + STACK_B.h + 12} : {left: cur.crop ? CROP_BOX.x : 40, top: creditY}} /> : null}
 			{/* opening title: the Short's subject, once, under the watermark row */}
-			<div style={{position: 'absolute', left: 60, right: 300, top: 150, opacity: titleOn, fontFamily: P.font.sans, fontWeight: 700, fontSize: 34, color: P.bone, letterSpacing: 1, textShadow: '0 2px 8px #000'}}>
-				<span style={{color: P.red}}>TEKKEN 3 ·</span> {sh.title.toUpperCase()}
+			<div style={{position: 'absolute', left: 60, right: 60, top: 142, whiteSpace: 'nowrap', opacity: titleOn, fontFamily: P.font.sans, fontWeight: 700, fontSize: 32, color: P.bone, letterSpacing: 1, textShadow: '0 2px 8px #000'}}>
+				{sh.title.includes('Tekken 3') ? null : <span style={{color: P.red}}>TEKKEN 3 · </span>}
+				{sh.title.toUpperCase()}
 			</div>
 			<Watermark />
 			{/* captions off on quote beats: the card carries the words */}

@@ -168,6 +168,8 @@ export const VCached: React.FC<{file: string; src: number; box: {y: number}; cx:
 			<div style={{position: 'absolute', left, top: 0, width: 1920 * s, height: h}}>
 				<Video src={staticFile(`tekken3/prerender/${PR[file].file}`)} trimBefore={Math.round(src * 60)} muted objectFit="fill" style={{width: '100%', height: '100%'}} />
 			</div>
+			{/* hides the 16:9 scene's own small corner labels, which the vertical crop would cut in half */}
+			<div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 96, background: 'linear-gradient(180deg, rgba(10,10,14,0.97) 70%, rgba(10,10,14,0))'}} />
 		</div>
 	);
 };

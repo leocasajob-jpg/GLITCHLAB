@@ -23,7 +23,7 @@ export const SpecCard: React.FC<{v: 'arcade' | 'versus'}> = ({v}) => {
 					{k: 'Game data', a: 'ROM chips', av: 1, b: 'Loaded from CD', bv: 0.3},
 				];
 	return (
-		<div style={{position: 'absolute', left: 70, right: 70, top: 300, height: 860, display: 'flex', flexDirection: 'column', gap: 34}}>
+		<div style={{position: 'absolute', left: 70, right: 70, top: 290, height: 860, display: 'flex', flexDirection: 'column', gap: v === 'versus' ? 18 : 34}}>
 			<div style={{opacity: ease(f, 0, 12)}}>
 				<div style={{...mono(28)}}>{v === 'arcade' ? 'Arcade board · 1997' : 'Same CPU family · different budget'}</div>
 				<div style={{fontFamily: P.font.display, fontSize: 104, lineHeight: 1.05, color: P.bone, marginTop: 8}}>
@@ -42,7 +42,7 @@ export const SpecCard: React.FC<{v: 'arcade' | 'versus'}> = ({v}) => {
 				const at = 14 + i * 14;
 				const t = ease(f, at, at + 22);
 				return (
-					<div key={r.k} style={{opacity: ease(f, at, at + 8), display: 'flex', flexDirection: 'column', gap: 12}}>
+					<div key={r.k} style={{opacity: ease(f, at, at + 8), display: 'flex', flexDirection: 'column', gap: 8}}>
 						<div style={{...mono(30, P.bone), fontWeight: 700}}>{r.k}</div>
 						<Bar color={P.arcade} frac={r.av * t} label={r.a} />
 						{'b' in r && r.b ? <Bar color={P.ps1} frac={(r.bv ?? 0) * t} label={r.b} /> : null}
@@ -55,8 +55,8 @@ export const SpecCard: React.FC<{v: 'arcade' | 'versus'}> = ({v}) => {
 };
 
 const Bar: React.FC<{color: string; frac: number; label: string}> = ({color, frac, label}) => (
-	<div style={{display: 'flex', alignItems: 'center', gap: 22, height: 74}}>
-		<div style={{width: 600, height: 54, background: 'rgba(238,233,224,0.08)', position: 'relative'}}>
+	<div style={{display: 'flex', alignItems: 'center', gap: 22, height: 62}}>
+		<div style={{width: 600, height: 46, background: 'rgba(238,233,224,0.08)', position: 'relative'}}>
 			<div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${frac * 100}%`, background: color, boxShadow: `0 0 24px ${color}88`}} />
 		</div>
 		<div style={{fontFamily: P.font.sans, fontWeight: 700, fontSize: 46, color: P.bone, whiteSpace: 'nowrap'}}>{label}</div>

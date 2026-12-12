@@ -7,7 +7,7 @@ import {theme} from '../theme';
 /** Per-word colour class: '' plain, 'k' keyword (names, terms), 'n' figure (numbers, units). */
 export type CaptionTone = '' | 'k' | 'n';
 
-/** Splits pages longer than `maxChars` (keeps every page within two lines on a phone). */
+/** Splits pages longer than `maxChars` (keeps every page within two lines on a phone) and at sentence ends. */
 const limitPages = (pages: TikTokPage[], maxChars: number | undefined): TikTokPage[] => {
 	if (!maxChars) return pages;
 	const out: TikTokPage[] = [];
@@ -21,8 +21,10 @@ const limitPages = (pages: TikTokPage[], maxChars: number | undefined): TikTokPa
 		};
 		for (const t of p.tokens) {
 			const len = cur.reduce((a, x) => a + x.text.length, 0) + t.text.length;
-			if (cur.length && len > maxChars) flush();
+			// a short token (e.g. the "3" of "Tekken 3") may overflow a little rather than sit alone on the next page
+			if (cur.length && len > maxChars + (t.text.trim().length <= 2 ? 3 : 0)) flush();
 			cur.push(t);
+			if (/[.?!]$/.test(t.text)) flush(); // a sentence never runs into the next one on the same page
 		}
 		flush();
 	}
@@ -126,7 +128,7 @@ const Page: React.FC<{
 								whiteSpace: 'pre',
 								color: activeBg ? toneColor : active ? accent : toneColor,
 								transform: `scale(${pop})`,
-								...(activeBg && active ? {background: activeBg, borderRadius: size * 0.12, padding: `0 ${size * 0.1}px`, margin: `0 -${size * 0.1}px`, WebkitTextStroke: '0px'} : {}),
+								...(activeBg && active ? {background: activeBg, borderRadius: size * 0.1, boxShadow: `0 0 0 ${size * 0.09}px ${activeBg}`, WebkitTextStroke: '0px'} : {}),
 							}}
 						>
 							{word}
