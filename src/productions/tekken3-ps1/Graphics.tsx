@@ -310,7 +310,7 @@ export const ReviewCard: React.FC = () => {
 		<Backdrop accent={P.orange}>
 			<AbsoluteFill style={{flexDirection: 'row', alignItems: 'center', padding: '0 170px', gap: 110}}>
 				<div>
-					<div style={{fontFamily: P.font.mono, fontSize: 24, color: P.dim, letterSpacing: 5}}>GAMESPOT · 1998</div>
+					<div style={{fontFamily: P.font.mono, fontSize: 24, color: P.dim, letterSpacing: 5}}>GAMESPOT · 30 MARCH 1998</div>
 					<div style={{fontFamily: P.font.display, fontSize: 330, color: P.bone, lineHeight: 1}}>{n.toFixed(1)}</div>
 					<div style={{fontFamily: P.font.mono, fontSize: 26, color: P.orange, letterSpacing: 4}}>OUT OF 10 · PLAYSTATION VERSION</div>
 				</div>

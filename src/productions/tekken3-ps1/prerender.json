@@ -1,0 +1,66 @@
+{
+ "b01-1": {
+  "file": "b01-1-e3f68e8897.mp4",
+  "sig": "s3d|arcade|pull|G01|6|329"
+ },
+ "b02-0": {
+  "file": "b02-0-92c65f0cf6.mp4",
+  "sig": "hw||intro||0|239"
+ },
+ "b03-0": {
+  "file": "b03-0-8f652d3c59.mp4",
+  "sig": "s3d|living|reveal|G02|0|287"
+ },
+ "b06-0": {
+  "file": "b06-0-6591ba0dae.mp4",
+  "sig": "s3d|arcade|aisle||0|135"
+ },
+ "b12-0": {
+  "file": "b12-0-fdb592c514.mp4",
+  "sig": "hw||face||0|306"
+ },
+ "b14-1": {
+  "file": "b14-1-9f35d9d8f3.mp4",
+  "sig": "s3d|bgtrick|wire||0|345"
+ },
+ "b15-1": {
+  "file": "b15-1-105bae8dff.mp4",
+  "sig": "s3d|compress|full||0|441"
+ },
+ "b18-1": {
+  "file": "b18-1-7e745e82e0.mp4",
+  "sig": "s3d|bgtrick|flatten||0|628"
+ },
+ "b19-0": {
+  "file": "b19-0-3353d4d930.mp4",
+  "sig": "s3d|bgtrick|orbit||0|360"
+ },
+ "b20-1": {
+  "file": "b20-1-a40f957972.mp4",
+  "sig": "s3d|models|||0|335"
+ },
+ "b23-0": {
+  "file": "b23-0-fbd2d8d996.mp4",
+  "sig": "s3d|compress|squeeze||0|629"
+ },
+ "b44-1": {
+  "file": "b44-1-ebfcb87a9a.mp4",
+  "sig": "s3d|living|couch|G23|20|407"
+ },
+ "b46a-0": {
+  "file": "b46a-0-da759e27d6.mp4",
+  "sig": "s3d|living|couch|G02|20|392"
+ },
+ "b47-1": {
+  "file": "b47-1-73fed2f7c2.mp4",
+  "sig": "s3d|bgtrick|reverse||0|291"
+ },
+ "b48-0": {
+  "file": "b48-0-8abc70155e.mp4",
+  "sig": "s3d|arcade|fade||0|232"
+ },
+ "b50-0": {
+  "file": "b50-0-e39d6236aa.mp4",
+  "sig": "s3d|living|final|G17|4|293"
+ }
+}

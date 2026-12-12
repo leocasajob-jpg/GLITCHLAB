@@ -1,6 +1,6 @@
 {
 "fps": 60,
-"total": 33523,
+"total": 33628,
 "chapters": [
 {
 "ch": 1,
@@ -29,17 +29,17 @@
 },
 {
 "ch": 6,
-"from": 22667,
+"from": 22944,
 "title": "The Home Version Got More"
 },
 {
 "ch": 7,
-"from": 27902,
+"from": 28007,
 "title": "A Port That Became a Legend"
 },
 {
 "ch": 8,
-"from": 31546,
+"from": 31651,
 "title": "The Final Payoff"
 }
 ],
@@ -895,10 +895,10 @@
 "id": "b31",
 "ch": 5,
 "from": 19629,
-"dur": 341,
+"dur": 417,
 "voAt": 19629,
-"voDur": 335,
-"vo": "King still grabs you, and then keeps grabbing: chain throws that depend on exact timing.",
+"voDur": 411,
+"vo": "King still grabs you by the legs and swings you around the stage, the same heavy grappler he was in the arcade.",
 "chapter": null,
 "shots": [
 {
@@ -906,15 +906,15 @@
 "id": "G18",
 "w": 1,
 "from": 19629,
-"dur": 341,
-"srcFrom": 2
+"dur": 417,
+"srcFrom": 5.8
 }
 ]
 },
 {
 "id": "b32",
 "ch": 5,
-"from": 19970,
+"from": 20046,
 "dur": 156,
 "voAt": null,
 "voDur": 0,
@@ -925,47 +925,47 @@
 "k": "g",
 "id": "G18",
 "w": 1,
-"from": 19970,
+"from": 20046,
 "audio": "full",
 "dur": 156,
-"srcFrom": 7.7
+"srcFrom": 12.9
 }
 ]
 },
 {
 "id": "b33",
 "ch": 5,
-"from": 20126,
-"dur": 771,
-"voAt": 20126,
-"voDur": 759,
-"vo": "And the sidestep still works. You step into the screen, the attack misses, and you punish. That single movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.",
+"from": 20202,
+"dur": 972,
+"voAt": 20202,
+"voDur": 960,
+"vo": "And the third dimension still works. Fighters circle each other, stepping in and out of the screen to dodge attacks, and the camera swings around with them. That movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.",
 "chapter": null,
 "shots": [
 {
-"k": "g",
-"id": "G20",
-"w": 1.2,
-"from": 20126,
-"dur": 421,
-"srcFrom": 2
-},
-{
 "k": "vs",
 "a": "G06",
-"b": "G20",
-"w": 1,
-"from": 20547,
-"fromB": 13,
-"dur": 350,
-"srcFrom": 6
+"b": "G11",
+"w": 1.1,
+"from": 20202,
+"fromB": 5,
+"dur": 535,
+"srcFrom": 5.5
+},
+{
+"k": "g",
+"id": "G20",
+"w": 0.9,
+"from": 20737,
+"dur": 437,
+"srcFrom": 14.3
 }
 ]
 },
 {
 "id": "b33b",
 "ch": 5,
-"from": 20897,
+"from": 21174,
 "dur": 144,
 "voAt": null,
 "voDur": 0,
@@ -976,19 +976,19 @@
 "k": "g",
 "id": "G20",
 "w": 1,
-"from": 20897,
+"from": 21174,
 "audio": "full",
 "dur": 144,
-"srcFrom": 11
+"srcFrom": 21
 }
 ]
 },
 {
 "id": "b33a",
 "ch": 5,
-"from": 21041,
+"from": 21318,
 "dur": 682,
-"voAt": 21041,
+"voAt": 21318,
 "voDur": 670,
 "vo": "Yoshimitsu is still as strange as ever, spinning, sword first. And the final fight against Ogre, and its transformation into True Ogre, made the trip intact.",
 "chapter": null,
@@ -997,7 +997,7 @@
 "k": "g",
 "id": "G21",
 "w": 1,
-"from": 21041,
+"from": 21318,
 "dur": 325,
 "srcFrom": 0
 },
@@ -1005,7 +1005,7 @@
 "k": "g",
 "id": "G22",
 "w": 1.1,
-"from": 21366,
+"from": 21643,
 "dur": 357,
 "srcFrom": 2
 }
@@ -1014,9 +1014,9 @@
 {
 "id": "b34",
 "ch": 5,
-"from": 21723,
+"from": 22000,
 "dur": 944,
-"voAt": 21723,
+"voAt": 22000,
 "voDur": 914,
 "vo": "This was the real decision. Namco spent its limited budget on what your hands could feel: the responsiveness, the move lists, the timing, the rhythm of a fight. The world behind the fighters could become a painting. The fighters could not.",
 "chapter": null,
@@ -1025,7 +1025,7 @@
 "k": "g",
 "id": "G16",
 "w": 1,
-"from": 21723,
+"from": 22000,
 "dur": 326,
 "srcFrom": 24
 },
@@ -1033,7 +1033,7 @@
 "k": "g",
 "id": "G20",
 "w": 1,
-"from": 22049,
+"from": 22326,
 "dur": 326,
 "srcFrom": 14
 },
@@ -1041,7 +1041,7 @@
 "k": "g",
 "id": "G17",
 "w": 0.9,
-"from": 22375,
+"from": 22652,
 "dur": 292,
 "srcFrom": 16
 }
@@ -1050,9 +1050,9 @@
 {
 "id": "b35",
 "ch": 6,
-"from": 22667,
+"from": 22944,
 "dur": 523,
-"voAt": 22685,
+"voAt": 22962,
 "voDur": 493,
 "vo": "And then Namco did something unexpected. Having squeezed the arcade game onto a disc, it added things the arcade never had.",
 "chapter": "The Home Version Got More",
@@ -1061,7 +1061,7 @@
 "k": "g",
 "id": "G08",
 "w": 1,
-"from": 22667,
+"from": 22944,
 "dur": 523,
 "srcFrom": 0
 }
@@ -1070,9 +1070,9 @@
 {
 "id": "b36",
 "ch": 6,
-"from": 23190,
+"from": 23467,
 "dur": 515,
-"voAt": 23190,
+"voAt": 23467,
 "voDur": 503,
 "vo": "Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through waves of enemies, stage after stage.",
 "chapter": null,
@@ -1081,7 +1081,7 @@
 "k": "g",
 "id": "G23",
 "w": 1,
-"from": 23190,
+"from": 23467,
 "dur": 515,
 "srcFrom": 2
 }
@@ -1090,7 +1090,7 @@
 {
 "id": "b37",
 "ch": 6,
-"from": 23705,
+"from": 23982,
 "dur": 144,
 "voAt": null,
 "voDur": 0,
@@ -1101,7 +1101,7 @@
 "k": "g",
 "id": "G23",
 "w": 1,
-"from": 23705,
+"from": 23982,
 "audio": "full",
 "dur": 144,
 "srcFrom": 12
@@ -1111,29 +1111,29 @@
 {
 "id": "b38",
 "ch": 6,
-"from": 23849,
-"dur": 582,
-"voAt": 23849,
-"voDur": 570,
-"vo": "There were hidden fighters. Gon, a tiny dinosaur borrowed from a Japanese manga, who breathes fire and is small enough to slip under attacks.",
+"from": 24126,
+"dur": 410,
+"voAt": 24126,
+"voDur": 398,
+"vo": "There were hidden fighters, like Gon, a tiny fire-breathing dinosaur borrowed from a Japanese manga.",
 "chapter": null,
 "shots": [
 {
 "k": "g",
 "id": "G25",
 "w": 1,
-"from": 23849,
-"dur": 582,
-"srcFrom": 0
+"from": 24126,
+"dur": 410,
+"srcFrom": 1
 }
 ]
 },
 {
 "id": "b39",
 "ch": 6,
-"from": 24431,
+"from": 24536,
 "dur": 691,
-"voAt": 24431,
+"voAt": 24536,
 "voDur": 679,
 "vo": "And Doctor Bosconovitch, the scientist ally of Yoshimitsu, who fights while stumbling, falling over and getting back up. Hard to play seriously. Impossible to forget.",
 "chapter": null,
@@ -1142,7 +1142,7 @@
 "k": "g",
 "id": "G26",
 "w": 1,
-"from": 24431,
+"from": 24536,
 "dur": 691,
 "srcFrom": 2
 }
@@ -1151,9 +1151,9 @@
 {
 "id": "b40",
 "ch": 6,
-"from": 25122,
+"from": 25227,
 "dur": 498,
-"voAt": 25122,
+"voAt": 25227,
 "voDur": 486,
 "vo": "Every character had a computer-generated ending to unlock, and a Practice Mode let you learn the move lists at your own pace.",
 "chapter": null,
@@ -1161,17 +1161,25 @@
 {
 "k": "g",
 "id": "G28",
-"w": 1,
-"from": 25122,
-"dur": 498,
+"w": 1.2,
+"from": 25227,
+"dur": 299,
 "srcFrom": 4
+},
+{
+"k": "g",
+"id": "G34",
+"w": 0.8,
+"from": 25526,
+"dur": 199,
+"srcFrom": 0.2
 }
 ]
 },
 {
 "id": "b40a",
 "ch": 6,
-"from": 25620,
+"from": 25725,
 "dur": 168,
 "voAt": null,
 "voDur": 0,
@@ -1182,7 +1190,7 @@
 "k": "g",
 "id": "G28",
 "w": 1,
-"from": 25620,
+"from": 25725,
 "audio": "full",
 "dur": 168,
 "srcFrom": 10
@@ -1192,9 +1200,9 @@
 {
 "id": "b41",
 "ch": 6,
-"from": 25788,
+"from": 25893,
 "dur": 326,
-"voAt": 25800,
+"voAt": 25905,
 "voDur": 302,
 "vo": "And then there's Tekken Ball. Harada later admitted: Tekken Ball was my fault.",
 "chapter": null,
@@ -1203,7 +1211,7 @@
 "k": "g",
 "id": "G24",
 "w": 1,
-"from": 25788,
+"from": 25893,
 "dur": 326,
 "srcFrom": 0
 }
@@ -1212,34 +1220,34 @@
 {
 "id": "b42",
 "ch": 6,
-"from": 26114,
+"from": 26219,
 "dur": 953,
-"voAt": 26114,
+"voAt": 26219,
 "voDur": 941,
 "vo": "He and a programmer had tried to build a mode for learning air combos, using a beach ball. As a lesson, it didn't work. It turned into a fighting game played with a beach ball instead, and to Harada's surprise, it became really popular.",
 "chapter": null,
 "shots": [
 {
 "k": "ball",
-"w": 0.5,
-"from": 26114,
-"dur": 217,
+"w": 0.7,
+"from": 26219,
+"dur": 303,
 "srcFrom": 0
 },
 {
 "k": "g",
 "id": "G24",
-"w": 1.7,
-"from": 26331,
-"dur": 736,
-"srcFrom": 16
+"w": 1.5,
+"from": 26522,
+"dur": 650,
+"srcFrom": 20
 }
 ]
 },
 {
 "id": "b43",
 "ch": 6,
-"from": 27067,
+"from": 27172,
 "dur": 156,
 "voAt": null,
 "voDur": 0,
@@ -1250,19 +1258,19 @@
 "k": "g",
 "id": "G24",
 "w": 1,
-"from": 27067,
+"from": 27172,
 "audio": "full",
 "dur": 156,
-"srcFrom": 30
+"srcFrom": 44
 }
 ]
 },
 {
 "id": "b44",
 "ch": 6,
-"from": 27223,
+"from": 27328,
 "dur": 679,
-"voAt": 27223,
+"voAt": 27328,
 "voDur": 649,
 "vo": "The arcade had been the premium version. At home, you now got more game, and more reasons to keep playing long after an arcade machine would have taken your last coin.",
 "chapter": null,
@@ -1271,7 +1279,7 @@
 "k": "g",
 "id": "G29",
 "w": 0.8,
-"from": 27223,
+"from": 27328,
 "dur": 272,
 "srcFrom": 1
 },
@@ -1281,7 +1289,7 @@
 "v": "couch",
 "w": 1.2,
 "id": "G23",
-"from": 27495,
+"from": 27600,
 "dur": 407,
 "srcFrom": 20
 }
@@ -1290,9 +1298,9 @@
 {
 "id": "b45",
 "ch": 7,
-"from": 27902,
+"from": 28007,
 "dur": 1012,
-"voAt": 27920,
+"voAt": 28025,
 "voDur": 982,
 "vo": "When the PlayStation version arrived in 1998, critics noticed. GameSpot gave it a 9.9 out of ten. The review acknowledged the flatter backgrounds, and still argued that very little stood between the game and a perfect score.",
 "chapter": "A Port That Became a Legend",
@@ -1300,7 +1308,7 @@
 {
 "k": "review",
 "w": 0.7,
-"from": 27902,
+"from": 28007,
 "dur": 354,
 "srcFrom": 0
 },
@@ -1308,7 +1316,7 @@
 "k": "g",
 "id": "G10",
 "w": 1.3,
-"from": 28256,
+"from": 28361,
 "dur": 658,
 "srcFrom": 2
 }
@@ -1317,9 +1325,9 @@
 {
 "id": "b46",
 "ch": 7,
-"from": 28914,
+"from": 29019,
 "dur": 1112,
-"voAt": 28914,
+"voAt": 29019,
 "voDur": 1100,
 "vo": "Players agreed. Tekken 3 is widely reported at around 8.3 million copies on PlayStation, one of the best-selling games on the console. Treat that as a reported figure: sources differ on whether they count copies shipped to stores or sold to players.",
 "chapter": null,
@@ -1327,7 +1335,7 @@
 {
 "k": "sales",
 "w": 0.6,
-"from": 28914,
+"from": 29019,
 "dur": 334,
 "srcFrom": 0
 },
@@ -1335,7 +1343,7 @@
 "k": "g",
 "id": "G22",
 "w": 1.4,
-"from": 29248,
+"from": 29353,
 "dur": 778,
 "srcFrom": 38
 }
@@ -1344,9 +1352,9 @@
 {
 "id": "b46a",
 "ch": 7,
-"from": 30026,
+"from": 30131,
 "dur": 706,
-"voAt": 30026,
+"voAt": 30131,
 "voDur": 694,
 "vo": "And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken 3. Their memories of it were made on a sofa, not in a game center.",
 "chapter": null,
@@ -1357,7 +1365,7 @@
 "v": "couch",
 "w": 1,
 "id": "G02",
-"from": 30026,
+"from": 30131,
 "dur": 392,
 "srcFrom": 20
 },
@@ -1365,7 +1373,7 @@
 "k": "g",
 "id": "G28",
 "w": 0.8,
-"from": 30418,
+"from": 30523,
 "dur": 314,
 "srcFrom": 26
 }
@@ -1374,9 +1382,9 @@
 {
 "id": "b47",
 "ch": 7,
-"from": 30732,
+"from": 30837,
 "dur": 814,
-"voAt": 30732,
+"voAt": 30837,
 "voDur": 778,
 "vo": "But the numbers aren't the lesson. The lesson is in what Namco chose to protect. A great port isn't a perfect copy. It's a translation. You keep the meaning, even when you have to change the words.",
 "chapter": null,
@@ -1386,7 +1394,7 @@
 "a": "G01",
 "b": "G02",
 "w": 1.35,
-"from": 30732,
+"from": 30837,
 "fromB": 12,
 "dur": 523,
 "srcFrom": 5
@@ -1396,7 +1404,7 @@
 "scene": "bgtrick",
 "v": "reverse",
 "w": 0.75,
-"from": 31255,
+"from": 31360,
 "dur": 291,
 "srcFrom": 0
 }
@@ -1405,9 +1413,9 @@
 {
 "id": "b48",
 "ch": 8,
-"from": 31546,
+"from": 31651,
 "dur": 523,
-"voAt": 31570,
+"voAt": 31675,
 "voDur": 481,
 "vo": "Namco couldn't bring every polygon, every background, or every technical detail of the arcade into your living room.",
 "chapter": "The Final Payoff",
@@ -1417,7 +1425,7 @@
 "scene": "arcade",
 "v": "fade",
 "w": 0.8,
-"from": 31546,
+"from": 31651,
 "dur": 232,
 "srcFrom": 0
 },
@@ -1425,7 +1433,7 @@
 "k": "g",
 "id": "G01",
 "w": 1.0,
-"from": 31778,
+"from": 31883,
 "dur": 291,
 "srcFrom": 5
 }
@@ -1434,9 +1442,9 @@
 {
 "id": "b49",
 "ch": 8,
-"from": 32069,
+"from": 32174,
 "dur": 324,
-"voAt": 32069,
+"voAt": 32174,
 "voDur": 306,
 "vo": "But it understood something far more important: what made Tekken feel like Tekken.",
 "chapter": null,
@@ -1445,7 +1453,7 @@
 "k": "g",
 "id": "G17",
 "w": 0.5,
-"from": 32069,
+"from": 32174,
 "dur": 162,
 "srcFrom": 20
 },
@@ -1453,7 +1461,7 @@
 "k": "g",
 "id": "G14",
 "w": 0.5,
-"from": 32231,
+"from": 32336,
 "dur": 162,
 "srcFrom": 10
 }
@@ -1462,9 +1470,9 @@
 {
 "id": "b50",
 "ch": 8,
-"from": 32393,
+"from": 32498,
 "dur": 293,
-"voAt": 32393,
+"voAt": 32498,
 "voDur": 245,
 "vo": "And that is why, decades later, this port is still worth talking about.",
 "chapter": null,
@@ -1475,7 +1483,7 @@
 "v": "final",
 "w": 1,
 "id": "G17",
-"from": 32393,
+"from": 32498,
 "dur": 293,
 "srcFrom": 4
 }
@@ -1484,9 +1492,9 @@
 {
 "id": "b51",
 "ch": 8,
-"from": 32686,
+"from": 32791,
 "dur": 837,
-"voAt": 32698,
+"voAt": 32803,
 "voDur": 633,
 "vo": "What's the most impressive arcade-to-console port you've ever played? Tell me in the comments, and if you want more stories like this one, subscribe to GLITCHLAB.",
 "chapter": null,
@@ -1494,7 +1502,7 @@
 {
 "k": "end",
 "w": 1,
-"from": 32686,
+"from": 32791,
 "dur": 837,
 "srcFrom": 0
 }
@@ -1648,72 +1656,72 @@
 "gain": 0.35
 },
 {
-"at": 20543,
+"at": 20198,
 "kind": "swish",
 "gain": 0.35
 },
 {
-"at": 22661,
+"at": 22938,
 "kind": "whoosh",
 "gain": 0.5
 },
 {
-"at": 22667,
+"at": 22944,
 "kind": "impact",
 "gain": 0.55
 },
 {
-"at": 27487,
+"at": 27592,
 "kind": "swish",
 "gain": 0.3
 },
 {
-"at": 27896,
+"at": 28001,
 "kind": "whoosh",
 "gain": 0.5
 },
 {
-"at": 27902,
+"at": 28007,
 "kind": "impact",
 "gain": 0.55
 },
 {
-"at": 27912,
+"at": 28017,
 "kind": "blip",
 "gain": 0.3
 },
 {
-"at": 28924,
+"at": 29029,
 "kind": "blip",
 "gain": 0.3
 },
 {
-"at": 30018,
+"at": 30123,
 "kind": "swish",
 "gain": 0.3
 },
 {
-"at": 30728,
+"at": 30833,
 "kind": "swish",
 "gain": 0.35
 },
 {
-"at": 31247,
+"at": 31352,
 "kind": "swish",
 "gain": 0.3
 },
 {
-"at": 31540,
+"at": 31645,
 "kind": "whoosh",
 "gain": 0.5
 },
 {
-"at": 31546,
+"at": 31651,
 "kind": "impact",
 "gain": 0.55
 },
 {
-"at": 32385,
+"at": 32490,
 "kind": "swish",
 "gain": 0.3
 }

@@ -621,13 +621,13 @@
    "ch": 5,
    "pre": 0,
    "post": 0.1,
-   "vo": "King still grabs you, and then keeps grabbing: chain throws that depend on exact timing.",
+   "vo": "King still grabs you by the legs and swings you around the stage, the same heavy grappler he was in the arcade.",
    "shots": [
     {
      "k": "g",
      "id": "G18",
      "w": 1,
-     "from": 2
+     "from": 5.8
     }
    ]
   },
@@ -641,7 +641,7 @@
      "k": "g",
      "id": "G18",
      "w": 1,
-     "from": 7.7,
+     "from": 12.9,
      "audio": "full"
     }
    ]
@@ -651,21 +651,21 @@
    "ch": 5,
    "pre": 0,
    "post": 0.2,
-   "vo": "And the sidestep still works. You step into the screen, the attack misses, and you punish. That single movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.",
+   "vo": "And the third dimension still works. Fighters circle each other, stepping in and out of the screen to dodge attacks, and the camera swings around with them. That movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.",
    "shots": [
-    {
-     "k": "g",
-     "id": "G20",
-     "w": 1.2,
-     "from": 2
-    },
     {
      "k": "vs",
      "a": "G06",
-     "b": "G20",
-     "w": 1,
-     "from": 6,
-     "fromB": 13
+     "b": "G11",
+     "w": 1.1,
+     "from": 5.5,
+     "fromB": 5
+    },
+    {
+     "k": "g",
+     "id": "G20",
+     "w": 0.9,
+     "from": 14.3
     }
    ]
   },
@@ -679,7 +679,7 @@
      "k": "g",
      "id": "G20",
      "w": 1,
-     "from": 11,
+     "from": 21,
      "audio": "full"
     }
    ]
@@ -743,7 +743,8 @@
     {
      "k": "g",
      "id": "G08",
-     "w": 1
+     "w": 1,
+     "from": 0
     }
    ]
   },
@@ -782,12 +783,13 @@
    "ch": 6,
    "pre": 0,
    "post": 0.2,
-   "vo": "There were hidden fighters. Gon, a tiny dinosaur borrowed from a Japanese manga, who breathes fire and is small enough to slip under attacks.",
+   "vo": "There were hidden fighters, like Gon, a tiny fire-breathing dinosaur borrowed from a Japanese manga.",
    "shots": [
     {
      "k": "g",
      "id": "G25",
-     "w": 1
+     "w": 1,
+     "from": 1
     }
    ]
   },
@@ -816,8 +818,14 @@
     {
      "k": "g",
      "id": "G28",
-     "w": 1,
+     "w": 1.2,
      "from": 4
+    },
+    {
+     "k": "g",
+     "id": "G34",
+     "w": 0.8,
+     "from": 0.2
     }
    ]
   },
@@ -860,13 +868,13 @@
    "shots": [
     {
      "k": "ball",
-     "w": 0.5
+     "w": 0.7
     },
     {
      "k": "g",
      "id": "G24",
-     "w": 1.7,
-     "from": 16
+     "w": 1.5,
+     "from": 20
     }
    ]
   },
@@ -880,7 +888,7 @@
      "k": "g",
      "id": "G24",
      "w": 1,
-     "from": 30,
+     "from": 44,
      "audio": "full"
     }
    ]

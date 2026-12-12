@@ -14,3 +14,4 @@ build
 public/tekken3/audio/score.wav
 # gameplay captures are large and supplied locally
 public/tekken3/footage/*.mp4
+public/tekken3/prerender/

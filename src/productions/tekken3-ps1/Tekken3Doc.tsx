@@ -1,11 +1,12 @@
 import React from 'react';
 import {Audio} from '@remotion/media';
 import {AbsoluteFill, Sequence, staticFile} from 'remotion';
-import {Finish} from '../../glitchlab';
+import {Finish, Prerendered, prerenderAvailable} from '../../glitchlab';
 import {ShotDuration} from './shot';
 import timeline from './timeline.json';
 import {FullGameplay, GameCredit, VsSplit} from './Gameplay';
-import {clipSpec, hasFootage} from './footage';
+import {clipSpec, footageSrc, hasFootage} from './footage';
+import prerender from './prerender.json';
 import {
 	BallCard,
 	ChapterLabel,
@@ -29,9 +30,9 @@ import {ModelsScene} from './three/Models';
 import {HardwareScene} from './three/Hardware';
 
 export type Shot = {k: string; from: number; dur: number; srcFrom: number; w: number; id?: string; a?: string; b?: string; v?: string; scene?: string; src?: string; cap?: string; audio?: string; zoom?: boolean; fromB?: number};
-type Beat = {id: string; ch: number; from: number; dur: number; voAt: number | null; voDur: number; vo: string | null; chapter: string | null; shots: Shot[]};
+export type Beat = {id: string; ch: number; from: number; dur: number; voAt: number | null; voDur: number; vo: string | null; chapter: string | null; shots: Shot[]};
 type Cue = {at: number; kind: string; gain: number};
-const TL = timeline as unknown as {fps: number; total: number; chapters: {ch: number; from: number; title: string | null}[]; beats: Beat[]; sfx: Cue[]};
+export const TL = timeline as unknown as {fps: number; total: number; chapters: {ch: number; from: number; title: string | null}[]; beats: Beat[]; sfx: Cue[]};
 
 export const T3_FPS = TL.fps;
 export const T3_TOTAL = TL.total;
@@ -51,20 +52,24 @@ const near = (f: number, spans: readonly (readonly [number, number])[], pre: num
 	}
 	return best;
 };
+const GAME_SPANS = TL.beats.flatMap((b) => b.shots.filter((s) => s.k === 'g' || s.k === 'vs').map((s) => [s.from, s.from + s.dur] as const));
+// Levels (measured): narration -20 LUFS, score -17 LUFS, every gameplay clip levelled to -20 LUFS.
+// Under the voice the score sits ~10.5 dB below it, and ~13 dB when game sound shares the bed.
 const MUSIC = new Float32Array(TL.total + 120);
 for (let f = 0; f < MUSIC.length; f++) {
 	const voice = near(f, VO_SPANS, 10, 20);
-	const game = near(f, FULL_SPANS, 12, 12);
-	MUSIC[f] = 0.62 - 0.36 * voice - 0.22 * game * (1 - voice);
+	const full = near(f, FULL_SPANS, 12, 12);
+	const game = near(f, GAME_SPANS, 12, 12);
+	MUSIC[f] = (0.62 - 0.40 * voice - 0.22 * full * (1 - voice)) * (1 - 0.25 * game * voice);
 }
 
-const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
+export const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
 	const gameVol = s.audio === 'full' ? 0.9 : 0.22;
 	switch (s.k) {
 		case 'g':
-			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} />;
+			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} creditDelay={creditDelay(s)} />;
 		case 'vs':
-			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} srcFromB={s.fromB} volume={gameVol} />;
+			return <VsSplit a={s.a!} b={s.b!} srcFrom={s.srcFrom} srcFromB={s.fromB} volume={gameVol} creditDelay={creditDelay(s)} />;
 		case 'title':
 			return <TitleCard />;
 		case 'end':
@@ -109,6 +114,36 @@ const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
 
 const isGameplay = (k: string) => k === 'g' || k === 'vs';
 
+// ---------- 3D render cache (scripts/tekken3/prerender.py) ----------
+const PRERENDER_DIR = 'tekken3/prerender';
+const PRERENDER = prerender as Record<string, {file: string; sig: string}>;
+export const isCachedShot = (s: Shot) => s.k === 's3d' || (s.k === 'hw' && s.v !== 'specs');
+// keep in step with sig() in scripts/tekken3/prerender.py
+const shotSig = (s: Shot) => [s.k, s.scene ?? '', s.v ?? '', s.id ?? '', String(Number(s.srcFrom.toFixed(3))), String(s.dur)].join('|');
+const cacheFile = (beat: Beat, i: number, s: Shot): string | undefined => {
+	const e = PRERENDER[`${beat.id}-${i}`];
+	return e && e.sig === shotSig(s) ? e.file : undefined;
+};
+/** Sound of the gameplay shown on the 3D screens (the cached picture is silent). Mirrors ArcadeScene / LivingRoomScene defaults. */
+const ScreenAudio: React.FC<{s: Shot}> = ({s}) => {
+	const id = s.id ?? (s.scene === 'arcade' ? 'G01' : 'G02');
+	const vol = s.scene === 'arcade' ? 0.25 : s.scene === 'living' ? 0.18 : 0;
+	if (!vol || !hasFootage(id)) return null;
+	return <Audio src={footageSrc(id)} trimBefore={Math.round(s.srcFrom * T3_FPS)} volume={vol} />;
+};
+
+// Chapter labels sit bottom-left for CHAPTER_LABEL frames: credits in that corner wait until they are gone.
+const CHAPTER_LABEL = {offset: 8, dur: 230};
+const creditDelay = (s: Shot): number => {
+	for (const c of TL.chapters) {
+		if (!c.title) continue;
+		const a = c.from + CHAPTER_LABEL.offset;
+		const b = a + CHAPTER_LABEL.dur;
+		if (s.from < b && s.from + s.dur > a) return Math.max(0, b - s.from);
+	}
+	return 0;
+};
+
 export const Tekken3Doc: React.FC = () => {
 	const ch2 = TL.chapters.find((c) => c.ch === 2)!.from;
 	const endBeat = TL.beats[TL.beats.length - 1];
@@ -122,11 +157,18 @@ export const Tekken3Doc: React.FC = () => {
 								<ShotView s={s} beat={b} />
 							) : (
 								<Finish grain={0.05} vignette={0.45} grade="none">
-									<ShotView s={s} beat={b} />
+									{isCachedShot(s) ? (
+										<Prerendered dir={PRERENDER_DIR} file={cacheFile(b, i, s)}>
+											<ShotView s={s} beat={b} />
+										</Prerendered>
+									) : (
+										<ShotView s={s} beat={b} />
+									)}
 								</Finish>
 							)}
+							{isCachedShot(s) && prerenderAvailable(PRERENDER_DIR, cacheFile(b, i, s)) ? <ScreenAudio s={s} /> : null}
 							{s.k === 's3d' && s.id && hasFootage(s.id) ? (
-								<GameCredit platforms={[clipSpec(s.id).platform]} size={14} style={{right: 56, bottom: 44, textAlign: 'right'}} />
+								<GameCredit platforms={[clipSpec(s.id).platform]} size={16} delay={creditDelay(s)} style={{left: 56, bottom: 44}} />
 							) : null}
 						</ShotDuration.Provider>
 					</Sequence>
@@ -135,8 +177,8 @@ export const Tekken3Doc: React.FC = () => {
 			{TL.chapters
 				.filter((c) => c.title)
 				.map((c) => (
-					<Sequence key={`ch${c.ch}`} from={c.from + 8} durationInFrames={230} name={`chapter ${c.ch}`}>
-						<ShotDuration.Provider value={230}>
+					<Sequence key={`ch${c.ch}`} from={c.from + CHAPTER_LABEL.offset} durationInFrames={CHAPTER_LABEL.dur} name={`chapter ${c.ch}`}>
+						<ShotDuration.Provider value={CHAPTER_LABEL.dur}>
 							<ChapterLabel index={c.ch} title={c.title!} />
 						</ShotDuration.Provider>
 					</Sequence>

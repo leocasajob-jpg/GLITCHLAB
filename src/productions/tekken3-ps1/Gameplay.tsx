@@ -38,13 +38,24 @@ export const PlatformTag: React.FC<{platform: Platform; style?: React.CSSPropert
 
 /** Credit required by World of Longplays: longplayer + site/channel on every frame that shows their footage. */
 export const LONGPLAYER: Record<Platform, string> = {ARCADE: 'Darius320', PS1: 'Spazbo4'};
-export const GameCredit: React.FC<{platforms: Platform[]; style?: React.CSSProperties; size?: number}> = ({platforms, style, size = 15}) => {
+export const GameCredit: React.FC<{platforms: Platform[]; style?: React.CSSProperties; size?: number; stacked?: boolean; delay?: number}> = ({platforms, style, size = 16, stacked, delay = 0}) => {
+	const frame = useCurrentFrame();
 	const names = Array.from(new Set(platforms.map((p) => LONGPLAYER[p])));
+	// Fades in after `delay` frames (e.g. once a chapter label in the same corner has gone).
+	const o = interpolate(frame, [delay, delay + 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+	const line = {display: 'block'} as const;
 	return (
-		<div style={{position: 'absolute', fontFamily: P.font.mono, fontSize: size, letterSpacing: size * 0.12, color: 'rgba(238,233,224,0.62)', textTransform: 'uppercase', lineHeight: 1.45, textShadow: '0 1px 6px #000', ...style}}>
-			Gameplay: {names.join(' & ')}
-			<br />
-			World of Longplays · longplays.org
+		<div style={{position: 'absolute', fontFamily: P.font.mono, fontSize: size, letterSpacing: size * 0.1, color: 'rgba(238,233,224,0.74)', textTransform: 'uppercase', lineHeight: 1.5, textShadow: '0 1px 4px #000, 0 0 10px rgba(0,0,0,0.8)', opacity: o, ...style}}>
+			<span style={{...line, color: 'rgba(238,233,224,0.5)'}}>Gameplay</span>
+			<span style={line}>{names.join(' & ')}</span>
+			{stacked ? (
+				<>
+					<span style={line}>World of Longplays</span>
+					<span style={line}>longplays.org</span>
+				</>
+			) : (
+				<span style={line}>World of Longplays · longplays.org</span>
+			)}
 		</div>
 	);
 };
@@ -120,7 +131,7 @@ export const GameFrame: React.FC<{
 };
 
 /** Full-screen gameplay: original 4:3 picture full height, graphite side panels (no stretching, no frame gimmicks). */
-export const FullGameplay: React.FC<{id: string; srcFrom?: number; volume?: VolumeFn; zoom?: boolean}> = ({id, srcFrom = 0, volume, zoom}) => {
+export const FullGameplay: React.FC<{id: string; srcFrom?: number; volume?: VolumeFn; zoom?: boolean; creditDelay?: number}> = ({id, srcFrom = 0, volume, zoom, creditDelay = 0}) => {
 	const {width, height} = useVideoConfig();
 	const spec = clipSpec(id);
 	const r = fit43({x: 0, y: 0, w: width, h: height});
@@ -135,12 +146,13 @@ export const FullGameplay: React.FC<{id: string; srcFrom?: number; volume?: Volu
 					ZOOM ON THE BACKDROP
 				</div>
 			) : null}
+			{hasFootage(id) ? <GameCredit platforms={[spec.platform]} size={15} stacked delay={creditDelay} style={{left: 34, bottom: 40, width: r.x - 44}} /> : null}
 		</AbsoluteFill>
 	);
 };
 
 /** Synchronised arcade vs PlayStation comparison. Opens on the left picture full-frame, then splits (match cut). */
-export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; srcFromB?: number; volume?: VolumeFn}> = ({a, b, srcFrom = 0, srcFromB, volume}) => {
+export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; srcFromB?: number; volume?: VolumeFn; creditDelay?: number}> = ({a, b, srcFrom = 0, srcFromB, volume, creditDelay = 0}) => {
 	const frame = useCurrentFrame();
 	const {width, height} = useVideoConfig();
 	const t = interpolate(frame, [6, 26], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: P.ease.inOut});
@@ -159,10 +171,12 @@ export const VsSplit: React.FC<{a: string; b: string; srcFrom?: number; srcFromB
 			<GameFrame id={a} box={boxA} srcFrom={srcFrom} muted />
 			<div style={{position: 'absolute', left: width / 2 - 1, top: 150, width: 2, height: (half / ASPECT) * t, background: P.red, opacity: t}} />
 			<div style={{opacity: t}}>
-				<PlatformTag platform={specA.platform} size={22} style={{left: gap, top: labelY}} />
+				<div style={{opacity: interpolate(frame, [creditDelay, creditDelay + 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
+					<PlatformTag platform={specA.platform} size={22} style={{left: gap, top: labelY}} />
+				</div>
 				<PlatformTag platform={specB.platform} size={22} style={{left: boxB.x, top: labelY}} />
 				<div style={{position: 'absolute', right: gap, top: labelY, fontFamily: P.font.mono, fontSize: 18, color: P.dim, letterSpacing: 3}}>SIDE BY SIDE · SEPARATE PLAYTHROUGHS</div>
-					{hasFootage(a) || hasFootage(b) ? <GameCredit platforms={[specA.platform, specB.platform]} size={14} style={{left: gap, bottom: 44}} /> : null}
+				{hasFootage(a) || hasFootage(b) ? <GameCredit platforms={[specA.platform, specB.platform]} size={16} delay={creditDelay} style={{left: gap, top: labelY + 48}} /> : null}
 			</div>
 		</AbsoluteFill>
 	);

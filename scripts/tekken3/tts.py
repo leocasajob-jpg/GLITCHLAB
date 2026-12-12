@@ -39,3 +39,5 @@ for b in beats:
     print(b['id'], timing[b['id']], flush=True)
 json.dump(timing, open(TIMING, 'w'), indent=1, sort_keys=True)
 print('total VO s', round(sum(timing.values()), 1))
+# same perceived level on every line (peak normalisation alone left a 6 dB spread between beats)
+os.system(f"python3 -I '{os.path.join(ROOT, 'scripts/agent/loudness-match.py')}' '{OUT}' --target -20 --tp -2 > /dev/null")

@@ -85,9 +85,9 @@
   {
    "id": "G08",
    "src": "P5",
-   "start": 9306.9,
+   "start": 8307.8,
    "dur": 10,
-   "what": "PS1 character select with the full home roster (Gon highlighted), then Gon vs Jin"
+   "what": "PS1 main menu scrolling to the home-only modes (Tekken Ball, Tekken Force), then the Tekken Ball select screen"
   },
   {
    "id": "G09",
@@ -107,7 +107,7 @@
    "id": "G11",
    "src": "LP",
    "start": 298,
-   "dur": 10,
+   "dur": 16,
    "what": "PS1: King vs Law, camera turns and the backdrop turns with it"
   },
   {
@@ -156,14 +156,14 @@
    "id": "G18",
    "src": "LP",
    "start": 458,
-   "dur": 14,
+   "dur": 17,
    "what": "PS1: King vs Paul, King grabs and throws"
   },
   {
    "id": "G20",
    "src": "P5",
    "start": 380,
-   "dur": 20,
+   "dur": 26,
    "what": "PS1: Jin vs Law, movement around the arena"
   },
   {
@@ -235,6 +235,13 @@
    "start": 24,
    "dur": 20,
    "what": "Arcade attract-mode demo fights (System 12 cabinet footage)"
+  },
+  {
+   "id": "G34",
+   "src": "P5",
+   "start": 8364.6,
+   "dur": 4.2,
+   "what": "PS1 main menu listing Tekken Force, Practice Mode and Theater Mode"
   }
  ]
 }

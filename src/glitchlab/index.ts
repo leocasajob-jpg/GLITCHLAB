@@ -13,5 +13,6 @@ export * from './three/ThreeStage';
 export * from './three/RetroGrid';
 export * from './three/HeroObject';
 export * from './branding';
+export * from './render/Prerendered';
 export * as transitions from './transitions';
 export * as remocn from './remocn';

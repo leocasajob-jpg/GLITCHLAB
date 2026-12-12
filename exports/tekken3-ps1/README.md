@@ -18,8 +18,11 @@ Editable project: `src/productions/tekken3-ps1/` (Remotion; open with `npm run d
 Rebuild from scratch:
 ```bash
 /opt/tts/venv/bin/python -I scripts/tekken3/music.py      # score + SFX (deterministic)
+python3 -I scripts/tekken3/extract_clips.py <longplay dir> # gameplay clips from the World of Longplays files (audio levelled)
 python3 scripts/tekken3/timeline.py                       # only if beats.json or VO changed
-scripts/tekken3/render_parts.sh 0 1 2 3                   # or: npx remotion render Tekken3PS1 out/x.mp4 --scale=2 --gl=angle
+python3 scripts/tekken3/prerender.py                      # 3D render cache (only missing/changed shots)
+scripts/tekken3/preview.sh                                # 720p QA preview with the final mix
+scripts/tekken3/render_parts.sh 0 1 2 3                   # silent 4K master in chunks (reuses the 3D cache)
 npx remotion render Tekken3PS1 out/tekken3-ps1/mix-raw.wav --codec=wav
-# mux + loudnorm: see scripts/tekken3/master.sh
+scripts/tekken3/master.sh                                 # concat + loudnorm + mux
 ```
