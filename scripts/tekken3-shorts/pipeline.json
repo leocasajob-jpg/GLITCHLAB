@@ -37,7 +37,9 @@
    "note": "Targeted stills per shot (out/tekken3-shorts/qa3, qa4); no full previews"
   },
   "render": {
-   "done": false
+   "done": true,
+   "at": "2026-12-12",
+   "note": "4 Shorts 1080x1920 60fps H.264, -14.1/-14.2 LUFS, TP <= -1.1 dBTP (qc_render size check is 16:9-only)"
   }
  }
 }
