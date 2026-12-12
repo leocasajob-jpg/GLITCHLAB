@@ -17,12 +17,15 @@ Editable project: `src/productions/tekken3-ps1/` (Remotion; open with `npm run d
 
 Rebuild from scratch:
 ```bash
-/opt/tts/venv/bin/python -I scripts/tekken3/music.py      # score + SFX (deterministic)
 python3 -I scripts/tekken3/extract_clips.py <longplay dir> # gameplay clips from the World of Longplays files (audio levelled)
+HF_HUB_DISABLE_XET=1 /opt/tts2/venv/bin/python -I scripts/agent/voice/narrate.py --beats src/productions/tekken3-ps1/beats.json \
+  --out public/tekken3/vo --timing src/productions/tekken3-ps1/vo-timing.json --say scripts/tekken3/say.json   # channel voice
 python3 scripts/tekken3/timeline.py                       # only if beats.json or VO changed
+python3 scripts/tekken3/check_black.py                    # no black frames / clip overruns in any shot
+/opt/tts/venv/bin/python -I scripts/tekken3/music.py      # score + SFX on the current timeline (deterministic)
 python3 scripts/tekken3/prerender.py                      # 3D render cache (only missing/changed shots)
 scripts/tekken3/preview.sh                                # 720p QA preview with the final mix
-scripts/tekken3/render_parts.sh 0 1 2 3                   # silent 4K master in chunks (reuses the 3D cache)
+scripts/tekken3/render_parts.sh 0 1 2 3                   # silent 2560x1440 master in chunks (RES=2160 for 4K; reuses the 3D cache)
 npx remotion render Tekken3PS1 out/tekken3-ps1/mix-raw.wav --codec=wav
-scripts/tekken3/master.sh                                 # concat + loudnorm + mux
+scripts/tekken3/master.sh                                 # concat + loudnorm + mux -> tekken3-ps1-master-1440p.mp4
 ```
