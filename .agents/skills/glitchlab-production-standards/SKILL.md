@@ -1,6 +1,6 @@
 ---
 name: glitchlab-production-standards
-description: Mandatory standards for every GLITCHLAB documentary and Short. Load at the start of any new production, before writing the edit, before generating narration, and before any QA pass. Covers the mandatory gameplay acquisition procedure (no edit before authentic footage is acquired, verified and credited), the official channel narrator voice (Chatterbox + the fixed synthetic reference, settings, interpretation and pronunciation rules, QC), and the house aesthetic (first 30 seconds, arcade/console comparisons, 3D mannequins and lighting, brightness, phone-legible text, repetition, endings, black frames).
+description: Mandatory standards for every GLITCHLAB documentary and Short. Load at the start of any new production, before writing the edit, before generating narration, and before any QA pass. Covers the enforced 8-stage pipeline (scripts/production/pipeline.py), automated gameplay acquisition and extraction (acquire.py, scenes.py, extract.py, check_shots.py, credits.py, preflight.py), token rules, the mandatory gameplay acquisition procedure (no edit before authentic footage is acquired, verified and credited), the official channel narrator voice (Chatterbox + the fixed synthetic reference, settings, interpretation and pronunciation rules, QC), and the house aesthetic (first 30 seconds, arcade/console comparisons, 3D mannequins and lighting, brightness, phone-legible text, repetition, endings, black frames).
 ---
 
 # GLITCHLAB production standards
@@ -9,39 +9,88 @@ These rules come from the Tekken 3 production, after the client's review of the 
 Apply them to every documentary and Short. They decide **what** gets made. For **how fast** it renders,
 see `glitchlab-render-pipeline`; for token hygiene, see `glitchlab-token-optimization`.
 
-## 1. Gameplay acquisition: MANDATORY before the edit
+## 0. Standard pipeline (enforced by scripts)
 
-Do not write a shot list against footage you do not have. The edit starts only when all six steps pass.
+Every new video follows this order. `scripts/production/pipeline.py` records it in `scripts/<slug>/pipeline.json`
+and refuses to mark a stage done while an earlier one is open; `preflight.py` refuses a full render otherwise.
 
-1. **Find authentic sources** for the exact version the story is about (platform, region, release). Prefer
-   longplay archives whose terms allow reuse with credit (World of Longplays: credit the longplayer and
-   "World of Longplays · longplays.org" on screen and in the description). Never use footage of a later
-   game, remaster or other version as a stand-in. No paid stock, no unclear rips.
-2. **Record provenance** in `scripts/<slug>/clips.json`: one `sources` entry per file (title, longplayer,
-   site, page URL, download URL, platform, notes) and one `clips` entry per cut (`id`, `src`, `start`,
-   `dur`, `what`). This file is the single source of truth for credits and the asset manifest.
-3. **Verify the version on the picture itself**: title screen and copyright line, intro FMV, option and
-   memory-card menus, HUD. Write the result in the asset manifest. A re-release such as a PS5 Classic
-   must match the original frame for frame before it is used as the original.
-4. **Extract** with an `extract_clips.py` like `scripts/tekken3/extract_clips.py`: native aspect, source
-   frame rate (no interpolation), game audio kept and levelled to -20 LUFS per clip.
-5. **Check every use** with a `check_black.py` like `scripts/tekken3/check_black.py`: no shot may run
-   past the end of its clip or show black frames (fades, FMV gaps, loading screens). Run it after every
-   timeline change; it must print `black check: OK`.
-6. **Credit**: on screen on every frame that shows the footage (small, readable, never over chapter
-   labels or the watermark), on the end card and in the description. Then build the edit.
+| # | stage | tool | done when |
+|---|---|---|---|
+| 1 | `sources` | research (web), `acquire.py search/files` | facts checked, footage sources chosen, terms read |
+| 2 | `gameplay` | `acquire.py fetch <slug>` | every source downloaded/reused, probed, version verified on picture |
+| 3 | `script` | writing | narration script final (`beats.json` with moods) |
+| 4 | `narration` | `scripts/agent/voice/narrate.py` | `vo-qc.json` without CHECK lines |
+| 5 | `clips` | `scenes.py` + `extract.py <slug>` | all clips cut, no CHECK, `clips.gen.ts` generated |
+| 6 | `edit` | Remotion (`GameplayClip`, `GameplayMontage`, house components) | `check_shots.py` OK, `credits.py` OK |
+| 7 | `qa` | `preflight.py <slug> --preview`, `scripts/render/preview.sh`, `qc_render.py` | 720p preview reviewed |
+| 8 | `render` | `scripts/render/master.sh <slug> <Comp>` | 1440p60 master, `qc_render.py --master` OK |
 
-A shot whose footage is missing is a blocker to report, never a slate or placeholder in a deliverable.
-When a third party's character or IP is part of the footage and its rights are unclear, keep its screen
-time short and note the doubt in `MISSING_AND_LIMITATIONS.md`.
+```bash
+python3 -I scripts/production/pipeline.py new <slug> "<Title>"   # scaffold, then: status / done / gate / reopen
+```
+
+Never start a full render with missing essentials; never render a film that contains a placeholder or slate
+(preflight blocks both). Do not modify or re-render finished productions (Tekken 3 is closed).
+
+## 1. Gameplay acquisition: automatic and MANDATORY before the edit
+
+Do not write a shot list against footage you do not have, and do **not** ask the user to record gameplay:
+acquire it. Ask only when no authentic, reusable source exists (say which searches failed).
+
+1. **Find authentic sources** for the exact version the story is about (platform, region, release).
+   World of Longplays first (their files are mirrored on archive.org; terms: reuse allowed with credit to the
+   longplayer and "World of Longplays · longplays.org"; re-read the longplay page and note the date in `terms_checked`).
+   Then other sources whose terms allow documentary reuse (record the terms). Never a later game, remaster or other
+   version as a stand-in; no paid stock, no unclear rips.
+   `acquire.py search "<game>" [--platform PSX]` lists candidates; `acquire.py files <identifier>` lists the files
+   (originals and deinterlaced first) and the stated licence.
+2. **Check the library first**: `acquire.py lib [<game>]`. Sources already acquired by any production are listed
+   in `assets/library/index.json` with their probe results and scene lists: reuse them, do not re-analyse.
+3. **Record provenance** in `scripts/<slug>/clips.json` (single source of truth): one `sources` entry per file
+   (`file, title, longplayer, site, page, download, platform, region, terms, terms_checked, version_verified, notes`,
+   optional `crop`, `deint`, `credit_site`) and one `clips` entry per cut (`id, src, start, dur, what`).
+4. **Download + automatic checks**: `acquire.py fetch <slug>` downloads into `library/media/` (resumable, skipped
+   when present), then probes once (duration, resolution, frame rate, interlacing, codec) and scans once (black,
+   frozen and silent spans, loudness). Everything is cached in the index: never run ffprobe/ffmpeg by hand for this.
+5. **Find the moments without watching**: `scenes.py <file> --from S --to S` prints scene cuts and writes ONE
+   timecoded contact sheet (max 48 thumbnails). Read that single image to choose start times; `scenes.py --at
+   <file> t1,t2` for a precise check. Never step through frames one by one.
+6. **Verify the version on the picture** (title screen + copyright line, menus, HUD) with one `--at` sheet; write
+   the result in `version_verified`.
+7. **Extract**: `extract.py <slug>` cuts only new or changed clips (native aspect to `output` size, source frame rate,
+   yadif on interlaced sources, audio levelled to -20 LUFS), checks duration/size/fps/freezes, writes
+   `clips.qc.json` and `src/productions/<slug>/clips.gen.ts`, and ONE review sheet `out/<slug>/clips-sheet.jpg`
+   (start/middle/end of only the clips cut now). Look at that sheet once for relevance; nothing else.
+8. **Insert**: the edit imports `CLIP` from `clips.gen.ts` and uses `GameplayClip` / `GameplayMontage`
+   (`src/glitchlab/gameplay`): the credit is drawn automatically on every frame that shows footage.
+9. **Check every use**: `check_shots.py <slug>` (instant, from cached black spans) after every timeline change;
+   it must print `black check: OK`.
+10. **Credits and manifest**: `credits.py <slug>` writes `exports/<slug>/SOURCES.md`, `GAMEPLAY_TABLE.md`,
+   `CREDITS.txt` (description + end card) and fails if a used source lacks credit, terms or version check.
+
+A shot whose footage is missing is a blocker to report, never a slate or placeholder in a deliverable
+(`GameplayClip` throws on a missing file). When a third party's character or IP is part of the footage and its
+rights are unclear, keep its screen time short and note the doubt in `MISSING_AND_LIMITATIONS.md`.
+Network: archive.org (and longplays.org to read terms) must be allowed in the environment; if the proxy refuses
+them, ask the user to allow those hosts rather than asking for recordings.
+
+## 1b. Token rules (spend tokens on research, story and art direction)
+
+- Deterministic work goes through the scripts above; do not re-implement them inline or rewrite working files.
+- Look only at contact sheets the scripts produce (one image per decision), never at raw frame dumps.
+- Results are cached (`assets/library/index.json`, `clips.qc.json`, `out/qc/`): never repeat an analysis whose
+  input did not change. Scripts print one line per item and a summary; do not add intermediate reports.
+- Checkpoint with `scripts/agent/checkpoint.sh`; report to the user at stage ends, not after every command.
 
 ## 2. The channel voice (official GLITCHLAB narrator)
 
-One voice for every documentary and Short, so the channel is recognisable.
+One voice for every documentary and Short, so the channel is recognisable. Chosen and approved on the Tekken 3
+documentary: keep the engine, reference and settings below unchanged.
 
 | | |
 |---|---|
 | Engine | Chatterbox (Resemble AI, **MIT**, 0.5B), CPU, local. Pip `chatterbox-tts==0.1.7` in `/opt/tts2/venv` (Python 3.11) plus `setuptools<81` (Perth watermark import) and `faster-whisper` for QC |
+| Rights | Chatterbox code and weights: MIT (commercial use allowed); the reference voice is synthetic (Kokoro-82M, Apache-2.0), so no person's likeness is used. Re-check both licences when upgrading the package or weights and note it in the production's `MISSING_AND_LIMITATIONS.md` |
 | Identity | `scripts/agent/voice/glitchlab-narrator-ref.wav`: **synthetic** reference (Kokoro-82M, Apache-2.0, am_michael 0.6 + am_onyx 0.4), adult male, warm, slightly deep (~100 Hz median F0). No real person is cloned. Never replace this file casually; `make_reference.py` rebuilds it |
 | Script | `scripts/agent/voice/narrate.py --beats <beats.json> --out <vo dir> --timing <vo-timing.json> --say <say.json> [ids]` |
 | Network | model weights from Hugging Face: `HF_HUB_DISABLE_XET=1`; hosts huggingface.co and us.aws.cdn.hf.co must be allowed |
@@ -104,10 +153,19 @@ Apache model appears, repeat the three-sample test with the same reference and p
 - **No black gaps** anywhere except deliberate ones: `check_black.py` before every render, plus
   `blackdetect` on the final file.
 
-## 4. Checklist per production
+## 4. Permanent GLITCHLAB standards
 
-1. Gameplay acquired, verified and credited (section 1); `check_black.py` OK.
-2. Narration with the channel voice and moods; `vo-qc.json` has no CHECK lines.
-3. Edit retimed to the voice; comparisons annotated; text at least the minimum sizes; repetition at most 2.
-4. 3D cached (`glitchlab-render-pipeline`), stills reviewed for brightness.
-5. 720p preview for review, then the master. Audio: -14 LUFS integrated, true peak no higher than -1 dBTP.
+- Authentic gameplay is the main visual; 3D only where it explains something footage cannot.
+- Channel voice: Chatterbox with the settings above (licences verified as noted).
+- Dynamic, cinematic cutting (section 3). Shorts: 1080x1920, word-by-word captions with `ShortsCaptions`
+  (`src/glitchlab/typography`) from `scripts/production/captions.py`.
+- Light 720p previews only when a review is needed; final master 2560x1440 at 60 fps.
+- Audio: -14 LUFS integrated, true peak no higher than -1 dBTP (`qc_render.py --master` enforces it).
+- 3D render cache and chunked rendering (`glitchlab-render-pipeline`).
+- No paid service, API, stock or upgrade without the user's explicit approval.
+
+## 5. Checklist per production
+
+`python3 -I scripts/production/pipeline.py status <slug>` is the checklist. Before the master:
+`preflight.py <slug>` OK (stages, clips, black check, credits, narration QC, placeholders, assets), 3D cached and
+stills reviewed for brightness, text sizes and repetition per section 3, `qc_render.py --master` OK after it.

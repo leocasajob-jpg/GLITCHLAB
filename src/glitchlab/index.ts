@@ -16,3 +16,5 @@ export * from './branding';
 export * from './render/Prerendered';
 export * as transitions from './transitions';
 export * as remocn from './remocn';
+export * from './gameplay/GameplayClip';
+export * from './typography/ShortsCaptions';

@@ -15,3 +15,6 @@ public/tekken3/audio/score.wav
 # gameplay captures are large and supplied locally
 public/tekken3/footage/*.mp4
 public/tekken3/prerender/
+
+# shared gameplay library (downloaded longplays); metadata is in assets/library/index.json
+/library/
