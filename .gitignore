@@ -18,3 +18,4 @@ public/tekken3/prerender/
 
 # shared gameplay library (downloaded longplays); metadata is in assets/library/index.json
 /library/
+__pycache__/
