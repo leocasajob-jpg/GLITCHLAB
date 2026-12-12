@@ -1,0 +1,854 @@
+{
+ "b01": {
+  "chunks": [
+   {
+    "heard": "In 1997, Tekken 3 was one of the most advanced fighting games you could find in an arcade.",
+    "text": "In nineteen ninety-seven, Tekken Three was one of the most advanced fighting games you could find in an arcade.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b02": {
+  "chunks": [
+   {
+    "heard": "its hardware was more powerful than the original PlayStation.",
+    "text": "Its hardware was more powerful than the original PlayStation.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b03": {
+  "chunks": [
+   {
+    "heard": "But just one year later, Nancole brought it into people's living rooms and somehow made  it an even more memorable experience.",
+    "text": "But just one year later, Namco brought it into people's living rooms, and somehow made it an even more memorable experience.",
+    "tries": 1,
+    "wer": 0.048
+   }
+  ],
+  "mood": "excited"
+ },
+ "b04": {
+  "chunks": [
+   {
+    "heard": "So what did they sacrifice, what did they keep, and how did they pull it off?",
+    "text": "So what did they sacrifice, what did they keep, and how did they pull it off?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b06": {
+  "chunks": [
+   {
+    "heard": "In the mid-90s, if you wanted to see where video games were heading, you didn't look  at your television.",
+    "text": "In the mid-nineties, if you wanted to see where video games were heading, you didn't look at your television.",
+    "tries": 1,
+    "wer": 0.05
+   },
+   {
+    "heard": "You went to the arcade.",
+    "text": "You went to the arcade.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b07": {
+  "chunks": [
+   {
+    "heard": "Arcade boards were built around a handful of games, with custom hardware and a price  no living room could justify.",
+    "text": "Arcade boards were built around a handful of games, with custom hardware and a price no living room could justify.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Home consoles were always playing catch-up.",
+    "text": "Home consoles were always playing catch-up.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b07a": {
+  "chunks": [
+   {
+    "heard": "Namco was one of the companies setting that pace, with Ridge Racer, Time Crisis, and Soul  Edge drawing crowds into game centers.",
+    "text": "Namco was one of the companies setting that pace, with Ridge Racer, Time Crisis and Soul Edge drawing crowds into game centers.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b08": {
+  "chunks": [
+   {
+    "heard": "Namco knew both worlds.",
+    "text": "Namco knew both worlds.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Its first two Tekken games ran on System 11, an arcade board built on PlayStation-based  hardware.",
+    "text": "Its first two Tekken games ran on System Eleven, an arcade board built on PlayStation-based hardware.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That shared foundation helped both home versions arrive smoothly.",
+    "text": "That shared foundation helped both home versions arrive smoothly.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b09": {
+  "chunks": [
+   {
+    "heard": "Tekken 3 changed the rules.",
+    "text": "Tekken Three changed the rules.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It introduced the new generation of fighters, led by Jin Kazama.",
+    "text": "It introduced a new generation of fighters, led by Jin Kazama.",
+    "tries": 1,
+    "wer": 0.091
+   },
+   {
+    "heard": "The animation was faster and more fluid, and the sidestep let fighters move in and out of the screen instead of only back and forth.",
+    "text": "The animation was faster and more fluid, and the sidestep let fighters move in and out of the screen, instead of only back and forth.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b10": {
+  "chunks": [
+   {
+    "heard": "To run all of that, Namco moved to a new arcade board, System 12.",
+    "text": "To run all of that, Namco moved to a new arcade board: System Twelve.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It still used a processor from the same family as the playstations, but clocked at 48 megahertz  instead of about 34, with twice the video memory.",
+    "text": "It still used a processor from the same family as the PlayStation's, but clocked at forty-eight megahertz instead of about thirty-four, with twice the video memory.",
+    "tries": 1,
+    "wer": 0.036
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b11": {
+  "chunks": [
+   {
+    "heard": "In March 1997, Tekken 3 hit Japanese arcades.",
+    "text": "In March nineteen ninety-seven, Tekken Three hit Japanese arcades.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and it left Nanco's home team with a problem.",
+    "text": "And it left Namco's home team with a problem.",
+    "tries": 1,
+    "wer": 0.111
+   }
+  ],
+  "mood": "excited"
+ },
+ "b12": {
+  "chunks": [
+   {
+    "heard": "On paper, the two machines looked like relatives.",
+    "text": "On paper, the two machines looked like relatives.",
+    "tries": 3,
+    "wer": 0.0
+   },
+   {
+    "heard": "and practice.  A port is never just a copy.",
+    "text": "In practice, a port is never just a copy.",
+    "tries": 1,
+    "wer": 0.111
+   },
+   {
+    "heard": "every fighter, every move, and every stage had been built for the arcade board's budget,  not the PlayStation's.",
+    "text": "Every fighter, every move and every stage had been built for the arcade board's budget, not the PlayStation's.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b13": {
+  "chunks": [
+   {
+    "heard": "Start with memory. The arcade board kept its data on chips, ready to read.",
+    "text": "Start with memory. The arcade board kept its data on chips, ready to read.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The PlayStation had to load from a CD.",
+    "text": "The PlayStation had to load from a C.D.",
+    "tries": 1,
+    "wer": 0.222
+   },
+   {
+    "heard": "into 2 megabytes of main memory, plus 1 megabyte for everything on screen.",
+    "text": "into two megabytes of main memory, plus one megabyte for everything on screen.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "whatever a fight needed had to fit inside that box at the same time.",
+    "text": "Whatever a fight needed had to fit inside that box, at the same time.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b14": {
+  "chunks": [
+   {
+    "heard": "Then there's drawing.  Two detailed fighters, a three-dimensional stage, lighting, and effects, all redrawn  many times every second.",
+    "text": "Then there's drawing. Two detailed fighters, a three-dimensional stage, lighting and effects, all redrawn many times every second.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A slower processor means less time for every one of those jobs.",
+    "text": "A slower processor means less time for every one of those jobs.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b15": {
+  "chunks": [
+   {
+    "heard": "And then there's the part players rarely think about, animation data.",
+    "text": "And then there's the part players rarely think about: animation data.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "every punch, every throw, every stumble is stored as motion.",
+    "text": "Every punch, every throw, every stumble is stored as motion.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "on the arcade board that data could be generous.",
+    "text": "On the arcade board that data could be generous.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "on the PlayStation, it had to be small.",
+    "text": "On the PlayStation, it had to be small.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b16": {
+  "chunks": [
+   {
+    "heard": "Tekken and Tekken 2 had taken a short road home.",
+    "text": "Tekken and Tekken Two had taken a short road home.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The Tekken 3 conversion reportedly took about 8 months, longer than either of them, because  System 12 was no longer a close cousin of the console.",
+    "text": "The Tekken Three conversion reportedly took about eight months, longer than either of them, because System Twelve was no longer a close cousin of the console.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b17": {
+  "chunks": [
+   {
+    "heard": "So Namco started choosing.",
+    "text": "So Namco started choosing.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and the first choice is the one you can see in almost every stage.",
+    "text": "And the first choice is the one you can see in almost every stage.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b18": {
+  "chunks": [
+   {
+    "heard": "In the arcade, the arenas were built as three-dimensional scenery.",
+    "text": "In the arcade, the arenas were built as three-dimensional scenery.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "On the PlayStation, the world behind the fighters became a panoramic image wrapped around the  fight.",
+    "text": "On the PlayStation, the world behind the fighters became a panoramic image wrapped around the fight.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the floor stays real geometry.",
+    "text": "The floor stays real geometry.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The horizon is, essentially, a painting that turns as the camera turns.",
+    "text": "The horizon is, essentially, a painting that turns as the camera turns.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b19": {
+  "chunks": [
+   {
+    "heard": "As long as the camera stays at fighter height and keeps circling the pair, your eye reads  it as depth.",
+    "text": "As long as the camera stays at fighter height and keeps circling the pair, your eye reads it as depth.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Gangspots review noticed that the backgrounds were two-dimensional and not quite as sharp  as the arcades.",
+    "text": "GameSpot's review noticed that the backgrounds were two-dimensional, and not quite as sharp as the arcade's.",
+    "tries": 1,
+    "wer": 0.118
+   },
+   {
+    "heard": "but the illusion held.",
+    "text": "But the illusion held.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b20": {
+  "chunks": [
+   {
+    "heard": "The second choice was in the fighters themselves.",
+    "text": "The second choice was in the fighters themselves.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Gangspot's review also suggested the polygon count had been slightly reduced.",
+    "text": "GameSpot's review also suggested the polygon count had been slightly reduced.",
+    "tries": 1,
+    "wer": 0.091
+   },
+   {
+    "heard": "fewer faces, simpler shapes, and textures doing more of the work.",
+    "text": "Fewer faces, simpler shapes, and textures doing more of the work.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "In motion, the silhouette survives.",
+    "text": "In motion, the silhouette survives.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b21": {
+  "chunks": [
+   {
+    "heard": "The third choice is the hardest one to see.",
+    "text": "The third choice is the hardest one to see.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Katsuhiro Harada, who would later lead the entire series, worked on that transfer.",
+    "text": "Katsuhiro Harada, who would later lead the entire series, worked on that transfer.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Years later, he told the PlayStation blog this.",
+    "text": "Years later, he told the PlayStation Blog this.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b22": {
+  "chunks": [
+   {
+    "heard": "When I transferred the data from Arcade to Home version, I was mentally exhausted.",
+    "text": "When I transferred the data from arcade to home version, I was mentally exhausted.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "If the arcade was 100%, we had to compress it to 8 to 15%.",
+    "text": "If the arcade was one hundred percent, we had to compress it to eight to fifteen percent.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "b23": {
+  "chunks": [
+   {
+    "heard": "not reduced by 15%.",
+    "text": "Not reduced by fifteen percent.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "reduced to it. That figure described the arcade data being carried across, not the size of  the finished disc.",
+    "text": "Reduced to it. That figure describes the arcade data being carried across, not the size of the finished disc.",
+    "tries": 1,
+    "wer": 0.053
+   },
+   {
+    "heard": "and there was no single switch for it, it meant deciding how much detail each piece could  lose before a player would feel the difference.",
+    "text": "And there was no single switch for it: it meant deciding how much detail each piece could lose before a player would feel the difference.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b24": {
+  "chunks": [
+   {
+    "heard": "panoramic backgrounds, lighter models.",
+    "text": "Panoramic backgrounds. Lighter models.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Squeeze data.  On paper, it sounds like a downgrade.",
+    "text": "Squeezed data. On paper, it sounds like a downgrade.",
+    "tries": 1,
+    "wer": 0.111
+   },
+   {
+    "heard": "Now watch what it looks like in motion.",
+    "text": "Now watch what it looks like in motion.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b25": {
+  "chunks": [
+   {
+    "heard": "because here's what didn't change.",
+    "text": "Because here's what didn't change.",
+    "tries": 2,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b27": {
+  "chunks": [
+   {
+    "heard": "Eddie Gordo still flows through Capoeira in long, rolling strings that are just as hard  to read on a sofa as they were in an arcade.",
+    "text": "Eddy Gordo still flows through capoeira in long, rolling strings that are just as hard to read on a sofa as they were in an arcade.",
+    "tries": 1,
+    "wer": 0.038
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b28": {
+  "chunks": [
+   {
+    "heard": "Flowering still switches stances and chains kicks with Taekwondo speed.",
+    "text": "Hwarang still switches stances and chains kicks with taekwondo speed.",
+    "tries": 3,
+    "wer": 0.1
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b30": {
+  "chunks": [
+   {
+    "heard": "Jin still strikes with the precision that made him the new face of the series.",
+    "text": "Jin still strikes with the precision that made him the new face of the series.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b31": {
+  "chunks": [
+   {
+    "heard": "King still grabs you by the legs and swings you around the stage, the same heavy grappler  he was in the arcade.",
+    "text": "King still grabs you by the legs and swings you around the stage, the same heavy grappler he was in the arcade.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b33": {
+  "chunks": [
+   {
+    "heard": "and the third dimension still works.",
+    "text": "And the third dimension still works.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Spiders circle each other, stepping in and out of the screen to dodge attacks, and the  camera swings around with them.",
+    "text": "Fighters circle each other, stepping in and out of the screen to dodge attacks, and the camera swings around with them.",
+    "tries": 1,
+    "wer": 0.048
+   },
+   {
+    "heard": "That movement is a big part of why Tekken 3 felt truly three-dimensional and the port  kept it.",
+    "text": "That movement is a big part of why Tekken Three felt truly three-dimensional, and the port kept it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b33a": {
+  "chunks": [
+   {
+    "heard": "Yoshimitsu is still as strange as ever, spinning sword first.",
+    "text": "Yoshimitsu is still as strange as ever, spinning, sword first.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and the final fight against Ogre and its transformation into true Ogre made the trip  intact.",
+    "text": "And the final fight against Ogre, and its transformation into True Ogre, made the trip intact.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b34": {
+  "chunks": [
+   {
+    "heard": "This was the real decision.",
+    "text": "This was the real decision.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Namco spent its limited budget on what your hands could feel.  The responsiveness, the move lists, the timing, the rhythm of a fight.",
+    "text": "Namco spent its limited budget on what your hands could feel: the responsiveness, the move lists, the timing, the rhythm of a fight.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the world behind the fighters could become a painting.",
+    "text": "The world behind the fighters could become a painting.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The fighters could not.",
+    "text": "The fighters could not.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b35": {
+  "chunks": [
+   {
+    "heard": "and then Namco did something unexpected.",
+    "text": "And then Namco did something unexpected.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Having squeezed the arcade game onto a disc, it added things the arcade never had.",
+    "text": "Having squeezed the arcade game onto a disc, it added things the arcade never had.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b36": {
+  "chunks": [
+   {
+    "heard": "Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through  waves of enemies, stage after stage.",
+    "text": "Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through waves of enemies, stage after stage.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b38": {
+  "chunks": [
+   {
+    "heard": "There were hidden fighters like Gon, a tiny, fire-breathing dinosaur borrowed from a Japanese  manga.",
+    "text": "There were hidden fighters, like Gon, a tiny fire-breathing dinosaur borrowed from a Japanese manga.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b39": {
+  "chunks": [
+   {
+    "heard": "and Dr. Boskinovich, the scientist ally of Yoshimitsu who fights while stumbling, falling  over and getting back up.",
+    "text": "And Doctor Boskonovitch, the scientist ally of Yoshimitsu, who fights while stumbling, falling over and getting back up.",
+    "tries": 1,
+    "wer": 0.111
+   },
+   {
+    "heard": "Hard to play seriously, impossible to forget.",
+    "text": "Hard to play seriously. Impossible to forget.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b40": {
+  "chunks": [
+   {
+    "heard": "Every character had a computer-generated ending to unlock, and a practice mode let you learn  the move lists at your own pace.",
+    "text": "Every character had a computer-generated ending to unlock, and a Practice Mode let you learn the move lists at your own pace.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b41": {
+  "chunks": [
+   {
+    "heard": "And then there's Tekkenball.",
+    "text": "And then there's Tekken Ball.",
+    "tries": 1,
+    "wer": 0.4
+   },
+   {
+    "heard": "Harada later admitted,  Tekkenball was my fault.",
+    "text": "Harada later admitted: Tekken Ball was my fault.",
+    "tries": 1,
+    "wer": 0.25
+   }
+  ],
+  "mood": "excited"
+ },
+ "b42": {
+  "chunks": [
+   {
+    "heard": "and a programmer had tried to build a mode for learning air combos using a beach ball.",
+    "text": "He and a programmer had tried to build a mode for learning air combos, using a beach ball.",
+    "tries": 1,
+    "wer": 0.056
+   },
+   {
+    "heard": "As a lesson, it didn't work.",
+    "text": "As a lesson, it didn't work.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It turned into a fighting game played with a beach ball instead, and to Harada's surprise,  it became really popular.",
+    "text": "It turned into a fighting game played with a beach ball instead, and to Harada's surprise, it became really popular.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b44": {
+  "chunks": [
+   {
+    "heard": "the arcade had been the premium version.",
+    "text": "The arcade had been the premium version.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "At home, you now got more game, and more reasons to keep playing long after an arcade machine  would have taken your last coin.",
+    "text": "At home, you now got more game, and more reasons to keep playing long after an arcade machine would have taken your last coin.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b45": {
+  "chunks": [
+   {
+    "heard": "When the PlayStation version arrived in 1998, critics noticed",
+    "text": "When the PlayStation version arrived in nineteen ninety-eight, critics noticed.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "GameSpot gave it a 9.9 out of 10.",
+    "text": "GameSpot gave it a nine point nine out of ten.",
+    "tries": 1,
+    "wer": 0.1
+   },
+   {
+    "heard": "The review acknowledged the flatter backgrounds and still argued that very little stood between  the game and a perfect score.",
+    "text": "The review acknowledged the flatter backgrounds, and still argued that very little stood between the game and a perfect score.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "b46": {
+  "chunks": [
+   {
+    "heard": "Players agreed. Tekken 3 is widely reported at around 8.3 million copies on PlayStation,  one of the best-selling games on the console.",
+    "text": "Players agreed. Tekken Three is widely reported at around eight point three million copies on PlayStation, one of the best-selling games on the console.",
+    "tries": 1,
+    "wer": 0.04
+   },
+   {
+    "heard": "Treat that as a reported figure.  Sources differ on whether they count copies shipped to stores or sold to players.",
+    "text": "Treat that as a reported figure: sources differ on whether they count copies shipped to stores or sold to players.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b46a": {
+  "chunks": [
+   {
+    "heard": "And for millions of players who never stood in front of the cabinet, the PlayStation version  simply was Tekken 3.",
+    "text": "And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken Three.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Their memories of it were made on a sofa, not in a game center.",
+    "text": "Their memories of it were made on a sofa, not in a game center.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b47": {
+  "chunks": [
+   {
+    "heard": "but the numbers aren't the lesson.",
+    "text": "But the numbers aren't the lesson.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The lesson is in what Namco chose to protect.",
+    "text": "The lesson is in what Namco chose to protect.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A great port isn't a perfect copy.",
+    "text": "A great port isn't a perfect copy.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's a translation.  You keep the meaning even when you have to change the words.",
+    "text": "It's a translation. You keep the meaning, even when you have to change the words.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b48": {
+  "chunks": [
+   {
+    "heard": "Namco couldn't bring every polygon, every background, or every technical detail of the  arcade into your living room.",
+    "text": "Namco couldn't bring every polygon, every background, or every technical detail of the arcade into your living room.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b49": {
+  "chunks": [
+   {
+    "heard": "but it understood something far more important,  what made Tekken feel like Tekken.",
+    "text": "But it understood something far more important: what made Tekken feel like Tekken.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b50": {
+  "chunks": [
+   {
+    "heard": "And that is why, decades later, this port is still worth talking about.",
+    "text": "And that is why, decades later, this port is still worth talking about.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "b51": {
+  "chunks": [
+   {
+    "heard": "What's the most impressive arcade-to-console port you've ever played?",
+    "text": "What's the most impressive arcade-to-console port you've ever played?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Tell me in the comments, and if you want more stories like this one, subscribe to GlitchLab.",
+    "text": "Tell me in the comments, and if you want more stories like this one, subscribe to Glitch Lab.",
+    "tries": 1,
+    "wer": 0.111
+   }
+  ],
+  "mood": "cta"
+ }
+}

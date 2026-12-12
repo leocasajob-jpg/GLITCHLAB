@@ -1,66 +1,58 @@
 {
  "b01-1": {
-  "file": "b01-1-e3f68e8897.mp4",
-  "sig": "s3d|arcade|pull|G01|6|329"
+  "file": "b01-1-92d55e4099.mp4",
+  "sig": "s3d|arcade|pull|G01|6|236"
  },
  "b02-0": {
-  "file": "b02-0-92c65f0cf6.mp4",
-  "sig": "hw||intro||0|239"
+  "file": "b02-0-319bfe439e.mp4",
+  "sig": "hw||intro||0|234"
  },
  "b03-0": {
-  "file": "b03-0-8f652d3c59.mp4",
-  "sig": "s3d|living|reveal|G02|0|287"
+  "file": "b03-0-1fea2ce890.mp4",
+  "sig": "s3d|living|reveal|G02|0|280"
  },
  "b06-0": {
-  "file": "b06-0-6591ba0dae.mp4",
-  "sig": "s3d|arcade|aisle||0|135"
+  "file": "b06-0-b4974126e8.mp4",
+  "sig": "s3d|arcade|aisle||0|141"
  },
  "b12-0": {
-  "file": "b12-0-fdb592c514.mp4",
+  "file": "b12-0-1883d76dc0.mp4",
   "sig": "hw||face||0|306"
  },
  "b14-1": {
-  "file": "b14-1-9f35d9d8f3.mp4",
-  "sig": "s3d|bgtrick|wire||0|345"
+  "file": "b14-1-63b8bbfa8a.mp4",
+  "sig": "s3d|bgtrick|wire||0|339"
  },
  "b15-1": {
-  "file": "b15-1-105bae8dff.mp4",
-  "sig": "s3d|compress|full||0|441"
+  "file": "b15-1-948afb1f5e.mp4",
+  "sig": "s3d|compress|full||0|456"
  },
  "b18-1": {
-  "file": "b18-1-7e745e82e0.mp4",
-  "sig": "s3d|bgtrick|flatten||0|628"
+  "file": "b18-1-f852537122.mp4",
+  "sig": "s3d|bgtrick|flatten||0|588"
  },
  "b19-0": {
-  "file": "b19-0-3353d4d930.mp4",
-  "sig": "s3d|bgtrick|orbit||0|360"
+  "file": "b19-0-191de49725.mp4",
+  "sig": "s3d|bgtrick|orbit||0|315"
  },
  "b20-1": {
-  "file": "b20-1-a40f957972.mp4",
-  "sig": "s3d|models|||0|335"
+  "file": "b20-1-36d32ca597.mp4",
+  "sig": "s3d|models|||0|331"
  },
  "b23-0": {
-  "file": "b23-0-fbd2d8d996.mp4",
-  "sig": "s3d|compress|squeeze||0|629"
- },
- "b44-1": {
-  "file": "b44-1-ebfcb87a9a.mp4",
-  "sig": "s3d|living|couch|G23|20|407"
- },
- "b46a-0": {
-  "file": "b46a-0-da759e27d6.mp4",
-  "sig": "s3d|living|couch|G02|20|392"
+  "file": "b23-0-ee179fd60c.mp4",
+  "sig": "s3d|compress|squeeze||0|585"
  },
  "b47-1": {
-  "file": "b47-1-73fed2f7c2.mp4",
-  "sig": "s3d|bgtrick|reverse||0|291"
+  "file": "b47-1-1d277fa326.mp4",
+  "sig": "s3d|bgtrick|reverse||0|280"
  },
  "b48-0": {
-  "file": "b48-0-8abc70155e.mp4",
-  "sig": "s3d|arcade|fade||0|232"
+  "file": "b48-0-e9500f5367.mp4",
+  "sig": "s3d|arcade|fade||0|212"
  },
  "b50-0": {
-  "file": "b50-0-e39d6236aa.mp4",
-  "sig": "s3d|living|final|G17|4|293"
+  "file": "b50-0-3b0b07a320.mp4",
+  "sig": "s3d|living|final|G17|4|348"
  }
 }

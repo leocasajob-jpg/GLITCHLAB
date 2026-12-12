@@ -86,6 +86,7 @@ def main():
     ap.add_argument('--beats', required=True); ap.add_argument('--out', required=True)
     ap.add_argument('--timing', required=True); ap.add_argument('--say')
     ap.add_argument('--threads', type=int, default=os.cpu_count() or 4)
+    ap.add_argument('--seed', type=int, default=0, help='change to re-roll a line that failed QC')
     ap.add_argument('ids', nargs='*')
     a = ap.parse_args()
     extra = [(p, r) for p, r in json.load(open(a.say))] if a.say else []
@@ -110,7 +111,7 @@ def main():
         for ci, c in enumerate(chunks(spoken(b['vo'], extra))):
             best = None
             for t in range(TRIES):
-                torch.manual_seed(1000 * ci + 17 * t + sum(map(ord, b['id'])))
+                torch.manual_seed(1000 * ci + 17 * t + sum(map(ord, b['id'])) + 7919 * a.seed)
                 w = tts.generate(c, audio_prompt_path=REF, exaggeration=m['exaggeration'],
                                  cfg_weight=m['cfg_weight'], temperature=m['temperature'])[0].numpy()
                 w = trim(w, sr)
