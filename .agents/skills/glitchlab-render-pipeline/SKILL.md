@@ -1,6 +1,6 @@
 ---
 name: glitchlab-render-pipeline
-description: How to render GLITCHLAB documentaries fast without lowering the master's quality, and how to level their audio. Load before planning or running any long render (preview or master), when a render looks slow, when a production has three.js / WebGL scenes, or when mixing narration, score and game footage. Covers measuring render cost per scene, the 3D render cache (Prerendered + prerender.mjs), concurrency and GL settings for the cloud container, 720p QA previews, 4K chunked masters, and loudness levelling of voice-over and gameplay clips.
+description: How to render GLITCHLAB documentaries fast without lowering the master's quality, and how to level their audio. Load before planning or running any long render (preview or master), when a render looks slow, when a production has three.js / WebGL scenes, or when mixing narration, score and game footage. Covers measuring render cost per scene, the 3D render cache (Prerendered + prerender.mjs), concurrency and GL settings for the cloud container, 720p QA previews, 1440p60 chunked masters (scripts/render/preview.sh, master.sh), automatic render QC (qc_render.py), preflight gating, and loudness levelling of voice-over and gameplay clips.
 ---
 
 # GLITCHLAB render pipeline
@@ -42,7 +42,7 @@ Pattern (library code is reusable as is):
   3. The doc looks up the manifest entry, checks the param signature, and wraps the shot in `Prerendered`.
      Sound that lived inside the 3D scene (e.g. gameplay on a CRT) is re-added with an `<Audio>` at the same volume.
 - Always run the prerender step at the start of preview and master scripts (it is a no-op when up to date).
-- Quality: the three.js canvas uses `dpr={1}`, so in a `--scale=2` 4K master it was already drawn at 1920x1080 and
+- Quality: the three.js canvas uses `dpr={1}`, so in a scaled master (1440p, or 4K) it was already drawn at 1920x1080 and
   upscaled. The cached 1080p clip (h264 crf 10) gives the same picture. If a scene ever needs native 4K, cache it at
   4K (`--scale=2`) instead of dropping the cache.
 - Cache render settings: `--concurrency=2` for WebGL (faster than 4 or 1 on 4 cores: SwiftShader is multithreaded),
@@ -52,24 +52,38 @@ Other per-frame waste to look for: canvas textures rebuilt on every frame (wrap 
 decoded at full camera resolution when shown small (resize to <= 2x display size), and decorative lights in
 three.js scenes (each point light multiplies fragment cost in software GL; fake distant ones with emissive glow sprites).
 
-## 3. Previews and masters
+## 3. Previews and masters (generic scripts, use them as they are)
 
-- Result on Tekken 3: 3D cache 22 min (once), full 720p preview with audio 26 min, audio-only mix
-  (`--codec=wav`) 7 min, versus ~6 h estimated for one uncached 1080p pass.
-- QA preview: full film at 1280x720 with the final mix, one render, `--scale=0.6666666666666666 --concurrency=4
-  --crf=23` (`scripts/tekken3/preview.sh`). Use 2/3 written out: `--scale=0.6667` gives a non-integer width and fails.
-  Review it with contact sheets (`ffmpeg ... fps=1/2,tile=`), `blackdetect`, and `ebur128` on the audio.
-- 4K master: silent video in 4 chunks sized from the timeline (`scripts/tekken3/render_parts.sh`), the `.done` marker
-  stores the frame range so a changed edit re-renders; audio rendered once with `--codec=wav`, then concat + two-pass
-  loudnorm + mux (`scripts/tekken3/master.sh`). Keep each background job under 2 h (the harness limit).
-- Do not run lint, stills or ffmpeg analysis in parallel with a timed render: on 4 cores they skew the estimate a lot.
+Never start a full render unless `python3 -I scripts/production/preflight.py <slug>` passes (both scripts run it
+first and stop on any blocker: open pipeline stages, missing or faulty clips, black shots, missing credits,
+narration CHECK lines, placeholders or slates, missing `staticFile` assets). Each runs
+`scripts/<slug>/prerender.py` first when it exists, so the 3D cache is always current.
+
+| | command | output |
+|---|---|---|
+| QA preview (only when a review is needed) | `scripts/render/preview.sh <slug> <Comp>` | `out/<slug>/preview-720.mp4`, 1280x720 60 fps, crf 25, final mix |
+| Final master | `scripts/render/master.sh <slug> <Comp> [chunk...]` | `out/<slug>/<slug>-master-1440p60.mp4` |
+| Render QC | `python3 -I scripts/production/qc_render.py <file> --master\|--preview [--allow-black S-E,...]` | one line; cached in `out/qc/` |
+
+- Master = 2560x1440 at 60 fps from the 1920x1080 layout (`--scale=1.3333333333333333`, crf 16), silent video in
+  `PARTS` chunks (default 4) whose `.done` marker stores the frame range (a changed edit re-renders only what moved);
+  run chunks as separate background jobs (`master.sh <slug> <Comp> 0 1`, then `2 3`) to stay under the 2 h limit,
+  then `master.sh <slug> <Comp>` alone renders the audio once (`--codec=wav`), concatenates, levels with two-pass
+  loudnorm (-14 LUFS, -1.5 dBTP target so the AAC stays under -1 dBTP), muxes and runs `qc_render.py --master`
+  (size, 60 fps, black and frozen spans, -14 +-1 LUFS, true peak <= -1 dBTP).
+- Preview: `--scale=0.6666666666666666` (2/3 written out: `--scale=0.6667` gives a non-integer width and fails).
+  Review with one contact sheet (`ffmpeg ... fps=1/10,scale=320:-2,tile=6x8`), not by extracting single frames.
+- Tekken 3 numbers: 3D cache 22 min (once), 720p preview with audio 26 min, audio-only mix 7 min, versus ~6 h for
+  one uncached 1080p pass.
+- Do not run lint, stills or ffmpeg analysis in parallel with a timed render: on 4 cores they skew it a lot.
+- Never re-render a production that is closed (Tekken 3) unless the user asks.
 
 ## 4. Audio levelling (measured problems, reusable fixes)
 
 - TTS lines peak-normalised one by one varied by 6 LU. Fix: `python3 -I scripts/agent/loudness-match.py <vo dir>
   --target -20 --tp -2` (gain + latency-compensated limiter, exact length kept). Narration then sits at -20 LUFS.
 - Gameplay from different captures varied by 18 LU (arcade ~-29, PS1 ~-14 LUFS). Level each clip's audio to -20 LUFS
-  when cutting it (`extract_clips.py`, video stream copied with `--audio-only`).
+  when cutting it: `scripts/production/extract.py` does it automatically (`--audio-only` re-levels, video copied).
 - Mix targets that kept a TTS voice clear: score ~10 dB under the voice while it speaks, ~13 dB when game sound shares
   the bed; game sound -13 dB (gain 0.22) under the voice, near voice level (0.9) in the narration gaps.
 - Measure the balance instead of guessing: `/opt/tts/venv/bin/python -I scripts/agent/vo-bed-ratio.py <mix.wav>

@@ -19,6 +19,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   index: string | number; title: string; subtitle?: string; accent?: string = theme.color.signal
 - **ChromaticAberration** `src/glitchlab/effects/Overlays.tsx`
   amount?: number = 4; jitter?: number = 0; children: ReactNode
+- **clipAvailable** `src/glitchlab/gameplay/GameplayClip.tsx` -> `boolean`
+  id: string; file: string; dur: number; fps: number | null; w: number; h: number; platform: string; src: string; what: string; credit: string; black: number[][]
 - **cuesToFrames** `src/glitchlab/audio/useAudioSync.ts` `(seconds: number[], fps: number) => number[]`
 - **DataCallout** `src/glitchlab/typography/DataCallout.tsx`
   value: number; label: string; prefix?: string = ''; suffix?: string = ''; decimals?: number = 0; duration?: number = 45; color?: string = theme.color.acid
@@ -27,6 +29,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
+- **GameplayClip** `src/glitchlab/gameplay/GameplayClip.tsx`
+  clip: GameClip; from?: number = 0; volume?: number | ((f: number) => number) = 1; rate?: number = 1; fit?: "contain" | "cover" = 'contain'; zoomTo?: number = 1; credit?: boolean = true; creditStyle?: CSSProperties
+- **GameplayCredit** `src/glitchlab/gameplay/GameplayClip.tsx`
+  text: string; size?: number = 19; style?: CSSProperties; delay?: number = 0
+- **GameplayMontage** `src/glitchlab/gameplay/GameplayClip.tsx`
+  cuts: { clip: GameClip; from: number; }[]; punch?: number = 1.08
 - **GlitchlabIntro** `src/glitchlab/branding/Intro.tsx`
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
@@ -53,6 +61,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   speed?: number = 2; color?: string = theme.color.signal; size?: number = 60
 - **Scanlines** `src/glitchlab/effects/Overlays.tsx`
   opacity?: number = 0.18; pitch?: number = 3
+- **ShortsCaptions** `src/glitchlab/typography/ShortsCaptions.tsx`
+  captions: Caption[]; combineMs?: number = 900; y?: number = 0.68; size?: number = 84; accent?: string = theme.color.acid
 - **SignalField** `src/glitchlab/branding/Brand.tsx`
   intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
@@ -64,7 +74,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   strength?: number = 0.7
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, GlitchlabTheme, MaskShape
+- Types: FinishProps, GameClip, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 
