@@ -1,15 +1,20 @@
-# Final QA: master `out/tekken3-ps1/tekken3-ps1-master.mp4`
+# QA: Tekken 3 on PS1 Shouldn't Have Worked
+
+## 720p preview `out/tekken3-ps1/preview-720.mp4` (checked before the 4K master)
 
 | Check | Result |
 |---|---|
-| Container | MP4, H.264 3840×2160, 60 fps, ~9.3 Mb/s; AAC 48 kHz stereo 320 kb/s; 676 MB |
-| Duration | 9:18.7 (558.72 s, 33,523 frames). Brief asked 9–10 min; chapter plan aimed at 9:30 |
-| Loudness | −14.4 LUFS integrated, true peak −1.1 dBTP, LRA 3.0 LU (ffmpeg ebur128). Within 0.5 LU of −14; the −1 dBTP ceiling held |
-| Voice / bed balance | Narration about 13 dB above music + SFX (RMS while speaking). Narration stem lines up with the mix (correlation gain 0.99–1.01) |
-| Sync | VO placed frame-exact from timeline.json; SRT built from the same timings |
-| Blank screens | ffmpeg blackdetect (≥0.4 s, threshold 0.05) over the full master: none |
-| Joins between render blocks | Checked at 2:20 / 4:40 / 7:00: no repeated or missing frames (concatenated with stream copy) |
-| 3D | All six scenes checked at 8/50/92% of each shot; no broken geometry. Mannequin limbs connected; labels read; reconstructions labelled as illustrative |
-| Gameplay presence | **FAIL until footage is supplied.** 30 slots are labelled slates. Share once filled: about 54% full-screen + 5% on 3D screens (target 65%) |
-| Watermark / subtitles | Discreet GLITCHLAB mark from Ch2 to the end card; no burned-in subtitles |
+| Container | H.264 1280×720, 60 fps, 33,628 frames (9:20.5), AAC 192 kb/s |
+| Render time | 26 min for the full film (3D shots from the render cache; the cache itself took 22 min, once). The previous 1080p pass was estimated at about 6 h |
+| Placeholders | None. Every gameplay slot holds World of Longplays footage; contact sheets every 2 s over the whole film reviewed |
+| Footage vs narration | Checked beat by beat on the sheets; sidestep (b33), King (b31–b32), Practice Mode (b40), Gon (b35, b38, b43) fixed as described in `MISSING_AND_LIMITATIONS.md` |
+| Credits | On screen whenever gameplay is: side panel (full-screen gameplay), under the labels (side-by-sides), bottom-left (3D screens), end card. They wait for chapter labels and never touch the watermark |
+| Blank screens | blackdetect (≥0.4 s, threshold 0.05): one 0.4 s dip at 3:08.8, the black gap between the PS1 intro FMV and the title screen in the source, right before chapter 4. Kept |
+| Narration | 48 lines at −20 LUFS ±0.4, true peak ≤ −2 dBTP; average 156 words/min |
+| Voice over bed | Median 13.9 dB above music + SFX + game sound (scripts/agent/vo-bed-ratio.py); lowest lines b25 7.9 dB (chapter-start hit), b01 9.5 dB |
+| Raw mix | −16.9 LUFS integrated, peak −0.3 dBFS; the master pass normalises to −14 LUFS / −1 dBTP |
 | Lint | `npm run lint`: 0 errors (2 warnings in vendored code) |
+
+## 4K master
+
+Not rendered yet: waiting for approval of the preview. Steps and checks: `README.md`.

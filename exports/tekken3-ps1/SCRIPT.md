@@ -1,6 +1,6 @@
 # Tekken 3 on PS1 Shouldn't Have Worked: narration script
 
-Final cut length 9:18 (558.7 s, 33523 frames @ 60 fps). Timecodes are where each line starts in the master. Shot notes in brackets.
+Final cut length 9:20 (560.5 s, 33628 frames @ 60 fps). Timecodes are where each line starts in the master. Shot notes in brackets.
 
 
 ## Chapter 1: Cold open  (0:00)
@@ -13,18 +13,18 @@ Final cut length 9:18 (558.7 s, 33523 frames @ 60 fps). Timecodes are where each
 
 ## Chapter 2: When Arcades Ruled Gaming  (0:30)
 
-- `0:31` In the mid-nineties, if you wanted to see where video games were heading, you didn't look at your television. You went to the arcade.  *[arcade, photo]*
+- `0:31` In the mid-nineties, if you wanted to see where video games were heading, you didn't look at your television. You went to the arcade.  *[arcade, G33, photo]*
 - `0:39` Arcade boards were built around a handful of games, with custom hardware and a price no living room could justify. Home consoles were always playing catch-up.  *[photo, G05]*
 - `0:50` Namco was one of the companies setting that pace, with Ridge Racer, Time Crisis and Soul Edge drawing crowds into game centers.  *[photo]*
 - `0:59` Namco knew both worlds. Its first two Tekken games ran on System 11, an arcade board built on PlayStation-based hardware. That shared foundation helped both home versions arrive smoothly.  *[timeline, photo]*
 - `1:13` Tekken 3 changed the rules. It introduced a new generation of fighters, led by Jin Kazama. The animation was faster and more fluid, and the sidestep let fighters move in and out of the screen, instead of only back and forth.  *[G03, G07, G06]*
-- `1:29` To run all of that, Namco moved to a new arcade board: System 12. It still used a processor from the same family as the PlayStation's, but clocked at 48 megahertz instead of about 34, with twice the video memory.  *[hw]*
+- `1:29` To run all of that, Namco moved to a new arcade board: System 12. It still used a processor from the same family as the PlayStation's, but clocked at 48 megahertz instead of about 34, with twice the video memory.  *[hw, G03]*
 - `1:45` In March 1997, Tekken 3 hit Japanese arcades. And it left Namco's home team with a problem.  *[timeline, G32]*
 
 ## Chapter 3: The Hardware Problem  (1:54)
 
 - `1:54` On paper, the two machines looked like relatives. In practice, a port is never just a copy. Every fighter, every move and every stage had been built for the arcade board's budget, not the PlayStation's.  *[hw, G09]*
-- `2:08` Start with memory. The arcade board kept its data on chips, ready to read. The PlayStation had to load from a CD into two megabytes of main memory, plus one megabyte for everything on screen. Whatever a fight needed had to fit inside that box, at the same time.  *[photo, mem]*
+- `2:08` Start with memory. The arcade board kept its data on chips, ready to read. The PlayStation had to load from a CD into two megabytes of main memory, plus one megabyte for everything on screen. Whatever a fight needed had to fit inside that box, at the same time.  *[photo, mem, G12]*
 - `2:26` Then there's drawing. Two detailed fighters, a three-dimensional stage, lighting and effects, all redrawn many times every second. A slower processor means less time for every one of those jobs.  *[G09, bgtrick]*
 - `2:40` And then there's the part players rarely think about: animation data. Every punch, every throw, every stumble is stored as motion. On the arcade board that data could be generous. On the PlayStation, it had to be small.  *[G15, compress]*
 - `2:55` Tekken and Tekken 2 had taken a short road home. The Tekken 3 conversion reportedly took about eight months, longer than either of them, because System 12 was no longer a close cousin of the console.  *[timeline, G04]*
@@ -49,39 +49,39 @@ Final cut length 9:18 (558.7 s, 33523 frames @ 60 fps). Timecodes are where each
 - `5:15` Hwoarang still switches stances and chains kicks with taekwondo speed.  *[G16]*
 - `5:20` *[breath: G16]*
 - `5:22` Jin still strikes with the precision that made him the new face of the series.  *[G17]*
-- `5:27` King still grabs you, and then keeps grabbing: chain throws that depend on exact timing.  *[vs, G18]*
-- `5:32` *[breath: G18]*
-- `5:35` And the sidestep still works. You step into the screen, the attack misses, and you punish. That single movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.  *[G20, vs]*
-- `5:48` *[breath: G20]*
-- `5:50` Yoshimitsu is still as strange as ever, spinning, sword first. And the final fight against Ogre, and its transformation into True Ogre, made the trip intact.  *[G21, G22]*
-- `6:02` This was the real decision. Namco spent its limited budget on what your hands could feel: the responsiveness, the move lists, the timing, the rhythm of a fight. The world behind the fighters could become a painting. The fighters could not.  *[G16, G20, G17]*
+- `5:27` King still grabs you by the legs and swings you around the stage, the same heavy grappler he was in the arcade.  *[G18]*
+- `5:34` *[breath: G18]*
+- `5:36` And the third dimension still works. Fighters circle each other, stepping in and out of the screen to dodge attacks, and the camera swings around with them. That movement is a big part of why Tekken 3 felt truly three-dimensional, and the port kept it.  *[vs, G20]*
+- `5:52` *[breath: G20]*
+- `5:55` Yoshimitsu is still as strange as ever, spinning, sword first. And the final fight against Ogre, and its transformation into True Ogre, made the trip intact.  *[G21, G22]*
+- `6:06` This was the real decision. Namco spent its limited budget on what your hands could feel: the responsiveness, the move lists, the timing, the rhythm of a fight. The world behind the fighters could become a painting. The fighters could not.  *[G16, G20, G17]*
 
-## Chapter 6: The Home Version Got More  (6:17)
+## Chapter 6: The Home Version Got More  (6:22)
 
-- `6:18` And then Namco did something unexpected. Having squeezed the arcade game onto a disc, it added things the arcade never had.  *[G08]*
-- `6:26` Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through waves of enemies, stage after stage.  *[G23]*
-- `6:35` *[breath: G23]*
-- `6:37` There were hidden fighters. Gon, a tiny dinosaur borrowed from a Japanese manga, who breathes fire and is small enough to slip under attacks.  *[G25]*
-- `6:47` And Doctor Bosconovitch, the scientist ally of Yoshimitsu, who fights while stumbling, falling over and getting back up. Hard to play seriously. Impossible to forget.  *[G26]*
-- `6:58` Every character had a computer-generated ending to unlock, and a Practice Mode let you learn the move lists at your own pace.  *[G28, G27]*
-- `7:07` *[breath: G28]*
-- `7:10` And then there's Tekken Ball. Harada later admitted: Tekken Ball was my fault.  *[G24]*
-- `7:15` He and a programmer had tried to build a mode for learning air combos, using a beach ball. As a lesson, it didn't work. It turned into a fighting game played with a beach ball instead, and to Harada's surprise, it became really popular.  *[ball, G24]*
-- `7:31` *[breath: G24]*
-- `7:33` The arcade had been the premium version. At home, you now got more game, and more reasons to keep playing long after an arcade machine would have taken your last coin.  *[G29, G23]*
+- `6:22` And then Namco did something unexpected. Having squeezed the arcade game onto a disc, it added things the arcade never had.  *[G08]*
+- `6:31` Tekken Force turned the fighting engine into a side-scrolling brawler, sending you through waves of enemies, stage after stage.  *[G23]*
+- `6:39` *[breath: G23]*
+- `6:42` There were hidden fighters, like Gon, a tiny fire-breathing dinosaur borrowed from a Japanese manga.  *[G25]*
+- `6:48` And Doctor Bosconovitch, the scientist ally of Yoshimitsu, who fights while stumbling, falling over and getting back up. Hard to play seriously. Impossible to forget.  *[G26]*
+- `7:00` Every character had a computer-generated ending to unlock, and a Practice Mode let you learn the move lists at your own pace.  *[G28, G34]*
+- `7:08` *[breath: G28]*
+- `7:11` And then there's Tekken Ball. Harada later admitted: Tekken Ball was my fault.  *[G24]*
+- `7:16` He and a programmer had tried to build a mode for learning air combos, using a beach ball. As a lesson, it didn't work. It turned into a fighting game played with a beach ball instead, and to Harada's surprise, it became really popular.  *[ball, G24]*
+- `7:32` *[breath: G24]*
+- `7:35` The arcade had been the premium version. At home, you now got more game, and more reasons to keep playing long after an arcade machine would have taken your last coin.  *[G29, G23]*
 
-## Chapter 7: A Port That Became a Legend  (7:45)
+## Chapter 7: A Port That Became a Legend  (7:46)
 
-- `7:45` When the PlayStation version arrived in 1998, critics noticed. GameSpot gave it a 9.9 out of ten. The review acknowledged the flatter backgrounds, and still argued that very little stood between the game and a perfect score.  *[review, G10]*
-- `8:01` Players agreed. Tekken 3 is widely reported at around 8.3 million copies on PlayStation, one of the best-selling games on the console. Treat that as a reported figure: sources differ on whether they count copies shipped to stores or sold to players.  *[sales, G22]*
-- `8:20` And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken 3. Their memories of it were made on a sofa, not in a game center.  *[G02, G28]*
-- `8:32` But the numbers aren't the lesson. The lesson is in what Namco chose to protect. A great port isn't a perfect copy. It's a translation. You keep the meaning, even when you have to change the words.  *[vs, bgtrick]*
+- `7:47` When the PlayStation version arrived in 1998, critics noticed. GameSpot gave it a 9.9 out of ten. The review acknowledged the flatter backgrounds, and still argued that very little stood between the game and a perfect score.  *[review, G10]*
+- `8:03` Players agreed. Tekken 3 is widely reported at around 8.3 million copies on PlayStation, one of the best-selling games on the console. Treat that as a reported figure: sources differ on whether they count copies shipped to stores or sold to players.  *[sales, G22]*
+- `8:22` And for millions of players who never stood in front of the cabinet, the PlayStation version simply was Tekken 3. Their memories of it were made on a sofa, not in a game center.  *[G02, G28]*
+- `8:33` But the numbers aren't the lesson. The lesson is in what Namco chose to protect. A great port isn't a perfect copy. It's a translation. You keep the meaning, even when you have to change the words.  *[vs, bgtrick]*
 
-## Chapter 8: The Final Payoff  (8:45)
+## Chapter 8: The Final Payoff  (8:47)
 
-- `8:46` Namco couldn't bring every polygon, every background, or every technical detail of the arcade into your living room.  *[arcade, G01]*
-- `8:54` But it understood something far more important: what made Tekken feel like Tekken.  *[G17, G14]*
-- `8:59` And that is why, decades later, this port is still worth talking about.  *[G17]*
-- `9:04` What's the most impressive arcade-to-console port you've ever played? Tell me in the comments, and if you want more stories like this one, subscribe to GLITCHLAB.  *[end]*
+- `8:47` Namco couldn't bring every polygon, every background, or every technical detail of the arcade into your living room.  *[arcade, G01]*
+- `8:56` But it understood something far more important: what made Tekken feel like Tekken.  *[G17, G14]*
+- `9:01` And that is why, decades later, this port is still worth talking about.  *[G17]*
+- `9:06` What's the most impressive arcade-to-console port you've ever played? Tell me in the comments, and if you want more stories like this one, subscribe to GLITCHLAB.  *[end]*
 
-Narration word count: 1310.
+Narration word count: 1318.

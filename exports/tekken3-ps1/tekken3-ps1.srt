@@ -402,289 +402,290 @@ Jin still strikes with the precision
 that made him the new face of the series.
 
 86
-00:05:27,150 --> 00:05:30,069
-King still grabs you, and
-then keeps grabbing:
+00:05:27,150 --> 00:05:31,164
+King still grabs you by the
+legs and swings you around the stage,
 
 87
-00:05:30,102 --> 00:05:32,700
-chain throws that depend on exact timing.
+00:05:31,198 --> 00:05:33,967
+the same heavy grappler he
+was in the arcade.
 
 88
-00:05:35,433 --> 00:05:37,331
-And the sidestep still works.
+00:05:36,700 --> 00:05:38,989
+And the third dimension still works.
 
 89
-00:05:37,364 --> 00:05:41,326
-You step into the screen,
-the attack misses, and you punish.
+00:05:39,023 --> 00:05:42,925
+Fighters circle each other,
+stepping in and out of the screen
 
 90
-00:05:41,359 --> 00:05:44,654
-That single movement
-is a big part of why Tekken 3
+00:05:42,958 --> 00:05:46,602
+to dodge attacks, and the camera
+swings around with them.
 
 91
-00:05:44,688 --> 00:05:48,050
-felt truly three-dimensional,
-and the port kept it.
+00:05:46,635 --> 00:05:49,699
+That movement is a
+big part of why Tekken 3 felt
 
 92
-00:05:50,683 --> 00:05:55,117
+00:05:49,732 --> 00:05:52,667
+truly three-dimensional, and
+the port kept it.
+
+93
+00:05:55,300 --> 00:05:59,733
 Yoshimitsu is still as strange as
 ever, spinning, sword first.
 
-93
-00:05:55,150 --> 00:05:57,494
+94
+00:05:59,767 --> 00:06:02,111
 And the final fight against Ogre,
 
-94
-00:05:57,527 --> 00:06:01,817
+95
+00:06:02,144 --> 00:06:06,433
 and its transformation into
 True Ogre, made the trip intact.
 
-95
-00:06:02,050 --> 00:06:03,767
+96
+00:06:06,667 --> 00:06:08,384
 This was the real decision.
 
-96
-00:06:03,800 --> 00:06:07,721
+97
+00:06:08,417 --> 00:06:12,338
 Namco spent its limited budget on
 what your hands could feel:
 
-97
-00:06:07,754 --> 00:06:12,259
+98
+00:06:12,371 --> 00:06:16,875
 the responsiveness, the move lists, the
 timing, the rhythm of a fight.
 
-98
-00:06:12,292 --> 00:06:15,759
+99
+00:06:16,909 --> 00:06:20,376
 The world behind the fighters
 could become a painting.
 
-99
-00:06:15,792 --> 00:06:17,250
+100
+00:06:20,409 --> 00:06:21,867
 The fighters could not.
 
-100
-00:06:18,083 --> 00:06:20,744
+101
+00:06:22,700 --> 00:06:25,361
 And then Namco did something unexpected.
 
-101
-00:06:20,777 --> 00:06:26,267
+102
+00:06:25,394 --> 00:06:30,883
 Having squeezed the arcade game onto
 a disc, it added things the arcade never had.
 
-102
-00:06:26,500 --> 00:06:31,124
+103
+00:06:31,117 --> 00:06:35,741
 Tekken Force turned the fighting engine
 into a side-scrolling brawler,
 
-103
-00:06:31,157 --> 00:06:34,850
+104
+00:06:35,774 --> 00:06:39,467
 sending you through waves
 of enemies, stage after stage.
 
-104
-00:06:37,483 --> 00:06:39,295
-There were hidden fighters.
-
 105
-00:06:39,329 --> 00:06:42,849
-Gon, a tiny dinosaur
-borrowed from a Japanese manga,
+00:06:42,100 --> 00:06:44,546
+There were hidden fighters, like Gon,
 
 106
-00:06:42,883 --> 00:06:46,950
-who breathes fire and is
-small enough to slip under attacks.
+00:06:44,579 --> 00:06:48,700
+a tiny fire-breathing dinosaur
+borrowed from a Japanese manga.
 
 107
-00:06:47,183 --> 00:06:51,177
+00:06:48,933 --> 00:06:52,927
 And Doctor Bosconovitch,
 the scientist ally of Yoshimitsu,
 
 108
-00:06:51,210 --> 00:06:55,412
+00:06:52,960 --> 00:06:57,162
 who fights while stumbling, falling
 over and getting back up.
 
 109
-00:06:55,445 --> 00:06:57,009
+00:06:57,195 --> 00:06:58,759
 Hard to play seriously.
 
 110
-00:06:57,042 --> 00:06:58,467
+00:06:58,792 --> 00:07:00,217
 Impossible to forget.
 
 111
-00:06:58,700 --> 00:07:02,455
+00:07:00,450 --> 00:07:04,205
 Every character had a
 computer-generated ending to unlock,
 
 112
-00:07:02,489 --> 00:07:06,767
+00:07:04,239 --> 00:07:08,517
 and a Practice Mode let you
 learn the move lists at your own pace.
 
 113
-00:07:10,000 --> 00:07:11,862
+00:07:11,750 --> 00:07:13,612
 And then there's Tekken Ball.
 
 114
-00:07:11,896 --> 00:07:15,000
+00:07:13,646 --> 00:07:16,750
 Harada later admitted: Tekken
 Ball was my fault.
 
 115
-00:07:15,233 --> 00:07:18,242
+00:07:16,983 --> 00:07:19,992
 He and a programmer
 had tried to build a mode
 
 116
-00:07:18,275 --> 00:07:21,216
+00:07:20,025 --> 00:07:22,966
 for learning air
 combos, using a beach ball.
 
 117
-00:07:21,250 --> 00:07:23,109
+00:07:23,000 --> 00:07:24,859
 As a lesson, it didn't work.
 
 118
-00:07:23,143 --> 00:07:27,436
+00:07:24,893 --> 00:07:29,186
 It turned into a fighting game played
 with a beach ball instead,
 
 119
-00:07:27,469 --> 00:07:30,883
+00:07:29,219 --> 00:07:32,633
 and to Harada's surprise, it
 became really popular.
 
 120
-00:07:33,717 --> 00:07:36,306
+00:07:35,467 --> 00:07:38,056
 The arcade had been the premium version.
 
 121
-00:07:36,339 --> 00:07:40,501
+00:07:38,089 --> 00:07:42,251
 At home, you now got more game, and
 more reasons to keep playing
 
 122
-00:07:40,534 --> 00:07:44,500
+00:07:42,284 --> 00:07:46,250
 long after an arcade machine would
 have taken your last coin.
 
 123
-00:07:45,333 --> 00:07:49,892
+00:07:47,083 --> 00:07:51,642
 When the PlayStation version arrived
 in 1998, critics noticed.
 
 124
-00:07:49,925 --> 00:07:52,410
+00:07:51,675 --> 00:07:54,160
 GameSpot gave it a 9.9 out of ten.
 
 125
-00:07:52,443 --> 00:07:57,223
+00:07:54,193 --> 00:07:58,973
 The review acknowledged the
 flatter backgrounds, and still argued
 
 126
-00:07:57,257 --> 00:08:01,667
+00:07:59,007 --> 00:08:03,417
 that very little stood between the
 game and a perfect score.
 
 127
-00:08:01,900 --> 00:08:02,989
+00:08:03,650 --> 00:08:04,739
 Players agreed.
 
 128
-00:08:03,022 --> 00:08:07,404
+00:08:04,772 --> 00:08:09,154
 Tekken 3 is widely reported
 at around 8.3 million copies on
 
 129
-00:08:07,437 --> 00:08:11,744
+00:08:09,187 --> 00:08:13,494
 PlayStation, one of the
 best-selling games on the console.
 
 130
-00:08:11,778 --> 00:08:16,084
+00:08:13,528 --> 00:08:17,834
 Treat that as a reported
 figure: sources differ on whether
 
 131
-00:08:16,118 --> 00:08:20,200
+00:08:17,868 --> 00:08:21,950
 they count copies shipped
 to stores or sold to players.
 
 132
-00:08:20,433 --> 00:08:24,894
+00:08:22,183 --> 00:08:26,644
 And for millions of players who never
 stood in front of the cabinet,
 
 133
-00:08:24,928 --> 00:08:27,803
+00:08:26,678 --> 00:08:29,553
 the PlayStation version
 simply was Tekken 3.
 
 134
-00:08:27,836 --> 00:08:31,967
+00:08:29,586 --> 00:08:33,717
 Their memories of it were
 made on a sofa, not in a game center.
 
 135
-00:08:32,200 --> 00:08:34,451
+00:08:33,950 --> 00:08:36,201
 But the numbers aren't the lesson.
 
 136
-00:08:34,484 --> 00:08:37,474
+00:08:36,234 --> 00:08:39,224
 The lesson is in
 what Namco chose to protect.
 
 137
-00:08:37,508 --> 00:08:39,759
+00:08:39,258 --> 00:08:41,509
 A great port isn't a perfect copy.
 
 138
-00:08:39,792 --> 00:08:41,035
+00:08:41,542 --> 00:08:42,785
 It's a translation.
 
 139
-00:08:41,068 --> 00:08:45,133
+00:08:42,818 --> 00:08:46,883
 You keep the meaning, even when you
 have to change the words.
 
 140
-00:08:46,167 --> 00:08:49,828
+00:08:47,917 --> 00:08:51,578
 Namco couldn't bring
 every polygon, every background,
 
 141
-00:08:49,861 --> 00:08:54,150
+00:08:51,611 --> 00:08:55,900
 or every technical detail
 of the arcade into your living room.
 
 142
-00:08:54,483 --> 00:08:59,550
+00:08:56,233 --> 00:09:01,300
 But it understood something far more
 important: what made Tekken feel like Tekken.
 
 143
-00:08:59,883 --> 00:09:03,933
+00:09:01,633 --> 00:09:05,683
 And that is why, decades later,
 this port is still worth talking about.
 
 144
-00:09:04,967 --> 00:09:09,483
+00:09:06,717 --> 00:09:11,233
 What's the most impressive
 arcade-to-console port you've ever played?
 
 145
-00:09:09,516 --> 00:09:12,450
+00:09:11,266 --> 00:09:14,200
 Tell me in the comments,
 and if you want more
 
 146
-00:09:12,484 --> 00:09:15,483
+00:09:14,234 --> 00:09:17,233
 stories like this
 one, subscribe to GLITCHLAB.

@@ -16,12 +16,12 @@ What remains are rights questions and a few shots where the footage is close to,
    Bandai Namco's policy says third-party material inside its games may need that rights holder's own permission, and
    a web search found no public video policy covering Gon (Kodansha's licensing FAQ, https://licensing.kodansha.com/faq,
    only points commercial uses to an inquiry form). That doubt remains, so Gon's screen
-   time was cut from about 39 s to about 20 s: b35 no longer opens on the roster with Gon selected (it now shows the
+   time was cut from about 39 s to about 18 s: b35 no longer opens on the roster with Gon selected (it now shows the
    PS1 main menu), the Tekken Ball shots skip the full-screen "Paul vs Gon" portrait card, and b38 is shorter.
    What remains: his own fight while the narration names him (b38, 6.8 s) and the Tekken Ball match, where he is the
-   small CPU opponent (b42–b43, 13.4 s). For zero risk, replace G25 with Dr. Bosconovitch footage and drop the Gon
+   small CPU opponent (b42, 10.8 s); b43 now shows Paul's win pose instead of Gon's knock-out close-up. For zero risk, replace G25 with Dr. Bosconovitch footage and drop the Gon
    sentence from b38, and cut Tekken Ball to the select screen (G24 from 0) plus the graphic card.
-4. **Game audio.** Gameplay keeps its own sound, mixed low under the narration and full in the gaps, so the film carries Namco's music and effects. A Content ID claim from Bandai
+4. **Game audio.** Gameplay keeps its own sound (every clip levelled to −20 LUFS), mixed low under the narration and full in the gaps, so the film carries Namco's music and effects. A Content ID claim from Bandai
    Namco or a music rights holder is possible; the policy allows them to ask for revenue features to be turned off.
 5. **Spoilers.** The policy asks for consideration of spoilers. The film shows True Ogre and CG endings; the
    description says so.

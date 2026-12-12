@@ -54,6 +54,8 @@ three.js scenes (each point light multiplies fragment cost in software GL; fake 
 
 ## 3. Previews and masters
 
+- Result on Tekken 3: 3D cache 22 min (once), full 720p preview with audio 26 min, audio-only mix
+  (`--codec=wav`) 7 min, versus ~6 h estimated for one uncached 1080p pass.
 - QA preview: full film at 1280x720 with the final mix, one render, `--scale=0.6666666666666666 --concurrency=4
   --crf=23` (`scripts/tekken3/preview.sh`). Use 2/3 written out: `--scale=0.6667` gives a non-integer width and fails.
   Review it with contact sheets (`ffmpeg ... fps=1/2,tile=`), `blackdetect`, and `ebur128` on the audio.
@@ -70,5 +72,10 @@ three.js scenes (each point light multiplies fragment cost in software GL; fake 
   when cutting it (`extract_clips.py`, video stream copied with `--audio-only`).
 - Mix targets that kept a TTS voice clear: score ~10 dB under the voice while it speaks, ~13 dB when game sound shares
   the bed; game sound -13 dB (gain 0.22) under the voice, near voice level (0.9) in the narration gaps.
+- Measure the balance instead of guessing: `/opt/tts/venv/bin/python -I scripts/agent/vo-bed-ratio.py <mix.wav>
+  <narration stem.wav> <timeline.json>` prints voice-over-bed dB per line (aim: median >= 12, none under ~8).
+  It found two real faults: game sound kept at full level when narration started inside a "game breath" shot (duck
+  those with a volume callback on the narration spans), and chapter-start hits landing on the first words
+  (pull SFX that overlap narration down ~5 dB).
 - FFmpeg gotchas: always pass `-nostdin` in scripts (background ffmpeg otherwise blocks reading the terminal);
   FFmpeg 6.1 `loudnorm` in its apply pass can stall when linear gain is impossible, so use it to measure only.

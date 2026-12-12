@@ -55,6 +55,10 @@ const near = (f: number, spans: readonly (readonly [number, number])[], pre: num
 const GAME_SPANS = TL.beats.flatMap((b) => b.shots.filter((s) => s.k === 'g' || s.k === 'vs').map((s) => [s.from, s.from + s.dur] as const));
 // Levels (measured): narration -20 LUFS, score -17 LUFS, every gameplay clip levelled to -20 LUFS.
 // Under the voice the score sits ~10.5 dB below it, and ~13 dB when game sound shares the bed.
+// chapter-start hits peaked at 0 dBFS in the raw mix: 2 dB of headroom before the master's loudnorm
+const SFX_TRIM = 0.8;
+// hits that land on narration (chapter starts) are pulled down a further 5 dB so they never mask a word
+const sfxUnderVoice = (at: number) => VO_SPANS.some(([a, b]) => at + 60 > a && at < b);
 const MUSIC = new Float32Array(TL.total + 120);
 for (let f = 0; f < MUSIC.length; f++) {
 	const voice = near(f, VO_SPANS, 10, 20);
@@ -64,7 +68,8 @@ for (let f = 0; f < MUSIC.length; f++) {
 }
 
 export const ShotView: React.FC<{s: Shot; beat: Beat}> = ({s, beat}) => {
-	const gameVol = s.audio === 'full' ? 0.9 : 0.22;
+	// 'full' shots play the game at near-voice level, but duck to the bed level whenever narration overlaps them.
+	const gameVol = s.audio === 'full' ? (f: number) => 0.9 - 0.68 * near(s.from + f, VO_SPANS, 10, 20) : 0.22;
 	switch (s.k) {
 		case 'g':
 			return <FullGameplay id={s.id!} srcFrom={s.srcFrom} volume={gameVol} zoom={s.zoom} creditDelay={creditDelay(s)} />;
@@ -199,7 +204,7 @@ export const Tekken3Doc: React.FC = () => {
 			{/* sound design */}
 			{TL.sfx.map((c, i) => (
 				<Sequence key={`sfx${i}`} from={c.at} durationInFrames={150} name={`sfx ${c.kind}`}>
-					<Audio src={staticFile(`tekken3/audio/sfx/${c.kind}.wav`)} volume={c.gain} />
+					<Audio src={staticFile(`tekken3/audio/sfx/${c.kind}.wav`)} volume={c.gain * SFX_TRIM * (sfxUnderVoice(c.at) ? 0.55 : 1)} />
 				</Sequence>
 			))}
 			{/* arcade room tone under the arcade reconstructions */}
