@@ -1,691 +1,691 @@
 1
-00:00:02,400 --> 00:00:06,105
+00:00:03,450 --> 00:00:06,380
 In 1997, Tekken 3
 was one of the most advanced
 
 2
-00:00:06,139 --> 00:00:09,600
+00:00:06,413 --> 00:00:09,150
 fighting games you could
 find in an arcade.
 
 3
-00:00:09,933 --> 00:00:13,683
+00:00:09,883 --> 00:00:13,150
 Its hardware was more powerful than
 the original PlayStation.
 
 4
-00:00:14,017 --> 00:00:18,415
+00:00:13,883 --> 00:00:17,945
 But just one year later, Namco brought
 it into people's living rooms,
 
 5
-00:00:18,448 --> 00:00:21,883
+00:00:17,978 --> 00:00:21,150
 and somehow made it an even more
 memorable experience.
 
 6
-00:00:22,317 --> 00:00:26,783
+00:00:21,983 --> 00:00:26,167
 So what did they sacrifice, what
 did they keep, and how did they pull it off?
 
 7
-00:00:31,117 --> 00:00:34,192
+00:00:30,900 --> 00:00:33,975
 In the mid-nineties,
 if you wanted to see where video
 
 8
-00:00:34,225 --> 00:00:37,418
+00:00:34,009 --> 00:00:37,201
 games were heading, you
 didn't look at your television.
 
 9
-00:00:37,451 --> 00:00:38,767
+00:00:37,234 --> 00:00:38,550
 You went to the arcade.
 
 10
-00:00:39,000 --> 00:00:42,645
+00:00:39,183 --> 00:00:42,245
 Arcade boards were built
 around a handful of games,
 
 11
-00:00:42,678 --> 00:00:47,116
+00:00:42,278 --> 00:00:46,007
 with custom hardware and a
 price no living room could justify.
 
 12
-00:00:47,149 --> 00:00:50,217
+00:00:46,041 --> 00:00:48,617
 Home consoles were always
 playing catch-up.
 
 13
-00:00:50,450 --> 00:00:55,025
+00:00:49,250 --> 00:00:53,205
 Namco was one of the companies setting
 that pace, with Ridge Racer,
 
 14
-00:00:55,058 --> 00:00:59,083
+00:00:53,238 --> 00:00:56,717
 Time Crisis and Soul Edge drawing
 crowds into game centers.
 
 15
-00:00:59,317 --> 00:01:00,979
+00:00:57,350 --> 00:00:58,885
 Namco knew both worlds.
 
 16
-00:01:01,013 --> 00:01:04,223
+00:00:58,919 --> 00:01:01,887
 Its first two Tekken games
 ran on System 11,
 
 17
-00:01:04,257 --> 00:01:08,057
+00:01:01,920 --> 00:01:05,433
 an arcade board built
 on PlayStation-based hardware.
 
 18
-00:01:08,091 --> 00:01:12,850
+00:01:05,467 --> 00:01:09,867
 That shared foundation helped
 both home versions arrive smoothly.
 
 19
-00:01:13,083 --> 00:01:15,041
+00:01:10,500 --> 00:01:12,244
 Tekken 3 changed the rules.
 
 20
-00:01:15,075 --> 00:01:19,614
+00:01:12,278 --> 00:01:16,326
 It introduced a new generation of
 fighters, led by Jin Kazama.
 
 21
-00:01:19,648 --> 00:01:24,777
+00:01:16,360 --> 00:01:20,935
 The animation was faster and more fluid,
 and the sidestep let fighters
 
 22
-00:01:24,810 --> 00:01:29,350
+00:01:20,968 --> 00:01:25,017
 move in and out of the screen,
 instead of only back and forth.
 
 23
-00:01:29,583 --> 00:01:34,440
+00:01:25,650 --> 00:01:29,733
 To run all of that, Namco moved to a
 new arcade board: System 12.
 
 24
-00:01:34,474 --> 00:01:39,557
+00:01:29,767 --> 00:01:34,040
 It still used a processor from the same
 family as the PlayStation's,
 
 25
-00:01:39,590 --> 00:01:45,350
+00:01:34,073 --> 00:01:38,917
 but clocked at 48 megahertz instead
 of about 34, with twice the video memory.
 
 26
-00:01:45,583 --> 00:01:49,683
+00:01:39,550 --> 00:01:43,175
 In March 1997, Tekken 3 hit
 Japanese arcades.
 
 27
-00:01:49,717 --> 00:01:53,817
+00:01:43,208 --> 00:01:46,833
 And it left Namco's
 home team with a problem.
 
 28
-00:01:54,650 --> 00:01:57,961
+00:01:48,067 --> 00:01:51,279
 On paper, the two machines
 looked like relatives.
 
 29
-00:01:57,995 --> 00:02:00,760
+00:01:51,313 --> 00:01:53,996
 In practice, a port is never just a copy.
 
 30
-00:02:00,793 --> 00:02:04,582
+00:01:54,029 --> 00:01:57,706
 Every fighter, every move
 and every stage had been built
 
 31
-00:02:04,616 --> 00:02:08,200
+00:01:57,739 --> 00:02:01,217
 for the arcade board's budget,
 not the PlayStation's.
 
 32
-00:02:08,433 --> 00:02:09,656
+00:02:01,850 --> 00:02:03,020
 Start with memory.
 
 33
-00:02:09,689 --> 00:02:13,494
+00:02:03,054 --> 00:02:06,698
 The arcade board kept
 its data on chips, ready to read.
 
 34
-00:02:13,527 --> 00:02:17,611
+00:02:06,731 --> 00:02:10,642
 The PlayStation had to load from a
 CD into two megabytes of
 
 35
-00:02:17,644 --> 00:02:21,519
+00:02:10,676 --> 00:02:14,387
 main memory, plus one megabyte
 for everything on screen.
 
 36
-00:02:21,552 --> 00:02:26,333
+00:02:14,420 --> 00:02:19,000
 Whatever a fight needed had to
 fit inside that box, at the same time.
 
 37
-00:02:26,567 --> 00:02:28,034
+00:02:19,633 --> 00:02:21,033
 Then there's drawing.
 
 38
-00:02:28,067 --> 00:02:31,536
+00:02:21,066 --> 00:02:24,377
 Two detailed fighters,
 a three-dimensional stage,
 
 39
-00:02:31,569 --> 00:02:35,681
+00:02:24,410 --> 00:02:28,334
 lighting and effects, all redrawn
 many times every second.
 
 40
-00:02:35,714 --> 00:02:40,183
+00:02:28,368 --> 00:02:32,633
 A slower processor means less time
 for every one of those jobs.
 
 41
-00:02:40,417 --> 00:02:45,010
+00:02:33,267 --> 00:02:37,897
 And then there's the part players
 rarely think about: animation data.
 
 42
-00:02:45,043 --> 00:02:49,033
+00:02:37,931 --> 00:02:41,953
 Every punch, every throw,
 every stumble is stored as motion.
 
 43
-00:02:49,066 --> 00:02:52,252
+00:02:41,986 --> 00:02:45,197
 On the arcade board that data
 could be generous.
 
 44
-00:02:52,285 --> 00:02:54,867
+00:02:45,231 --> 00:02:47,833
 On the PlayStation, it had to be small.
 
 45
-00:02:55,100 --> 00:02:58,429
+00:02:48,467 --> 00:02:51,211
 Tekken and Tekken 2 had taken
 a short road home.
 
 46
-00:02:58,462 --> 00:03:04,524
+00:02:51,244 --> 00:02:56,246
 The Tekken 3 conversion reportedly took
 about eight months, longer than either of them,
 
 47
-00:03:04,557 --> 00:03:08,867
+00:02:56,279 --> 00:02:59,833
 because System 12 was no longer a
 close cousin of the console.
 
 48
-00:03:09,700 --> 00:03:11,315
+00:03:01,067 --> 00:03:02,682
 So Namco started choosing.
 
 49
-00:03:11,349 --> 00:03:15,500
+00:03:02,715 --> 00:03:06,867
 And the first choice is the
 one you can see in almost every stage.
 
 50
-00:03:15,733 --> 00:03:20,290
+00:03:07,500 --> 00:03:11,660
 In the arcade, the arenas were built
 as three-dimensional scenery.
 
 51
-00:03:20,324 --> 00:03:23,698
+00:03:11,693 --> 00:03:14,773
 On the PlayStation, the world
 behind the fighters
 
 52
-00:03:23,731 --> 00:03:27,176
+00:03:14,806 --> 00:03:17,950
 became a panoramic image
 wrapped around the fight.
 
 53
-00:03:27,209 --> 00:03:29,262
+00:03:17,983 --> 00:03:19,856
 The floor stays real geometry.
 
 54
-00:03:29,295 --> 00:03:34,200
+00:03:19,889 --> 00:03:24,367
 The horizon is, essentially, a
 painting that turns as the camera turns.
 
 55
-00:03:34,433 --> 00:03:37,553
+00:03:25,000 --> 00:03:27,633
 As long as the camera stays
 at fighter height and
 
 56
-00:03:37,586 --> 00:03:40,899
+00:03:27,667 --> 00:03:30,463
 keeps circling the pair, your
 eye reads it as depth.
 
 57
-00:03:40,932 --> 00:03:45,275
+00:03:30,496 --> 00:03:34,164
 GameSpot's review noticed that
 the backgrounds were two-dimensional,
 
 58
-00:03:45,308 --> 00:03:47,784
+00:03:34,197 --> 00:03:36,286
 and not quite as sharp as the arcade's.
 
 59
-00:03:47,818 --> 00:03:49,200
+00:03:36,319 --> 00:03:37,483
 But the illusion held.
 
 60
-00:03:52,033 --> 00:03:55,437
+00:03:43,217 --> 00:03:46,490
 The second choice was in the
 fighters themselves.
 
 61
-00:03:55,470 --> 00:04:00,837
+00:03:46,523 --> 00:03:51,686
 GameSpot's review also suggested
 the polygon count had been slightly reduced.
 
 62
-00:04:00,870 --> 00:04:05,395
+00:03:51,719 --> 00:03:56,072
 Fewer faces, simpler shapes,
 and textures doing more of the work.
 
 63
-00:04:05,429 --> 00:04:07,850
+00:03:56,105 --> 00:03:58,433
 In motion, the silhouette survives.
 
 64
-00:04:08,083 --> 00:04:10,979
+00:03:59,067 --> 00:04:01,604
 The third choice
 is the hardest one to see.
 
 65
-00:04:11,012 --> 00:04:16,565
+00:04:01,637 --> 00:04:06,507
 Katsuhiro Harada, who would later lead
 the entire series, worked on that transfer.
 
 66
-00:04:16,598 --> 00:04:19,767
+00:04:06,540 --> 00:04:09,317
 Years later, he told
 the PlayStation Blog this.
 
 67
-00:04:20,300 --> 00:04:26,015
+00:04:10,250 --> 00:04:15,370
 When I transferred the data from arcade
 to home version, I was mentally exhausted.
 
 68
-00:04:26,048 --> 00:04:28,678
+00:04:15,403 --> 00:04:17,758
 If the arcade was one hundred percent,
 
 69
-00:04:28,712 --> 00:04:32,183
+00:04:17,791 --> 00:04:20,900
 we had to compress it to eight
 to fifteen percent.
 
 70
-00:04:32,817 --> 00:04:34,858
+00:04:21,933 --> 00:04:23,784
 Not reduced by fifteen percent.
 
 71
-00:04:34,891 --> 00:04:35,794
+00:04:23,817 --> 00:04:24,634
 Reduced to it.
 
 72
-00:04:35,828 --> 00:04:39,742
+00:04:24,668 --> 00:04:28,220
 That figure describes the
 arcade data being carried across,
 
 73
-00:04:39,775 --> 00:04:42,017
+00:04:28,253 --> 00:04:30,286
 not the size of the finished disc.
 
 74
-00:04:42,050 --> 00:04:46,366
+00:04:30,319 --> 00:04:34,236
 And there was no single switch for
 it: it meant deciding how much
 
 75
-00:04:46,399 --> 00:04:51,117
+00:04:34,269 --> 00:04:38,550
 detail each piece could lose before a
 player would feel the difference.
 
 76
-00:04:51,350 --> 00:04:52,881
+00:04:39,183 --> 00:04:40,602
 Panoramic backgrounds.
 
 77
-00:04:52,915 --> 00:04:53,948
+00:04:40,636 --> 00:04:41,592
 Lighter models.
 
 78
-00:04:53,982 --> 00:04:54,944
+00:04:41,626 --> 00:04:42,517
 Squeezed data.
 
 79
-00:04:54,978 --> 00:04:57,576
+00:04:42,550 --> 00:04:44,959
 On paper, it sounds like a downgrade.
 
 80
-00:04:57,609 --> 00:05:00,350
+00:04:44,992 --> 00:04:47,533
 Now watch what it looks like in motion.
 
 81
-00:05:01,083 --> 00:05:02,800
+00:04:48,667 --> 00:04:50,333
 Because here's what didn't change.
 
 82
-00:05:05,933 --> 00:05:10,380
+00:04:56,367 --> 00:05:00,395
 Eddy Gordo still flows through
 capoeira in long, rolling strings
 
 83
-00:05:10,413 --> 00:05:15,000
+00:05:00,428 --> 00:05:04,583
 that are just as hard to read
 on a sofa as they were in an arcade.
 
 84
-00:05:15,233 --> 00:05:19,883
+00:05:05,217 --> 00:05:09,500
 Hwoarang still switches stances
 and chains kicks with taekwondo speed.
 
 85
-00:05:22,417 --> 00:05:27,017
+00:05:14,933 --> 00:05:18,767
 Jin still strikes with the precision
 that made him the new face of the series.
 
 86
-00:05:27,150 --> 00:05:31,164
+00:05:19,300 --> 00:05:22,960
 King still grabs you by the
 legs and swings you around the stage,
 
 87
-00:05:31,198 --> 00:05:33,967
+00:05:22,993 --> 00:05:25,517
 the same heavy grappler he
 was in the arcade.
 
 88
-00:05:36,700 --> 00:05:38,989
+00:05:30,050 --> 00:05:32,136
 And the third dimension still works.
 
 89
-00:05:39,023 --> 00:05:42,925
+00:05:32,169 --> 00:05:35,727
 Fighters circle each other,
 stepping in and out of the screen
 
 90
-00:05:42,958 --> 00:05:46,602
+00:05:35,760 --> 00:05:39,083
 to dodge attacks, and the camera
 swings around with them.
 
 91
-00:05:46,635 --> 00:05:49,699
+00:05:39,116 --> 00:05:41,909
 That movement is a
 big part of why Tekken 3 felt
 
 92
-00:05:49,732 --> 00:05:52,667
+00:05:41,942 --> 00:05:44,617
 truly three-dimensional, and
 the port kept it.
 
 93
-00:05:55,300 --> 00:05:59,733
+00:05:50,150 --> 00:05:54,203
 Yoshimitsu is still as strange as
 ever, spinning, sword first.
 
 94
-00:05:59,767 --> 00:06:02,111
+00:05:54,237 --> 00:05:56,378
 And the final fight against Ogre,
 
 95
-00:06:02,144 --> 00:06:06,433
+00:05:56,412 --> 00:06:00,333
 and its transformation into
 True Ogre, made the trip intact.
 
 96
-00:06:06,667 --> 00:06:08,384
+00:06:00,967 --> 00:06:02,647
 This was the real decision.
 
 97
-00:06:08,417 --> 00:06:12,338
+00:06:02,680 --> 00:06:06,519
 Namco spent its limited budget on
 what your hands could feel:
 
 98
-00:06:12,371 --> 00:06:16,875
+00:06:06,552 --> 00:06:10,962
 the responsiveness, the move lists, the
 timing, the rhythm of a fight.
 
 99
-00:06:16,909 --> 00:06:20,376
+00:06:10,996 --> 00:06:14,390
 The world behind the fighters
 could become a painting.
 
 100
-00:06:20,409 --> 00:06:21,867
+00:06:14,423 --> 00:06:15,850
 The fighters could not.
 
 101
-00:06:22,700 --> 00:06:25,361
+00:06:17,083 --> 00:06:19,586
 And then Namco did something unexpected.
 
 102
-00:06:25,394 --> 00:06:30,883
+00:06:19,619 --> 00:06:24,783
 Having squeezed the arcade game onto
 a disc, it added things the arcade never had.
 
 103
-00:06:31,117 --> 00:06:35,741
+00:06:25,417 --> 00:06:29,606
 Tekken Force turned the fighting engine
 into a side-scrolling brawler,
 
 104
-00:06:35,774 --> 00:06:39,467
+00:06:29,639 --> 00:06:32,983
 sending you through waves
 of enemies, stage after stage.
 
 105
-00:06:42,100 --> 00:06:44,546
+00:06:38,517 --> 00:06:40,607
 There were hidden fighters, like Gon,
 
 106
-00:06:44,579 --> 00:06:48,700
+00:06:40,641 --> 00:06:44,167
 a tiny fire-breathing dinosaur
 borrowed from a Japanese manga.
 
 107
-00:06:48,933 --> 00:06:52,927
+00:06:44,800 --> 00:06:48,313
 And Doctor Bosconovitch,
 the scientist ally of Yoshimitsu,
 
 108
-00:06:52,960 --> 00:06:57,162
+00:06:48,346 --> 00:06:52,043
 who fights while stumbling, falling
 over and getting back up.
 
 109
-00:06:57,195 --> 00:06:58,759
+00:06:52,076 --> 00:06:53,449
 Hard to play seriously.
 
 110
-00:06:58,792 --> 00:07:00,217
+00:06:53,483 --> 00:06:54,733
 Impossible to forget.
 
 111
-00:07:00,450 --> 00:07:04,205
+00:06:55,367 --> 00:06:58,623
 Every character had a
 computer-generated ending to unlock,
 
 112
-00:07:04,239 --> 00:07:08,517
+00:06:58,656 --> 00:07:02,367
 and a Practice Mode let you
 learn the move lists at your own pace.
 
 113
-00:07:11,750 --> 00:07:13,612
+00:07:08,500 --> 00:07:10,231
 And then there's Tekken Ball.
 
 114
-00:07:13,646 --> 00:07:16,750
+00:07:10,264 --> 00:07:13,150
 Harada later admitted: Tekken
 Ball was my fault.
 
 115
-00:07:16,983 --> 00:07:19,992
+00:07:13,783 --> 00:07:16,327
 He and a programmer
 had tried to build a mode
 
 116
-00:07:20,025 --> 00:07:22,966
+00:07:16,360 --> 00:07:18,846
 for learning air
 combos, using a beach ball.
 
 117
-00:07:23,000 --> 00:07:24,859
+00:07:18,879 --> 00:07:20,449
 As a lesson, it didn't work.
 
 118
-00:07:24,893 --> 00:07:29,186
+00:07:20,482 --> 00:07:24,113
 It turned into a fighting game played
 with a beach ball instead,
 
 119
-00:07:29,219 --> 00:07:32,633
+00:07:24,147 --> 00:07:27,033
 and to Harada's surprise, it
 became really popular.
 
 120
-00:07:35,467 --> 00:07:38,056
+00:07:32,767 --> 00:07:35,008
 The arcade had been the premium version.
 
 121
-00:07:38,089 --> 00:07:42,251
+00:07:35,041 --> 00:07:38,648
 At home, you now got more game, and
 more reasons to keep playing
 
 122
-00:07:42,284 --> 00:07:46,250
+00:07:38,681 --> 00:07:42,117
 long after an arcade machine would
 have taken your last coin.
 
 123
-00:07:47,083 --> 00:07:51,642
+00:07:43,350 --> 00:07:47,198
 When the PlayStation version arrived
 in 1998, critics noticed.
 
 124
-00:07:51,675 --> 00:07:54,160
+00:07:47,231 --> 00:07:49,326
 GameSpot gave it a 9.9 out of ten.
 
 125
-00:07:54,193 --> 00:07:58,973
+00:07:49,359 --> 00:07:53,394
 The review acknowledged the
 flatter backgrounds, and still argued
 
 126
-00:07:59,007 --> 00:08:03,417
+00:07:53,428 --> 00:07:57,150
 that very little stood between the
 game and a perfect score.
 
 127
-00:08:03,650 --> 00:08:04,739
+00:07:57,783 --> 00:07:58,672
 Players agreed.
 
 128
-00:08:04,772 --> 00:08:09,154
+00:07:58,706 --> 00:08:02,301
 Tekken 3 is widely reported
 at around 8.3 million copies on
 
 129
-00:08:09,187 --> 00:08:13,494
+00:08:02,334 --> 00:08:05,868
 PlayStation, one of the
 best-selling games on the console.
 
 130
-00:08:13,528 --> 00:08:17,834
+00:08:05,901 --> 00:08:09,434
 Treat that as a reported
 figure: sources differ on whether
 
 131
-00:08:17,868 --> 00:08:21,950
+00:08:09,468 --> 00:08:12,817
 they count copies shipped
 to stores or sold to players.
 
 132
-00:08:22,183 --> 00:08:26,644
+00:08:13,450 --> 00:08:17,380
 And for millions of players who never
 stood in front of the cabinet,
 
 133
-00:08:26,678 --> 00:08:29,553
+00:08:17,413 --> 00:08:19,945
 the PlayStation version
 simply was Tekken 3.
 
 134
-00:08:29,586 --> 00:08:33,717
+00:08:19,978 --> 00:08:23,617
 Their memories of it were
 made on a sofa, not in a game center.
 
 135
-00:08:33,950 --> 00:08:36,201
+00:08:24,250 --> 00:08:26,342
 But the numbers aren't the lesson.
 
 136
-00:08:36,234 --> 00:08:39,224
+00:08:26,376 --> 00:08:29,156
 The lesson is in
 what Namco chose to protect.
 
 137
-00:08:39,258 --> 00:08:41,509
+00:08:29,189 --> 00:08:31,282
 A great port isn't a perfect copy.
 
 138
-00:08:41,542 --> 00:08:42,785
+00:08:31,315 --> 00:08:32,470
 It's a translation.
 
 139
-00:08:42,818 --> 00:08:46,883
+00:08:32,503 --> 00:08:36,283
 You keep the meaning, even when you
 have to change the words.
 
 140
-00:08:47,917 --> 00:08:51,578
+00:08:37,717 --> 00:08:40,833
 Namco couldn't bring
 every polygon, every background,
 
 141
-00:08:51,611 --> 00:08:55,900
+00:08:40,866 --> 00:08:44,517
 or every technical detail
 of the arcade into your living room.
 
 142
-00:08:56,233 --> 00:09:01,300
+00:08:45,250 --> 00:08:50,200
 But it understood something far more
 important: what made Tekken feel like Tekken.
 
 143
-00:09:01,633 --> 00:09:05,683
+00:08:50,933 --> 00:08:55,500
 And that is why, decades later,
 this port is still worth talking about.
 
 144
-00:09:06,717 --> 00:09:11,233
+00:09:03,533 --> 00:09:07,769
 What's the most impressive
 arcade-to-console port you've ever played?
 
 145
-00:09:11,266 --> 00:09:14,200
+00:09:07,803 --> 00:09:10,554
 Tell me in the comments,
 and if you want more
 
 146
-00:09:14,234 --> 00:09:17,233
+00:09:10,587 --> 00:09:13,400
 stories like this
 one, subscribe to GLITCHLAB.

@@ -48,13 +48,22 @@ What remains are rights questions and a few shots where the footage is close to,
 - No official **Namco press or development material**.
 
 ## Narration
-- The voice is **Kokoro-82M TTS** (local, Apache-2.0, voice `am_michael`), not a human narrator.
-  - Measured: average pace 156 words per minute (natural documentary range), every line levelled to −20 LUFS
-    (spread now ±0.4 LU, was 6 LU), true peak ≤ −2 dBTP. Lines b31, b33 and b38 were rewritten and re-voiced.
-  - Not checked by ear in this environment (no speech recognition model available offline): listen once for
-    pronunciation of Bosconovitch, Harada, Yoshimitsu and Hwoarang (respelled "Hwarang" for the TTS).
+- The voice is the **GLITCHLAB channel narrator**: Chatterbox TTS (Resemble AI, MIT), local, from a fixed **synthetic**
+  speaker reference (Kokoro-82M blend, Apache-2.0). It is not a human narrator and no real person was cloned.
+  Chatterbox embeds an inaudible Perth watermark that marks the audio as AI-generated.
+  - Chosen from three 20–30 s samples of the intro (`out/tekken3-ps1/voice-samples/`: A Chatterbox, B Chatterbox-Turbo,
+    C Kokoro, the previous voice). All three transcribed cleanly; A had the widest pitch movement, so A was chosen.
+  - Interpretation per beat (`mood` in `beats.json`): neutral, nostalgic (90s passages, ending), excited (reveals),
+    quote (Harada, read calmly), cta. Never time-stretched: the edit was retimed to the new voice.
+  - Measured: 1,318 words, 465.8 s of speech, average 170 words per minute (livelier than the previous 156).
+    Every line levelled to −20 LUFS, true peak ≤ −2 dBTP.
+  - Pronunciation checked by speech recognition (Whisper small.en) chunk by chunk (`exports/tekken3-ps1/vo-qc.json`):
+    no real errors. The two flagged chunks are spelling differences ("C.D." vs "CD", "Tekkenball" written as one word).
+    Respellings for the TTS: Hwoarang → "Hwarang", Bosconovitch → "Boskonovitch".
+  - The engine breathes only lightly; no synthetic breaths were added. Pauses come from the read itself plus 0.36–0.6 s
+    between sentences, depending on the mood.
   - To swap in a human read, record over `exports/tekken3-ps1/SCRIPT.md`. One WAV per beat goes into `public/tekken3/vo/<beat>.wav` (48 kHz),
-    then `python3 -I scripts/agent/loudness-match.py public/tekken3/vo`, `scripts/tekken3/vo_measure.py`, `scripts/tekken3/timeline.py`, and re-render.
+    then `python3 -I scripts/agent/loudness-match.py public/tekken3/vo`, update `vo-timing.json`, run `scripts/tekken3/timeline.py`, and re-render.
 
 ## Verification limits
 - The PlayStation Blog interview (both Harada quotes) was read on the page. The GameSpot score and date were verified
