@@ -1,0 +1,19 @@
+{
+ "r1": {
+  "chunks": [
+   {
+    "heard": "Rapture was built as a paradise under the sea.",
+    "text": "Rapture was built as a paradise under the sea.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It became a nightmare.",
+    "text": "It became a nightmare.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ }
+}

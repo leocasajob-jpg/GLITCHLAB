@@ -1,0 +1,24 @@
+{
+ "_doc": "Narration for the three BioShock vertical Shorts (same channel voice). Facts reuse the long-form film's verified table (exports/bioshock/FACTS_AND_RIGHTS.md). Ids: r = Short 1 Rapture, w = Short 2 Why different, k = Short 3 Is back.",
+ "beats": [
+  {"id": "r1", "mood": "excited", "vo": "Rapture was built as a paradise under the sea. It became a nightmare."},
+  {"id": "r2", "mood": "neutral", "vo": "After World War Two, a tycoon named Andrew Ryan built his own city at the bottom of the Atlantic. No governments, no gods, no limits."},
+  {"id": "r3", "mood": "excited", "vo": "Then a scientist discovered ADAM, a sea slug substance that could rewrite human cells. Fire from your fingertips, for anyone who could pay."},
+  {"id": "r4", "mood": "neutral", "vo": "Every dose changed the mind a little more. On New Year's Eve, 1958, the city tore itself apart."},
+  {"id": "r5", "mood": "nostalgic", "vo": "When you arrive, the party is over. Only Splicers, Little Sisters and their Big Daddies remain."},
+  {"id": "r6", "mood": "quote", "vo": "Rapture wasn't just a place. It was a warning."},
+  {"id": "w1", "mood": "excited", "vo": "In 2007, BioShock looked like just another shooter. It wasn't."},
+  {"id": "w2", "mood": "neutral", "vo": "Most shooters told their stories with cutscenes and mission briefings. BioShock let the city tell it: a banner over a barricade, a body where it fell, an audio diary left behind."},
+  {"id": "w3", "mood": "neutral", "vo": "Every fight was a small puzzle. Electrocute a Splicer standing in water. Hack a turret so it fights for you."},
+  {"id": "w4", "mood": "excited", "vo": "Even the Big Daddy was a moral choice. Bring him down, and you decide what happens to the little girl he protects."},
+  {"id": "w5", "mood": "quote", "vo": "And a friendly voice on the radio kept asking you, very politely, to do things. Would you kindly."},
+  {"id": "w6", "mood": "nostalgic", "vo": "It didn't just let you play through a world. It made you question it."},
+  {"id": "k1", "mood": "excited", "vo": "BioShock is finally back, and that's a much bigger deal than it sounds."},
+  {"id": "k2", "mood": "neutral", "vo": "In 2007, Rapture proved a shooter could have ideas. A city under the sea, built on one man's philosophy, and a twist that turned the game against you."},
+  {"id": "k3", "mood": "nostalgic", "vo": "After two sequels, the series went silent for years."},
+  {"id": "k4", "mood": "excited", "vo": "Now, at The Game Awards, 2K announced two games. A remake of the original, rebuilt from the ground up, coming in early 2028."},
+  {"id": "k5", "mood": "neutral", "vo": "And BioShock Memento Mori, the first new BioShock story since Infinite."},
+  {"id": "k6", "mood": "nostalgic", "vo": "If the new BioShock understands what made Rapture special, this could be one of gaming's biggest comebacks."},
+  {"id": "k7", "mood": "cta", "vo": "Remake, or something new? Tell me in the comments."}
+ ]
+}
