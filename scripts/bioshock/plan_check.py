@@ -47,3 +47,14 @@ print(f"{len(W)} gameplay shots, {bad} overlapping reuses")
 import sys
 if '--dump' in sys.argv:
     json.dump([[n, c, round(a, 2), round(z, 2)] for n, c, a, z in W], open(os.path.join(ROOT, 'out/shots.json'), 'w'))
+    # write each beat's footage use into timeline.json (read by scripts/production/check_shots.py and credits.py);
+    # chapter-card shots go with the section's first beat, cold-open hits with c01
+    host = {'card-' + s['id']: next(b['id'] for b in beats if b['sec'] == s['id']) for s in t['sections']}
+    host.update({f'hit{k}': 'c01' for k in range(len(E['OPEN_HITS']))})
+    per = {b['id']: [] for b in beats}
+    for n, s, f0, d in shots:
+        if 'c' in s:
+            per[host.get(n, n)].append({'k': 'g', 'from': f0, 'uses': [{'id': s['c'], 'from': s.get('at', 0), 'dur': round(d / FPS * s.get('rate', 1), 3)}]})
+    for b in t['beats']:
+        b['shots'] = per[b['id']]
+    json.dump(t, open(os.path.join(P, 'timeline.json'), 'w'), indent=1)

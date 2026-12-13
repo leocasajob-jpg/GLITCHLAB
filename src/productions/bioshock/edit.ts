@@ -47,13 +47,13 @@ export const OPEN_HITS: Shot[] = [
 	{c: 'b1-daddy', at: 209},
 	{c: 'b1-frolic', at: 400},
 	{c: 'b1-apollo', at: 354},
-	{c: 'b1-frolic', at: 260},
+	{c: 'b2-fight', at: 30},
 ];
 
 export const EDIT: Record<string, BeatEdit> = {
 	// COLD OPEN
 	c01: {lead: 0, shots: [{c: 'b1-stout', at: 420, z: [1.12, 1.0]}, {c: 'b1-hephaestus', at: 600, w: 0.9}], ov: [{k: 'kicker', t: 0.2, d: 2.6, text: '2007', size: 220}]},
-	c02: {shots: [{c: 'b1-arcadia', at: 100}, {c: 'b1-medical', at: 192, z: [1.0, 1.06]}]},
+	c02: {shots: [{c: 'b1-open', at: 155, z: [1.0, 1.07]}, {c: 'b1-medical', at: 192, z: [1.0, 1.06]}]},
 	c03: {shots: [{c: 'b1-open', at: 362, w: 0.6}, {c: 'b1-stout', at: 502, w: 0.6, z: [1.15, 1.05]}]},
 	c04: {
 		shots: [
@@ -61,18 +61,18 @@ export const EDIT: Record<string, BeatEdit> = {
 			{still: P + 'remake-big-daddy.jpg', label: REMAKE, w: 1.1},
 			{still: P + 'mm-lighthouse.jpg', label: TEASER, tone: 'ice', w: 1.2, kb: [[0.45, 0.5, 1.15], [0.5, 0.5, 1.03]]},
 		],
-		ov: [{k: 'kicker', t: 3.2, d: 1.6, text: 'TWICE.', size: 170}],
+		ov: [{k: 'kicker', t: 3.85, d: 1.8, text: 'TWICE.', size: 170}],
 	},
 	c05: {shots: [{c: 'b1-open', at: 268, w: 1}, {still: P + 'mm-ending-eye.jpg', label: TEASER, tone: 'ice', w: 1, kb: [[0.5, 0.5, 1.0], [0.5, 0.52, 1.18]]}], ov: [{k: 'kicker', t: 1.0, d: 4.2, text: 'BIOSHOCK IS BACK', sub: 'The Dark History of Rapture', size: 132}]},
 
 	// I. PARADISE
 	p01: {lead: 0, shots: [{c: 'b1-open', at: 17, w: 0.7}, {c: 'b1-open', at: 90, w: 1}, {c: 'b1-open', at: 115, w: 1.1}]},
 	p02: {shots: [{c: 'b1-open', at: 137}, {c: 'b1-open', at: 151, z: [1.0, 1.08]}, {c: 'b1-open', at: 163}]},
-	p03: {shots: [{c: 'b1-open', at: 209}, {c: 'b1-open', at: 233, w: 1.2}], ov: [{k: 'name', t: 4.2, d: 4.6, name: 'Andrew Ryan', role: 'Founder of Rapture'}]},
-	p04: {shots: [{c: 'b1-open', at: 220}, {c: 'b1-medical', at: 30}, {c: 'b1-daddy', at: 45}, {c: 'b1-frolic', at: 200}, {c: 'b1-open', at: 245}]},
+	p03: {shots: [{c: 'b1-open', at: 209, z: [1.0, 1.08]}, {c: 'b1-open', at: 233, w: 1.2, z: [1.1, 1.0]}], ov: [{k: 'name', t: 4.2, d: 4.6, name: 'Andrew Ryan', role: 'Founder of Rapture'}]},
+	p04: {shots: [{c: 'b1-open', at: 220, z: [1.0, 1.07]}, {c: 'b1-medical', at: 30}, {c: 'b1-daddy', at: 45}, {c: 'b1-frolic', at: 200}, {c: 'b1-open', at: 245, z: [1.08, 1.0]}]},
 	p05: {shots: [{c: 'b1-open', at: 254, gv: 1.4}]},
 	p06: {shots: [{c: 'b1-open', at: 288}, {c: 'b1-neptune', at: 9}, {c: 'b1-frolic', at: 330}, {c: 'b1-medical', at: 380}]},
-	p07: {shots: [{c: 'b1-open', at: 352, gv: 1.5}, {c: 'b1-open', at: 376, gv: 1.5}]},
+	p07: {shots: [{c: 'b1-open', at: 374, gv: 1.5}]},
 
 	// II. FALL
 	f01: {lead: 0, shots: [{c: 'b1-sister', at: 73}]},
@@ -92,9 +92,9 @@ export const EDIT: Record<string, BeatEdit> = {
 	d02: {shots: [{c: 'b1-medical', at: 226}, {c: 'b1-open', at: 494}, {c: 'b1-apollo', at: 47}]},
 	d03: {shots: [{c: 'b1-medical', at: 586}, {c: 'b1-arcadia', at: 450}, {c: 'b1-frolic', at: 62}, {c: 'b1-frolic', at: 75}], ov: [{k: 'kicker', t: 0.4, d: 2.6, text: 'AUDIO DIARIES', size: 96, y: 0.2}]},
 	d04: {shots: [{c: 'b1-neptune', at: 268}, {c: 'b1-medical', at: 467}, {c: 'b1-frolic', at: 384}, {c: 'b1-late', at: 100}]},
-	d05: {shots: [{c: 'b1-sister', at: 350}, {c: 'b1-daddy', at: 233}, {c: 'b1-stout', at: 480, z: [1.0, 1.08]}, {c: 'b1-sister', at: 84}]},
+	d05: {shots: [{c: 'b1-sister', at: 350}, {c: 'b1-daddy', at: 233}, {c: 'b1-stout', at: 480, z: [1.0, 1.08]}, {c: 'b1-sister', at: 84, z: [1.0, 1.1]}]},
 	d06: {shots: [{c: 'b1-medical', at: 590, gv: 1.6}, {c: 'b1-neptune', at: 130, gv: 1.6}, {c: 'b1-hephaestus', at: 430, gv: 1.6}]},
-	d07: {shots: [{c: 'b1-open', at: 422, w: 1.4}, {c: 'b1-open', at: 440}, {c: 'b1-hephaestus', at: 200}], ov: [{k: 'kicker', t: 9.4, d: 3.0, text: 'WOULD YOU KINDLY', size: 120, y: 0.5}]},
+	d07: {shots: [{c: 'b1-open', at: 422, w: 1.4, z: [1.0, 1.12]}, {c: 'b1-open', at: 440}, {c: 'b1-hephaestus', at: 200}], ov: [{k: 'kicker', t: 13.75, d: 3.0, text: 'WOULD YOU KINDLY', size: 120, y: 0.5}]},
 	d08: {shots: [{c: 'b1-hephaestus', at: 848, w: 1.2}, {c: 'b1-hephaestus', at: 900}]},
 	d09: {shots: [{c: 'b1-frolic', at: 130}, {c: 'b1-late', at: 120}]},
 
@@ -106,7 +106,7 @@ export const EDIT: Record<string, BeatEdit> = {
 	},
 	s03: {shots: [{c: 'bi-open', at: 10}, {c: 'bi-open', at: 282}, {c: 'bi-open', at: 732}, {c: 'bi-open', at: 922}]},
 	s04: {shots: [{c: 'bi-open', at: 130}, {c: 'bi-eliz', at: 45}], ov: [{k: 'quote', t: 4.0, d: 6.0, text: 'There’s always a lighthouse. There’s always a man. There’s always a city.', by: 'Elizabeth · BioShock Infinite', size: 60}]},
-	s05: {shots: [{c: 'bi-fire', at: 45}, {c: 'bi-sky', at: 35}, {c: 'b1-open', at: 60}], ov: [{k: 'timeline', t: 0.2, d: 9.6}]},
+	s05: {shots: [{c: 'bi-fire', at: 45}, {c: 'bi-sky', at: 35}, {c: 'bi-street', at: 70}], ov: [{k: 'timeline', t: 0.2, d: 9.6}]},
 	s06: {shots: [{c: 'b2-open', at: 690}]},
 
 	// V. NEWS

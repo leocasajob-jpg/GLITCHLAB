@@ -46,6 +46,6 @@ for b in out_beats:
     b['vis_end'] = min(x for x in bounds if x > b['start'])
 for s in sections:
     s['card_end'] = q(s['start'] + CARD)
-json.dump({'provisional': MISSING, 'fps': FPS, 'total': total, 'open_pre': OPEN_PRE, 'intro': intro, 'outro': outro, 'sections': sections,
+json.dump({'provisional': MISSING, 'fps': FPS, 'total': total, 'total_frames': round(total * FPS), 'open_pre': OPEN_PRE, 'intro': intro, 'outro': outro, 'sections': sections,
            'beats': out_beats}, open(os.path.join(P, 'timeline.json'), 'w'), indent=1)
 print(f'total {total:.1f} s = {int(total // 60)}:{total % 60:04.1f}  VO {sum(vo.values()):.1f} s  beats {len(out_beats)}  provisional {len(MISSING)}')

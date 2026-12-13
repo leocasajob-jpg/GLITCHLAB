@@ -217,6 +217,92 @@
   ],
   "mood": "excited"
  },
+ "d06": {
+  "chunks": [
+   {
+    "heard": "The sound is just as deliberate.",
+    "text": "The sound is just as deliberate.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Old records drift through empty halls over Gary Scheinman's haunting score, while pipes  leak in metal groans.",
+    "text": "Old records drift through empty halls over Garry Shyman's haunting score, while pipes leak and metal groans.",
+    "tries": 1,
+    "wer": 0.176
+   },
+   {
+    "heard": "Rapture always sounds like it's about to break.",
+    "text": "Rapture always sounds like it's about to break.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "d07": {
+  "chunks": [
+   {
+    "heard": "but the real trick is hidden in a phrase.",
+    "text": "But the real trick is hidden in a phrase.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "From the moment you arrive, a voice on the radio guides you through the city.",
+    "text": "From the moment you arrive, a voice on the radio guides you through the city.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He's warm, desperate, helpful.",
+    "text": "He's warm, desperate, helpful.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and he keeps asking you, very politely, to do things.  Would you kindly?",
+    "text": "And he keeps asking you, very politely, to do things. Would you kindly.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "d08": {
+  "chunks": [
+   {
+    "heard": "We won't spoil it in case you've never played.",
+    "text": "We won't spoil it, in case you've never played.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "But when that phrase pays off, Bioshock turns its biggest question back on you.",
+    "text": "But when that phrase pays off, BioShock turns its biggest question back on you.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "in a game.  How free are you, really?",
+    "text": "In a game, how free are you, really?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "d09": {
+  "chunks": [
+   {
+    "heard": "That is what made Bioshock special, a game that used the fact that it was a game to tell its story.",
+    "text": "That is what made BioShock special: a game that used the fact that it was a game to tell its story.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
  "f01": {
   "chunks": [
    {
@@ -552,5 +638,50 @@
    }
   ],
   "mood": "neutral"
+ },
+ "s01": {
+  "chunks": [
+   {
+    "heard": "Bioshock became one of the most acclaimed games of its generation, and 2K wanted more.",
+    "text": "BioShock became one of the most acclaimed games of its generation, and Two K wanted more.",
+    "tries": 1,
+    "wer": 0.125
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s02": {
+  "chunks": [
+   {
+    "heard": "In 2010, Bioshock 2 took us back to Rapture eight years later.",
+    "text": "In twenty ten, BioShock Two took us back to Rapture eight years later.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "This time, you are a big daddy, searching for the girl you were bonded to.",
+    "text": "This time, you are a Big Daddy, searching for the girl you were bonded to.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and Ryan's extreme individualism is answered by Sophia Lam who preaches that the self should  dissolve into the collective.",
+    "text": "And Ryan's extreme individualism is answered by Sofia Lamb, who preaches that the self should dissolve into the collective.",
+    "tries": 1,
+    "wer": 0.105
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s03": {
+  "chunks": [
+   {
+    "heard": "In 2013, irrational returned with Bioshock Infinite and left the ocean behind for Columbia,  a city in the clouds in 1912, a gleaming monument to American exceptionalism, religious fervor,  and racism.",
+    "text": "In twenty thirteen, Irrational returned with BioShock Infinite, and left the ocean behind for Columbia: a city in the clouds in nineteen twelve, a gleaming monument to American exceptionalism, religious fervor and racism.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
  }
 }

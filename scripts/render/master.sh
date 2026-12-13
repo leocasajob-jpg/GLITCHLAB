@@ -12,7 +12,7 @@ cd "$(dirname "$0")/../.."
 python3 -I scripts/production/preflight.py "$SLUG"
 [ -f "scripts/$SLUG/prerender.py" ] && python3 "scripts/$SLUG/prerender.py"
 D=out/$SLUG; mkdir -p "$D/parts1440"
-TOTAL=$(python3 -c "import json;print(json.load(open('src/productions/$SLUG/timeline.json'))['total'])")
+TOTAL=$(python3 -c "import json;t=json.load(open('src/productions/$SLUG/timeline.json'));print(t.get('total_frames',t['total']))")
 Q=$(( (TOTAL + PARTS - 1) / PARTS ))
 IDX=${*:-$(seq 0 $((PARTS - 1)))}
 for i in $IDX; do
