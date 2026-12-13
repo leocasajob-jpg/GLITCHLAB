@@ -106,8 +106,8 @@ export const AvatarFlask: React.FC = () => {
 	];
 	const outline = 'M330 150 L330 330 L215 560 Q195 610 250 620 L550 620 Q605 610 585 560 L470 330 L470 150';
 	return (
-		<AbsoluteFill style={{background: `radial-gradient(circle at 50% 60%, #200a13 0%, ${BRAND.void} 70%)`}}>
-			<svg width={800} height={800} viewBox="0 0 800 800" style={{position: 'absolute'}}>
+		<AbsoluteFill style={{background: `radial-gradient(circle at 50% 62%, #200a13 0%, ${BRAND.void} 70%)`}}>
+			<svg width={800} height={800} viewBox="0 0 800 800" style={{position: 'absolute', top: 22}}>
 				<defs>
 					<clipPath id="flaskBody">
 						<path d={`${outline} Z`} />

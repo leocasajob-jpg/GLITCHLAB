@@ -15,3 +15,7 @@ Primitives in `Brand.tsx`: `Wordmark`, `SignalField`, `PowerLine`, `Brackets`, `
 
 **Embed in a production**: `<Sequence durationInFrames={INTRO_FRAMES}><GlitchlabIntro /></Sequence>` (shift later narration by
 `INTRO_FRAMES`), or render once and splice: `npx remotion render GlitchlabIntro out/glitchlab/glitchlab-intro.mp4`.
+
+**Channel avatar**: `AvatarFlask` (pixel-liquid lab flask) is the official profile picture, exported as
+`exports/glitchlab/avatar/glitchlab-avatar.png` (800×800). Re-export: `npx remotion still AvatarFlask exports/glitchlab/avatar/glitchlab-avatar.png`.
+The other `Avatar*` stills are the discarded concepts, kept for reference.
