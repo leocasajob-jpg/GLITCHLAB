@@ -6,5 +6,6 @@ export {FlaskMark, LogoAvatar, LogoMinimal, LogoGlitch, LogoPremium, LOGO} from 
 export type {FlaskStyle} from './Logo';
 export {GLMark, GlitchWordmark, Word, wordWidth, GLYPHS, LogoGLLiquid, LogoGLNegative, LogoGGeometry, LogoWordmark} from './LogoGL';
 export type {GLConcept} from './LogoGL';
-export {FinalMark, FINAL_GEOM, FINAL_BG, monogramPolys, LogoFinalBlock, LogoFinalBold, LogoFinalLigature} from './LogoFinal';
+export {SymbolProbe, FinalMark, FINAL_GEOM, FINAL_BG, monogramPolys, LogoFinalBlock, LogoFinalBold, LogoFinalLigature} from './LogoFinal';
 export type {FinalVariant} from './LogoFinal';
+export {OFFICIAL, OFFICIAL_FONTS, SYMBOL_BOX, GL_BLOCK, wordUnits, OfficialWordmark, MonoMark, Lockup, LockupArt, LOCKUP_H, LOCKUP_S, BANNER, STING_FRAMES, STING_CUES, LogoSting, KitProfile, KitSymbol, KitLockup, KitWatermark, KitBanner} from './Official';

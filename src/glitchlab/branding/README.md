@@ -19,3 +19,11 @@ Primitives in `Brand.tsx`: `Wordmark`, `SignalField`, `PowerLine`, `Brackets`, `
 **Channel avatar**: `AvatarFlask` (pixel-liquid lab flask) is the official profile picture, exported as
 `exports/glitchlab/avatar/glitchlab-avatar.png` (800×800). Re-export: `npx remotion still AvatarFlask exports/glitchlab/avatar/glitchlab-avatar.png`.
 The other `Avatar*` stills are the discarded concepts, kept for reference.
+
+## Official identity (approved 2026-12-13)
+
+The official logo is **`FinalMark variant="bold"`** (`LogoFinal.tsx`): glitch flask, cyan GL monogram in the magenta liquid.
+`Official.tsx` builds everything around it: `OFFICIAL` tokens, GL Block Bold wordmark, `Lockup` (horizontal/stacked), `MonoMark`,
+the kit stills (`Kit*` in the `GLITCHLAB/BrandKit` folder) and `LogoSting` (60 f, audio `public/glitchlab/brand/sting.wav`).
+Deliverables live in `GLITCHLAB_BRAND_KIT/` (see its README); rebuild with `bash scripts/brand/build_kit.sh`.
+`Logo.tsx`, `LogoGL.tsx`, `Avatar.tsx` and the `Logo*`/`Avatar*` stills are the exploration rounds, kept for reference only.

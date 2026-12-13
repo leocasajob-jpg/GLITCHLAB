@@ -19,6 +19,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   (no props)
 - **AvatarStack** `src/glitchlab/branding/Avatar.tsx`
   (no props)
+- **BANNER** `src/glitchlab/branding/Official.tsx` `{ w: number; h: number; safe: { x: number; y: number; w: number; h: number; }; desktop: {…`
 - **beatPulse** `src/glitchlab/audio/useAudioSync.ts` `(frame: number, beatFrames: number[], decay: number) => number`
 - **bpmToFrames** `src/glitchlab/audio/useAudioSync.ts` `(bpm: number, fps: number, bars: number, offsetFrames: number) => number[]`
 - **Brackets** `src/glitchlab/branding/Brand.tsx`
@@ -39,11 +40,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **FINAL_BG** `src/glitchlab/branding/LogoFinal.tsx` `"#060608"`
 - **FINAL_GEOM** `src/glitchlab/branding/LogoFinal.tsx` `Record<FinalVariant, Geom>`
 - **FinalMark** `src/glitchlab/branding/LogoFinal.tsx`
-  variant: FinalVariant; size?: number = 800; id?: string = 'final'; bg?: string = FINAL_BG
+  variant: FinalVariant; size?: number = 800; id?: string = 'final'; bg?: string; anim?: Partial<MarkAnim>
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
 - **FlaskMark** `src/glitchlab/branding/Logo.tsx`
   style?: FlaskStyle = 'minimal'; size?: number = 800; id?: string = 'flask'; bg?: string = LOGO.void
+- **GL_BLOCK** `src/glitchlab/branding/Official.tsx` `Record<string, { w: number; p: Pt[][]; }>`
 - **GlitchlabIntro** `src/glitchlab/branding/Intro.tsx`
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
@@ -59,8 +61,24 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **INTRO_HIT** `src/glitchlab/branding/Intro.tsx` `34`
 - **KenBurns** `src/glitchlab/motion/KenBurns.tsx`
   src: string; from?: Focus = {x: 0.5, y: 0.5, scale:…; to?: Focus = {x: 0.55, y: 0.45, scal…; durationInFrames?: number
+- **KitBanner** `src/glitchlab/branding/Official.tsx`
+  guides?: boolean
+- **KitLockup** `src/glitchlab/branding/Official.tsx`
+  orientation: "horizontal" | "stacked"; bg?: boolean; width: number
+- **KitProfile** `src/glitchlab/branding/Official.tsx`
+  (no props)
+- **KitSymbol** `src/glitchlab/branding/Official.tsx`
+  bg?: boolean
+- **KitWatermark** `src/glitchlab/branding/Official.tsx`
+  mono?: boolean
 - **Letterbox** `src/glitchlab/effects/Overlays.tsx`
   ratio?: number = 2.39; progress?: number = 1; color?: string = '#000'
+- **Lockup** `src/glitchlab/branding/Official.tsx`
+  orientation: "horizontal" | "stacked"; width?: number; pad?: number = 0; bg?: string; mono?: string; id?: string = 'lk'
+- **LOCKUP_H** `src/glitchlab/branding/Official.tsx` `{ w: number; h: number; }`
+- **LOCKUP_S** `src/glitchlab/branding/Official.tsx` `{ w: number; h: number; }`
+- **LockupArt** `src/glitchlab/branding/Official.tsx`
+  orientation: "horizontal" | "stacked"; id: string; mono?: string; anim?: Partial<MarkAnim>; wordReveal?: number = 1
 - **LOGO** `src/glitchlab/branding/Logo.tsx` `{ magenta: string; magentaHi: string; magentaLo: string; cyan: "#00E0FF"; ink: string; vo…`
 - **LogoAvatar** `src/glitchlab/branding/Logo.tsx`
   style: FlaskStyle
@@ -82,6 +100,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   (no props)
 - **LogoPremium** `src/glitchlab/branding/Logo.tsx`
   (no props)
+- **LogoSting** `src/glitchlab/branding/Official.tsx`
+  sound?: boolean = true; transparent?: boolean
 - **LogoWordmark** `src/glitchlab/branding/LogoGL.tsx`
   (no props)
 - **LowerThird** `src/glitchlab/typography/LowerThird.tsx`
@@ -90,6 +110,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   shape?: MaskShape = 'wipe-right'; start?: number = 0; duration?: number = 24; bars?: number = 6; children: ReactNode
 - **monogramPolys** `src/glitchlab/branding/LogoFinal.tsx` -> `Pt[][]`
   h: number; s: number; gw: number; lw: number; gap: number; chamfer: number; ligature: boolean; bottom: number; nudge?: number
+- **MonoMark** `src/glitchlab/branding/Official.tsx`
+  size?: number = 800; color?: string = OFFICIAL.white; id?: string = 'mono'
+- **OFFICIAL** `src/glitchlab/branding/Official.tsx` `{ black: string; magenta: string; cyan: "#00E0FF"; white: string; grey: string; tagline: …`
+- **OFFICIAL_FONTS** `src/glitchlab/branding/Official.tsx` `{ mono: string; sans: string; }`
+- **OfficialWordmark** `src/glitchlab/branding/Official.tsx`
+  x?: number = 0; y?: number = 0; h: number; echo?: boolean = true; mono?: string; reveal?: number = 1
 - **OUTRO_FRAMES** `src/glitchlab/branding/Outro.tsx` `540`
 - **PowerLine** `src/glitchlab/branding/Brand.tsx`
   w: number; h?: number = 3; color?: string = BRAND.ink; o?: number = 1
@@ -99,6 +125,11 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   opacity?: number = 0.18; pitch?: number = 3
 - **SignalField** `src/glitchlab/branding/Brand.tsx`
   intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
+- **STING_CUES** `src/glitchlab/branding/Official.tsx` `{ power: number; glass: number; liquid: number; mono: number; hit: number; word: number; …`
+- **STING_FRAMES** `src/glitchlab/branding/Official.tsx` `60`
+- **SYMBOL_BOX** `src/glitchlab/branding/Official.tsx` `{ x: number; y: number; w: number; h: number; }`
+- **SymbolProbe** `src/glitchlab/branding/LogoFinal.tsx`
+  (no props)
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
 - **ThreeStage** `src/glitchlab/three/ThreeStage.tsx`
   children: ReactNode; background?: string = theme.color.void; fov?: number = 40; cameraPosition?: [number, number, number] = [0, 1.2, 6]; fog?: false | [number, number] = [6, 22]
@@ -110,6 +141,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   text: string; x: number; y: number; h: number; color: (i: number) => string
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
+- **wordUnits** `src/glitchlab/branding/Official.tsx` `(text: string) => number`
 - **wordWidth** `src/glitchlab/branding/LogoGL.tsx` `(text: string) => number`
 - Types: FinalVariant, FinishProps, FlaskStyle, GLConcept, GlitchlabTheme, MaskShape
 
@@ -178,7 +210,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **remocn.VhsFilter** `src/vendor/remocn/components/remocn/vhs-filter.tsx`
   bleed?: number; wobble?: number; noise?: number; intensity?: number; children: ReactNode
 - **remocn.XRayScan** `src/vendor/remocn/components/remocn/x-ray-scan/index.tsx`
-  outside?: ReactNode; inside?: ReactNode; colors?: Partial<XRayScanColors>; shell?: string; accent?: string; line?: string; background?: string; direction?: "vertical" | "horizontal"; speed?: number; timing?: Partial<Record<"scan", TimingOverride>>
+  outside?: ReactNode; inside?: ReactNode; colors?: Partial<XRayScanColors>; shell?: string; accent?: string; line?: string; background?: string; direction?: "horizontal" | "vertical"; speed?: number; timing?: Partial<Record<"scan", TimingOverride>>
 - **remocn.YearInReview** `src/vendor/remocn/components/remocn/year-in-review/index.tsx`
   stats?: Partial<YearInReviewStats>; accent?: string; speed?: number; device?: "phone" | "card"; chapters?: string[]; rail?: boolean; ink?: string; background?: string; fontFamily?: string; scale?: number; delay?: number; ground?: GshPresetId; groundParams?: Partial<GradientParams>; timing?: Partial<Record<YearInReviewElementId, TimingOve…
 
