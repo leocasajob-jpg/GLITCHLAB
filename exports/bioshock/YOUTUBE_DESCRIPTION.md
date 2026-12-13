@@ -12,10 +12,10 @@ CHAPTERS
 0:00 BioShock is back
 0:39 A Paradise Beneath the Ocean
 1:59 The Fall of Rapture
-3:50 Why BioShock Changed Gaming
+3:51 Why BioShock Changed Gaming
 5:41 The Franchise That Never Disappeared
-6:49 BioShock Is Finally Back
-8:27 Can It Strike Twice?
+6:58 BioShock Is Finally Back
+8:43 Can It Strike Twice?
 
 
 GAMEPLAY CREDITS

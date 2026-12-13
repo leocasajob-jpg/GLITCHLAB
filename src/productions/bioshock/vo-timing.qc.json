@@ -303,6 +303,109 @@
   ],
   "mood": "neutral"
  },
+ "e01": {
+  "chunks": [
+   {
+    "heard": "So, can Bioshock capture lightning twice?",
+    "text": "So, can BioShock capture lightning twice?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e02": {
+  "chunks": [
+   {
+    "heard": "The remake has the more delicate job, making Rapture look like 2028 without losing the  strangeness of 2007.",
+    "text": "The remake has the more delicate job: making Rapture look like twenty twenty-eight without losing the strangeness of two thousand seven.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Modern controls are welcome.",
+    "text": "Modern controls are welcome.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "explaining every mystery is not.",
+    "text": "Explaining every mystery is not.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e03": {
+  "chunks": [
+   {
+    "heard": "Memento Mori has the bigger challenge.",
+    "text": "Memento Mori has the bigger challenge.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Rapture wasn't great because it was underwater, or Art Deco.",
+    "text": "Rapture wasn't great because it was underwater, or Art Deco.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It was great because it was an idea, taken seriously and followed all the way to its  ruin with something to say about the person holding the controller.",
+    "text": "It was great because it was an idea, taken seriously and followed all the way to its ruin, with something to say about the person holding the controller.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e04": {
+  "chunks": [
+   {
+    "heard": "Recreating the look is the easy part.",
+    "text": "Recreating the look is the easy part.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Finding a new idea that's strong and a twist nobody sees coming is what would make it legendary.",
+    "text": "Finding a new idea that strong, and a twist nobody sees coming, is what would make it legendary.",
+    "tries": 1,
+    "wer": 0.056
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "e05": {
+  "chunks": [
+   {
+    "heard": "So tell me in the comments.",
+    "text": "So tell me in the comments.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Should the next Bioshock return to what made Rapture legendary or create something entirely  different?",
+    "text": "Should the next BioShock return to what made Rapture legendary, or create something entirely different?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "If you enjoyed this, subscribe to Glitch Lab.",
+    "text": "If you enjoyed this, subscribe to Glitch Lab.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and I'll see you at the lighthouse.",
+    "text": "And I'll see you at the lighthouse.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ },
  "f01": {
   "chunks": [
    {
@@ -502,6 +605,160 @@
   ],
   "mood": "nostalgic"
  },
+ "n01": {
+  "chunks": [
+   {
+    "heard": "On December 10, 2026, at the Game Awards, 2K finally broke the silence.",
+    "text": "On December tenth, twenty twenty-six, at The Game Awards, Two K finally broke the silence.",
+    "tries": 1,
+    "wer": 0.188
+   }
+  ],
+  "mood": "excited"
+ },
+ "n02": {
+  "chunks": [
+   {
+    "heard": "The first announcement is a remake of the original Bioshock, rebuilt from the ground up.",
+    "text": "The first announcement is a remake of the original BioShock, rebuilt from the ground up.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's developed by Certain Affinity, in partnership with a studio called Lightkeeper, and it's  coming in early 2028 to PlayStation 5, Xbox Series X and S, and PC.",
+    "text": "It's developed by Certain Affinity, in partnership with a studio called Lightkeeper, and it's coming in early twenty twenty-eight to PlayStation Five, Xbox Series X and S, and P.C..",
+    "tries": 1,
+    "wer": 0.065
+   }
+  ],
+  "mood": "neutral"
+ },
+ "n03": {
+  "chunks": [
+   {
+    "heard": "2K promises, a richer, more detailed rapture, expanded locations, modernized gameplay and  controls, and new scenes and story moments while preserving the moments that made the  original unforgettable.",
+    "text": "Two K promises a richer, more detailed Rapture, expanded locations, modernized gameplay and controls, and new scenes and story moments, while preserving the moments that made the original unforgettable.",
+    "tries": 1,
+    "wer": 0.069
+   }
+  ],
+  "mood": "neutral"
+ },
+ "n04": {
+  "chunks": [
+   {
+    "heard": "The second announcement is the real sequel.",
+    "text": "The second announcement is the real sequel.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Bioshock Memento Mori, the first original Bioshock story since Infinite.",
+    "text": "BioShock Memento Mori, the first original BioShock story since Infinite.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's being made at Lightkeeper, the studio formerly known as Cloudchamber, led by Rod  Ferguson and named after the lighthouse, the symbol shared across Bioshock's worlds.",
+    "text": "It's being made at Lightkeeper, the studio formerly known as Cloud Chamber, led by Rod Fergusson, and named after the lighthouse, the symbol shared across BioShock's worlds.",
+    "tries": 2,
+    "wer": 0.111
+   }
+  ],
+  "mood": "neutral"
+ },
+ "n05": {
+  "chunks": [
+   {
+    "heard": "2K calls it a story-driven, first-person action game that will force players to confront the  true costs of life, death, and human ambition.",
+    "text": "Two K calls it a story-driven, first-person action game that will force players to confront the true costs of life, death and human ambition.",
+    "tries": 1,
+    "wer": 0.077
+   },
+   {
+    "heard": "It arrives after the remake, and you won't need to have played the earlier games.",
+    "text": "It arrives after the remake, and you won't need to have played the earlier games.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "n06": {
+  "chunks": [
+   {
+    "heard": "And that's everything that's confirmed.",
+    "text": "And that's everything that's confirmed.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The teaser is a cinematic, not gameplay.",
+    "text": "The teaser is a cinematic, not gameplay.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It shows a frozen wasteland, a man in a snowstorm, a revolver, and a lighthouse cutting through  the dark.",
+    "text": "It shows a frozen wasteland, a man in a snowstorm, a revolver, and a lighthouse cutting through the dark.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Whether that is the setting, 2K hasn't said.",
+    "text": "Whether that is the setting, Two K hasn't said.",
+    "tries": 1,
+    "wer": 0.222
+   }
+  ],
+  "mood": "neutral"
+ },
+ "n07": {
+  "chunks": [
+   {
+    "heard": "So the big questions are still open.",
+    "text": "So the big questions are still open.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Where is it set?",
+    "text": "Where is it set?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Who do we play?",
+    "text": "Who do we play?",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Is it connected to Rapture or to Columbia?",
+    "text": "Is it connected to Rapture, or to Columbia?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "When does it come out and on what?",
+    "text": "When does it come out, and on what?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "n08": {
+  "chunks": [
+   {
+    "heard": "Meanwhile, the original trilogy got a free update and a new name, Bioshock Legacy Collection.",
+    "text": "Meanwhile, the original trilogy got a free update and a new name: BioShock Legacy Collection.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
  "p01": {
   "chunks": [
    {
@@ -683,5 +940,68 @@
    }
   ],
   "mood": "excited"
+ },
+ "s04": {
+  "chunks": [
+   {
+    "heard": "Different city, same obsession.",
+    "text": "Different city, same obsession.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a perfect society hiding its rot, and a lighthouse waiting at the threshold.",
+    "text": "A perfect society hiding its rot, and a lighthouse waiting at the threshold.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "As Elizabeth puts it, there's always a lighthouse, there's always a man, there's always a city.",
+    "text": "As Elizabeth puts it: there's always a lighthouse, there's always a man, there's always a city.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "s05": {
+  "chunks": [
+   {
+    "heard": "Then, silence. Irrational was wound down in 2014.",
+    "text": "Then, silence. Irrational was wound down in twenty fourteen.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A new BioShock was announced in 2019 at a new studio called CloudChamber.",
+    "text": "A new BioShock was announced in twenty nineteen, at a new studio called Cloud Chamber.",
+    "tries": 1,
+    "wer": 0.133
+   },
+   {
+    "heard": "and then, for years, almost nothing.",
+    "text": "And then, for years, almost nothing.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "s06": {
+  "chunks": [
+   {
+    "heard": "but players never really left Rapture.",
+    "text": "But players never really left Rapture.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "few game worlds have ever felt that complete.",
+    "text": "Few game worlds have ever felt that complete.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
  }
 }

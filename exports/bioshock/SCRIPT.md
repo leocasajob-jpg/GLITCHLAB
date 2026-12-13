@@ -1,9 +1,7 @@
 # BioShock Is Back: The Dark History of Rapture: final narration script
 
-Narrator: GLITCHLAB channel voice. 1398 words, 51 lines. Film length 9:41.88 (including the 3.5 s channel ident and the 18 s end screen).
+Narrator: GLITCHLAB channel voice. 1398 words, 51 lines. Film length 9:59.90 (including the 3.5 s channel ident and the 18 s end screen).
 Timecodes are where each line starts in the final film. On-screen spellings; spoken forms are in scripts/bioshock/say.json.
-
-**PROVISIONAL timings for 30 lines (not yet voiced).**
 
 ## Cold open
 
@@ -55,68 +53,68 @@ Timecodes are where each line starts in the final film. On-screen spellings; spo
 
 **3:32.92** When you arrive, the war is over, and everyone lost. The survivors are Splicers: addicts in torn party clothes and masquerade masks.
 
-**3:41.32** Rapture didn't collapse in spite of its ideals. It collapsed because of them. And that is exactly why it still feels real.
+**3:42.23** Rapture didn't collapse in spite of its ideals. It collapsed because of them. And that is exactly why it still feels real.
 
-## III. Why BioShock Changed Gaming  (3:50.32)
+## III. Why BioShock Changed Gaming  (3:51.08)
 
-**3:52.72** In 2007, most shooters told their stories with cutscenes and mission briefings. BioShock barely takes control away from you at all.
+**3:53.48** In 2007, most shooters told their stories with cutscenes and mission briefings. BioShock barely takes control away from you at all.
 
-**4:00.75** Instead, the city tells the story. A New Year's banner over a barricade. A body left where it fell. You piece it together from the rooms themselves.
+**4:02.97** Instead, the city tells the story. A New Year's banner over a barricade. A body left where it fell. You piece it together from the rooms themselves.
 
-**4:10.97** Then there are the audio diaries, left behind by the people of Rapture. A surgeon obsessed with perfection. A scientist who regrets what she did to children. An artist losing his mind. You only hear them.
+**4:12.83** Then there are the audio diaries, left behind by the people of Rapture. A surgeon obsessed with perfection. A scientist who regrets what she did to children. An artist losing his mind. You only hear them.
 
-**4:24.48** The combat works the same way. Every fight is a small puzzle. Electrocute a Splicer standing in water. Hack a security turret so it fights for you. The game rewards curiosity more than reflexes.
+**4:27.40** The combat works the same way. Every fight is a small puzzle. Electrocute a Splicer standing in water. Hack a security turret so it fights for you. The game rewards curiosity more than reflexes.
 
-**4:37.25** And the Big Daddy turned a boss fight into a moral choice. He won't attack unless you do. Bring him down, and his Little Sister is yours. Then the game asks: do you harvest her for ADAM, or rescue her, and take less?
+**4:41.02** And the Big Daddy turned a boss fight into a moral choice. He won't attack unless you do. Bring him down, and his Little Sister is yours. Then the game asks: do you harvest her for ADAM, or rescue her, and take less?
 
-**4:53.60** The sound is just as deliberate. Old records drift through empty halls over Garry Schyman's haunting score, while pipes leak and metal groans. Rapture always sounds like it's about to break.
+**4:54.30** The sound is just as deliberate. Old records drift through empty halls over Garry Schyman's haunting score, while pipes leak and metal groans. Rapture always sounds like it's about to break.
 
-**5:05.28** But the real trick is hidden in a phrase. From the moment you arrive, a voice on the radio guides you through the city. He's warm, desperate, helpful. And he keeps asking you, very politely, to do things. Would you kindly.
+**5:07.10** But the real trick is hidden in a phrase. From the moment you arrive, a voice on the radio guides you through the city. He's warm, desperate, helpful. And he keeps asking you, very politely, to do things. Would you kindly.
 
-**5:21.12** We won't spoil it, in case you've never played. But when that phrase pays off, BioShock turns its biggest question back on you. In a game, how free are you, really?
+**5:22.67** We won't spoil it, in case you've never played. But when that phrase pays off, BioShock turns its biggest question back on you. In a game, how free are you, really?
 
-**5:33.80** That is what made BioShock special: a game that used the fact that it was a game to tell its story.
+**5:34.65** That is what made BioShock special: a game that used the fact that it was a game to tell its story.
 
-## IV. The Franchise That Never Disappeared  (5:41.83)
+## IV. The Franchise That Never Disappeared  (5:41.60)
 
-**5:44.23** BioShock became one of the most acclaimed games of its generation, and 2K wanted more.
+**5:44.00** BioShock became one of the most acclaimed games of its generation, and 2K wanted more.
 
-**5:50.08** In 2010, BioShock 2 took us back to Rapture eight years later. This time, you are a Big Daddy, searching for the girl you were bonded to. And Ryan's extreme individualism is answered by Sofia Lamb, who preaches that the self should dissolve into the collective.
+**5:50.37** In 2010, BioShock 2 took us back to Rapture eight years later. This time, you are a Big Daddy, searching for the girl you were bonded to. And Ryan's extreme individualism is answered by Sofia Lamb, who preaches that the self should dissolve into the collective.
 
-**6:07.23** In 2013, Irrational returned with BioShock Infinite, and left the ocean behind for Columbia: a city in the clouds in 1912, a gleaming monument to American exceptionalism, religious fervor and racism.
+**6:08.33** In 2013, Irrational returned with BioShock Infinite, and left the ocean behind for Columbia: a city in the clouds in 1912, a gleaming monument to American exceptionalism, religious fervor and racism.
 
-**6:19.32** Different city, same obsession. A perfect society hiding its rot, and a lighthouse waiting at the threshold. As Elizabeth puts it: there's always a lighthouse, there's always a man, there's always a city.
+**6:23.23** Different city, same obsession. A perfect society hiding its rot, and a lighthouse waiting at the threshold. As Elizabeth puts it: there's always a lighthouse, there's always a man, there's always a city.
 
-**6:32.22** Then, silence. Irrational was wound down in 2014. A new BioShock was announced in 2019, at a new studio called Cloud Chamber. And then, for years, almost nothing.
+**6:38.45** Then, silence. Irrational was wound down in 2014. A new BioShock was announced in 2019, at a new studio called Cloud Chamber. And then, for years, almost nothing.
 
-**6:43.62** But players never really left Rapture. Few game worlds have ever felt that complete.
+**6:52.85** But players never really left Rapture. Few game worlds have ever felt that complete.
 
-## V. BioShock Is Finally Back  (6:49.10)
+## V. BioShock Is Finally Back  (6:58.60)
 
-**6:51.50** On December 10th, 2026, at The Game Awards, 2K finally broke the silence.
+**7:01.00** On December 10th, 2026, at The Game Awards, 2K finally broke the silence.
 
-**6:57.22** The first announcement is a remake of the original BioShock, rebuilt from the ground up. It's developed by Certain Affinity, in partnership with a studio called Lightkeeper, and it's coming in early 2028 to PlayStation 5, Xbox Series X and S, and PC.
+**7:07.53** The first announcement is a remake of the original BioShock, rebuilt from the ground up. It's developed by Certain Affinity, in partnership with a studio called Lightkeeper, and it's coming in early 2028 to PlayStation 5, Xbox Series X and S, and PC.
 
-**7:13.27** 2K promises a richer, more detailed Rapture, expanded locations, modernized gameplay and controls, and new scenes and story moments, while preserving the moments that made the original unforgettable.
+**7:24.23** 2K promises a richer, more detailed Rapture, expanded locations, modernized gameplay and controls, and new scenes and story moments, while preserving the moments that made the original unforgettable.
 
-**7:23.85** The second announcement is the real sequel. BioShock Memento Mori, the first original BioShock story since Infinite. It's being made at Lightkeeper, the studio formerly known as Cloud Chamber, led by Rod Fergusson, and named after the lighthouse, the symbol shared across BioShock's worlds.
+**7:37.53** The second announcement is the real sequel. BioShock Memento Mori, the first original BioShock story since Infinite. It's being made at Lightkeeper, the studio formerly known as Cloud Chamber, led by Rod Fergusson, and named after the lighthouse, the symbol shared across BioShock's worlds.
 
-**7:40.28** 2K calls it a story-driven, first-person action game that will force players to confront the true costs of life, death and human ambition. It arrives after the remake, and you won't need to have played the earlier games.
+**7:56.67** 2K calls it a story-driven, first-person action game that will force players to confront the true costs of life, death and human ambition. It arrives after the remake, and you won't need to have played the earlier games.
 
-**7:54.82** And that's everything that's confirmed. The teaser is a cinematic, not gameplay. It shows a frozen wasteland, a man in a snowstorm, a revolver, and a lighthouse cutting through the dark. Whether that is the setting, 2K hasn't said.
+**8:11.05** And that's everything that's confirmed. The teaser is a cinematic, not gameplay. It shows a frozen wasteland, a man in a snowstorm, a revolver, and a lighthouse cutting through the dark. Whether that is the setting, 2K hasn't said.
 
-**8:10.00** So the big questions are still open. Where is it set? Who do we play? Is it connected to Rapture, or to Columbia? When does it come out, and on what?
+**8:26.55** So the big questions are still open. Where is it set? Who do we play? Is it connected to Rapture, or to Columbia? When does it come out, and on what?
 
-**8:22.08** Meanwhile, the original trilogy got a free update and a new name: BioShock Legacy Collection.
+**8:37.18** Meanwhile, the original trilogy got a free update and a new name: BioShock Legacy Collection.
 
-## VI. Can It Strike Twice?  (8:27.93)
+## VI. Can It Strike Twice?  (8:43.93)
 
-**8:30.33** So, can BioShock capture lightning twice?
+**8:46.33** So, can BioShock capture lightning twice?
 
-**8:33.20** The remake has the more delicate job: making Rapture look like 2028 without losing the strangeness of 2007. Modern controls are welcome. Explaining every mystery is not.
+**8:50.03** The remake has the more delicate job: making Rapture look like 2028 without losing the strangeness of 2007. Modern controls are welcome. Explaining every mystery is not.
 
-**8:43.43** Memento Mori has the bigger challenge. Rapture wasn't great because it was underwater, or Art Deco. It was great because it was an idea, taken seriously and followed all the way to its ruin, with something to say about the person holding the controller.
+**9:02.07** Memento Mori has the bigger challenge. Rapture wasn't great because it was underwater, or Art Deco. It was great because it was an idea, taken seriously and followed all the way to its ruin, with something to say about the person holding the controller.
 
-**8:59.85** Recreating the look is the easy part. Finding a new idea that strong, and a twist nobody sees coming, is what would make it legendary.
+**9:17.40** Recreating the look is the easy part. Finding a new idea that strong, and a twist nobody sees coming, is what would make it legendary.
 
-**9:10.35** So tell me in the comments. Should the next BioShock return to what made Rapture legendary, or create something entirely different? If you enjoyed this, subscribe to GLITCHLAB. And I'll see you at the lighthouse.
+**9:27.17** So tell me in the comments. Should the next BioShock return to what made Rapture legendary, or create something entirely different? If you enjoyed this, subscribe to GLITCHLAB. And I'll see you at the lighthouse.

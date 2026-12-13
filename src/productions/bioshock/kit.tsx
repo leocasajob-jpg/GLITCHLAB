@@ -165,7 +165,7 @@ export const QuoteCard: React.FC<{text: string; by: string; dur: number; size?: 
 	return (
 		<AbsoluteFill style={{opacity: life, alignItems: 'center', justifyContent: 'center'}}>
 			<AbsoluteFill style={{background: `linear-gradient(180deg, ${C.black}70, ${C.black}e0 35%, ${C.black}e0 65%, ${C.black}70)`}} />
-			<div style={{maxWidth: 1450, textAlign: 'center'}}>
+			<div style={{position: 'relative', maxWidth: 1450, textAlign: 'center'}}>
 				<div style={{fontFamily: F.deco, fontSize: 120, color: C.gold, lineHeight: 0.6, opacity: p}}>“</div>
 				<div style={{fontFamily: F.sans, fontWeight: 400, fontSize: size, color: C.ivory, lineHeight: 1.3, letterSpacing: 0.5, textShadow: '0 3px 16px #000'}}>{text}</div>
 				<div style={{marginTop: 30, display: 'flex', justifyContent: 'center'}}>

@@ -398,6 +398,21 @@ def norm(x, peak=0.7):
     return x * (peak / max(1e-6, float(np.max(np.abs(x)))))
 
 
-sf.write(os.path.join(OUT, 'score.wav'), norm(score, 0.6).T, SR, subtype='PCM_16')
-sf.write(os.path.join(OUT, 'sfx.wav'), norm(fx, 0.6).T, SR, subtype='PCM_16')
+def level_under_voice(x, target_db):
+    """Per narration line: cap the bed's RMS under the voice at target_db (dBFS; the VO is levelled to about -20),
+    so the voice always sits about 15 dB clear. Gaps between lines keep their level. Gain changes are smoothed."""
+    g = np.ones(N, np.float32)
+    for bb in TL['beats']:
+        a, z = max(0, int((bb['start'] - 0.15) * SR)), min(N, int((bb['end'] + 0.25) * SR))
+        r = 20 * np.log10(np.sqrt(np.mean(x[:, a:z] ** 2)) + 1e-9)
+        g[a:z] = min(1.0, 10 ** ((target_db - r) / 20))
+    k = int(0.3 * SR)
+    g = np.convolve(g, np.ones(k) / k, mode='same').astype(np.float32)
+    return x * g
+
+
+score_out = level_under_voice(norm(score, 0.6), -35.0)
+fx_out = level_under_voice(norm(fx, 0.6), -40.0)
+sf.write(os.path.join(OUT, 'score.wav'), score_out.T, SR, subtype='PCM_16')
+sf.write(os.path.join(OUT, 'sfx.wav'), fx_out.T, SR, subtype='PCM_16')
 print('score.wav + sfx.wav', round(T, 1), 's')

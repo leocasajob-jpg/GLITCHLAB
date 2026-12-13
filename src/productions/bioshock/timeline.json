@@ -1,45 +1,15 @@
 {
- "provisional": [
-  "f10",
-  "f11",
-  "d01",
-  "d02",
-  "d03",
-  "d04",
-  "d05",
-  "d06",
-  "d07",
-  "d08",
-  "d09",
-  "s01",
-  "s02",
-  "s03",
-  "s04",
-  "s05",
-  "s06",
-  "n01",
-  "n02",
-  "n03",
-  "n04",
-  "n05",
-  "n06",
-  "n07",
-  "n08",
-  "e01",
-  "e02",
-  "e03",
-  "e04",
-  "e05"
- ],
+ "provisional": [],
  "fps": 60,
- "total": 581.8833,
+ "total": 599.9,
+ "total_frames": 35994,
  "open_pre": 2.4,
  "intro": {
   "start": 35.75,
   "dur": 3.5
  },
  "outro": {
-  "start": 563.8833,
+  "start": 581.9,
   "dur": 18.0
  },
  "sections": [
@@ -56,40 +26,40 @@
    "num": "II",
    "title": "The Fall of Rapture",
    "start": 119.15,
-   "end": 230.3167,
+   "end": 231.0833,
    "card_end": 121.55
   },
   {
    "id": "design",
    "num": "III",
    "title": "Why BioShock Changed Gaming",
-   "start": 230.3167,
-   "end": 341.8333,
-   "card_end": 232.7167
+   "start": 231.0833,
+   "end": 341.6,
+   "card_end": 233.4833
   },
   {
    "id": "franchise",
    "num": "IV",
    "title": "The Franchise That Never Disappeared",
-   "start": 341.8333,
-   "end": 409.1,
-   "card_end": 344.2333
+   "start": 341.6,
+   "end": 418.6,
+   "card_end": 344.0
   },
   {
    "id": "news",
    "num": "V",
    "title": "BioShock Is Finally Back",
-   "start": 409.1,
-   "end": 507.9333,
-   "card_end": 411.5
+   "start": 418.6,
+   "end": 523.9333,
+   "card_end": 421.0
   },
   {
    "id": "end",
    "num": "VI",
    "title": "Can It Strike Twice?",
-   "start": 507.9333,
-   "end": 563.4833,
-   "card_end": 510.3333
+   "start": 523.9333,
+   "end": 581.5,
+   "card_end": 526.3333
   }
  ],
  "beats": [
@@ -967,9 +937,9 @@
    "id": "f10",
    "sec": "fall",
    "start": 212.9167,
-   "dur": 8.02,
-   "end": 220.9333,
-   "vis_end": 221.3167,
+   "dur": 8.948,
+   "end": 221.8667,
+   "vis_end": 222.2333,
    "shots": [
     {
      "k": "g",
@@ -978,40 +948,40 @@
       {
        "id": "b1-medical",
        "from": 601,
-       "dur": 2.1
+       "dur": 2.333
       }
      ]
     },
     {
      "k": "g",
-     "from": 12886,
+     "from": 12900,
      "uses": [
       {
        "id": "b1-open",
        "from": 486,
-       "dur": 2.1
+       "dur": 2.333
       }
      ]
     },
     {
      "k": "g",
-     "from": 13012,
+     "from": 13040,
      "uses": [
       {
        "id": "b1-medical",
        "from": 646,
-       "dur": 2.1
+       "dur": 2.333
       }
      ]
     },
     {
      "k": "g",
-     "from": 13138,
+     "from": 13180,
      "uses": [
       {
        "id": "b1-late",
        "from": 222,
-       "dur": 2.1
+       "dur": 2.317
       }
      ]
     }
@@ -1020,30 +990,30 @@
   {
    "id": "f11",
    "sec": "fall",
-   "start": 221.3167,
-   "dur": 8.02,
-   "end": 229.3333,
-   "vis_end": 230.3167,
+   "start": 222.2333,
+   "dur": 7.862,
+   "end": 230.1,
+   "vis_end": 231.0833,
    "shots": [
     {
      "k": "g",
-     "from": 13264,
+     "from": 13319,
      "uses": [
       {
        "id": "b1-open",
        "from": 300,
-       "dur": 4.633
+       "dur": 4.55
       }
      ]
     },
     {
      "k": "g",
-     "from": 13542,
+     "from": 13592,
      "uses": [
       {
        "id": "b1-arcadia",
        "from": 36,
-       "dur": 4.617
+       "dur": 4.55
       }
      ]
     }
@@ -1052,36 +1022,36 @@
   {
    "id": "d01",
    "sec": "design",
-   "start": 232.7167,
-   "dur": 7.656,
-   "end": 240.3667,
-   "vis_end": 240.75,
+   "start": 233.4833,
+   "dur": 9.098,
+   "end": 242.5833,
+   "vis_end": 242.9667,
    "shots": [
     {
      "k": "g",
-     "from": 13963,
+     "from": 14009,
      "uses": [
       {
        "id": "b1-medical",
        "from": 620,
-       "dur": 3.9
+       "dur": 4.617
       }
      ]
     },
     {
      "k": "g",
-     "from": 14197,
+     "from": 14286,
      "uses": [
       {
        "id": "b1-arcadia",
        "from": 50,
-       "dur": 3.883
+       "dur": 4.617
       }
      ]
     },
     {
      "k": "g",
-     "from": 13819,
+     "from": 13865,
      "uses": [
       {
        "id": "b1-hephaestus",
@@ -1095,41 +1065,41 @@
   {
    "id": "d02",
    "sec": "design",
-   "start": 240.75,
-   "dur": 9.843,
-   "end": 250.6,
-   "vis_end": 250.9667,
+   "start": 242.9667,
+   "dur": 9.491,
+   "end": 252.45,
+   "vis_end": 252.8333,
    "shots": [
     {
      "k": "g",
-     "from": 14430,
+     "from": 14563,
      "uses": [
       {
        "id": "b1-medical",
        "from": 226,
-       "dur": 3.4
+       "dur": 3.283
       }
      ]
     },
     {
      "k": "g",
-     "from": 14634,
+     "from": 14760,
      "uses": [
       {
        "id": "b1-open",
        "from": 494,
-       "dur": 3.4
+       "dur": 3.283
       }
      ]
     },
     {
      "k": "g",
-     "from": 14838,
+     "from": 14957,
      "uses": [
       {
        "id": "b1-apollo",
        "from": 47,
-       "dur": 3.417
+       "dur": 3.3
       }
      ]
     }
@@ -1138,52 +1108,52 @@
   {
    "id": "d03",
    "sec": "design",
-   "start": 250.9667,
-   "dur": 13.124,
-   "end": 264.1,
-   "vis_end": 264.4833,
+   "start": 252.8333,
+   "dur": 14.193,
+   "end": 267.0333,
+   "vis_end": 267.4,
    "shots": [
     {
      "k": "g",
-     "from": 15043,
+     "from": 15155,
      "uses": [
       {
        "id": "b1-medical",
        "from": 586,
-       "dur": 3.383
+       "dur": 3.633
       }
      ]
     },
     {
      "k": "g",
-     "from": 15246,
+     "from": 15373,
      "uses": [
       {
        "id": "b1-arcadia",
        "from": 450,
-       "dur": 3.383
+       "dur": 3.633
       }
      ]
     },
     {
      "k": "g",
-     "from": 15449,
+     "from": 15591,
      "uses": [
       {
        "id": "b1-frolic",
        "from": 62,
-       "dur": 3.383
+       "dur": 3.633
       }
      ]
     },
     {
      "k": "g",
-     "from": 15652,
+     "from": 15809,
      "uses": [
       {
        "id": "b1-frolic",
        "from": 75,
-       "dur": 3.367
+       "dur": 3.667
       }
      ]
     }
@@ -1192,52 +1162,52 @@
   {
    "id": "d04",
    "sec": "design",
-   "start": 264.4833,
-   "dur": 12.395,
-   "end": 276.8667,
-   "vis_end": 277.25,
+   "start": 267.4,
+   "dur": 13.232,
+   "end": 280.6333,
+   "vis_end": 281.0167,
    "shots": [
     {
      "k": "g",
-     "from": 15854,
+     "from": 16029,
      "uses": [
       {
        "id": "b1-neptune",
        "from": 268,
-       "dur": 3.2
+       "dur": 3.4
       }
      ]
     },
     {
      "k": "g",
-     "from": 16046,
+     "from": 16233,
      "uses": [
       {
        "id": "b1-medical",
        "from": 467,
-       "dur": 3.2
+       "dur": 3.4
       }
      ]
     },
     {
      "k": "g",
-     "from": 16238,
+     "from": 16437,
      "uses": [
       {
        "id": "b1-frolic",
        "from": 384,
-       "dur": 3.2
+       "dur": 3.4
       }
      ]
     },
     {
      "k": "g",
-     "from": 16430,
+     "from": 16641,
      "uses": [
       {
        "id": "b1-late",
        "from": 100,
-       "dur": 3.167
+       "dur": 3.417
       }
      ]
     }
@@ -1246,52 +1216,52 @@
   {
    "id": "d05",
    "sec": "design",
-   "start": 277.25,
-   "dur": 15.676,
-   "end": 292.9333,
-   "vis_end": 293.6,
+   "start": 281.0167,
+   "dur": 12.601,
+   "end": 293.6167,
+   "vis_end": 294.3,
    "shots": [
     {
      "k": "g",
-     "from": 16620,
+     "from": 16846,
      "uses": [
       {
        "id": "b1-sister",
        "from": 350,
-       "dur": 4.083
+       "dur": 3.317
       }
      ]
     },
     {
      "k": "g",
-     "from": 16865,
+     "from": 17045,
      "uses": [
       {
        "id": "b1-daddy",
        "from": 233,
-       "dur": 4.083
+       "dur": 3.317
       }
      ]
     },
     {
      "k": "g",
-     "from": 17110,
+     "from": 17244,
      "uses": [
       {
        "id": "b1-stout",
        "from": 480,
-       "dur": 4.083
+       "dur": 3.317
       }
      ]
     },
     {
      "k": "g",
-     "from": 17355,
+     "from": 17443,
      "uses": [
       {
        "id": "b1-sister",
        "from": 84,
-       "dur": 4.1
+       "dur": 3.333
       }
      ]
     }
@@ -1300,41 +1270,41 @@
   {
    "id": "d06",
    "sec": "design",
-   "start": 293.6,
-   "dur": 11.301,
-   "end": 304.9,
-   "vis_end": 305.2833,
+   "start": 294.3,
+   "dur": 12.416,
+   "end": 306.7167,
+   "vis_end": 307.1,
    "shots": [
     {
      "k": "g",
-     "from": 17601,
+     "from": 17643,
      "uses": [
       {
        "id": "b1-medical",
        "from": 590,
-       "dur": 3.9
+       "dur": 4.267
       }
      ]
     },
     {
      "k": "g",
-     "from": 17835,
+     "from": 17899,
      "uses": [
       {
        "id": "b1-neptune",
        "from": 130,
-       "dur": 3.9
+       "dur": 4.267
       }
      ]
     },
     {
      "k": "g",
-     "from": 18069,
+     "from": 18155,
      "uses": [
       {
        "id": "b1-hephaestus",
        "from": 430,
-       "dur": 3.883
+       "dur": 4.267
       }
      ]
     }
@@ -1343,41 +1313,41 @@
   {
    "id": "d07",
    "sec": "design",
-   "start": 305.2833,
-   "dur": 14.947,
-   "end": 320.2333,
-   "vis_end": 321.1167,
+   "start": 307.1,
+   "dur": 14.697,
+   "end": 321.7833,
+   "vis_end": 322.6667,
    "shots": [
     {
      "k": "g",
-     "from": 18302,
+     "from": 18411,
      "uses": [
       {
        "id": "b1-open",
        "from": 422,
-       "dur": 6.517
+       "dur": 6.417
       }
      ]
     },
     {
      "k": "g",
-     "from": 18693,
+     "from": 18796,
      "uses": [
       {
        "id": "b1-open",
        "from": 440,
-       "dur": 4.65
+       "dur": 4.583
       }
      ]
     },
     {
      "k": "g",
-     "from": 18972,
+     "from": 19071,
      "uses": [
       {
        "id": "b1-hephaestus",
        "from": 200,
-       "dur": 4.667
+       "dur": 4.567
       }
      ]
     }
@@ -1386,30 +1356,30 @@
   {
    "id": "d08",
    "sec": "design",
-   "start": 321.1167,
-   "dur": 11.301,
-   "end": 332.4167,
-   "vis_end": 333.8,
+   "start": 322.6667,
+   "dur": 10.593,
+   "end": 333.2667,
+   "vis_end": 334.65,
    "shots": [
     {
      "k": "g",
-     "from": 19252,
+     "from": 19345,
      "uses": [
       {
        "id": "b1-hephaestus",
        "from": 848,
-       "dur": 6.917
+       "dur": 6.533
       }
      ]
     },
     {
      "k": "g",
-     "from": 19667,
+     "from": 19737,
      "uses": [
       {
        "id": "b1-hephaestus",
        "from": 900,
-       "dur": 5.767
+       "dur": 5.45
       }
      ]
     }
@@ -1418,30 +1388,30 @@
   {
    "id": "d09",
    "sec": "design",
-   "start": 333.8,
-   "dur": 7.656,
-   "end": 341.45,
-   "vis_end": 341.8333,
+   "start": 334.65,
+   "dur": 6.584,
+   "end": 341.2333,
+   "vis_end": 341.6,
    "shots": [
     {
      "k": "g",
-     "from": 20013,
+     "from": 20064,
      "uses": [
       {
        "id": "b1-frolic",
        "from": 130,
-       "dur": 4.133
+       "dur": 3.6
       }
      ]
     },
     {
      "k": "g",
-     "from": 20261,
+     "from": 20280,
      "uses": [
       {
        "id": "b1-late",
        "from": 120,
-       "dur": 4.15
+       "dur": 3.6
       }
      ]
     }
@@ -1450,36 +1420,36 @@
   {
    "id": "s01",
    "sec": "franchise",
-   "start": 344.2333,
-   "dur": 5.468,
-   "end": 349.7,
-   "vis_end": 350.0833,
+   "start": 344.0,
+   "dur": 5.979,
+   "end": 349.9833,
+   "vis_end": 350.3667,
    "shots": [
     {
      "k": "g",
-     "from": 20654,
+     "from": 20640,
      "uses": [
       {
        "id": "b1-late",
        "from": 160,
-       "dur": 2.8
+       "dur": 3.067
       }
      ]
     },
     {
      "k": "g",
-     "from": 20822,
+     "from": 20824,
      "uses": [
       {
        "id": "b1-arcadia",
        "from": 466,
-       "dur": 2.8
+       "dur": 3.05
       }
      ]
     },
     {
      "k": "g",
-     "from": 20510,
+     "from": 20496,
      "uses": [
       {
        "id": "b2-open",
@@ -1493,52 +1463,52 @@
   {
    "id": "s02",
    "sec": "franchise",
-   "start": 350.0833,
-   "dur": 16.77,
-   "end": 366.85,
-   "vis_end": 367.2333,
+   "start": 350.3667,
+   "dur": 17.594,
+   "end": 367.9667,
+   "vis_end": 368.3333,
    "shots": [
     {
      "k": "g",
-     "from": 20990,
+     "from": 21007,
      "uses": [
       {
        "id": "b2-open",
        "from": 2,
-       "dur": 4.283
+       "dur": 4.5
       }
      ]
     },
     {
      "k": "g",
-     "from": 21247,
+     "from": 21277,
      "uses": [
       {
        "id": "b2-open",
        "from": 205,
-       "dur": 4.283
+       "dur": 4.5
       }
      ]
     },
     {
      "k": "g",
-     "from": 21504,
+     "from": 21547,
      "uses": [
       {
        "id": "b2-open",
        "from": 447,
-       "dur": 4.283
+       "dur": 4.5
       }
      ]
     },
     {
      "k": "g",
-     "from": 21761,
+     "from": 21817,
      "uses": [
       {
        "id": "b2-open",
        "from": 652,
-       "dur": 4.3
+       "dur": 4.467
       }
      ]
     }
@@ -1547,52 +1517,52 @@
   {
    "id": "s03",
    "sec": "franchise",
-   "start": 367.2333,
-   "dur": 11.301,
-   "end": 378.5333,
-   "vis_end": 379.3167,
+   "start": 368.3333,
+   "dur": 14.11,
+   "end": 382.45,
+   "vis_end": 383.2333,
    "shots": [
     {
      "k": "g",
-     "from": 22019,
+     "from": 22085,
      "uses": [
       {
        "id": "bi-open",
        "from": 10,
-       "dur": 3.017
+       "dur": 3.733
       }
      ]
     },
     {
      "k": "g",
-     "from": 22200,
+     "from": 22309,
      "uses": [
       {
        "id": "bi-open",
        "from": 282,
-       "dur": 3.017
+       "dur": 3.733
       }
      ]
     },
     {
      "k": "g",
-     "from": 22381,
+     "from": 22533,
      "uses": [
       {
        "id": "bi-open",
        "from": 732,
-       "dur": 3.017
+       "dur": 3.733
       }
      ]
     },
     {
      "k": "g",
-     "from": 22562,
+     "from": 22757,
      "uses": [
       {
        "id": "bi-open",
        "from": 922,
-       "dur": 3.033
+       "dur": 3.7
       }
      ]
     }
@@ -1601,30 +1571,30 @@
   {
    "id": "s04",
    "sec": "franchise",
-   "start": 379.3167,
-   "dur": 12.03,
-   "end": 391.3333,
-   "vis_end": 392.2167,
+   "start": 383.2333,
+   "dur": 14.347,
+   "end": 397.5833,
+   "vis_end": 398.45,
    "shots": [
     {
      "k": "g",
-     "from": 22744,
+     "from": 22979,
      "uses": [
       {
        "id": "bi-open",
        "from": 130,
-       "dur": 6.45
+       "dur": 7.6
       }
      ]
     },
     {
      "k": "g",
-     "from": 23131,
+     "from": 23435,
      "uses": [
       {
        "id": "bi-eliz",
        "from": 45,
-       "dur": 6.45
+       "dur": 7.617
       }
      ]
     }
@@ -1633,41 +1603,41 @@
   {
    "id": "s05",
    "sec": "franchise",
-   "start": 392.2167,
-   "dur": 10.208,
-   "end": 402.4333,
-   "vis_end": 403.6167,
+   "start": 398.45,
+   "dur": 13.213,
+   "end": 411.6667,
+   "vis_end": 412.85,
    "shots": [
     {
      "k": "g",
-     "from": 23518,
+     "from": 23892,
      "uses": [
       {
        "id": "bi-fire",
        "from": 45,
-       "dur": 3.8
+       "dur": 4.8
       }
      ]
     },
     {
      "k": "g",
-     "from": 23746,
+     "from": 24180,
      "uses": [
       {
        "id": "bi-sky",
        "from": 35,
-       "dur": 3.8
+       "dur": 4.8
       }
      ]
     },
     {
      "k": "g",
-     "from": 23974,
+     "from": 24468,
      "uses": [
       {
        "id": "bi-street",
        "from": 70,
-       "dur": 3.8
+       "dur": 4.8
       }
      ]
     }
@@ -1676,19 +1646,19 @@
   {
    "id": "s06",
    "sec": "franchise",
-   "start": 403.6167,
-   "dur": 5.104,
-   "end": 408.7167,
-   "vis_end": 409.1,
+   "start": 412.85,
+   "dur": 5.366,
+   "end": 418.2167,
+   "vis_end": 418.6,
    "shots": [
     {
      "k": "g",
-     "from": 24202,
+     "from": 24756,
      "uses": [
       {
        "id": "b2-open",
        "from": 690,
-       "dur": 5.733
+       "dur": 6.0
       }
      ]
     }
@@ -1697,37 +1667,37 @@
   {
    "id": "n01",
    "sec": "news",
-   "start": 411.5,
-   "dur": 4.739,
-   "end": 416.2333,
-   "vis_end": 417.2167,
+   "start": 421.0,
+   "dur": 5.555,
+   "end": 426.55,
+   "vis_end": 427.5333,
    "shots": []
   },
   {
    "id": "n02",
    "sec": "news",
-   "start": 417.2167,
-   "dur": 15.676,
-   "end": 432.8833,
-   "vis_end": 433.2667,
+   "start": 427.5333,
+   "dur": 16.316,
+   "end": 443.85,
+   "vis_end": 444.2333,
    "shots": []
   },
   {
    "id": "n03",
    "sec": "news",
-   "start": 433.2667,
-   "dur": 10.208,
-   "end": 443.4833,
-   "vis_end": 443.85,
+   "start": 444.2333,
+   "dur": 12.918,
+   "end": 457.15,
+   "vis_end": 457.5333,
    "shots": [
     {
      "k": "g",
-     "from": 25981,
+     "from": 26639,
      "uses": [
       {
        "id": "b1-medical",
        "from": 498,
-       "dur": 10.583
+       "dur": 13.3
       }
      ]
     }
@@ -1736,55 +1706,55 @@
   {
    "id": "n04",
    "sec": "news",
-   "start": 443.85,
-   "dur": 16.041,
-   "end": 459.9,
-   "vis_end": 460.2833,
+   "start": 457.5333,
+   "dur": 18.767,
+   "end": 476.3,
+   "vis_end": 476.6667,
    "shots": []
   },
   {
    "id": "n05",
    "sec": "news",
-   "start": 460.2833,
-   "dur": 13.853,
-   "end": 474.1333,
-   "vis_end": 474.8167,
+   "start": 476.6667,
+   "dur": 13.697,
+   "end": 490.3667,
+   "vis_end": 491.05,
    "shots": []
   },
   {
    "id": "n06",
    "sec": "news",
-   "start": 474.8167,
-   "dur": 14.218,
-   "end": 489.0333,
-   "vis_end": 490.0,
+   "start": 491.05,
+   "dur": 14.514,
+   "end": 505.5667,
+   "vis_end": 506.55,
    "shots": []
   },
   {
    "id": "n07",
    "sec": "news",
-   "start": 490.0,
-   "dur": 11.301,
-   "end": 501.3167,
-   "vis_end": 502.0833,
+   "start": 506.55,
+   "dur": 9.855,
+   "end": 516.4,
+   "vis_end": 517.1833,
    "shots": []
   },
   {
    "id": "n08",
    "sec": "news",
-   "start": 502.0833,
-   "dur": 5.468,
-   "end": 507.55,
-   "vis_end": 507.9333,
+   "start": 517.1833,
+   "dur": 6.382,
+   "end": 523.5667,
+   "vis_end": 523.9333,
    "shots": [
     {
      "k": "g",
-     "from": 30110,
+     "from": 31016,
      "uses": [
       {
        "id": "b1-neptune",
        "from": 50,
-       "dur": 6.1
+       "dur": 7.0
       }
      ]
     }
@@ -1793,25 +1763,25 @@
   {
    "id": "e01",
    "sec": "end",
-   "start": 510.3333,
-   "dur": 2.187,
-   "end": 512.5167,
-   "vis_end": 513.2,
+   "start": 526.3333,
+   "dur": 3.018,
+   "end": 529.3667,
+   "vis_end": 530.0333,
    "shots": [
     {
      "k": "g",
-     "from": 30620,
+     "from": 31580,
      "uses": [
       {
        "id": "b1-open",
        "from": 112,
-       "dur": 2.617
+       "dur": 3.45
       }
      ]
     },
     {
      "k": "g",
-     "from": 30476,
+     "from": 31436,
      "uses": [
       {
        "id": "b1-neptune",
@@ -1825,19 +1795,19 @@
   {
    "id": "e02",
    "sec": "end",
-   "start": 513.2,
-   "dur": 9.843,
-   "end": 523.05,
-   "vis_end": 523.4333,
+   "start": 530.0333,
+   "dur": 11.655,
+   "end": 541.7,
+   "vis_end": 542.0667,
    "shots": [
     {
      "k": "g",
-     "from": 30777,
+     "from": 31787,
      "uses": [
       {
        "id": "b1-medical",
        "from": 330,
-       "dur": 3.417
+       "dur": 4.017
       }
      ]
     }
@@ -1846,52 +1816,52 @@
   {
    "id": "e03",
    "sec": "end",
-   "start": 523.4333,
-   "dur": 16.041,
-   "end": 539.4667,
-   "vis_end": 539.85,
+   "start": 542.0667,
+   "dur": 14.943,
+   "end": 557.0167,
+   "vis_end": 557.4,
    "shots": [
     {
      "k": "g",
-     "from": 31391,
+     "from": 32509,
      "uses": [
       {
        "id": "b1-late",
        "from": 200,
-       "dur": 4.1
+       "dur": 3.833
       }
      ]
     },
     {
      "k": "g",
-     "from": 31637,
+     "from": 32739,
      "uses": [
       {
        "id": "b1-hephaestus",
        "from": 856,
-       "dur": 4.1
+       "dur": 3.833
       }
      ]
     },
     {
      "k": "g",
-     "from": 31883,
+     "from": 32969,
      "uses": [
       {
        "id": "b1-arcadia",
        "from": 560,
-       "dur": 4.1
+       "dur": 3.833
       }
      ]
     },
     {
      "k": "g",
-     "from": 32129,
+     "from": 33199,
      "uses": [
       {
        "id": "b1-late",
        "from": 60,
-       "dur": 4.117
+       "dur": 3.833
       }
      ]
     }
@@ -1900,19 +1870,19 @@
   {
    "id": "e04",
    "sec": "end",
-   "start": 539.85,
-   "dur": 9.114,
-   "end": 548.9667,
-   "vis_end": 550.35,
+   "start": 557.4,
+   "dur": 8.386,
+   "end": 565.7833,
+   "vis_end": 567.1667,
    "shots": [
     {
      "k": "g",
-     "from": 32376,
+     "from": 33429,
      "uses": [
       {
        "id": "b1-open",
        "from": 256,
-       "dur": 4.947
+       "dur": 4.6
       }
      ]
     }
@@ -1921,30 +1891,30 @@
   {
    "id": "e05",
    "sec": "end",
-   "start": 550.35,
-   "dur": 12.76,
-   "end": 563.1,
-   "vis_end": 563.8833,
+   "start": 567.1667,
+   "dur": 13.953,
+   "end": 581.1167,
+   "vis_end": 581.9,
    "shots": [
     {
      "k": "g",
-     "from": 33006,
+     "from": 34015,
      "uses": [
       {
        "id": "b1-open",
        "from": 121,
-       "dur": 5.3
+       "dur": 5.767
       }
      ]
     },
     {
      "k": "g",
-     "from": 33515,
+     "from": 34568,
      "uses": [
       {
        "id": "b1-open",
        "from": 166,
-       "dur": 5.3
+       "dur": 5.767
       }
      ]
     }

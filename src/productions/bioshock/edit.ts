@@ -68,7 +68,7 @@ export const EDIT: Record<string, BeatEdit> = {
 	// I. PARADISE
 	p01: {lead: 0, shots: [{c: 'b1-open', at: 17, w: 0.7}, {c: 'b1-open', at: 90, w: 1}, {c: 'b1-open', at: 115, w: 1.1}]},
 	p02: {shots: [{c: 'b1-open', at: 137}, {c: 'b1-open', at: 151, z: [1.0, 1.08]}, {c: 'b1-open', at: 163}]},
-	p03: {shots: [{c: 'b1-open', at: 209, z: [1.0, 1.08]}, {c: 'b1-open', at: 233, w: 1.2, z: [1.1, 1.0]}], ov: [{k: 'name', t: 4.2, d: 4.6, name: 'Andrew Ryan', role: 'Founder of Rapture'}]},
+	p03: {shots: [{c: 'b1-open', at: 209, z: [1.0, 1.08]}, {c: 'b1-open', at: 233, w: 1.2, z: [1.1, 1.0]}], ov: [{k: 'name', t: 3.3, d: 4.6, name: 'Andrew Ryan', role: 'Founder of Rapture'}]},
 	p04: {shots: [{c: 'b1-open', at: 220, z: [1.0, 1.07]}, {c: 'b1-medical', at: 30}, {c: 'b1-daddy', at: 45}, {c: 'b1-frolic', at: 200}, {c: 'b1-open', at: 245, z: [1.08, 1.0]}]},
 	p05: {shots: [{c: 'b1-open', at: 254, gv: 1.4}]},
 	p06: {shots: [{c: 'b1-open', at: 288}, {c: 'b1-neptune', at: 9}, {c: 'b1-frolic', at: 330}, {c: 'b1-medical', at: 380}]},
@@ -79,7 +79,7 @@ export const EDIT: Record<string, BeatEdit> = {
 	f02: {shots: [{c: 'b1-arcadia', at: 258}, {c: 'b1-sister', at: 121}], ov: [{k: 'name', t: 0.8, d: 4.4, name: 'Brigid Tenenbaum', role: 'Geneticist'}]},
 	f03: {shots: [{c: 'b1-arcadia', at: 230, w: 0.9}, {c: 'b1-medical', at: 287}, {c: 'b1-neptune', at: 266}, {c: 'b1-arcadia', at: 380}, {c: 'b1-neptune', at: 17}]},
 	f04: {shots: [{c: 'b1-medical', at: 451}, {c: 'b1-medical', at: 643}, {c: 'b1-late', at: 342}]},
-	f05: {shots: [{c: 'b1-neptune', at: 289}, {c: 'b1-sister', at: 287}, {c: 'b1-sister', at: 190}, {c: 'b1-neptune', at: 304}], ov: [{k: 'name', t: 1.0, d: 4.6, name: 'Frank Fontaine', role: 'Smuggler · Con artist'}]},
+	f05: {shots: [{c: 'b1-neptune', at: 289}, {c: 'b1-sister', at: 287}, {c: 'b1-sister', at: 190}, {c: 'b1-neptune', at: 304}], ov: [{k: 'name', t: 2.0, d: 4.6, name: 'Frank Fontaine', role: 'Smuggler · Con artist'}]},
 	f06: {shots: [{c: 'b1-medical', at: 133}, {c: 'b1-sister', at: 150}, {c: 'b1-stout', at: 300, z: [1.0, 1.1]}]},
 	f07: {shots: [{c: 'b1-medical', at: 148}, {c: 'b1-sister', at: 0}, {c: 'b2-fight', at: 72}]},
 	f08: {shots: [{c: 'b1-hephaestus', at: 700}, {c: 'b1-apollo', at: 252}, {c: 'b1-stout', at: 212}]},
@@ -102,10 +102,10 @@ export const EDIT: Record<string, BeatEdit> = {
 	s01: {lead: 0, shots: [{c: 'b1-late', at: 160}, {c: 'b1-arcadia', at: 466}]},
 	s02: {
 		shots: [{c: 'b2-open', at: 2}, {c: 'b2-open', at: 205}, {c: 'b2-open', at: 447}, {c: 'b2-open', at: 652}],
-		ov: [{k: 'name', t: 9.2, d: 4.4, name: 'Sofia Lamb', role: 'BioShock 2', right: true}],
+		ov: [{k: 'name', t: 13.3, d: 4.4, name: 'Sofia Lamb', role: 'BioShock 2', right: true}],
 	},
 	s03: {shots: [{c: 'bi-open', at: 10}, {c: 'bi-open', at: 282}, {c: 'bi-open', at: 732}, {c: 'bi-open', at: 922}]},
-	s04: {shots: [{c: 'bi-open', at: 130}, {c: 'bi-eliz', at: 45}], ov: [{k: 'quote', t: 4.0, d: 6.0, text: 'There’s always a lighthouse. There’s always a man. There’s always a city.', by: 'Elizabeth · BioShock Infinite', size: 60}]},
+	s04: {shots: [{c: 'bi-open', at: 130}, {c: 'bi-eliz', at: 45}], ov: [{k: 'quote', t: 9.2, d: 6.5, text: 'There’s always a lighthouse. There’s always a man. There’s always a city.', by: 'Elizabeth · BioShock Infinite', size: 60}]},
 	s05: {shots: [{c: 'bi-fire', at: 45}, {c: 'bi-sky', at: 35}, {c: 'bi-street', at: 70}], ov: [{k: 'timeline', t: 0.2, d: 9.6}]},
 	s06: {shots: [{c: 'b2-open', at: 690}]},
 
@@ -115,9 +115,9 @@ export const EDIT: Record<string, BeatEdit> = {
 	n03: {shots: [{c: 'b1-medical', at: 498, gv: 0.5}], ov: [{k: 'compare', t: 0, d: 30}]},
 	n04: {
 		shots: [{still: P + 'mm-logo-reveal.jpg', label: TEASER, tone: 'ice', kb: [[0.5, 0.5, 1.0], [0.5, 0.5, 1.06]]}, {still: P + 'mm-opening-eye.jpg', label: TEASER, tone: 'ice'}, {still: P + 'mm-lighthouse.jpg', label: TEASER, tone: 'ice', kb: [[0.3, 0.5, 1.2], [0.45, 0.45, 1.05]]}],
-		ov: [{k: 'name', t: 7.5, d: 5.0, name: 'Rod Fergusson', role: 'Studio head · Lightkeeper', right: true}],
+		ov: [{k: 'name', t: 13.2, d: 4.6, name: 'Rod Fergusson', role: 'Studio head · Lightkeeper', right: true}],
 	},
-	n05: {shots: [{still: P + 'mm-gun-to-head.jpg', label: TEASER, tone: 'ice'}], ov: [{k: 'quote', t: 0.6, d: 7.6, text: '…force players to confront the true costs of life, death, and human ambition.', by: '2K · official announcement', size: 62}]},
+	n05: {shots: [{still: P + 'mm-gun-to-head.jpg', label: TEASER, tone: 'ice'}], ov: [{k: 'quote', t: 3.9, d: 6.4, text: '…force players to confront the true costs of life, death, and human ambition.', by: '2K · official announcement', size: 62}]},
 	n06: {
 		shots: [
 			{still: P + 'mm-corpse.jpg', label: 'Teaser · cinematic, not gameplay', tone: 'ice', w: 0.9},
@@ -127,12 +127,12 @@ export const EDIT: Record<string, BeatEdit> = {
 		],
 	},
 	n07: {shots: [{still: P + 'mm-door.jpg', label: TEASER, tone: 'ice', kb: [[0.5, 0.5, 1.0], [0.55, 0.5, 1.1]]}], ov: [{k: 'board', t: 0.3, d: 12}]},
-	n08: {shots: [{c: 'b1-neptune', at: 50}], ov: [{k: 'kicker', t: 0.6, d: 4.0, text: 'LEGACY COLLECTION', sub: 'Free update · out now', size: 110, y: 0.75}]},
+	n08: {shots: [{c: 'b1-neptune', at: 50}], ov: [{k: 'kicker', t: 4.2, d: 3.8, text: 'LEGACY COLLECTION', sub: 'Free update · out now', size: 110, y: 0.75}]},
 
 	// VI. END
 	e01: {lead: 0, shots: [{c: 'b1-open', at: 112}]},
 	e02: {shots: [{c: 'b1-medical', at: 330}, {still: P + 'remake-steinman.jpg', label: REMAKE}, {still: P + 'remake-crematorium.jpg', label: REMAKE}]},
 	e03: {shots: [{c: 'b1-late', at: 200}, {c: 'b1-hephaestus', at: 856}, {c: 'b1-arcadia', at: 560}, {c: 'b1-late', at: 60}]},
 	e04: {shots: [{c: 'b1-open', at: 256, rate: 0.8, gv: 1.2}, {still: P + 'mm-ending-eye.jpg', label: TEASER, tone: 'ice', w: 0.7}]},
-	e05: {shots: [{c: 'b1-open', at: 121}, {still: P + 'remake-baby-jane.jpg', label: REMAKE, w: 0.6}, {c: 'b1-open', at: 166}], ov: [{k: 'kicker', t: 1.2, d: 6.0, text: 'RAPTURE, OR SOMETHING NEW?', size: 92, y: 0.2}]},
+	e05: {shots: [{c: 'b1-open', at: 121}, {still: P + 'remake-baby-jane.jpg', label: REMAKE, w: 0.6}, {c: 'b1-open', at: 166}], ov: [{k: 'kicker', t: 1.7, d: 6.0, text: 'RAPTURE, OR SOMETHING NEW?', size: 92, y: 0.2}]},
 };

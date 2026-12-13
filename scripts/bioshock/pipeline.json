@@ -2,25 +2,39 @@
  "slug": "bioshock",
  "stages": {
   "sources": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "2K newsroom, Take-Two IR, Steam post read; history cross-checked (exports/bioshock/FACTS_AND_RIGHTS.md)"
   },
   "gameplay": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "18 World of Longplays excerpts via scripts/bioshock/excerpts.py (range fetch, no full download)"
   },
   "script": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "beats.json, 1398 words"
   },
   "narration": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "51 lines, Whisper QC; d06 name transcription noted"
   },
   "clips": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "footage.py + clipqc.py (probe, black scan of used windows)"
   },
   "edit": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "BioShockDoc; plan_check: 81% gameplay, 1 intentional reuse; check_shots OK; motion check"
   },
   "qa": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "stills QC, plan/black/motion checks, mix VO/bed 15.0 dB"
   },
   "render": {
    "done": false
