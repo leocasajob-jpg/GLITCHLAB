@@ -24,10 +24,10 @@ export const LOGO = {
 };
 
 // Geometry (800 grid). Centre line of the outline stroke; the stroke is drawn 40 wide.
-const STROKE = 40;
-const OUTLINE = 'M332 214 L332 346 L214 574 Q190 628 250 628 L550 628 Q610 628 586 574 L468 346 L468 214';
-const BODY = `${OUTLINE} Z`;
-const LIP = {x: 282, y: 176, w: 236, h: 46, r: 23};
+export const STROKE = 40;
+export const OUTLINE = 'M332 214 L332 346 L214 574 Q190 628 250 628 L550 628 Q610 628 586 574 L468 346 L468 214';
+export const BODY = `${OUTLINE} Z`;
+export const LIP = {x: 282, y: 176, w: 236, h: 46, r: 23};
 // Stepped liquid surface: a pixel wave (up, flat, down, flat) across the glass, 52 px steps, 24 px rise.
 const SURFACE = [
 	[150, 452],
@@ -42,15 +42,15 @@ const liquidPath = () => {
 	for (let i = 1; i < SURFACE.length; i++) d += ` L${SURFACE[i][0]} ${SURFACE[i - 1][1]} L${SURFACE[i][0]} ${SURFACE[i][1]}`;
 	return `${d} L${SURFACE[SURFACE.length - 1][0]} 700 Z`;
 };
-const LIQUID = liquidPath();
+export const LIQUID = liquidPath();
 // Bubbles rising out of the liquid: big enough to survive at 98 px.
-const BUBBLES: [number, number, number][] = [
+export const BUBBLES: [number, number, number][] = [
 	[374, 380, 40],
 	[414, 312, 30],
 	[380, 254, 26],
 ];
 // Few, large pixel blocks inside the liquid.
-const BLOCKS: [number, number, number, 'c' | 'h'][] = [
+export const BLOCKS: [number, number, number, 'c' | 'h'][] = [
 	[296, 528, 44, 'c'],
 	[452, 560, 44, 'h'],
 	[496, 516, 44, 'c'],

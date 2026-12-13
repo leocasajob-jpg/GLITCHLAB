@@ -44,6 +44,11 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
   sound?: boolean = true; guides?: boolean = false; cta?: string = 'Every game has somethi…; nextLabel?: string = 'WATCH NEXT'; subLabel?: string = 'SUBSCRIBE'
+- **GlitchWordmark** `src/glitchlab/branding/LogoGL.tsx`
+  x: number; y: number; h: number; id: string; bg: string
+- **GLMark** `src/glitchlab/branding/LogoGL.tsx`
+  concept: GLConcept; size?: number = 800; id?: string = 'gl'; bg?: string = LOGO.void
+- **GLYPHS** `src/glitchlab/branding/LogoGL.tsx` `Record<string, { w: number; r: R[]; }>`
 - **HeroObject** `src/glitchlab/three/HeroObject.tsx`
   shape?: "box" | "icosa" | "torusKnot" = 'icosa'; color?: string = theme.color.ink; wireframe?: boolean = false; spin?: number = 0.6
 - **INTRO_FRAMES** `src/glitchlab/branding/Intro.tsx` `105`
@@ -55,11 +60,19 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **LOGO** `src/glitchlab/branding/Logo.tsx` `{ magenta: string; magentaHi: string; magentaLo: string; cyan: "#00E0FF"; ink: string; vo…`
 - **LogoAvatar** `src/glitchlab/branding/Logo.tsx`
   style: FlaskStyle
+- **LogoGGeometry** `src/glitchlab/branding/LogoGL.tsx`
+  (no props)
 - **LogoGlitch** `src/glitchlab/branding/Logo.tsx`
+  (no props)
+- **LogoGLLiquid** `src/glitchlab/branding/LogoGL.tsx`
+  (no props)
+- **LogoGLNegative** `src/glitchlab/branding/LogoGL.tsx`
   (no props)
 - **LogoMinimal** `src/glitchlab/branding/Logo.tsx`
   (no props)
 - **LogoPremium** `src/glitchlab/branding/Logo.tsx`
+  (no props)
+- **LogoWordmark** `src/glitchlab/branding/LogoGL.tsx`
   (no props)
 - **LowerThird** `src/glitchlab/typography/LowerThird.tsx`
   name: string; role?: string; accent?: string = theme.color.signal
@@ -81,9 +94,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **useBassLevel** `src/glitchlab/audio/useAudioSync.ts` `(src: string) => number`
 - **Vignette** `src/glitchlab/effects/Overlays.tsx`
   strength?: number = 0.7
+- **Word** `src/glitchlab/branding/LogoGL.tsx`
+  text: string; x: number; y: number; h: number; color: (i: number) => string
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, FlaskStyle, GlitchlabTheme, MaskShape
+- **wordWidth** `src/glitchlab/branding/LogoGL.tsx` `(text: string) => number`
+- Types: FinishProps, FlaskStyle, GLConcept, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 
