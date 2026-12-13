@@ -1,4 +1,99 @@
 {
+ "k1": {
+  "chunks": [
+   {
+    "heard": "Bileshock is finally back and that's a much bigger deal than it sounds.",
+    "text": "BioShock is finally back, and that's a much bigger deal than it sounds.",
+    "tries": 1,
+    "wer": 0.077
+   }
+  ],
+  "mood": "excited"
+ },
+ "k2": {
+  "chunks": [
+   {
+    "heard": "In 2007, Rapture proved a shooter could have ideas.",
+    "text": "In two thousand seven, Rapture proved a shooter could have ideas.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a city under the sea, built on one man's philosophy, and a twist that turned the game against you.",
+    "text": "A city under the sea, built on one man's philosophy, and a twist that turned the game against you.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "k3": {
+  "chunks": [
+   {
+    "heard": "After two sequels, the series went silent for years.",
+    "text": "After two sequels, the series went silent for years.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "k4": {
+  "chunks": [
+   {
+    "heard": "Now at the Game Awards, 2K announced two games.",
+    "text": "Now, at The Game Awards, Two K announced two games.",
+    "tries": 1,
+    "wer": 0.2
+   },
+   {
+    "heard": "a remake of the original, rebuilt from the ground up, coming in early 2028.",
+    "text": "A remake of the original, rebuilt from the ground up, coming in early twenty twenty-eight.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "k5": {
+  "chunks": [
+   {
+    "heard": "and Bioshock Memento Mori, the first new Bioshock story since Infinite.",
+    "text": "And BioShock Memento Mori, the first new BioShock story since Infinite.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "k6": {
+  "chunks": [
+   {
+    "heard": "If the new Bioshock understands what made Rapture special, this could be one of gaming's  biggest comebacks.",
+    "text": "If the new BioShock understands what made Rapture special, this could be one of gaming's biggest comebacks.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "k7": {
+  "chunks": [
+   {
+    "heard": "remake or something new?",
+    "text": "Remake, or something new?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Tell me in the comments.",
+    "text": "Tell me in the comments.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ },
  "r1": {
   "chunks": [
    {
@@ -15,5 +110,186 @@
    }
   ],
   "mood": "excited"
+ },
+ "r2": {
+  "chunks": [
+   {
+    "heard": "After World War II, a tycoon named Andrew Ryan built his own city at the bottom of the  Atlantic.",
+    "text": "After World War Two, a tycoon named Andrew Ryan built his own city at the bottom of the Atlantic.",
+    "tries": 1,
+    "wer": 0.053
+   },
+   {
+    "heard": "No governments, no gods, no limits.",
+    "text": "No governments, no gods, no limits.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "r3": {
+  "chunks": [
+   {
+    "heard": "Then a scientist discovered atom, a sea slug substance that could rewrite human cells.",
+    "text": "Then a scientist discovered Adam, a sea slug substance that could rewrite human cells.",
+    "tries": 1,
+    "wer": 0.071
+   },
+   {
+    "heard": "Fire from your fingertips for anyone who could pay.",
+    "text": "Fire from your fingertips, for anyone who could pay.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "r4": {
+  "chunks": [
+   {
+    "heard": "Every dose changed the mind a little more.",
+    "text": "Every dose changed the mind a little more.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "On New Year's Eve 1958, the city tore itself apart.",
+    "text": "On New Year's Eve, nineteen fifty-eight, the city tore itself apart.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "r5": {
+  "chunks": [
+   {
+    "heard": "When you arrive, the party is over.",
+    "text": "When you arrive, the party is over.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Only splicers, little sisters, and their big daddies remain.",
+    "text": "Only Splicers, Little Sisters and their Big Daddies remain.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "r6": {
+  "chunks": [
+   {
+    "heard": "Rapture wasn't just a place.",
+    "text": "Rapture wasn't just a place.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It was a warning.",
+    "text": "It was a warning.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "w1": {
+  "chunks": [
+   {
+    "heard": "In 2007, Bioshock looked like just another shooter.  It wasn't.",
+    "text": "In two thousand seven, BioShock looked like just another shooter. It wasn't.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "w2": {
+  "chunks": [
+   {
+    "heard": "Most shooters told their stories with cutscenes and mission briefings.",
+    "text": "Most shooters told their stories with cutscenes and mission briefings.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Bioshock let the city tell it, a banner over a barricade, a body where it fell, an audio  diary left behind.",
+    "text": "BioShock let the city tell it: a banner over a barricade, a body where it fell, an audio diary left behind.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "w3": {
+  "chunks": [
+   {
+    "heard": "every fight was a small puzzle.",
+    "text": "Every fight was a small puzzle.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "electrocute a splicer standing in water.",
+    "text": "Electrocute a Splicer standing in water.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "hack a turret so it fights for you.",
+    "text": "Hack a turret so it fights for you.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "w4": {
+  "chunks": [
+   {
+    "heard": "Even the big daddy was a moral choice.",
+    "text": "Even the Big Daddy was a moral choice.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Bring him down and you decide what happens to the little girl he protects.",
+    "text": "Bring him down, and you decide what happens to the little girl he protects.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "w5": {
+  "chunks": [
+   {
+    "heard": "and a friendly voice on the radio kept asking you very politely to do things.  Would you kindly?",
+    "text": "And a friendly voice on the radio kept asking you, very politely, to do things. Would you kindly.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "w6": {
+  "chunks": [
+   {
+    "heard": "it didn't just let you play through a world.",
+    "text": "It didn't just let you play through a world.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It made you question it.",
+    "text": "It made you question it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
  }
 }

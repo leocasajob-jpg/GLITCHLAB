@@ -135,7 +135,7 @@ export const BioShockShort: React.FC<{id: string}> = ({id}) => {
 				</Sequence>
 			))}
 			{/* legibility: soft dark band behind the caption zone */}
-			<AbsoluteFill style={{background: `linear-gradient(180deg, ${C.black}66 0%, ${C.black}00 18%, ${C.black}00 50%, ${C.black}88 62%, ${C.black}88 74%, ${C.black}00 86%)`}} />
+			<AbsoluteFill style={{background: `linear-gradient(180deg, ${C.black}88 0%, ${C.black}00 20%, ${C.black}00 52%, ${C.black}8c 62%, ${C.black}b0 76%, ${C.black}f0 86%, ${C.black}f8 100%)`}} />
 			{plan.kicks.map((k, i) => {
 				const ln = lines.find((l) => l.id === k.line)!;
 				return (
