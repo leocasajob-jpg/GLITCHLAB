@@ -37,7 +37,9 @@
    "note": "stills QC, plan/black/motion checks, mix VO/bed 15.0 dB"
   },
   "render": {
-   "done": false
+   "done": true,
+   "at": "2026-12-13",
+   "note": "exports/bioshock/GLITCHLAB_BioShock_The_Dark_History_of_Rapture_1440p60.mp4, qc OK, -14.1 LUFS / -1.1 dBTP"
   }
  }
 }

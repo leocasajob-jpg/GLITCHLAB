@@ -7,7 +7,7 @@
  * at module load and validated (a shot past the end of its excerpt throws before anything renders).
  */
 import React from 'react';
-import {AbsoluteFill, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Freeze, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Audio, Video} from '@remotion/media';
 import {Finish, GameplayClip, GameplayCredit} from '../../glitchlab';
 import timeline from './timeline.json';
@@ -19,6 +19,7 @@ import {QuestionBoard, RemakeCompare, RemakeFacts, SeriesTimeline} from './graph
 const FPS = 60;
 const fr = (s: number) => Math.round(s * FPS);
 export const BIOSHOCK_FRAMES = fr(timeline.total);
+const OUTRO_HOLD = fr(17.5); // frames of the end-screen file that are shown before the hold
 const DEFAULT_LEAD = 0.25; // picture cuts slightly ahead of the line (the voice lands on the new image)
 
 // ---------- plan ----------
@@ -140,15 +141,11 @@ const OverlayView: React.FC<{o: PlacedOverlay; shotAt: number}> = ({o, shotAt}) 
 };
 
 // ---------- branding ----------
-const BrandClip: React.FC<{file: string; dur: number; fadeOut?: number}> = ({file, dur, fadeOut = 0}) => {
-	const f = useCurrentFrame();
-	const a = fadeOut ? interpolate(f, [dur - fadeOut, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
-	return (
-		<AbsoluteFill style={{background: '#000', opacity: a}}>
-			<Video src={staticFile(file)} volume={0.8} objectFit="cover" style={{width: '100%', height: '100%'}} />
-		</AbsoluteFill>
-	);
-};
+const BrandClip: React.FC<{file: string; dur: number; screen?: boolean}> = ({file, screen}) => (
+	<AbsoluteFill style={{background: screen ? 'transparent' : '#000', mixBlendMode: screen ? 'screen' : 'normal'}}>
+		<Video src={staticFile(file)} volume={0.8} objectFit="cover" style={{width: '100%', height: '100%'}} />
+	</AbsoluteFill>
+);
 
 const CardLayer: React.FC = () => (
 	<>
@@ -175,7 +172,7 @@ export const BioShockDoc: React.FC = () => {
 	const compareAt = shots.find((s) => s.key === 'n03-0')?.at ?? 0;
 	return (
 		<AbsoluteFill style={{background: C.black}}>
-			<Finish grain={0.05} vignette={0.3} grade="contrast(1.05) saturate(1.04)">
+			<Finish grain={0} vignette={0.3} grade="none">
 				{/* cold-open hits: authentic moments, before the first word */}
 				{OPEN_HITS.map((s, i) => (
 					<Sequence key={`hit${i}`} from={i * hit} durationInFrames={i === OPEN_HITS.length - 1 ? openLen - i * hit : hit} name={`Hit ${i}`}>
@@ -195,10 +192,22 @@ export const BioShockDoc: React.FC = () => {
 				))}
 			</Finish>
 			<Sequence from={introFrom} durationInFrames={introDur} name="GLITCHLAB intro">
-				<BrandClip file="bioshock/brand/glitchlab-intro.mp4" dur={introDur} />
+				{/* the ident's black head/tail is keyed out (screen blend) over the continuing Rapture skyline */}
+				<AbsoluteFill style={{opacity: 0.5}}>
+					<GameplayClip clip={CLIP['b1-open']} from={274} volume={0} fit="cover" zoomTo={1.06} />
+				</AbsoluteFill>
+				<BrandClip file="bioshock/brand/glitchlab-intro.mp4" dur={introDur} screen />
 			</Sequence>
-			<Sequence from={outroFrom} durationInFrames={durationInFrames - outroFrom} name="GLITCHLAB outro">
-				<BrandClip file="bioshock/brand/glitchlab-outro.mp4" dur={durationInFrames - outroFrom} fadeOut={30} />
+			{/* end screen; its file fades to black in the last 0.4 s, so the last bright frame is held instead */}
+			<Sequence from={outroFrom} durationInFrames={OUTRO_HOLD} name="GLITCHLAB outro">
+				<BrandClip file="bioshock/brand/glitchlab-outro.mp4" dur={OUTRO_HOLD} />
+			</Sequence>
+			<Sequence from={outroFrom + OUTRO_HOLD} durationInFrames={durationInFrames - outroFrom - OUTRO_HOLD} name="GLITCHLAB outro hold">
+				<Freeze frame={OUTRO_HOLD - 1}>
+					<AbsoluteFill style={{background: '#000'}}>
+						<Video src={staticFile('bioshock/brand/glitchlab-outro.mp4')} muted objectFit="cover" style={{width: '100%', height: '100%'}} />
+					</AbsoluteFill>
+				</Freeze>
 			</Sequence>
 			{/* channel watermark, off during the brand idents */}
 			<Sequence durationInFrames={introFrom} name="Watermark">

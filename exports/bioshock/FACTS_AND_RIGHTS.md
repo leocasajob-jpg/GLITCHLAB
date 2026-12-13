@@ -57,7 +57,7 @@ Memento Mori's setting or story, release dates other than "early 2028" for the r
 
 ## 3. Footage and images: rights notes
 
-### Gameplay (about 80% of picture time)
+### Gameplay (about 77% of on-screen time, 81% counting gameplay under full-screen graphics)
 World of Longplays (longplays.org), longplayer **Spazbo4**, PS4 *BioShock: The Collection*, mirrored on archive.org:
 - https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered (parts 1 and 2)
 - https://archive.org/details/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered (part 1)
@@ -66,12 +66,12 @@ World of Longplays (longplays.org), longplayer **Spazbo4**, PS4 *BioShock: The C
 Terms (World of Longplays FAQ, read 2026-12-13): footage may be used in reviews, documentaries and compilations if
 the video **and its description** credit the website, the channel and the longplayer; footage must be edited (no more than
 one minute between edits); no plain re-uploads; no AI training. How the film complies: credit line on every gameplay
-frame, credit in YOUTUBE_DESCRIPTION.md, longest uninterrupted shot 12.7 s (CLIPS.md), heavily cut and narrated, nothing used
+frame, credit in YOUTUBE_DESCRIPTION.md, longest uninterrupted shot 13.3 s (CLIPS.md), heavily cut and narrated, nothing used
 for training. Only the needed windows were fetched (18 excerpts, HTTP range requests from public archive.org files).
 The games themselves are © Take-Two Interactive / 2K; use is commentary and criticism (fair use / quotation).
 Shot-by-shot log: CLIPS.md.
 
-### Official stills (about 19% of picture time)
+### Official stills (about 17% of on-screen time)
 17 images from the official 2K press kit linked from the 2K UK newsroom (8 remake screenshots / key art, 9 Memento Mori teaser
 stills), © 2K / Take-Two Interactive, provided to press for coverage. Every still carries the credit "Official press image
 · © 2K / Take-Two Interactive" and a label: "official screenshot" (remake) or "teaser still · cinematic" (Memento Mori).

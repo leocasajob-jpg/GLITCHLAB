@@ -22,3 +22,4 @@ __pycache__/
 public/bioshock/footage/*.mp4
 public/bioshock/audio/*.wav
 public/bioshock/brand/*.mp4
+exports/bioshock/*.mp4

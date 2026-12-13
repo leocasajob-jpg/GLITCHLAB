@@ -16,9 +16,13 @@ Stated plainly, as the brief requires.
 5. **Content ID risk.** Game audio (including licensed 1940s/50s songs heard in Rapture) and footage from 2K games can be
    claimed automatically on YouTube even under fair use. Game audio is kept low and mostly under the narration; a claim,
    if any, would normally be monetisation-only. Not a rights violation, but a practical risk to flag.
-6. **Gameplay range.** About 75% of the gameplay is BioShock (2007) Remastered; BioShock 2 and Infinite get shorter windows
+6. **Gameplay range.** About 84% of the gameplay is BioShock (2007) Remastered (390 s of 466 s); BioShock 2 and Infinite get shorter windows
    because Section IV is short. Footage comes from one longplayer, so the HUD style is consistent but not varied.
 7. **One intentional repeat:** the Rapture reveal from the bathysphere (Section I) returns in Section VI as a bookend.
    All other footage windows are unique (checked by `scripts/bioshock/plan_check.py`).
 8. **Narration is synthetic** (the existing GLITCHLAB narrator voice, as on the Tekken 3 video). It was checked line
    by line with Whisper (word error rate per line in `vo-timing.qc.json`) and by listening to the risky names.
+9. **Few official teaser images.** 2K's press kit has nine Memento Mori teaser stills, so Section V shows some of them
+   twice (the lighthouse three times). No other legitimate source of teaser imagery was available.
+10. **Finish.** The planned film grain and colour grade were dropped from the render (they doubled render time);
+    the footage is shown as captured, with a light vignette.

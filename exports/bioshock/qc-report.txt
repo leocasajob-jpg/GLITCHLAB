@@ -1,0 +1,36 @@
+codec_name=h264
+profile=High
+width=2560
+height=1440
+pix_fmt=yuvj420p
+r_frame_rate=60/1
+bit_rate=26867265
+codec_name=aac
+profile=LC
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+bit_rate=313342
+duration=599.900000
+size=2039147326
+bit_rate=27193163
+--- loudness (EBU R128, true peak)
+    I:         -14.1 LUFS
+    LRA:         2.9 LU
+    Peak:       -1.1 dBFS
+--- black spans >= 0.25 s (pix_th 0.08)
+black_start:581.9 black_end:582.6 black_duration:0.7
+black_start:582.983 black_end:583.267 black_duration:0.283333
+black_start:599.4 black_end:599.883 black_duration:0.483333
+--- frozen spans >= 2 s
+freeze_start: 115.683
+freeze_duration: 2.36667
+freeze_start: 482.617
+freeze_duration: 2.06667
+freeze_start: 484.683
+freeze_duration: 2.08333
+freeze_start: 487.8
+freeze_duration: 2.91667
+freeze_start: 514.6
+freeze_duration: 2.11667
+--- audio clipping (samples at full scale)
