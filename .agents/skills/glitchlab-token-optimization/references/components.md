@@ -19,6 +19,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   index: string | number; title: string; subtitle?: string; accent?: string = theme.color.signal
 - **ChromaticAberration** `src/glitchlab/effects/Overlays.tsx`
   amount?: number = 4; jitter?: number = 0; children: ReactNode
+- **clipAvailable** `src/glitchlab/gameplay/GameplayClip.tsx` -> `boolean`
+  id: string; file: string; dur: number; fps: number | null; w: number; h: number; platform: string; src: string; what: string; credit: string; black: number[][]
 - **cuesToFrames** `src/glitchlab/audio/useAudioSync.ts` `(seconds: number[], fps: number) => number[]`
 - **DataCallout** `src/glitchlab/typography/DataCallout.tsx`
   value: number; label: string; prefix?: string = ''; suffix?: string = ''; decimals?: number = 0; duration?: number = 45; color?: string = theme.color.acid
@@ -27,6 +29,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
+- **GameplayClip** `src/glitchlab/gameplay/GameplayClip.tsx`
+  clip: GameClip; from?: number = 0; volume?: number | ((f: number) => number) = 1; rate?: number = 1; fit?: "contain" | "cover" = 'contain'; zoomTo?: number = 1; credit?: boolean = true; creditStyle?: CSSProperties
+- **GameplayCredit** `src/glitchlab/gameplay/GameplayClip.tsx`
+  text: string; size?: number = 19; style?: CSSProperties; delay?: number = 0
+- **GameplayMontage** `src/glitchlab/gameplay/GameplayClip.tsx`
+  cuts: { clip: GameClip; from: number; }[]; punch?: number = 1.08
 - **GlitchlabIntro** `src/glitchlab/branding/Intro.tsx`
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
@@ -46,10 +54,15 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **OUTRO_FRAMES** `src/glitchlab/branding/Outro.tsx` `540`
 - **PowerLine** `src/glitchlab/branding/Brand.tsx`
   w: number; h?: number = 3; color?: string = BRAND.ink; o?: number = 1
+- **prerenderAvailable** `src/glitchlab/render/Prerendered.tsx` `(dir: string, file: string) => boolean`
+- **Prerendered** `src/glitchlab/render/Prerendered.tsx`
+  dir: string; file?: string; children: ReactNode
 - **RetroGrid** `src/glitchlab/three/RetroGrid.tsx`
   speed?: number = 2; color?: string = theme.color.signal; size?: number = 60
 - **Scanlines** `src/glitchlab/effects/Overlays.tsx`
   opacity?: number = 0.18; pitch?: number = 3
+- **ShortsCaptions** `src/glitchlab/typography/ShortsCaptions.tsx`
+  captions: Caption[]; combineMs?: number = 900; y?: number = 0.68; size?: number = 84; accent?: string = theme.color.acid; tones?: CaptionTone[]; toneColors?: { k: string; n: string; } = {k: '#FFD23F', n: '#FF7…; maxChars?: number; activeBg?: string; centered?: boolean; maxWidth?: number
 - **SignalField** `src/glitchlab/branding/Brand.tsx`
   intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
@@ -61,7 +74,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   strength?: number = 0.7
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, GlitchlabTheme, MaskShape
+- Types: CaptionTone, FinishProps, GameClip, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 
@@ -134,13 +147,13 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 
 ## Transitions (`transitions.X()` / `T.X()`)
 
-- **T.clockWipe** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/presentations/clock-wipe.d.ts` `(props: ClockWipeProps) => TransitionPresentation<ClockWipeProps>`
+- **T.clockWipe** `node_modules/@remotion/transitions/dist/presentations/clock-wipe.d.ts` `(props: ClockWipeProps) => TransitionPresentation<ClockWipeProps>`
 - **T.displacement** `src/vendor/remocn/components/remocn/displacement.tsx` -> `TransitionPresentation<DisplacementProp…`
   grid?: number; cellAspect?: number; shift?: number; aberration?: number; grain?: number; stagger?: number
 - **T.ditherDissolve** `src/vendor/remocn/components/remocn/dither-dissolve.tsx` -> `TransitionPresentation<DitherDissolvePr…`
   colorBack?: string; colorFront?: string; shape?: DitherShape; speed?: number
-- **T.fade** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/presentations/fade.d.ts` `(props: FadeProps) => TransitionPresentation<FadeProps>`
-- **T.flip** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/presentations/flip.d.ts` `(props: FlipProps) => TransitionPresentation<FlipProps>`
+- **T.fade** `node_modules/@remotion/transitions/dist/presentations/fade.d.ts` `(props: FadeProps) => TransitionPresentation<FadeProps>`
+- **T.flip** `node_modules/@remotion/transitions/dist/presentations/flip.d.ts` `(props: FlipProps) => TransitionPresentation<FlipProps>`
 - **T.glitchCut** `src/vendor/remocn/components/remocn/glitch-cut.tsx` -> `TransitionPresentation<GlitchCutProps>`
   intensity?: number; slices?: number; rgbSplit?: number; blockNoise?: number
 - **T.grainDissolve** `src/vendor/remocn/components/remocn/grain-dissolve.tsx` -> `TransitionPresentation<GrainDissolvePro…`
@@ -151,13 +164,13 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   inScaleFrom?: number; inScaleTo?: number; inFovFrom?: number; inFovTo?: number; inBlurFrom?: number; inBlurTo?: number; inRotationFrom?: number; inRotationTo?: number; outScaleFrom?: number; outScaleTo?: number; outFovFrom?: number; outFovTo?: number; outBlurFrom?: number; outBlurTo?: number; outRotationFrom?: number; outRotationTo?: number; anticipateScale?: number; anticipatePortion?: number; lensSteps?: number; blurSamples?: number; blurScaleGain?: number; blurFade?: number; shakeAmount?: number; shakeFrequency?: number; shakeCyclesPerUnit?: number; shakeTranslatePx?: number; shakeRotateDeg?: number; redScale?: number; greenScale?: number; blueScale?: number; letterboxAspect?: number; width?: number; height?: number; distortionCenterX?: number; distortionCenterY?: number
 - **T.lightLeak** `src/vendor/remocn/components/remocn/light-leak.tsx` -> `TransitionPresentation<LightLeakProps>`
   colors?: string[]; origin?: LightLeakOrigin; intensity?: number
-- **T.linearTiming** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/timings/linear-timing.d.ts` `(options: LinearTimingOptions) => TransitionTiming`
+- **T.linearTiming** `node_modules/@remotion/transitions/dist/timings/linear-timing.d.ts` `(options: LinearTimingOptions) => TransitionTiming`
 - **T.pixelSort** `src/vendor/remocn/components/remocn/pixel-sort.tsx` -> `TransitionPresentation<PixelSortProps>`
   columns?: number; seed?: string | number; streakColor?: string
-- **T.slide** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/presentations/slide.d.ts` `(props: SlideProps) => TransitionPresentation<SlideProps>`
-- **T.springTiming** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/timings/spring-timing.d.ts` `(options: { config?: Partial<SpringConfig>; durationInFrame…) => TransitionTiming`
+- **T.slide** `node_modules/@remotion/transitions/dist/presentations/slide.d.ts` `(props: SlideProps) => TransitionPresentation<SlideProps>`
+- **T.springTiming** `node_modules/@remotion/transitions/dist/timings/spring-timing.d.ts` `(options: { config?: Partial<SpringConfig>; durationInFrame…) => TransitionTiming`
 - **T.whipPan** `src/vendor/remocn/components/remocn/whip-pan.tsx` -> `TransitionPresentation<WhipPanProps>`
   direction?: "right" | "down" | "left" | "up"; blur?: number
-- **T.wipe** `../../../../../../home/user/GLITCHLAB/node_modules/@remotion/transitions/dist/presentations/wipe.d.ts` `(props: WipeProps) => TransitionPresentation<WipeProps>`
+- **T.wipe** `node_modules/@remotion/transitions/dist/presentations/wipe.d.ts` `(props: WipeProps) => TransitionPresentation<WipeProps>`
 - **T.zoomBlur** `src/vendor/remocn/components/remocn/zoom-blur.tsx` -> `TransitionPresentation<ZoomBlurProps>`
   blur?: number; rise?: number

@@ -9,3 +9,16 @@ out
 # Remotion render cache / bundles
 .remotion
 build
+
+# Tekken 3 doc: score is regenerated deterministically by scripts/tekken3/music.py (154 MB)
+public/tekken3/audio/score.wav
+# gameplay captures are large and supplied locally
+public/tekken3/footage/*.mp4
+public/tekken3/prerender/
+
+# shared gameplay library (downloaded longplays); metadata is in assets/library/index.json
+/library/
+__pycache__/
+public/bioshock/footage/*.mp4
+public/bioshock/audio/*.wav
+public/bioshock/brand/*.mp4

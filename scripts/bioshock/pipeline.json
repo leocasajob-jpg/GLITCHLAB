@@ -1,0 +1,29 @@
+{
+ "slug": "bioshock",
+ "stages": {
+  "sources": {
+   "done": false
+  },
+  "gameplay": {
+   "done": false
+  },
+  "script": {
+   "done": false
+  },
+  "narration": {
+   "done": false
+  },
+  "clips": {
+   "done": false
+  },
+  "edit": {
+   "done": false
+  },
+  "qa": {
+   "done": false
+  },
+  "render": {
+   "done": false
+  }
+ }
+}

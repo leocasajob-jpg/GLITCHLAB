@@ -1,0 +1,505 @@
+{
+ "provisional": [
+  "f10",
+  "f11",
+  "d01",
+  "d02",
+  "d03",
+  "d04",
+  "d05",
+  "d06",
+  "d07",
+  "d08",
+  "d09",
+  "s01",
+  "s02",
+  "s03",
+  "s04",
+  "s05",
+  "s06",
+  "n01",
+  "n02",
+  "n03",
+  "n04",
+  "n05",
+  "n06",
+  "n07",
+  "n08",
+  "e01",
+  "e02",
+  "e03",
+  "e04",
+  "e05"
+ ],
+ "fps": 60,
+ "total": 581.8833,
+ "open_pre": 2.4,
+ "intro": {
+  "start": 35.75,
+  "dur": 3.5
+ },
+ "outro": {
+  "start": 563.8833,
+  "dur": 18.0
+ },
+ "sections": [
+  {
+   "id": "paradise",
+   "num": "I",
+   "title": "A Paradise Beneath the Ocean",
+   "start": 39.25,
+   "end": 119.15,
+   "card_end": 41.65
+  },
+  {
+   "id": "fall",
+   "num": "II",
+   "title": "The Fall of Rapture",
+   "start": 119.15,
+   "end": 230.3167,
+   "card_end": 121.55
+  },
+  {
+   "id": "design",
+   "num": "III",
+   "title": "Why BioShock Changed Gaming",
+   "start": 230.3167,
+   "end": 341.8333,
+   "card_end": 232.7167
+  },
+  {
+   "id": "franchise",
+   "num": "IV",
+   "title": "The Franchise That Never Disappeared",
+   "start": 341.8333,
+   "end": 409.1,
+   "card_end": 344.2333
+  },
+  {
+   "id": "news",
+   "num": "V",
+   "title": "BioShock Is Finally Back",
+   "start": 409.1,
+   "end": 507.9333,
+   "card_end": 411.5
+  },
+  {
+   "id": "end",
+   "num": "VI",
+   "title": "Can It Strike Twice?",
+   "start": 507.9333,
+   "end": 563.4833,
+   "card_end": 510.3333
+  }
+ ],
+ "beats": [
+  {
+   "id": "c01",
+   "sec": "open",
+   "start": 2.4,
+   "dur": 4.96,
+   "end": 7.3667,
+   "vis_end": 7.7333
+  },
+  {
+   "id": "c02",
+   "sec": "open",
+   "start": 7.7333,
+   "dur": 6.703,
+   "end": 14.45,
+   "vis_end": 14.8167
+  },
+  {
+   "id": "c03",
+   "sec": "open",
+   "start": 14.8167,
+   "dur": 3.329,
+   "end": 18.15,
+   "vis_end": 18.7833
+  },
+  {
+   "id": "c04",
+   "sec": "open",
+   "start": 18.7833,
+   "dur": 10.769,
+   "end": 29.55,
+   "vis_end": 29.9333
+  },
+  {
+   "id": "c05",
+   "sec": "open",
+   "start": 29.9333,
+   "dur": 5.138,
+   "end": 35.0667,
+   "vis_end": 35.75
+  },
+  {
+   "id": "p01",
+   "sec": "paradise",
+   "start": 41.65,
+   "dur": 10.622,
+   "end": 52.2667,
+   "vis_end": 52.65
+  },
+  {
+   "id": "p02",
+   "sec": "paradise",
+   "start": 52.65,
+   "dur": 9.354,
+   "end": 62.0,
+   "vis_end": 62.6833
+  },
+  {
+   "id": "p03",
+   "sec": "paradise",
+   "start": 62.6833,
+   "dur": 9.506,
+   "end": 72.1833,
+   "vis_end": 72.5667
+  },
+  {
+   "id": "p04",
+   "sec": "paradise",
+   "start": 72.5667,
+   "dur": 14.055,
+   "end": 86.6333,
+   "vis_end": 87.0
+  },
+  {
+   "id": "p05",
+   "sec": "paradise",
+   "start": 87.0,
+   "dur": 9.88,
+   "end": 96.8833,
+   "vis_end": 99.6667
+  },
+  {
+   "id": "p06",
+   "sec": "paradise",
+   "start": 99.6667,
+   "dur": 12.732,
+   "end": 112.4,
+   "vis_end": 112.7833
+  },
+  {
+   "id": "p07",
+   "sec": "paradise",
+   "start": 112.7833,
+   "dur": 4.295,
+   "end": 117.0667,
+   "vis_end": 119.15
+  },
+  {
+   "id": "f01",
+   "sec": "fall",
+   "start": 121.55,
+   "dur": 4.41,
+   "end": 125.9667,
+   "vis_end": 126.55
+  },
+  {
+   "id": "f02",
+   "sec": "fall",
+   "start": 126.55,
+   "dur": 8.942,
+   "end": 135.4833,
+   "vis_end": 135.8667
+  },
+  {
+   "id": "f03",
+   "sec": "fall",
+   "start": 135.8667,
+   "dur": 11.248,
+   "end": 147.1167,
+   "vis_end": 147.5
+  },
+  {
+   "id": "f04",
+   "sec": "fall",
+   "start": 147.5,
+   "dur": 8.496,
+   "end": 155.9833,
+   "vis_end": 156.3667
+  },
+  {
+   "id": "f05",
+   "sec": "fall",
+   "start": 156.3667,
+   "dur": 12.406,
+   "end": 168.7667,
+   "vis_end": 169.15
+  },
+  {
+   "id": "f06",
+   "sec": "fall",
+   "start": 169.15,
+   "dur": 10.892,
+   "end": 180.05,
+   "vis_end": 180.8333
+  },
+  {
+   "id": "f07",
+   "sec": "fall",
+   "start": 180.8333,
+   "dur": 10.309,
+   "end": 191.1333,
+   "vis_end": 191.5167
+  },
+  {
+   "id": "f08",
+   "sec": "fall",
+   "start": 191.5167,
+   "dur": 10.497,
+   "end": 202.0167,
+   "vis_end": 202.4
+  },
+  {
+   "id": "f09",
+   "sec": "fall",
+   "start": 202.4,
+   "dur": 8.84,
+   "end": 211.2333,
+   "vis_end": 212.9167
+  },
+  {
+   "id": "f10",
+   "sec": "fall",
+   "start": 212.9167,
+   "dur": 8.02,
+   "end": 220.9333,
+   "vis_end": 221.3167
+  },
+  {
+   "id": "f11",
+   "sec": "fall",
+   "start": 221.3167,
+   "dur": 8.02,
+   "end": 229.3333,
+   "vis_end": 230.3167
+  },
+  {
+   "id": "d01",
+   "sec": "design",
+   "start": 232.7167,
+   "dur": 7.656,
+   "end": 240.3667,
+   "vis_end": 240.75
+  },
+  {
+   "id": "d02",
+   "sec": "design",
+   "start": 240.75,
+   "dur": 9.843,
+   "end": 250.6,
+   "vis_end": 250.9667
+  },
+  {
+   "id": "d03",
+   "sec": "design",
+   "start": 250.9667,
+   "dur": 13.124,
+   "end": 264.1,
+   "vis_end": 264.4833
+  },
+  {
+   "id": "d04",
+   "sec": "design",
+   "start": 264.4833,
+   "dur": 12.395,
+   "end": 276.8667,
+   "vis_end": 277.25
+  },
+  {
+   "id": "d05",
+   "sec": "design",
+   "start": 277.25,
+   "dur": 15.676,
+   "end": 292.9333,
+   "vis_end": 293.6
+  },
+  {
+   "id": "d06",
+   "sec": "design",
+   "start": 293.6,
+   "dur": 11.301,
+   "end": 304.9,
+   "vis_end": 305.2833
+  },
+  {
+   "id": "d07",
+   "sec": "design",
+   "start": 305.2833,
+   "dur": 14.947,
+   "end": 320.2333,
+   "vis_end": 321.1167
+  },
+  {
+   "id": "d08",
+   "sec": "design",
+   "start": 321.1167,
+   "dur": 11.301,
+   "end": 332.4167,
+   "vis_end": 333.8
+  },
+  {
+   "id": "d09",
+   "sec": "design",
+   "start": 333.8,
+   "dur": 7.656,
+   "end": 341.45,
+   "vis_end": 341.8333
+  },
+  {
+   "id": "s01",
+   "sec": "franchise",
+   "start": 344.2333,
+   "dur": 5.468,
+   "end": 349.7,
+   "vis_end": 350.0833
+  },
+  {
+   "id": "s02",
+   "sec": "franchise",
+   "start": 350.0833,
+   "dur": 16.77,
+   "end": 366.85,
+   "vis_end": 367.2333
+  },
+  {
+   "id": "s03",
+   "sec": "franchise",
+   "start": 367.2333,
+   "dur": 11.301,
+   "end": 378.5333,
+   "vis_end": 379.3167
+  },
+  {
+   "id": "s04",
+   "sec": "franchise",
+   "start": 379.3167,
+   "dur": 12.03,
+   "end": 391.3333,
+   "vis_end": 392.2167
+  },
+  {
+   "id": "s05",
+   "sec": "franchise",
+   "start": 392.2167,
+   "dur": 10.208,
+   "end": 402.4333,
+   "vis_end": 403.6167
+  },
+  {
+   "id": "s06",
+   "sec": "franchise",
+   "start": 403.6167,
+   "dur": 5.104,
+   "end": 408.7167,
+   "vis_end": 409.1
+  },
+  {
+   "id": "n01",
+   "sec": "news",
+   "start": 411.5,
+   "dur": 4.739,
+   "end": 416.2333,
+   "vis_end": 417.2167
+  },
+  {
+   "id": "n02",
+   "sec": "news",
+   "start": 417.2167,
+   "dur": 15.676,
+   "end": 432.8833,
+   "vis_end": 433.2667
+  },
+  {
+   "id": "n03",
+   "sec": "news",
+   "start": 433.2667,
+   "dur": 10.208,
+   "end": 443.4833,
+   "vis_end": 443.85
+  },
+  {
+   "id": "n04",
+   "sec": "news",
+   "start": 443.85,
+   "dur": 16.041,
+   "end": 459.9,
+   "vis_end": 460.2833
+  },
+  {
+   "id": "n05",
+   "sec": "news",
+   "start": 460.2833,
+   "dur": 13.853,
+   "end": 474.1333,
+   "vis_end": 474.8167
+  },
+  {
+   "id": "n06",
+   "sec": "news",
+   "start": 474.8167,
+   "dur": 14.218,
+   "end": 489.0333,
+   "vis_end": 490.0
+  },
+  {
+   "id": "n07",
+   "sec": "news",
+   "start": 490.0,
+   "dur": 11.301,
+   "end": 501.3167,
+   "vis_end": 502.0833
+  },
+  {
+   "id": "n08",
+   "sec": "news",
+   "start": 502.0833,
+   "dur": 5.468,
+   "end": 507.55,
+   "vis_end": 507.9333
+  },
+  {
+   "id": "e01",
+   "sec": "end",
+   "start": 510.3333,
+   "dur": 2.187,
+   "end": 512.5167,
+   "vis_end": 513.2
+  },
+  {
+   "id": "e02",
+   "sec": "end",
+   "start": 513.2,
+   "dur": 9.843,
+   "end": 523.05,
+   "vis_end": 523.4333
+  },
+  {
+   "id": "e03",
+   "sec": "end",
+   "start": 523.4333,
+   "dur": 16.041,
+   "end": 539.4667,
+   "vis_end": 539.85
+  },
+  {
+   "id": "e04",
+   "sec": "end",
+   "start": 539.85,
+   "dur": 9.114,
+   "end": 548.9667,
+   "vis_end": 550.35
+  },
+  {
+   "id": "e05",
+   "sec": "end",
+   "start": 550.35,
+   "dur": 12.76,
+   "end": 563.1,
+   "vis_end": 563.8833
+  }
+ ]
+}

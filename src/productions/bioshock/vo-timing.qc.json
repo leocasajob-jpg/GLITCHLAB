@@ -1,0 +1,556 @@
+{
+ "c01": {
+  "chunks": [
+   {
+    "heard": "In 2007, a video game invited us into a city at the bottom of the Atlantic Ocean.",
+    "text": "In two thousand seven, a video game invited us into a city at the bottom of the Atlantic Ocean.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "c02": {
+  "chunks": [
+   {
+    "heard": "It was built to be humanity's greatest achievement.",
+    "text": "It was built to be humanity's greatest achievement.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a place with no gods, no kings, and no limits.",
+    "text": "A place with no gods, no kings, and no limits.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "c03": {
+  "chunks": [
+   {
+    "heard": "By the time we got there, it had already become a nightmare.",
+    "text": "By the time we got there, it had already become a nightmare.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "c04": {
+  "chunks": [
+   {
+    "heard": "Nearly 20 years later, BioShock is coming back.",
+    "text": "Nearly twenty years later, BioShock is coming back.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "twice. A remake of the original, rebuilt from the ground up, and an all-new chapter called  Memento Mori.",
+    "text": "Twice. A remake of the original, rebuilt from the ground up, and an all-new chapter called Memento Mori.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c05": {
+  "chunks": [
+   {
+    "heard": "So what made Rapture so unforgettable?",
+    "text": "So what made Rapture so unforgettable?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and can anyone capture that magic again?",
+    "text": "And can anyone capture that magic again?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "d01": {
+  "chunks": [
+   {
+    "heard": "In 2007, most shooters told their stories with cutscenes and mission briefings.",
+    "text": "In two thousand seven, most shooters told their stories with cutscenes and mission briefings.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Bioshock barely takes control away from you at all.",
+    "text": "BioShock barely takes control away from you at all.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d02": {
+  "chunks": [
+   {
+    "heard": "Instead, the city tells the story.",
+    "text": "Instead, the city tells the story.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a New Year's banner over a barricade.",
+    "text": "A New Year's banner over a barricade.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a body left where it fell.",
+    "text": "A body left where it fell.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "you piece it together from the rooms themselves.",
+    "text": "You piece it together from the rooms themselves.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d03": {
+  "chunks": [
+   {
+    "heard": "Then there are the audio diaries, left behind by the people of Rapture.",
+    "text": "Then there are the audio diaries, left behind by the people of Rapture.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A surgeon obsessed with perfection.",
+    "text": "A surgeon obsessed with perfection.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a scientist who regrets what she did to children.",
+    "text": "A scientist who regrets what she did to children.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "an artist losing his mind.",
+    "text": "An artist losing his mind.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You only hear them.",
+    "text": "You only hear them.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "d04": {
+  "chunks": [
+   {
+    "heard": "The combat works the same way.",
+    "text": "The combat works the same way.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Every fight is a small puzzle.",
+    "text": "Every fight is a small puzzle.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "electrocute a splicer standing in water.",
+    "text": "Electrocute a Splicer standing in water.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Hack a security turret so it fights for you.",
+    "text": "Hack a security turret so it fights for you.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The game rewards curiosity more than reflexes.",
+    "text": "The game rewards curiosity more than reflexes.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d05": {
+  "chunks": [
+   {
+    "heard": "and the Big Daddy turned a boss fight into a moral choice.",
+    "text": "And the Big Daddy turned a boss fight into a moral choice.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He won't attack unless you do.",
+    "text": "He won't attack unless you do.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Bring him down and his little sister is yours.",
+    "text": "Bring him down, and his Little Sister is yours.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Then the game asks, do you harvest her for Adam or rescue her and take less?",
+    "text": "Then the game asks: do you harvest her for Adam, or rescue her, and take less?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "f01": {
+  "chunks": [
+   {
+    "heard": "Rapture didn't fall because of a monster.",
+    "text": "Rapture didn't fall because of a monster.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "it fell because of a discovery.",
+    "text": "It fell because of a discovery.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f02": {
+  "chunks": [
+   {
+    "heard": "A scientist named Brigid Tenenbaum found that a sea slug on the ocean floor produced  a substance that could rewrite human cells.",
+    "text": "A scientist named Brigid Tenenbaum found that a sea slug on the ocean floor produced a substance that could rewrite human cells.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Rapture called it Adam.",
+    "text": "Rapture called it Adam.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f03": {
+  "chunks": [
+   {
+    "heard": "Refined into plasmids, Adam let you throw lightning from your fingertips or set a man  on fire with a snap.",
+    "text": "Refined into Plasmids, Adam let you throw lightning from your fingertips, or set a man on fire with a snap.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and in a city built on the free market, nobody was going to stop you from buying it.",
+    "text": "And in a city built on the free market, nobody was going to stop you from buying it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "f04": {
+  "chunks": [
+   {
+    "heard": "but every dose changed the body a little more  in the mind with it.",
+    "text": "But every dose changed the body a little more, and the mind with it.",
+    "tries": 1,
+    "wer": 0.071
+   },
+   {
+    "heard": "Self-improvement became addiction and addiction became disfigurement.",
+    "text": "Self-improvement became addiction, and addiction became disfigurement.",
+    "tries": 3,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f05": {
+  "chunks": [
+   {
+    "heard": "The man who saw the opportunity was Frank Fontaine, a smuggler and con artist who built  an empire out of Ryan's own principles.",
+    "text": "The man who saw the opportunity was Frank Fontaine, a smuggler and con artist who built an empire out of Ryan's own principles.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He sold the plasmids, funded the research, and opened homes for the city's poor.",
+    "text": "He sold the Plasmids, funded the research, and opened homes for the city's poor.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f06": {
+  "chunks": [
+   {
+    "heard": "Inside those homes, orphaned girls were implanted with the slugs.",
+    "text": "Inside those homes, orphaned girls were implanted with the slugs.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "They became the Little Sisters, children who wander the dead city, gathering Adam from the corpses.",
+    "text": "They became the Little Sisters: children who wander the dead city, gathering Adam from the corpses.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "f07": {
+  "chunks": [
+   {
+    "heard": "To protect them, Rapture created the Big Daddies.",
+    "text": "To protect them, Rapture created the Big Daddies.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "men grafted into armored diving suits, bonded to a single girl.",
+    "text": "Men grafted into armored diving suits, bonded to a single girl.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "slow, loyal, and terrifying when provoked.",
+    "text": "Slow, loyal, and terrifying when provoked.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f08": {
+  "chunks": [
+   {
+    "heard": "As Fontaine's power grew, Ryan betrayed everything he preached.",
+    "text": "As Fontaine's power grew, Ryan betrayed everything he preached.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He seized Fontaine's business, filled the halls with security, and turned his free city into a police state.",
+    "text": "He seized Fontaine's business, filled the halls with security, and turned his free city into a police state.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f09": {
+  "chunks": [
+   {
+    "heard": "On New Year's Eve, 1958, the tension finally exploded.",
+    "text": "On New Year's Eve, nineteen fifty-eight, the tension finally exploded.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A rebellion became a civil war, and both sides fought it with plasmids.",
+    "text": "A rebellion became a civil war, and both sides fought it with Plasmids.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "f10": {
+  "chunks": [
+   {
+    "heard": "When you arrive, the war is over and everyone lost.",
+    "text": "When you arrive, the war is over, and everyone lost.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The survivors are splicers, attics in torn party clothes and masquerade masks.",
+    "text": "The survivors are Splicers: addicts in torn party clothes and masquerade masks.",
+    "tries": 2,
+    "wer": 0.083
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f11": {
+  "chunks": [
+   {
+    "heard": "Rapture didn't collapse in spite of its ideals.",
+    "text": "Rapture didn't collapse in spite of its ideals.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "it collapsed because of them.",
+    "text": "It collapsed because of them.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and that is exactly why it still feels real.",
+    "text": "And that is exactly why it still feels real.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "p01": {
+  "chunks": [
+   {
+    "heard": "The year is 1960.",
+    "text": "The year is nineteen sixty.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A plane goes down in the middle of the Atlantic.",
+    "text": "A plane goes down in the middle of the Atlantic.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "One survivor swims through the burning wreckage toward the only thing in sight, a lighthouse.",
+    "text": "One survivor swims through the burning wreckage toward the only thing in sight: a lighthouse.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "p02": {
+  "chunks": [
+   {
+    "heard": "Inside, there's a giant bust of a man, a banner that reads,  No gods or kings, only man.",
+    "text": "Inside, there's a giant bust of a man, a banner that reads No gods or kings, only man.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and a bathysphere waiting to take you down.",
+    "text": "And a bathysphere, waiting to take you down.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "p03": {
+  "chunks": [
+   {
+    "heard": "On the way down, a film begins.",
+    "text": "On the way down, a film begins.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A man named Andrew Ryan asks you a simple question.",
+    "text": "A man named Andrew Ryan asks you a simple question.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Is a man not entitled to the sweat of his brow?",
+    "text": "Is a man not entitled to the sweat of his brow?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "p04": {
+  "chunks": [
+   {
+    "heard": "Ryan was a business magnate who believed that Washington, the Vatican, and Moscow all wanted  to take what great men had earned.",
+    "text": "Ryan was a business magnate who believed that Washington, the Vatican and Moscow all wanted to take what great men had earned.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "So after the Second World War, he built his own world, hidden beneath the ocean with no one above him.",
+    "text": "So after the Second World War, he built his own world, hidden beneath the ocean, with no one above him.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "p05": {
+  "chunks": [
+   {
+    "heard": "and then the curtain rises.",
+    "text": "And then the curtain rises.",
+    "tries": 3,
+    "wer": 0.0
+   },
+   {
+    "heard": "towers glowing under the sea, neon signs, schools of fish drifting between skyscrapers.  Welcome to Rapture.",
+    "text": "Towers glowing under the sea, neon signs, schools of fish drifting between skyscrapers. Welcome to Rapture.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "p06": {
+  "chunks": [
+   {
+    "heard": "It's one of gaming's great reveals.",
+    "text": "It's one of gaming's great reveals.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "pure art deco, brass, marble, and gold leaf, the confidence of the machine age frozen in  place.",
+    "text": "Pure Art Deco: brass, marble and gold leaf, the confidence of the machine age frozen in place.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "for a few seconds, you believe in it.",
+    "text": "For a few seconds, you believe in it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "p07": {
+  "chunks": [
+   {
+    "heard": "Then the lights go out.",
+    "text": "Then the lights go out.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and something on the other side of the glass starts screaming.",
+    "text": "And something on the other side of the glass starts screaming.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ }
+}

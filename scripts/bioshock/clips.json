@@ -1,0 +1,499 @@
+{
+ "_doc": "Sources and clips for this production. One sources entry per downloaded file, one clips entry per cut. Credits, the asset manifest and clips.gen.ts are generated from this file. See glitchlab-production-standards.",
+ "game": "BioShock series",
+ "platforms": [
+  "PS4",
+  "PC"
+ ],
+ "output": {
+  "w": 1920,
+  "h": 1080
+ },
+ "sources": {
+  "b1-open": {
+   "file": "b1-open.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 1:25-10:10",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    85,
+    610
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-medical": {
+   "file": "b1-medical.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 17:40-28:40",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    1060,
+    1720
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-neptune": {
+   "file": "b1-neptune.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 63:00-68:40",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    3780,
+    4120
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-sister": {
+   "file": "b1-sister.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 70:00-78:20",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    4200,
+    4700
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-stout": {
+   "file": "b1-stout.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 102:30-110:50",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    6150,
+    6650
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-arcadia": {
+   "file": "b1-arcadia.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 135:50-146:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    8150,
+    8760
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-late": {
+   "file": "b1-late.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 188:20-195:20",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    11300,
+    11720
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-frolic": {
+   "file": "b1-frolic.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 2, excerpt 7:50-15:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_2.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    470,
+    900
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-daddy": {
+   "file": "b1-daddy.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 2, excerpt 76:40-83:20",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_2.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    4600,
+    5000
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-hephaestus": {
+   "file": "b1-hephaestus.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 2, excerpt 88:20-103:40",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_2.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    5300,
+    6220
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b1-apollo": {
+   "file": "b1-apollo.mp4",
+   "title": "BioShock Remastered (PS4, BioShock: The Collection) longplay, part 2, excerpt 138:10-145:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered/PS4_Longplay_037_Bioshock_The_Collection_Bioshock_Remastered_Part_2.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Remastered",
+   "excerpt": [
+    8290,
+    8700
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b2-open": {
+   "file": "b2-open.mp4",
+   "title": "BioShock 2 Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 2:30-20:50",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock 2 Remastered",
+   "excerpt": [
+    150,
+    1250
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock 2 Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "b2-fight": {
+   "file": "b2-fight.mp4",
+   "title": "BioShock 2 Remastered (PS4, BioShock: The Collection) longplay, part 1, excerpt 101:40-105:20",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered",
+   "download": "https://archive.org/download/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered/PS4_Longplay_038_Bioshock_The_Collection_Bioshock_2_Remastered_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock 2 Remastered",
+   "excerpt": [
+    6100,
+    6320
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock 2 Remastered (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "bi-open": {
+   "file": "bi-open.mp4",
+   "title": "BioShock Infinite (PS4, BioShock: The Collection) longplay, part 1, excerpt 2:50-18:50",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite",
+   "download": "https://archive.org/download/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infinite_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Infinite",
+   "excerpt": [
+    170,
+    1130
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Infinite (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "bi-sky": {
+   "file": "bi-sky.mp4",
+   "title": "BioShock Infinite (PS4, BioShock: The Collection) longplay, part 1, excerpt 59:50-62:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite",
+   "download": "https://archive.org/download/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infinite_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Infinite",
+   "excerpt": [
+    3590,
+    3720
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Infinite (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "bi-fire": {
+   "file": "bi-fire.mp4",
+   "title": "BioShock Infinite (PS4, BioShock: The Collection) longplay, part 1, excerpt 124:40-126:40",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite",
+   "download": "https://archive.org/download/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infinite_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Infinite",
+   "excerpt": [
+    7480,
+    7600
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Infinite (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "bi-eliz": {
+   "file": "bi-eliz.mp4",
+   "title": "BioShock Infinite (PS4, BioShock: The Collection) longplay, part 1, excerpt 114:40-117:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite",
+   "download": "https://archive.org/download/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infinite_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Infinite",
+   "excerpt": [
+    6880,
+    7020
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Infinite (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  },
+  "bi-street": {
+   "file": "bi-street.mp4",
+   "title": "BioShock Infinite (PS4, BioShock: The Collection) longplay, part 1, excerpt 169:40-172:00",
+   "longplayer": "Spazbo4",
+   "site": "World of Longplays (longplays.org)",
+   "page": "https://archive.org/details/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite",
+   "download": "https://archive.org/download/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infnite/PS4_Longplay_039_Bioshock_The_Collection_Bioshock_Infinite_Part_1.mp4",
+   "platform": "PS4",
+   "region": "US",
+   "game": "BioShock Infinite",
+   "excerpt": [
+    10180,
+    10320
+   ],
+   "terms": "World of Longplays FAQ (longplays.org/infusions/faq/faq.php?cat_id=1, read 2026-12-13): footage may be used in reviews, documentaries and compilations if the video and its description credit the website, the channel and the longplayer; footage must be edited (no more than one minute between edits); no plain re-uploads; no AI training.",
+   "terms_checked": "2026-12-13",
+   "version_verified": "BioShock Infinite (BioShock: The Collection, PS4): title screen and HUD checked on the contact sheets (2026-12-13).",
+   "notes": "Stream copy of the original file window (1920x1080, 60 fps, H.264/AAC), no re-encode."
+  }
+ },
+ "clips": [
+  {
+   "id": "b1-open",
+   "src": "b1-open",
+   "start": 0,
+   "dur": 529.69,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-medical",
+   "src": "b1-medical",
+   "start": 0,
+   "dur": 661.77,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-neptune",
+   "src": "b1-neptune",
+   "start": 0,
+   "dur": 342.35,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-sister",
+   "src": "b1-sister",
+   "start": 0,
+   "dur": 507.99,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-stout",
+   "src": "b1-stout",
+   "start": 0,
+   "dur": 509.85,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-arcadia",
+   "src": "b1-arcadia",
+   "start": 0,
+   "dur": 611.62,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-late",
+   "src": "b1-late",
+   "start": 0,
+   "dur": 425.31,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-frolic",
+   "src": "b1-frolic",
+   "start": 0,
+   "dur": 435.48,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-daddy",
+   "src": "b1-daddy",
+   "start": 0,
+   "dur": 405.69,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-hephaestus",
+   "src": "b1-hephaestus",
+   "start": 0,
+   "dur": 926.91,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b1-apollo",
+   "src": "b1-apollo",
+   "start": 0,
+   "dur": 415.06,
+   "what": "BioShock Remastered gameplay window"
+  },
+  {
+   "id": "b2-open",
+   "src": "b2-open",
+   "start": 0,
+   "dur": 1105.73,
+   "what": "BioShock 2 Remastered gameplay window"
+  },
+  {
+   "id": "b2-fight",
+   "src": "b2-fight",
+   "start": 0,
+   "dur": 226.42,
+   "what": "BioShock 2 Remastered gameplay window"
+  },
+  {
+   "id": "bi-open",
+   "src": "bi-open",
+   "start": 0,
+   "dur": 960.97,
+   "what": "BioShock Infinite gameplay window"
+  },
+  {
+   "id": "bi-sky",
+   "src": "bi-sky",
+   "start": 0,
+   "dur": 137.72,
+   "what": "BioShock Infinite gameplay window"
+  },
+  {
+   "id": "bi-fire",
+   "src": "bi-fire",
+   "start": 0,
+   "dur": 129.8,
+   "what": "BioShock Infinite gameplay window"
+  },
+  {
+   "id": "bi-eliz",
+   "src": "bi-eliz",
+   "start": 0,
+   "dur": 148.65,
+   "what": "BioShock Infinite gameplay window"
+  },
+  {
+   "id": "bi-street",
+   "src": "bi-street",
+   "start": 0,
+   "dur": 144.63,
+   "what": "BioShock Infinite gameplay window"
+  }
+ ],
+ "title": "BioShock Is Back: The Dark History of Rapture",
+ "_source_example": {
+  "file": "example.mp4",
+  "title": "",
+  "longplayer": "",
+  "site": "World of Longplays (longplays.org)",
+  "page": "",
+  "download": "",
+  "platform": "",
+  "region": "",
+  "terms": "World of Longplays: reuse allowed with credit to the longplayer and the site (check the page)",
+  "terms_checked": "",
+  "version_verified": "",
+  "notes": ""
+ }
+}
