@@ -38,6 +38,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
+- **FlaskMark** `src/glitchlab/branding/Logo.tsx`
+  style?: FlaskStyle = 'minimal'; size?: number = 800; id?: string = 'flask'; bg?: string = LOGO.void
 - **GlitchlabIntro** `src/glitchlab/branding/Intro.tsx`
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
@@ -50,6 +52,15 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   src: string; from?: Focus = {x: 0.5, y: 0.5, scale:…; to?: Focus = {x: 0.55, y: 0.45, scal…; durationInFrames?: number
 - **Letterbox** `src/glitchlab/effects/Overlays.tsx`
   ratio?: number = 2.39; progress?: number = 1; color?: string = '#000'
+- **LOGO** `src/glitchlab/branding/Logo.tsx` `{ magenta: string; magentaHi: string; magentaLo: string; cyan: "#00E0FF"; ink: string; vo…`
+- **LogoAvatar** `src/glitchlab/branding/Logo.tsx`
+  style: FlaskStyle
+- **LogoGlitch** `src/glitchlab/branding/Logo.tsx`
+  (no props)
+- **LogoMinimal** `src/glitchlab/branding/Logo.tsx`
+  (no props)
+- **LogoPremium** `src/glitchlab/branding/Logo.tsx`
+  (no props)
 - **LowerThird** `src/glitchlab/typography/LowerThird.tsx`
   name: string; role?: string; accent?: string = theme.color.signal
 - **MaskReveal** `src/glitchlab/motion/MaskReveal.tsx`
@@ -72,7 +83,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   strength?: number = 0.7
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, GlitchlabTheme, MaskShape
+- Types: FinishProps, FlaskStyle, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 

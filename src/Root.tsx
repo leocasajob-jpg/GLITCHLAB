@@ -1,6 +1,6 @@
 import React from 'react';
 import {Composition, Folder, Still} from 'remotion';
-import {AVATAR_SIZE, AvatarCrt, AvatarFlask, AvatarMonogram, AvatarRedG, AvatarStack, GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
+import {LogoGlitch, LogoMinimal, LogoPremium, AVATAR_SIZE, AvatarCrt, AvatarFlask, AvatarMonogram, AvatarRedG, AvatarStack, GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -11,6 +11,11 @@ export const RemotionRoot: React.FC = () => (
 		<Folder name="GLITCHLAB">
 			<Composition id="GlitchlabIntro" component={GlitchlabIntro} durationInFrames={INTRO_FRAMES} {...HD} defaultProps={{sound: true}} />
 			<Composition id="GlitchlabOutro" component={GlitchlabOutro} durationInFrames={OUTRO_FRAMES} {...HD} defaultProps={{sound: true, guides: false}} />
+			<Folder name="Logo">
+				<Still id="LogoMinimal" component={LogoMinimal} width={AVATAR_SIZE} height={AVATAR_SIZE} />
+				<Still id="LogoGlitch" component={LogoGlitch} width={AVATAR_SIZE} height={AVATAR_SIZE} />
+				<Still id="LogoPremium" component={LogoPremium} width={AVATAR_SIZE} height={AVATAR_SIZE} />
+			</Folder>
 			<Folder name="Avatar">
 				<Still id="AvatarMonogram" component={AvatarMonogram} width={AVATAR_SIZE} height={AVATAR_SIZE} />
 				<Still id="AvatarRedG" component={AvatarRedG} width={AVATAR_SIZE} height={AVATAR_SIZE} />
