@@ -36,6 +36,10 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **ENDSCREEN** `src/glitchlab/branding/Outro.tsx` `{ readonly video: { readonly x: 150; readonly y: 300; readonly w: 896; readonly h: 504; }…`
 - **FilmGrain** `src/glitchlab/effects/FilmGrain.tsx`
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
+- **FINAL_BG** `src/glitchlab/branding/LogoFinal.tsx` `"#060608"`
+- **FINAL_GEOM** `src/glitchlab/branding/LogoFinal.tsx` `Record<FinalVariant, Geom>`
+- **FinalMark** `src/glitchlab/branding/LogoFinal.tsx`
+  variant: FinalVariant; size?: number = 800; id?: string = 'final'; bg?: string = FINAL_BG
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
 - **FlaskMark** `src/glitchlab/branding/Logo.tsx`
@@ -60,6 +64,12 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **LOGO** `src/glitchlab/branding/Logo.tsx` `{ magenta: string; magentaHi: string; magentaLo: string; cyan: "#00E0FF"; ink: string; vo…`
 - **LogoAvatar** `src/glitchlab/branding/Logo.tsx`
   style: FlaskStyle
+- **LogoFinalBlock** `src/glitchlab/branding/LogoFinal.tsx`
+  (no props)
+- **LogoFinalBold** `src/glitchlab/branding/LogoFinal.tsx`
+  (no props)
+- **LogoFinalLigature** `src/glitchlab/branding/LogoFinal.tsx`
+  (no props)
 - **LogoGGeometry** `src/glitchlab/branding/LogoGL.tsx`
   (no props)
 - **LogoGlitch** `src/glitchlab/branding/Logo.tsx`
@@ -78,6 +88,8 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   name: string; role?: string; accent?: string = theme.color.signal
 - **MaskReveal** `src/glitchlab/motion/MaskReveal.tsx`
   shape?: MaskShape = 'wipe-right'; start?: number = 0; duration?: number = 24; bars?: number = 6; children: ReactNode
+- **monogramPolys** `src/glitchlab/branding/LogoFinal.tsx` -> `Pt[][]`
+  h: number; s: number; gw: number; lw: number; gap: number; chamfer: number; ligature: boolean; bottom: number; nudge?: number
 - **OUTRO_FRAMES** `src/glitchlab/branding/Outro.tsx` `540`
 - **PowerLine** `src/glitchlab/branding/Brand.tsx`
   w: number; h?: number = 3; color?: string = BRAND.ink; o?: number = 1
@@ -99,7 +111,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
 - **wordWidth** `src/glitchlab/branding/LogoGL.tsx` `(text: string) => number`
-- Types: FinishProps, FlaskStyle, GLConcept, GlitchlabTheme, MaskShape
+- Types: FinalVariant, FinishProps, FlaskStyle, GLConcept, GlitchlabTheme, MaskShape
 
 ## Remocn (`remocn.X`)
 

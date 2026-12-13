@@ -6,3 +6,5 @@ export {FlaskMark, LogoAvatar, LogoMinimal, LogoGlitch, LogoPremium, LOGO} from 
 export type {FlaskStyle} from './Logo';
 export {GLMark, GlitchWordmark, Word, wordWidth, GLYPHS, LogoGLLiquid, LogoGLNegative, LogoGGeometry, LogoWordmark} from './LogoGL';
 export type {GLConcept} from './LogoGL';
+export {FinalMark, FINAL_GEOM, FINAL_BG, monogramPolys, LogoFinalBlock, LogoFinalBold, LogoFinalLigature} from './LogoFinal';
+export type {FinalVariant} from './LogoFinal';
