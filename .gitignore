@@ -9,3 +9,14 @@ out
 # Remotion render cache / bundles
 .remotion
 build
+
+# shared gameplay library (downloaded longplays); metadata is in assets/library/index.json
+/library/
+__pycache__/
+public/hitandrun/footage/*.mp4
+public/hitandrun/audio/*.wav
+public/hitandrun/prerender/
+public/hitandrun/vo/*.wav
+public/hitandrun/brand/
+public/hitandrun/stills/
+scripts/hitandrun/*.log

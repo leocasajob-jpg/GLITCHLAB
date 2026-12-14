@@ -1,0 +1,486 @@
+{
+ "_doc": "Shot plan per beat. x = library excerpt (gameplay/trailer), at = seconds into it; g = graphic; o = overlay; w = weight of the beat's span. clips.json is generated from this (scripts/hitandrun/clipplan.py).",
+ "hook": [
+  {
+   "x": "hr-g",
+   "at": 22
+  },
+  {
+   "x": "hr-b",
+   "at": 26
+  },
+  {
+   "x": "hr-f",
+   "at": 84
+  },
+  {
+   "x": "hr-trailer-announce",
+   "at": 7
+  },
+  {
+   "x": "hr-j",
+   "at": 30
+  },
+  {
+   "x": "hr-k",
+   "at": 62
+  },
+  {
+   "x": "hr-h",
+   "at": 40
+  },
+  {
+   "x": "hr-q",
+   "at": 66
+  }
+ ],
+ "cards": {
+  "origin": {
+   "x": "rr",
+   "at": 1232
+  },
+  "design": {
+   "x": "g3-a",
+   "at": 14
+  },
+  "springfield": {
+   "x": "hr-c",
+   "at": 86
+  },
+  "sequel": {
+   "x": "hr-j",
+   "at": 4
+  },
+  "offer": {
+   "x": "hr-p",
+   "at": 20
+  },
+  "survival": {
+   "x": "hr-s",
+   "at": 34
+  },
+  "return": {
+   "x": "hr-trailer-announce",
+   "at": 8
+  },
+  "end": {
+   "x": "hr-h",
+   "at": 130
+  }
+ },
+ "beats": {
+  "c01": [
+   {
+    "x": "hr-a",
+    "at": 62,
+    "o": "year2003",
+    "w": 1.1
+   },
+   {
+    "x": "hr-b",
+    "at": 24
+   },
+   {
+    "x": "hr-c",
+    "at": 4,
+    "o": "sales3m",
+    "w": 1.4
+   },
+   {
+    "x": "hr-g",
+    "at": 40
+   }
+  ],
+  "c02": [
+   {
+    "x": "hr-f",
+    "at": 164
+   },
+   {
+    "g": "gap",
+    "w": 1.6
+   },
+   {
+    "x": "hr-trailer-announce",
+    "at": 6.5,
+    "o": "tgaChip",
+    "w": 1.3
+   }
+  ],
+  "d01": [
+   {
+    "x": "rr",
+    "at": 24,
+    "o": "rrChip",
+    "w": 1.2
+   },
+   {
+    "x": "rr",
+    "at": 1236
+   },
+   {
+    "x": "rr",
+    "at": 1476
+   },
+   {
+    "x": "rr",
+    "at": 2598
+   }
+  ],
+  "d02": [
+   {
+    "g": "lawsuit",
+    "w": 2.2
+   },
+   {
+    "x": "rr",
+    "at": 1838
+   }
+  ],
+  "d03": [
+   {
+    "g": "vsRR",
+    "w": 2.0
+   },
+   {
+    "x": "hr-a",
+    "at": 206,
+    "o": "team60"
+   }
+  ],
+  "e01": [
+   {
+    "x": "g3-a",
+    "at": 14,
+    "o": "gtaChip",
+    "w": 1.2
+   },
+   {
+    "x": "g3-d",
+    "at": 14
+   },
+   {
+    "x": "g3-c",
+    "at": 4
+   },
+   {
+    "x": "hr-b",
+    "at": 64,
+    "o": "gtaKids",
+    "w": 1.3
+   }
+  ],
+  "e02": [
+   {
+    "g": "formula",
+    "w": 2.3
+   },
+   {
+    "x": "hr-a",
+    "at": 285
+   },
+   {
+    "x": "hr-c",
+    "at": 44
+   },
+   {
+    "x": "hr-f",
+    "at": 84
+   }
+  ],
+  "e03": [
+   {
+    "x": "hr-g",
+    "at": 22,
+    "o": "meter",
+    "w": 2.0
+   },
+   {
+    "g": "vsPolice",
+    "w": 1.4
+   },
+   {
+    "x": "hr-g",
+    "at": 112,
+    "o": "coins50"
+   }
+  ],
+  "f01": [
+   {
+    "g": "mapStats",
+    "w": 1.5
+   },
+   {
+    "x": "hr-m",
+    "at": 556,
+    "o": "p:KWIK-E-MART"
+   },
+   {
+    "x": "hr-f",
+    "at": 4,
+    "o": "p:MOE'S TAVERN"
+   },
+   {
+    "x": "hr-c",
+    "at": 44,
+    "o": "p:SPRINGFIELD ELEMENTARY"
+   },
+   {
+    "x": "hr-d",
+    "at": 84,
+    "o": "p:NUCLEAR POWER PLANT"
+   }
+  ],
+  "f02": [
+   {
+    "g": "writers",
+    "w": 1.3
+   },
+   {
+    "x": "hr-h",
+    "at": 40,
+    "o": "lines12231"
+   },
+   {
+    "x": "hr-i",
+    "at": 130,
+    "o": "yeardley",
+    "w": 1.2
+   },
+   {
+    "x": "hr-c",
+    "at": 124
+   }
+  ],
+  "f03": [
+   {
+    "x": "hr-a",
+    "at": 77,
+    "o": "p:WASP CAMERAS"
+   },
+   {
+    "x": "hr-a",
+    "at": 118,
+    "o": "p:NEW & IMPROVED BUZZ COLA"
+   },
+   {
+    "x": "hr-f",
+    "at": 277.5,
+    "o": "p:BLACK VANS"
+   },
+   {
+    "x": "hr-p",
+    "at": 244,
+    "o": "kang",
+    "w": 1.4
+   }
+  ],
+  "f04": [
+   {
+    "x": "hr-i",
+    "at": 76,
+    "o": "cards49",
+    "w": 1.2
+   },
+   {
+    "x": "hr-a",
+    "at": 264,
+    "o": "p:COINS"
+   },
+   {
+    "x": "hr-r",
+    "at": 36
+   },
+   {
+    "x": "hr-g",
+    "at": 200,
+    "o": "p:HIDDEN VEHICLES"
+   },
+   {
+    "x": "hr-n",
+    "at": 124
+   }
+  ],
+  "g01": [
+   {
+    "x": "hr-j",
+    "at": 30
+   },
+   {
+    "g": "tlSequel",
+    "w": 1.4
+   },
+   {
+    "x": "hr-k",
+    "at": 60
+   }
+  ],
+  "g02": [
+   {
+    "g": "minnmax",
+    "w": 1.0
+   },
+   {
+    "g": "airship3d",
+    "w": 1.6
+   }
+  ],
+  "g03": [
+   {
+    "g": "deal5",
+    "w": 2.2
+   },
+   {
+    "x": "hr-k",
+    "at": 100
+   }
+  ],
+  "m01": [
+   {
+    "g": "mcginn",
+    "w": 1.0
+   },
+   {
+    "g": "deal3",
+    "w": 1.7
+   }
+  ],
+  "m02": [
+   {
+    "g": "quoteZero"
+   }
+  ],
+  "m03": [
+   {
+    "g": "knowDont",
+    "w": 1.6
+   },
+   {
+    "x": "hr-l",
+    "at": 20
+   }
+  ],
+  "m04": [
+   {
+    "g": "tlAfter",
+    "w": 2.0
+   },
+   {
+    "x": "hr-s",
+    "at": 20
+   }
+  ],
+  "i01": [
+   {
+    "g": "mods",
+    "w": 1.7
+   },
+   {
+    "x": "hr-j",
+    "at": 60
+   }
+  ],
+  "i02": [
+   {
+    "x": "hr-k",
+    "at": 16,
+    "o": "splits",
+    "w": 1.1
+   },
+   {
+    "x": "hr-j",
+    "at": 88,
+    "o": "splits"
+   },
+   {
+    "g": "quoteSpeed",
+    "w": 1.5
+   }
+  ],
+  "i03": [
+   {
+    "g": "ue5",
+    "w": 1.3
+   },
+   {
+    "x": "hr-q",
+    "at": 82
+   }
+  ],
+  "j01": [
+   {
+    "g": "tl2026",
+    "w": 1.2
+   },
+   {
+    "g": "groening",
+    "w": 1.3
+   }
+  ],
+  "j02": [
+   {
+    "x": "hr-trailer-announce",
+    "at": 1,
+    "o": "tgaChip"
+   },
+   {
+    "x": "hr-trailer-announce",
+    "at": 22.2,
+    "w": 0.9
+   },
+   {
+    "g": "beenox",
+    "w": 1.2
+   }
+  ],
+  "j03": [
+   {
+    "g": "terms",
+    "w": 1.3
+   },
+   {
+    "g": "beforeAfter",
+    "w": 1.4
+   }
+  ],
+  "j04": [
+   {
+    "g": "platforms",
+    "w": 1.2
+   },
+   {
+    "x": "hr-trailer-announce",
+    "at": 6,
+    "o": "waspcam",
+    "w": 1.3
+   }
+  ],
+  "k01": [
+   {
+    "x": "hr-a",
+    "at": 210,
+    "rate": 0.8
+   },
+   {
+    "g": "tlAll",
+    "w": 1.5
+   },
+   {
+    "x": "hr-k",
+    "at": 120,
+    "rate": 0.7
+   }
+  ],
+  "k02": [
+   {
+    "g": "callback",
+    "w": 1.3
+   },
+   {
+    "g": "airshipLift",
+    "w": 1.1
+   }
+  ],
+  "k03": []
+ }
+}

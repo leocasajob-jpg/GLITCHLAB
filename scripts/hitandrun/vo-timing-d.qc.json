@@ -1,0 +1,31 @@
+{
+ "i03": {
+  "chunks": [
+   {
+    "heard": "In 2021, a fan rebuild hit and run in Unreal Engine 5, and the footage went viral.",
+    "text": "In twenty twenty-one, a fan rebuilt Hit and Run in Unreal Engine Five, and the footage went viral.",
+    "tries": 1,
+    "wer": 0.053
+   },
+   {
+    "heard": "It was a fan project, and it was never released to the public.",
+    "text": "It was a fan project, and it was never released to the public.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "but the message was clear.",
+    "text": "But the message was clear.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "People wanted Springfield back.",
+    "text": "People wanted Springfield back.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ }
+}

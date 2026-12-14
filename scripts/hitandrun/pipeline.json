@@ -1,0 +1,41 @@
+{
+ "slug": "hitandrun",
+ "stages": {
+  "sources": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "Activision blog, Steam, MinnMax, McGinn via GameSpot/PC Gamer/GamesRadar+, D23 reports; exports/hitandrun/RESEARCH_SOURCES.md"
+  },
+  "gameplay": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "WoL: H&R PS2 + GTA III PS2 (Spazbo4), Road Rage Xbox (RickyC, CC BY re-upload); official trailer"
+  },
+  "script": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "beats.json, 30 beats"
+  },
+  "narration": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "Chatterbox channel voice, 30/30, WER checks reviewed"
+  },
+  "clips": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "63 clips, black check OK"
+  },
+  "edit": {
+   "done": true,
+   "at": "2026-12-14",
+   "note": "HitAndRunDoc, stills sheets reviewed"
+  },
+  "qa": {
+   "done": false
+  },
+  "render": {
+   "done": false
+  }
+ }
+}

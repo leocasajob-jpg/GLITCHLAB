@@ -1,0 +1,175 @@
+{
+ "e01": {
+  "chunks": [
+   {
+    "heard": "Because that same year, another game had changed everything.",
+    "text": "Because that same year, another game had changed everything.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Grand Theft Auto.  Three drop players into a living city full of traffic, missions, and freedom.",
+    "text": "Grand Theft Auto Three dropped players into a living city, full of traffic, missions and freedom.",
+    "tries": 1,
+    "wer": 0.062
+   },
+   {
+    "heard": "Lead designer Joe McGinn has said, hit and run was pitched as GTA for kids.",
+    "text": "Lead designer Joe McGinn has said Hit and Run was pitched as GTA for kids.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "e02": {
+  "chunks": [
+   {
+    "heard": "but it was never a simple copy.",
+    "text": "But it was never a simple copy.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The team took the open city of GTA 3, the action movie drifting and car physics of Driver,  and the jumping, running and camera of Super Mario 64.",
+    "text": "The team took the open city of GTA Three, the action-movie drifting and car physics of Driver, and the jumping, running and camera of Super Mario sixty-four.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You could leave the car at any moment and explore on foot.",
+    "text": "You could leave the car at any moment and explore on foot.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "i02": {
+  "chunks": [
+   {
+    "heard": "Speedrunners turned it into a science, breaking the game in ways its creators never imagined.",
+    "text": "Speedrunners turned it into a science, breaking the game in ways its creators never imagined.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Looking at their routes, McGinn admitted,  I don't think we knew about a single one of these optimizations.",
+    "text": "Looking at their routes, McGinn admitted: I don't think we knew about a single one of these optimizations.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He called the community incredibly fun and heartwarming to see.",
+    "text": "He called the community incredibly fun and heartwarming to see.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "j01": {
+  "chunks": [
+   {
+    "heard": "Then, in 2026, the hints started.",
+    "text": "Then, in twenty twenty-six, the hints started.",
+    "tries": 3,
+    "wer": 0.0
+   },
+   {
+    "heard": "In March, showrunner Matt Selman said a revival was not ruled out.",
+    "text": "In March, showrunner Matt Selman said a revival was not ruled out.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "In August, at D23, Matt Groening said he thought the original game was coming back in some form.",
+    "text": "In August, at D twenty-three, Matt Groening said he thought the original game was coming back in some form.",
+    "tries": 1,
+    "wer": 0.15
+   },
+   {
+    "heard": "Selmon quickly added, or not.",
+    "text": "Selman quickly added: or not.",
+    "tries": 3,
+    "wer": 0.2
+   }
+  ],
+  "mood": "excited"
+ },
+ "j03": {
+  "chunks": [
+   {
+    "heard": "To be clear, this is not the sequel.",
+    "text": "To be clear, this is not the sequel.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's the 2003 game, fully remastered and modernized according to Activision with improved gameplay, animations, and quality of life upgrades.",
+    "text": "It's the two thousand three game, fully remastered and modernized, according to Activision, with improved gameplay, animations and quality of life upgrades.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The steam page goes further, completely rebuilt, reimagined from the ground up.",
+    "text": "The Steam page goes further: completely rebuilt, reimagined from the ground up.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "k01": {
+  "chunks": [
+   {
+    "heard": "So, is this the second chance hit and run never got?",
+    "text": "So, is this the second chance Hit and Run never got?",
+    "tries": 3,
+    "wer": 0.0
+   },
+   {
+    "heard": "Nobody has announced a sequel.",
+    "text": "Nobody has announced a sequel.",
+    "tries": 3,
+    "wer": 0.0
+   },
+   {
+    "heard": "But for more than 20 years, the problem was never the players.",
+    "text": "But for more than twenty years, the problem was never the players.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The demand was always there.",
+    "text": "The demand was always there.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The only question was whether a publisher would say yes.",
+    "text": "The only question was whether a publisher would say yes.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "k03": {
+  "chunks": [
+   {
+    "heard": "Would you play a real hit and run sequel?",
+    "text": "Would you play a real Hit and Run sequel?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Tell us what it should include in the comments and subscribe to Glitch Lab for more stories  from gaming's lost timelines.",
+    "text": "Tell us what it should include in the comments, and subscribe to Glitch Lab for more stories from gaming's lost timelines.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ }
+}

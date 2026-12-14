@@ -15,3 +15,6 @@ export * from './three/HeroObject';
 export * from './branding';
 export * as transitions from './transitions';
 export * as remocn from './remocn';
+export * from './render/Prerendered';
+export * from './gameplay/GameplayClip';
+export * from './typography/ShortsCaptions';

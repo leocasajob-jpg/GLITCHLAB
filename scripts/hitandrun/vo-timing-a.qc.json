@@ -1,0 +1,238 @@
+{
+ "c01": {
+  "chunks": [
+   {
+    "heard": "In 2003, The Simpsons hit and run became a phenomenon.",
+    "text": "In two thousand three, The Simpsons: Hit and Run became a phenomenon.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "More than 3 million copies sold and for a lot of fans, it is still the best Simpsons  game ever made.",
+    "text": "More than three million copies sold, and for a lot of fans, it is still the best Simpsons game ever made.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "d01": {
+  "chunks": [
+   {
+    "heard": "To understand hit and run, you have to start with the game that came before it.",
+    "text": "To understand Hit and Run, you have to start with the game that came before it.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "In 2001, Vancouver studio Radical Entertainment released The Simpsons Road Rage.",
+    "text": "In two thousand one, Vancouver studio Radical Entertainment released The Simpsons: Road Rage.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You picked up passengers and raced them across Springfield against the clock.",
+    "text": "You picked up passengers and raced them across Springfield against the clock.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d03": {
+  "chunks": [
+   {
+    "heard": "Road rage sold well, but Radical did not want to make it twice.",
+    "text": "Road Rage sold well, but Radical did not want to make it twice.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "So in late 2001, a team of around 60 people started over.",
+    "text": "So in late two thousand one, a team of around sixty people started over.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "They kept one thing from road rage, the driving, and rebuilt almost everything else.",
+    "text": "They kept one thing from Road Rage, the driving, and rebuilt almost everything else.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e02": {
+  "chunks": [
+   {
+    "heard": "but it was never a simple copy.",
+    "text": "But it was never a simple copy.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The team took the open city of GTA.",
+    "text": "The team took the open city of G.T.A.",
+    "tries": 1,
+    "wer": 0.3
+   },
+   {
+    "heard": "3. The action movie, drifting and car physics of Driver, and the jumping, running and camera  of Super Mario 64.",
+    "text": "Three, the action-movie drifting and car physics of Driver, and the jumping, running and camera of Super Mario sixty-four.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You could leave the car at any moment and explore on foot.",
+    "text": "You could leave the car at any moment and explore on foot.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f01": {
+  "chunks": [
+   {
+    "heard": "And then there was Springfield itself.",
+    "text": "And then there was Springfield itself.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "three maps, seven levels, and five playable characters, Homer, Bart, Lisa, Marge, and Appu.",
+    "text": "Three maps, seven levels and five playable characters: Homer, Bart, Lisa, Marge and Apu.",
+    "tries": 1,
+    "wer": 0.071
+   },
+   {
+    "heard": "You could walk into the quick E-Mart, Moe's Tavern, Springfield Elementary, and the Androids  Dungeon.",
+    "text": "You could walk into the Kwik-E-Mart, Moe's Tavern, Springfield Elementary and the Android's Dungeon.",
+    "tries": 1,
+    "wer": 0.125
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "f03": {
+  "chunks": [
+   {
+    "heard": "The plot plays like a lost treehouse of horror episode.",
+    "text": "The plot plays like a lost Treehouse of Horror episode.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Wasp cameras swarm the town.",
+    "text": "Wasp cameras swarm the town.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A new and improved Buzz Cola makes everyone act strange.",
+    "text": "A new and improved Buzz Cola makes everyone act strange.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "black vans appear on every street.",
+    "text": "Black vans appear on every street.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Behind it all are Kang and Kodo's, filming Springfield for an alien reality show called  Foolish Earthlings.",
+    "text": "Behind it all are Kang and Kodos, filming Springfield for an alien reality show called Foolish Earthlings.",
+    "tries": 1,
+    "wer": 0.059
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g01": {
+  "chunks": [
+   {
+    "heard": "hit and run, launched in September 2003, and became a hit.",
+    "text": "Hit and Run launched in September two thousand three and became a hit.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "So radical did the obvious thing.",
+    "text": "So Radical did the obvious thing.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "According to the developers, work on a sequel started almost immediately.",
+    "text": "According to the developers, work on a sequel started almost immediately.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "g03": {
+  "chunks": [
+   {
+    "heard": "Melchior also said the publisher, Vivendi Universal Games, was offered a deal for five more Simpsons  games for less money than he believed Vivendi had paid for the first one.",
+    "text": "Melchior also said the publisher, Vivendi Universal Games, was offered a deal for five more Simpsons games, for less money than he believed Vivendi had paid for the first one.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Why was it turned down?",
+    "text": "Why was it turned down?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "His answer was simple, he doesn't know.",
+    "text": "His answer was simple. He doesn't know.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "m02": {
+  "chunks": [
+   {
+    "heard": "The price, in his words, was the preferred price of zero dollars.",
+    "text": "The price, in his words, was the preferred price of zero dollars.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "And then again in his words,  some crazy person at the publisher,  we never found out who said no.",
+    "text": "And then, again in his words: some crazy person at the publisher, we never found out who, said no.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "m04": {
+  "chunks": [
+   {
+    "heard": "The next major Simpsons game, The Simpsons Game in 2007, came from Electronic Arts.",
+    "text": "The next major Simpsons game, The Simpsons Game in two thousand seven, came from Electronic Arts.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "In 2008, Vivendi's games business merged with Activision and Radical went with it.",
+    "text": "In two thousand eight, Vivendi's games business merged with Activision, and Radical went with it.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "By 2012, Radical had stopped making its own games.",
+    "text": "By twenty twelve, Radical had stopped making its own games.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ }
+}

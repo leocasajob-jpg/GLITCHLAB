@@ -1,0 +1,41 @@
+{
+ "_doc": "Shared gameplay library. Written by scripts/production/acquire.py, scenes.py; known:* entries are sources acquired in earlier productions (not yet probed in this format). Media files live in library/media/ (gitignored).",
+ "files": {
+  "known:lp-deint.mp4": {
+   "file": "lp-deint.mp4",
+   "url": "https://archive.org/download/PSX_Longplay_Tekken_3v2/PSX_Longplay_Tekken_3-Deinterlaced.mp4",
+   "title": "Tekken 3 (PlayStation) longplay, deinterlaced file",
+   "longplayer": "Spazbo4",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=21&longplay_id=1052",
+   "platform": "PS1",
+   "notes": "US PlayStation version, 640x480, 59.94 fps. Arcade Mode played as King, Tekken Force as Law.",
+   "used_by": [
+    "tekken3 (scripts/tekken3/clips.json, source LP)"
+   ]
+  },
+  "known:arcade.mkv": {
+   "file": "arcade.mkv",
+   "url": "https://archive.org/download/Arcade_Longplay_939_Tekken_3/Arcade_Longplay_933_Tekken_3.mkv",
+   "title": "Tekken 3 (Arcade, Namco System 12) longplay",
+   "longplayer": "Darius320",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=1143&longplay_id=9110",
+   "platform": "ARCADE",
+   "notes": "Arcade (System 12) version, 640x480, 60 fps, played as Jin. Recorded on an emulator, as all World of Longplays videos are.",
+   "used_by": [
+    "tekken3 (scripts/tekken3/clips.json, source AR)"
+   ]
+  },
+  "known:ps5.ia.mp4": {
+   "file": "ps5.ia.mp4",
+   "url": "https://archive.org/download/ps-5-longplay-tekken-3/PS5_Longplay_Tekken_3.ia.mp4",
+   "title": "Tekken 3 (PS1 Classic on PlayStation 5) longplay, archive.org h.264 derivative",
+   "longplayer": "Spazbo4",
+   "page": "https://longplays.org/infusions/longplays/longplays.php?cat_id=1113&longplay_id=17028",
+   "platform": "PS1",
+   "notes": "The PlayStation game running as a PS1 Classic on PS5 (same PS1 software). 686x480 derivative, cropped to the 4:3 picture, 59.94 fps.",
+   "used_by": [
+    "tekken3 (scripts/tekken3/clips.json, source P5)"
+   ]
+  }
+ }
+}

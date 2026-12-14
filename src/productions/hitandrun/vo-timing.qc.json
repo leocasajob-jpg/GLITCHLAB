@@ -1,0 +1,25 @@
+{
+ "h01": {
+  "chunks": [
+   {
+    "heard": "three sequels, all the Simpsons rights.",
+    "text": "Three sequels. All the Simpsons rights.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the voice cast for $0.",
+    "text": "The voice cast. For zero dollars.",
+    "tries": 1,
+    "wer": 0.167
+   },
+   {
+    "heard": "And according to the game's lead designer, the publisher said no.",
+    "text": "And according to the game's lead designer, the publisher said no.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ }
+}
