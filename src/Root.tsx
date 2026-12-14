@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition, Folder} from 'remotion';
-import {GlitchlabIntro, GlitchlabOutro, INTRO_FRAMES, OUTRO_FRAMES} from './glitchlab/branding';
+import {GlitchlabIntro, GlitchlabIntroDraft, GlitchlabOutro, INTRO_DRAFT_FRAMES, INTRO_FRAMES, LONGFORM_VIDEO, longFormDuration, OUTRO_FRAMES} from './glitchlab/branding';
+import {LONGFORM_DEMO_BODY, LONGFORM_DEMO_HOOK, LongFormDemo} from './lab/LongFormDemo';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -9,7 +10,9 @@ export const RemotionRoot: React.FC = () => (
 	<>
 		{/* Productions go in their own <Folder> under src/productions/<slug>. */}
 		<Folder name="GLITCHLAB">
-			<Composition id="GlitchlabIntro" component={GlitchlabIntro} durationInFrames={INTRO_FRAMES} {...HD} defaultProps={{sound: true}} />
+			{/* Official intro: 60 fps, 180 frames. Long-form videos use <LongForm> with {...LONGFORM_VIDEO}. Never in Shorts. */}
+			<Composition id="GlitchlabIntro" component={GlitchlabIntro} durationInFrames={INTRO_FRAMES} {...LONGFORM_VIDEO} />
+			<Composition id="LongFormDemo" component={LongFormDemo} durationInFrames={longFormDuration(LONGFORM_DEMO_HOOK, LONGFORM_DEMO_BODY)} {...LONGFORM_VIDEO} />
 			<Composition id="GlitchlabOutro" component={GlitchlabOutro} durationInFrames={OUTRO_FRAMES} {...HD} defaultProps={{sound: true, guides: false}} />
 		</Folder>
 		<Folder name="Lab">
@@ -19,6 +22,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="LabTransitions" component={LabTransitions} durationInFrames={120} {...HD} />
 			<Composition id="LabRemocn" component={LabRemocn} durationInFrames={200} {...HD} />
 			<Composition id="LabAudio" component={LabAudio} durationInFrames={180} {...HD} />
+			<Composition id="GlitchlabIntroDraft" component={GlitchlabIntroDraft} durationInFrames={INTRO_DRAFT_FRAMES} {...HD} defaultProps={{sound: true}} />
 			<Composition id="RenderCheck" component={RenderCheck} durationInFrames={202} {...HD} />
 		</Folder>
 	</>

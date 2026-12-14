@@ -1,5 +1,6 @@
 /**
- * GLITCHLAB channel intro · 3.5 s (105 frames @ 30 fps), 1920×1080. Production-independent.
+ * SUPERSEDED DRAFT: do not use in productions. The official intro is OfficialIntro.tsx (GlitchlabIntro).
+ * Earlier animated intro · 3.5 s (105 frames @ 30 fps), 1920×1080. Production-independent.
  * Signal on (dot → line) → the line tears open into the extruded wordmark on the impact →
  * settle with tagline → glitch-out back to a line → signal off. Sound: public/glitchlab/branding/intro.wav
  * (synthesised by scripts/branding/build_branding_audio.py), cues at frames 4, 8–26, 34, 52, 66, 78–100.
@@ -11,12 +12,12 @@ import {noise2D} from '@remotion/noise';
 import {theme} from '../theme';
 import {bip, BRAND, PowerLine, SignalField, Wordmark} from './Brand';
 
-export const INTRO_FRAMES = 105;
-export const INTRO_HIT = 34;
+export const INTRO_DRAFT_FRAMES = 105;
+export const INTRO_DRAFT_HIT = 34;
 
-export const GlitchlabIntro: React.FC<{sound?: boolean; tagline?: string}> = ({sound = true, tagline = BRAND.tagline}) => {
+export const GlitchlabIntroDraft: React.FC<{sound?: boolean; tagline?: string}> = ({sound = true, tagline = BRAND.tagline}) => {
 	const f = useCurrentFrame();
-	const H = INTRO_HIT;
+	const H = INTRO_DRAFT_HIT;
 	// line: dot at 4, stretch 8→26, gone when the mark opens; back at 82, shrink to a dot 90→100
 	const lineW = f < 60 ? bip(f, [4, 8, 26], [0, 0.004, 0.62], theme.ease.snap) : bip(f, [82, 90, 100], [0.62, 0.62, 0.003], theme.ease.snap);
 	const lineO = f < 60 ? bip(f, [3, 5, H - 4, H], [0, 1, 1, 0]) : bip(f, [80, 84, 100, 103], [0, 1, 1, 0]);
