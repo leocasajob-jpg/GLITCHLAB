@@ -99,7 +99,7 @@ JetBrains Mono e Space Grotesk sono gratuiti (SIL Open Font License 1.1) e sono 
 
 ## 9. Banner YouTube
 
-2560 × 1440 px. Logo, tagline e argomenti stanno nella **zona sicura 1546 × 423 px** al centro, visibile su ogni dispositivo. Il resto (fiaschetta fantasma, righelli, onda a pixel, etichette) è decorazione che si vede solo su desktop e TV. Controllo: `05_BANNER/glitchlab-banner-safe-zones.png`.
+2560 × 1440 px. Testi in inglese, come il canale: tagline `GAMING. DECODED.` e argomenti `STORIES · TRIVIA · RETRO GAMING · ANALYSIS`. Logo, tagline e argomenti stanno nella **zona sicura 1546 × 423 px** al centro, visibile su ogni dispositivo. Il resto (fiaschetta fantasma, righelli, onda a pixel) è decorazione senza testo che si vede solo su desktop e TV. Controllo: `05_BANNER/glitchlab-banner-safe-zones.png`.
 
 ## 10. File del kit
 

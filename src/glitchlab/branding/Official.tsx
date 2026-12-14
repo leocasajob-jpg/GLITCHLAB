@@ -26,7 +26,7 @@ export const OFFICIAL = {
 	white: LOGO.ink, // Glass White  #F4F4F2
 	grey: '#8A8A93', // Static Grey (secondary text only)
 	tagline: 'GAMING. DECODED.',
-	topics: 'STORIE · CURIOSITÀ · RETRO GAMING · ANALISI',
+	topics: 'STORIES · TRIVIA · RETRO GAMING · ANALYSIS', // the channel is in English
 };
 export const OFFICIAL_FONTS = {mono: theme.font.mono, sans: theme.font.sans};
 
@@ -361,19 +361,6 @@ export const KitBanner: React.FC<{guides?: boolean}> = ({guides}) => {
 				{/* the liquid's pixel wave as a divider under the band */}
 				<path d={surfaceLine(0, w, 1080)} fill="none" stroke={OFFICIAL.magenta} strokeWidth={4} opacity={0.38} />
 				<path d={surfaceLine(0, w, 1080)} fill="none" stroke={OFFICIAL.cyan} strokeWidth={4} opacity={0.2} transform="translate(8 0)" />
-
-				{/* TV-only editorial labels */}
-				<g fontFamily={OFFICIAL_FONTS.mono} fontSize={26} letterSpacing={6} fill={OFFICIAL.grey}>
-					<circle cx={92} cy={372} r={9} fill={OFFICIAL.magenta} />
-					<text x={116} y={381}>REC</text>
-					<text x={w - 92} y={381} textAnchor="end">
-						00:00:02:00
-					</text>
-					<text x={92} y={1182}>GLITCHLAB / LAB-01</text>
-					<text x={w - 92} y={1182} textAnchor="end">
-						SIGNAL ● DECODED
-					</text>
-				</g>
 
 				{/* lockup + kicker + tagline (safe area) */}
 				<g transform={`translate(${lx} ${ly}) scale(${k})`}>
