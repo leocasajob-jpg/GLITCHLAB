@@ -112,5 +112,6 @@ for bid, shots in E['beats'].items():
             b['shots'].append(use(s['x'], s['at'], n / 60 * s.get('rate', 1.0)))
         t += n
 TL['fps'] = 60
+TL['total_frames'] = TL['hook_frames'] + 180 + TL['body_frames']  # hook + official intro + body (render/master.sh)
 json.dump(TL, open(os.path.join(P, 'timeline.json'), 'w'), indent=1)
 print('timeline.json: shots written for', sum(len(b['shots']) for b in TL['beats']), 'footage shots')

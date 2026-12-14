@@ -32,7 +32,9 @@
    "note": "HitAndRunDoc, stills sheets reviewed"
   },
   "qa": {
-   "done": false
+   "done": true,
+   "at": "2026-12-14",
+   "note": "stills sheets, cut frames, black check, VO over bed 11-15 dB, preflight OK"
   },
   "render": {
    "done": false
