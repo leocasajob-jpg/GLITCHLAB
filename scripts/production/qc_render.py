@@ -2,7 +2,7 @@
 
   python3 -I scripts/production/qc_render.py <file.mp4> [--master | --preview] [--allow-black S-E,S-E]
 
-Master spec: 2560x1440, 60 fps, -14 LUFS integrated (+-1), true peak <= -1 dBTP.
+Master spec: 2560x1440 or 3840x2160 (RES=2160), 60 fps, -14 LUFS integrated (+-1), true peak <= -1 dBTP.
 Preview spec: 1280x720, 60 fps; loudness reported, not enforced.
 Also: black spans over 0.25 s (except --allow-black ranges, in seconds) and frozen spans over 4 s.
 Prints one summary line, exit 1 on any failure. A file already checked (same name + size) is not decoded again.
@@ -37,9 +37,9 @@ def main(a):
              'LRA': float(re.search(r'LRA:\s+(-?[\d.]+)', s).group(1))}
         save(cache_p, c)
     p, fails = c['probe'], []
-    want = (2560, 1440) if master else (1280, 720)
-    if (p['w'], p['h']) != want:
-        fails.append(f"size {p['w']}x{p['h']} != {want[0]}x{want[1]}")
+    want = [(2560, 1440), (3840, 2160)] if master else [(1280, 720)]
+    if (p['w'], p['h']) not in want:
+        fails.append(f"size {p['w']}x{p['h']} not in {want}")
     if not p['fps'] or abs(p['fps'] - 60) > 0.05:
         fails.append(f"fps {p['fps']} != 60")
     black = [b for b in c['black'] if not any(x <= b[0] and b[1] <= y for x, y in allow)]
