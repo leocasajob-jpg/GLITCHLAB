@@ -190,9 +190,9 @@ const PaperLine: React.FC<{label: string; value: string; at: number; strong?: bo
 	const f = useCurrentFrame() - at;
 	const n = Math.floor(ip(f, [0, Math.max(8, value.length * 1.2)], [0, value.length], (t) => t));
 	return (
-		<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderBottom: '2px dashed rgba(6,6,8,0.25)', padding: '14px 0', opacity: f >= 0 ? 1 : 0}}>
-			<span style={{fontFamily: F.m, fontSize: 26, color: '#55545c', letterSpacing: 2}}>{label}</span>
-			<span style={{fontFamily: strong ? F.d : F.m, fontSize: strong ? 64 : 36, fontWeight: 700, color, letterSpacing: strong ? 1 : 0.5}}>{value.slice(0, n)}{n < value.length && f >= 0 ? '▌' : ''}</span>
+		<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 28, borderBottom: '2px dashed rgba(6,6,8,0.25)', padding: '14px 0', opacity: f >= 0 ? 1 : 0}}>
+			<span style={{fontFamily: F.m, fontSize: 26, color: '#55545c', letterSpacing: 2, flexShrink: 0}}>{label}</span>
+			<span style={{fontFamily: strong ? F.d : F.m, fontSize: strong ? 64 : 36, fontWeight: 700, color, letterSpacing: strong ? 1 : 0.5, textAlign: 'right'}}>{value.slice(0, n)}{n < value.length && f >= 0 ? '▌' : ''}</span>
 		</div>
 	);
 };
@@ -211,8 +211,8 @@ export const Stamp: React.FC<{text: string; at: number; color?: string; x?: numb
 };
 
 /** The offer, as a deal memo. Lines: [label, value, atFrame, strong?]. */
-export const DealMemo: React.FC<{title: string; from?: string; to?: string; lines: [string, string, number, boolean?][]; stampAt?: number; stamp?: string; x?: number; w?: number; scale?: number}> = ({
-	title, from, to, lines, stampAt, stamp = 'DECLINED', x = 1000, w = 800, scale = 1,
+export const DealMemo: React.FC<{title: string; from?: string; to?: string; lines: [string, string, number, boolean?][]; stampAt?: number; stamp?: string; x?: number; w?: number; scale?: number; kicker?: string; stampY?: number; stampSize?: number}> = ({
+	title, from, to, lines, stampAt, stamp = 'DECLINED', x = 1000, w = 800, scale = 1, kicker = 'DEAL MEMO · RECONSTRUCTED', stampY = 330, stampSize = 120,
 }) => {
 	const f = useCurrentFrame();
 	const enter = ip(f, [0, 18], [0, 1], theme.ease.out);
@@ -220,20 +220,20 @@ export const DealMemo: React.FC<{title: string; from?: string; to?: string; line
 		<div style={{position: 'absolute', left: x, top: 120, width: w, transform: `translateY(${(1 - enter) * 120}px) rotate(${(1 - enter) * 4 + 1.2}deg) scale(${scale})`, transformOrigin: 'top left',
 			opacity: enter, background: C.paper, borderRadius: 10, boxShadow: '0 30px 80px rgba(0,0,0,0.55)', padding: '34px 44px 40px', overflow: 'hidden'}}>
 			<div style={{position: 'absolute', left: 0, top: 0, right: 0, height: 16, background: `repeating-linear-gradient(90deg, ${C.yellow} 0 40px, ${C.void} 40px 80px)`}} />
-			<div style={{fontFamily: F.m, fontWeight: 700, fontSize: 26, color: C.magenta, letterSpacing: 5, marginTop: 12}}>DEAL MEMO · RECONSTRUCTED</div>
+			<div style={{fontFamily: F.m, fontWeight: 700, fontSize: 26, color: C.magenta, letterSpacing: 5, marginTop: 12}}>{kicker}</div>
 			<div style={{fontFamily: F.d, fontSize: 70, color: C.void, lineHeight: 1.05, marginTop: 6}}>{title}</div>
 			{from ? <div style={{fontFamily: F.m, fontSize: 25, color: '#3c3b44', marginTop: 8}}>FROM: {from}{to ? <><br />TO: {to}</> : null}</div> : null}
 			<div style={{marginTop: 16}}>
 				{lines.map(([l, v, a, s]) => <PaperLine key={l} label={l} value={v} at={a} strong={s} />)}
 			</div>
-			{stampAt !== undefined ? <Stamp text={stamp} at={stampAt} x={w / 2 + 20} y={330} /> : null}
+			{stampAt !== undefined ? <Stamp text={stamp} at={stampAt} x={w / 2 + 20} y={stampY} size={stampSize} /> : null}
 		</div>
 	);
 };
 
 /** Quote card with clear attribution (never imitate the person: the narrator reads it). */
-export const QuoteCard: React.FC<{quote: string; who: string; role: string; source: string; at?: number; accent?: string; size?: number}> = ({
-	quote, who, role, source, at = 0, accent = C.yellow, size = 64,
+export const QuoteCard: React.FC<{quote: string; who: string; role: string; source: string; at?: number; accent?: string; size?: number; backed?: boolean}> = ({
+	quote, who, role, source, at = 0, accent = C.yellow, size = 64, backed = false,
 }) => {
 	const f = useCurrentFrame() - at;
 	const words = quote.split(' ');
@@ -244,12 +244,12 @@ export const QuoteCard: React.FC<{quote: string; who: string; role: string; sour
 			<div style={{fontFamily: F.s, fontWeight: 700, fontSize: size, color: C.ink, lineHeight: 1.18, maxWidth: 1550, textShadow: '0 6px 24px rgba(0,0,0,0.6)'}}>
 				{words.map((w, i) => <span key={i} style={{opacity: i < shown ? 1 : 0.08}}>{w} </span>)}
 			</div>
-			<div style={{marginTop: 46, display: 'flex', gap: 18, alignItems: 'center', opacity: ip(f, [10, 22], [0, 1])}}>
+			<div style={{marginTop: 46, display: 'flex', gap: 18, alignItems: 'center', opacity: ip(f, [10, 22], [0, 1]), ...(backed ? {alignSelf: 'flex-start', background: 'rgba(6,6,8,0.72)', padding: '10px 18px', borderRadius: 6} : {})}}>
 				<div style={{width: 70, height: 6, background: accent}} />
 				<div style={{fontFamily: F.s, fontWeight: 700, fontSize: 40, color: accent}}>{who}</div>
 				<div style={{fontFamily: F.m, fontSize: 30, color: C.ink, opacity: 0.85}}>· {role}</div>
 			</div>
-			<div style={{marginTop: 18, fontFamily: F.m, fontSize: 26, color: C.ink, opacity: 0.8 * ip(f, [16, 28], [0, 1]), letterSpacing: 0.5}}>SOURCE · {source}</div>
+			<div style={{marginTop: 18, fontFamily: F.m, fontSize: 26, color: C.ink, opacity: (backed ? 1 : 0.8) * ip(f, [16, 28], [0, 1]), letterSpacing: 0.5, ...(backed ? {alignSelf: 'flex-start', background: 'rgba(6,6,8,0.72)', padding: '8px 18px', borderRadius: 6} : {})}}>SOURCE · {source}</div>
 		</AbsoluteFill>
 	);
 };

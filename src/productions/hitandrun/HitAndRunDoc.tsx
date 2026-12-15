@@ -286,7 +286,7 @@ const Graphic: React.FC<{g: string; bodyFrom: number}> = ({g, bodyFrom}) => {
 		case 'deal5':
 			return (
 				<Dim x="hr-j" at={4}>
-					<DealMemo x={140} w={820} title="FIVE MORE SIMPSONS GAMES" from="per producer John Melchior (MinnMax, 2023)" to="Vivendi Universal Games"
+					<DealMemo x={140} w={880} title="FIVE MORE SIMPSONS GAMES" from="per producer John Melchior (MinnMax, 2023)" to="Vivendi Universal Games"
 						lines={[['GAMES', '5', 24, true], ['PRICE', 'Less than the first game cost', 60], ['DECISION', 'Turned down', 110]]} stampAt={150} stamp="REJECTED" />
 					<div style={{position: 'absolute', right: 120, top: 330, width: 700}}>
 						<QuoteCardMini q="Why? “I don't know.”" who="John Melchior, producer" at={190} />
@@ -349,7 +349,7 @@ const Graphic: React.FC<{g: string; bodyFrom: number}> = ({g, bodyFrom}) => {
 		case 'ue5':
 			return (
 				<Dim x="hr-q" at={50}>
-					<DealMemo x={160} w={860} title="UE5 FAN REMAKE" from="Reuben 'Reubs' Ward (fan project, from 2021)"
+					<DealMemo x={160} w={900} kicker="FAN PROJECT · CASE FILE" stampY={290} stampSize={92} title="UE5 FAN REMAKE" from="Reuben 'Reubs' Ward (fan project, from 2021)"
 						lines={[['STATUS', 'Unofficial fan project', 30], ['RELEASE', 'Never released to the public', 70]]} stampAt={130} stamp="UNRELEASED" />
 					<Source text="PC Gamer · NME · Nintendo Life (2021–2023)" delay={30} />
 				</Dim>
@@ -449,7 +449,7 @@ const GroeningCard: React.FC = () => {
 		<AbsoluteFill>
 			<SkyBackdrop dim={0.25} />
 			<QuoteCard quote="“I think the original game is coming back in some form.”" who="Matt Groening" role="creator of The Simpsons, D23 (Aug 2026)"
-				source="D23, August 2026 · reported by PC Gamer and VGC" size={76} />
+				source="D23, August 2026 · reported by PC Gamer and VGC" size={76} backed />
 			<div style={{position: 'absolute', right: 170, bottom: 200, opacity: ip(f, [fr(5), fr(5.4)], [0, 1])}}>
 				<Chip text={'MATT SELMAN: "OR NOT."'} size={44} color={C.magenta} ink={C.ink} delay={fr(5)} />
 			</div>
