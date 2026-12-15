@@ -51,7 +51,8 @@ def main(a):
     lines = ['GAMEPLAY FOOTAGE']
     for k in sorted(src_used):
         s = spec['sources'][k]
-        lines.append(f"{s.get('title', k)}: longplay by {s.get('longplayer', '?')}, {s.get('site', '')}" + (f" ({s['page']})" if s.get('page') else ''))
+        who = f"longplay by {s.get('longplayer', '?')}" if 'longplay' in s.get('title', '').lower() else f"courtesy of {s.get('longplayer', '?')}"
+        lines.append(f"{s.get('title', k)}: {who}, {s.get('site', '')}" + (f" ({s['page']})" if s.get('page') else ''))
     lines += ['', 'All gameplay is authentic footage, used with credit for commentary and documentary purposes.']
     (E / 'CREDITS.txt').write_text('\n'.join(lines) + '\n')
     print(f'[credits] exports/{slug}/SOURCES.md, GAMEPLAY_TABLE.md, CREDITS.txt ({len(src_used)} sources used)')
