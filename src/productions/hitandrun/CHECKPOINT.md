@@ -22,4 +22,4 @@ narrate.py -> timeline.py -> music.py (tts venv) -> clipplan.py (writes shots + 
 - Master approved by the user (visuals, pacing, the 4 static graphic holds accepted; no re-render).
 - Final checks: 2027 facts re-verified against the Activision blog, Steam page and trailer; all 30 VO lines at their timeline positions (+-0.1 ms, corr >= 0.94); no clipping, NaN or dropouts; transients are speech onsets in the VO; phone-size sheets of 63 graphics read.
 - Publishing: exports/hitandrun/YOUTUBE_PACKAGE.md (title, description, chapters, credits, tags), TRANSCRIPT.txt, CREDITS.txt.
-- Known minor (accepted): small print (sources, year ticks) is pause-to-read on phones; "PRICE" label nearly touches its value on the five-games memo; the UE5 card reuses the "DEAL MEMO" header.
+- Minor fixes (2026-12-15, user request): memo label spacing (five-games memo), UE5 card kicker + stamp size, Groening source backing. Patched via scripts/render/patch.py (3 ranges rendered, chunks p5 p6 p8 p9 re-encoded, same audio); previous master kept as hitandrun-master-2160p60-v1.mp4. QC: 28784 frames, pts regular, -14.1 LUFS, TP -1.3; only the 4 approved static holds flagged.

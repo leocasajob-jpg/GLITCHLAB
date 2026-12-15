@@ -39,7 +39,7 @@
   "render": {
    "done": true,
    "at": "2026-12-15",
-   "note": "4K master 3840x2160@60, 479.73 s, -14.1 LUFS, TP -1.3; 4 static graphic holds approved by user; VO sync +-0.1 ms"
+   "note": "4K master v2: minor graphic fixes patched (p5 p6 p8 p9), 28784 frames, -14.1 LUFS, TP -1.3; 4 static holds approved"
   }
  }
 }

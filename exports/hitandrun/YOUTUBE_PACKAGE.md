@@ -1,6 +1,6 @@
 # YouTube publishing package: The Simpsons: Hit & Run - The Sequel We Never Got
 
-Final check: 2026-12-15. Upload file: `out/hitandrun/hitandrun-master-2160p60.mp4` (3840x2160, 60 fps, 7:59.7, -14.1 LUFS, true peak -1.3 dBTP).
+Final check: 2026-12-15 (minor graphic fixes applied). Upload file: `out/hitandrun/hitandrun-master-2160p60.mp4` (3840x2160, 60 fps, 7:59.7, -14.1 LUFS, true peak -1.3 dBTP).
 
 ## Title
 Primary (49 characters):

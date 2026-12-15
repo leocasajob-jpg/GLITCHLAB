@@ -26,7 +26,7 @@ for s, e in ranges:
         open(f + '.done', 'w').write('ok')
     segs[(s, e)] = f
 
-enc = ['-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuvj420p', '-color_range', 'pc', '-colorspace', 'bt470bg', '-profile:v', 'high',  # same as Remotion's chunks
+enc = ['-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuvj420p', '-color_range', 'pc', '-colorspace', 'bt470bg', '-profile:v', 'high', '-video_track_timescale', '90000',  # same as Remotion's chunks
         '-r', '60', '-an']
 listing = []
 for i in range(parts):
