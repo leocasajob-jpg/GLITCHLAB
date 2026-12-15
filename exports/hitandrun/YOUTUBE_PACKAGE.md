@@ -10,8 +10,9 @@ A/B test alternatives (YouTube "Test & compare"):
 - They Offered 3 Simpsons Games for $0. The Publisher Said No. (60)
 - The Simpsons: Hit & Run Is Back. But the Sequel Never Happened (62)
 
-## Thumbnail (suggested text, max 4 words)
-"3 GAMES. $0. NO." on the DECLINED deal memo, over Hit & Run gameplay in Simpsons yellow.
+## Thumbnail
+Final: `out/hitandrun/thumbnail/hitandrun-thumbnail-1280x720.jpg` (190 KB; PNG and 1920x1080 versions alongside).
+"3 SEQUELS FOR $0." + DECLINED stamp over an authentic PS2 gameplay frame (Bart and the pink car in the Simpsons' garage, wasp-camera view), GLITCHLAB symbol top right, bottom right left clear for the duration badge. Remotion still `HitAndRunThumbnail` (src/productions/hitandrun/Thumbnail.tsx); background frame: hr-a-00617 at 5.2 s, saved as public/hitandrun/stills/thumb-bg.png (gitignored, re-extract with ffmpeg if missing).
 
 ## Description (paste as is)
 
