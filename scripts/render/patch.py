@@ -47,6 +47,13 @@ for i in range(parts):
         if cur <= b:
             chain.append(f'[0:v]trim=start_frame={cur - a}:end_frame={b - a + 1},setpts=PTS-STARTPTS[v{k}]'); labels.append(f'[v{k}]'); k += 1
         chain.append(''.join(labels) + f'concat=n={len(labels)}:v=1:a=0[out]')
+        uses = sum(c.startswith('[0:v]') for c in chain)  # an input pad can feed only one filter: split it
+        if uses > 1:
+            j = 0
+            for x, c in enumerate(chain):
+                if c.startswith('[0:v]'):
+                    chain[x] = f'[o{j}]' + c[5:]; j += 1
+            chain.insert(0, f'[0:v]split={uses}' + ''.join(f'[o{j}]' for j in range(uses)))
         run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', *inputs, '-filter_complex', ';'.join(chain), '-map', '[out]', *enc, out])
         n_in = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f'{src}/p{i}.mp4'], capture_output=True, text=True).stdout.strip().strip(','))
         n_out = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().strip(','))
