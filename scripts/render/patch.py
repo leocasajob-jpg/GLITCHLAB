@@ -48,8 +48,8 @@ for i in range(parts):
             chain.append(f'[0:v]trim=start_frame={cur - a}:end_frame={b - a + 1},setpts=PTS-STARTPTS[v{k}]'); labels.append(f'[v{k}]'); k += 1
         chain.append(''.join(labels) + f'concat=n={len(labels)}:v=1:a=0[out]')
         run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', *inputs, '-filter_complex', ';'.join(chain), '-map', '[out]', *enc, out])
-        n_in = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f'{src}/p{i}.mp4'], capture_output=True, text=True).stdout)
-        n_out = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout)
+        n_in = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', f'{src}/p{i}.mp4'], capture_output=True, text=True).stdout.strip().strip(','))
+        n_out = int(subprocess.run(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().strip(','))
         assert n_in == n_out, f'p{i}: {n_out} frames != {n_in}'
         open(out + '.done', 'w').write(f'{a}-{b}')
     listing.append(os.path.abspath(out))
