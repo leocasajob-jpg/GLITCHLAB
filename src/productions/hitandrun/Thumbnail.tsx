@@ -25,3 +25,17 @@ export const HitAndRunThumbnail: React.FC = () => (
 		<Img src={staticFile('hitandrun/stills/gl-symbol.png')} style={{position: 'absolute', right: 34, top: 30, width: 170, height: 170}} />
 	</AbsoluteFill>
 );
+
+/** Variant on the user's AI-generated still life (desk, stamped contract, toy car): headline + symbol only. */
+export const HitAndRunThumbnailAI: React.FC = () => (
+	<AbsoluteFill style={{background: C.void}}>
+		<Img src={staticFile('hitandrun/stills/thumb-ai-bg.jpg')} style={{position: 'absolute', inset: 0, width: 1920, height: 1080, objectFit: 'cover'}} />
+		<AbsoluteFill style={{background: 'radial-gradient(ellipse 60% 55% at 12% 22%, rgba(6,6,8,0.85) 0%, rgba(6,6,8,0.5) 55%, rgba(6,6,8,0) 100%)'}} />
+		<div style={{position: 'absolute', left: 80, top: 90}}>
+			<div style={{fontFamily: theme.font.mono, fontWeight: 700, fontSize: 34, color: C.cyan, letterSpacing: 3}}>THE SIMPSONS: HIT &amp; RUN</div>
+			<div style={{fontFamily: theme.font.sans, fontWeight: 700, fontSize: 110, color: C.ink, lineHeight: 0.95, marginTop: 26, letterSpacing: -3, textShadow: '0 8px 30px rgba(0,0,0,0.7)'}}>3 SEQUELS</div>
+			<div style={{fontFamily: theme.font.sans, fontWeight: 700, fontSize: 160, color: C.yellow, lineHeight: 0.95, letterSpacing: -5, textShadow: '0 10px 40px rgba(0,0,0,0.7)'}}>FOR $0.</div>
+		</div>
+		<Img src={staticFile('hitandrun/stills/gl-symbol.png')} style={{position: 'absolute', right: 40, top: 34, width: 150, height: 150}} />
+	</AbsoluteFill>
+);
