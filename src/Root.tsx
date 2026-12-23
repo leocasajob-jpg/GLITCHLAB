@@ -4,6 +4,7 @@ import {GlitchlabIntro, GlitchlabIntroDraft, GlitchlabOutro, INTRO_DRAFT_FRAMES,
 import {LONGFORM_DEMO_BODY, LONGFORM_DEMO_HOOK, LongFormDemo} from './lab/LongFormDemo';
 import {BODY_FRAMES as HR_BODY, HitAndRunDoc, HOOK_FRAMES as HR_HOOK} from './productions/hitandrun/HitAndRunDoc';
 import {HitAndRunThumbnail, HitAndRunThumbnailAI} from './productions/hitandrun/Thumbnail';
+import {HitAndRunShort, shortFrames} from './productions/hitandrun/shorts/HitAndRunShorts';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -21,6 +22,9 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="HitAndRunDoc" component={HitAndRunDoc} durationInFrames={longFormDuration(HR_HOOK, HR_BODY)} {...LONGFORM_VIDEO} />
 			<Still id="HitAndRunThumbnail" component={HitAndRunThumbnail} width={1920} height={1080} />
 			<Still id="HitAndRunThumbnailAI" component={HitAndRunThumbnailAI} width={1920} height={1080} />
+			<Composition id="HitAndRunShort1" component={HitAndRunShort} defaultProps={{id: 's1' as const}} durationInFrames={shortFrames('s1')} fps={60} width={1080} height={1920} />
+			<Composition id="HitAndRunShort2" component={HitAndRunShort} defaultProps={{id: 's2' as const}} durationInFrames={shortFrames('s2')} fps={60} width={1080} height={1920} />
+			<Composition id="HitAndRunShort3" component={HitAndRunShort} defaultProps={{id: 's3' as const}} durationInFrames={shortFrames('s3')} fps={60} width={1080} height={1920} />
 		</Folder>
 		<Folder name="Lab">
 			<Composition id="LabEffects" component={LabEffects} durationInFrames={120} {...HD} />

@@ -34,7 +34,7 @@ const GAME: Record<string, string> = {
 	rr: 'The Simpsons: Road Rage (Xbox, 2001)',
 	g3: 'Grand Theft Auto III (PS2, 2001)',
 };
-const findClip = (x: string, at: number): {clip: GameClip; from: number} => {
+export const findClip = (x: string, at: number): {clip: GameClip; from: number} => {
 	const cands = CLIPS.filter((c) => c.id.startsWith(x + '-') && /^\d{5}$/.test(c.id.slice(x.length + 1)));
 	for (const c of cands) {
 		const start = Number(c.id.slice(x.length + 1)) / 10;
@@ -42,7 +42,7 @@ const findClip = (x: string, at: number): {clip: GameClip; from: number} => {
 	}
 	throw new Error(`no clip covers ${x} @ ${at}s: run scripts/hitandrun/clipplan.py + extract.py`);
 };
-const creditOf = (x: string, clip: GameClip) =>
+export const creditOf = (x: string, clip: GameClip) =>
 	x === 'hr-trailer-announce' ? 'The Simpsons: Hit & Run (2027 remaster) · official announce trailer · Activision / Beenox' : `${GAME[x.slice(0, 2)]} · ${clip.credit}`;
 
 /** Narration spans in body frames, for ducking game sound under the voice. */

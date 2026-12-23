@@ -1,0 +1,69 @@
+{
+ "beats": [
+  {
+   "id": "s1a",
+   "mood": "excited",
+   "vo": "Three sequels. All the Simpsons rights. The voice cast. For zero dollars."
+  },
+  {
+   "id": "s1b",
+   "mood": "neutral",
+   "vo": "According to Joe McGinn, lead designer of The Simpsons: Hit & Run, that was the offer Gracie Films, the company that produces The Simpsons, made to the game's publisher."
+  },
+  {
+   "id": "s1c",
+   "mood": "quote",
+   "vo": "And then, in his words: some crazy person at the publisher, we never found out who, said no."
+  },
+  {
+   "id": "s1d",
+   "mood": "neutral",
+   "vo": "The publisher never explained the decision. And the sequel was never made."
+  },
+  {
+   "id": "s1e",
+   "mood": "cta",
+   "vo": "Now, twenty-three years later, Hit & Run is coming back as a remaster. Would you have said yes?"
+  },
+  {
+   "id": "s2a",
+   "mood": "excited",
+   "vo": "The Simpsons: Hit & Run is officially coming back."
+  },
+  {
+   "id": "s2b",
+   "mood": "neutral",
+   "vo": "Activision revealed it at The Game Awards on December 10th, 2026. It's being made by Beenox, the studio behind Crash Team Racing Nitro-Fueled."
+  },
+  {
+   "id": "s2c",
+   "mood": "neutral",
+   "vo": "But this is not the sequel fans have wanted for twenty years. It's the 2003 game, fully remastered and modernized, according to Activision. Steam calls it completely rebuilt, reimagined from the ground up."
+  },
+  {
+   "id": "s2d",
+   "mood": "cta",
+   "vo": "It arrives in summer 2027 on PlayStation 5, Xbox Series X and S, Nintendo Switch 2 and Steam. Remaster first. Sequel next?"
+  },
+  {
+   "id": "s3a",
+   "mood": "excited",
+   "vo": "Before Hit & Run, there was a Simpsons game that Sega took to court."
+  },
+  {
+   "id": "s3b",
+   "mood": "neutral",
+   "vo": "In 2001, Radical Entertainment released The Simpsons: Road Rage. You picked up passengers and raced them across Springfield against the clock."
+  },
+  {
+   "id": "s3c",
+   "mood": "neutral",
+   "vo": "Sound familiar? Sega thought so too. It sued Radical, Electronic Arts and Fox Interactive, saying Road Rage infringed its Crazy Taxi patent. The case was settled privately."
+  },
+  {
+   "id": "s3d",
+   "mood": "nostalgic",
+   "vo": "Two years later, Radical stopped racing the clock and built a whole town instead. That game was Hit & Run."
+  }
+ ]
+}
