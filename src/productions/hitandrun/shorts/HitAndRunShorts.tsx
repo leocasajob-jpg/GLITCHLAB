@@ -15,10 +15,10 @@ import GEN from './shorts.gen.json';
 
 type ShortId = 's1' | 's2' | 's3';
 type Shot = {x: string; at: number; chip?: string} | {g: string};
-type Spec = {kicker: string; title: [string, string]; music: number; shots: Record<string, Shot[]>};
+type Spec = {kicker: string; title: [string, string]; music: number; duck?: [number, number]; shots: Record<string, Shot[]>};
 
 const F = {d: theme.font.display, s: theme.font.sans, m: theme.font.mono};
-const BOX = {top: 430, h: 810};
+const BOX = {top: 400, h: 900};
 
 /** Per line: the shots that cover it, cut at equal lengths (x = library excerpt, at = seconds into it). */
 const SPECS: Record<ShortId, Spec> = {
@@ -30,7 +30,7 @@ const SPECS: Record<ShortId, Spec> = {
 			s1a: [{x: 'hr-g', at: 22}, {x: 'hr-b', at: 26}, {x: 'hr-j', at: 30}, {x: 'hr-k', at: 62}],
 			s1b: [{x: 'hr-a', at: 62, chip: "JOE McGINN'S ACCOUNT"}, {g: 'offer'}],
 			s1c: [{g: 'declined'}],
-			s1d: [{x: 'hr-p', at: 20}, {x: 'hr-s', at: 20}],
+			s1d: [{g: 'declinedHold'}, {x: 'hr-p', at: 20}, {x: 'hr-s', at: 20}],
 			s1e: [{x: 'hr-trailer-announce', at: 8, chip: 'REMASTER · 2027'}, {x: 'hr-trailer-announce', at: 22.4}],
 		},
 	},
@@ -38,6 +38,7 @@ const SPECS: Record<ShortId, Spec> = {
 		kicker: 'OFFICIAL · DEC 10, 2026',
 		title: ['HIT & RUN', 'IS BACK.'],
 		music: 362,
+		duck: [392.9, 394.9],
 		shots: {
 			s2a: [{x: 'hr-trailer-announce', at: 1}, {x: 'hr-trailer-announce', at: 4}],
 			s2b: [{x: 'hr-trailer-announce', at: 10, chip: 'THE GAME AWARDS 2026'}, {x: 'hr-trailer-announce', at: 15, chip: 'DEVELOPER: BEENOX'}],
@@ -92,7 +93,9 @@ const Footage: React.FC<{x: string; at: number; chip?: string}> = ({x, at, chip}
 	return (
 		<>
 			<div style={{position: 'absolute', left: 0, width: 1080, top: BOX.top, height: BOX.h, overflow: 'hidden', borderTop: `5px solid ${C.yellow}`, borderBottom: `5px solid ${C.yellow}`}}>
-				<GameplayClip clip={clip} from={from} fit="cover" zoomTo={1.08} credit={false} volume={x === 'hr-trailer-announce' ? 0.1 : 0.07} />
+				<AbsoluteFill style={{transform: `scale(${x === 'hr-trailer-announce' ? 1.3 : x === 'rr' ? 1.16 : 1})`}}>
+					<GameplayClip clip={clip} from={from} fit="cover" zoomTo={1.08} credit={false} volume={x === 'hr-trailer-announce' ? 0.1 : 0.07} />
+				</AbsoluteFill>
 				{chip ? <div style={{position: 'absolute', left: 28, top: 28}}><Chip text={chip} size={30} delay={4} /></div> : null}
 			</div>
 			<GameplayCredit text={creditOf(x, clip)} size={22} style={{left: 28, right: 28, bottom: undefined, top: BOX.top + BOX.h + 14, textAlign: 'left'}} />
@@ -101,11 +104,11 @@ const Footage: React.FC<{x: string; at: number; chip?: string}> = ({x, at, chip}
 };
 
 /** A deal memo laid out for 9:16. */
-const Memo: React.FC<{title: string; from: string; to: string; lines: [string, string, number, boolean?][]; stamp?: string; stampAt?: number; source: string}> = ({
-	title, from, to, lines, stamp, stampAt, source,
+const Memo: React.FC<{title: string; from: string; to: string; lines: [string, string, number, boolean?][]; stamp?: string; stampAt?: number; source: string; still?: boolean}> = ({
+	title, from, to, lines, stamp, stampAt, source, still,
 }) => {
 	const f = useCurrentFrame();
-	const enter = ip(f, [0, 16], [0, 1]);
+	const enter = still ? 1 : ip(f, [0, 16], [0, 1]);
 	return (
 		<>
 			<div style={{position: 'absolute', left: 70, right: 70, top: BOX.top - 10, background: C.paper, borderRadius: 10, padding: '30px 40px 36px', boxShadow: '0 30px 80px rgba(0,0,0,0.55)',
@@ -139,7 +142,7 @@ const SourceLine: React.FC<{text: string}> = ({text}) => {
 	);
 };
 
-const Graphic: React.FC<{g: string}> = ({g}) => {
+const Graphic: React.FC<{g: string; stampAt?: number}> = ({g, stampAt = 150}) => {
 	const f = useCurrentFrame();
 	switch (g) {
 		case 'offer':
@@ -152,7 +155,13 @@ const Graphic: React.FC<{g: string}> = ({g}) => {
 			return (
 				<Memo title="THREE SEQUELS" from="Gracie Films" to="the publisher (Vivendi Universal Games)"
 					lines={[['SEQUELS', '3', 0, true], ['RIGHTS', 'All Simpsons rights', 0], ['CAST', 'Voice actors included', 0], ['LICENCE FEE', '$0', 0, true]]}
-					stamp="DECLINED" stampAt={150} source="Joe McGinn's account (Nov 2024). The publisher never gave its reasons." />
+					stamp="DECLINED" stampAt={stampAt} source="Joe McGinn's account (Nov 2024). The publisher never gave its reasons." />
+			);
+		case 'declinedHold':
+			return (
+				<Memo still title="THREE SEQUELS" from="Gracie Films" to="the publisher (Vivendi Universal Games)"
+					lines={[['SEQUELS', '3', -99, true], ['RIGHTS', 'All Simpsons rights', -99], ['CAST', 'Voice actors included', -99], ['LICENCE FEE', '$0', -99, true]]}
+					stamp="DECLINED" stampAt={-30} source="Joe McGinn's account (Nov 2024). The publisher never gave its reasons." />
 			);
 		case 'lawsuit':
 			return (
@@ -188,7 +197,9 @@ const Graphic: React.FC<{g: string}> = ({g}) => {
 						const cc = c as typeof a;
 						return (
 							<div key={label as string} style={{position: 'absolute', left: 0, width: 1080, top: BOX.top + (top as number), height: half, overflow: 'hidden', borderTop: `5px solid ${C.yellow}`}}>
-								<GameplayClip clip={cc.clip} from={cc.from} fit="cover" credit={false} volume={0} />
+								<AbsoluteFill style={{transform: `scale(${label === '2003 · PS2' ? 1 : 1.3})`}}>
+									<GameplayClip clip={cc.clip} from={cc.from} fit="cover" credit={false} volume={0} />
+								</AbsoluteFill>
 								<div style={{position: 'absolute', left: 24, top: 22}}><Chip text={label as string} size={28} /></div>
 							</div>
 						);
@@ -243,6 +254,9 @@ export const HitAndRunShort: React.FC<{id: ShortId}> = ({id}) => {
 	const spec = SPECS[id];
 	const {lines, captions} = data(id);
 	const fr = (s: number) => Math.round(s * fps);
+	// the DECLINED stamp lands on the narrator's 'no.'
+	const no = captions.find((c) => c.text.trim() === 'no.');
+	const stampFrame = (seqFrom: number) => (no ? fr(no.startMs / 1000) - seqFrom : 150);
 	const endAt = fr(lines[lines.length - 1].start + lines[lines.length - 1].dur) + 12;
 	return (
 		<AbsoluteFill style={{background: C.void}}>
@@ -257,7 +271,7 @@ export const HitAndRunShort: React.FC<{id: ShortId}> = ({id}) => {
 					const d = k === shots.length - 1 ? to - a : each;
 					return (
 						<Sequence key={`${l.id}-${k}`} from={a} durationInFrames={d} name={`${l.id} ${'g' in s ? s.g : s.x + '@' + s.at}`}>
-							{'g' in s ? <Graphic g={s.g} /> : <Footage x={s.x} at={s.at} chip={s.chip} />}
+							{'g' in s ? <Graphic g={s.g} stampAt={stampFrame(a)} /> : <Footage x={s.x} at={s.at} chip={s.chip} />}
 						</Sequence>
 					);
 				});
@@ -276,7 +290,11 @@ export const HitAndRunShort: React.FC<{id: ShortId}> = ({id}) => {
 				</Sequence>
 			))}
 			<Audio src={staticFile('hitandrun/audio/score.wav')} trimBefore={fr(spec.music)} name="Score"
-				volume={(f) => 0.9 * ip(f, [0, 10], [0, 1]) * ip(f, [durationInFrames - 50, durationInFrames - 2], [1, 0])} />
+				volume={(f) => {
+					const t = spec.music + f / fps;
+					const duck = spec.duck && t > spec.duck[0] - 0.3 && t < spec.duck[1] + 0.3 ? 0.22 : 1;
+					return 0.9 * duck * ip(f, [0, 10], [0, 1]) * ip(f, [durationInFrames - 50, durationInFrames - 2], [1, 0]);
+				}} />
 		</AbsoluteFill>
 	);
 };

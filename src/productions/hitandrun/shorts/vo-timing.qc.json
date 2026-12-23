@@ -1,0 +1,211 @@
+{
+ "s1a": {
+  "chunks": [
+   {
+    "heard": "three sequels. All The Simpsons writes,",
+    "text": "Three sequels. All the Simpsons rights.",
+    "tries": 1,
+    "wer": 0.167
+   },
+   {
+    "heard": "the voice cast for $0.",
+    "text": "The voice cast. For zero dollars.",
+    "tries": 1,
+    "wer": 0.167
+   }
+  ],
+  "mood": "excited"
+ },
+ "s1b": {
+  "chunks": [
+   {
+    "heard": "According to Joe McGinn, lead designer of The Simpsons, Hit and Run, that was the offer  Gracie Films, the company that produces The Simpsons, made to the game's publisher.",
+    "text": "According to Joe McGinn, lead designer of The Simpsons: Hit and Run, that was the offer Gracie Films, the company that produces The Simpsons, made to the game's publisher.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s1c": {
+  "chunks": [
+   {
+    "heard": "And then, in his words, some crazy person at the publisher, we never found out who, said no.",
+    "text": "And then, in his words: some crazy person at the publisher, we never found out who, said no.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "quote"
+ },
+ "s1d": {
+  "chunks": [
+   {
+    "heard": "The publisher never explained the decision.",
+    "text": "The publisher never explained the decision.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and the sequel was never made.",
+    "text": "And the sequel was never made.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s1e": {
+  "chunks": [
+   {
+    "heard": "Now, 23 years later, hit and run is coming back as a remaster.",
+    "text": "Now, twenty-three years later, Hit and Run is coming back as a remaster.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Would you have said yes?",
+    "text": "Would you have said yes?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ },
+ "s2a": {
+  "chunks": [
+   {
+    "heard": "The Simpsons hit and run is officially coming back.",
+    "text": "The Simpsons: Hit and Run is officially coming back.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s2b": {
+  "chunks": [
+   {
+    "heard": "Activision revealed it at the Game Awards on December 10, 2026.",
+    "text": "Activision revealed it at The Game Awards on December tenth, twenty twenty-six.",
+    "tries": 1,
+    "wer": 0.077
+   },
+   {
+    "heard": "It's being made by BNOX, the studio behind Crash Team Racing Nitro Fueled.",
+    "text": "It's being made by Bee-nox, the studio behind Crash Team Racing Nitro-Fueled.",
+    "tries": 1,
+    "wer": 0.143
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s2c": {
+  "chunks": [
+   {
+    "heard": "But this is not the sequel fans have wanted for 20 years.",
+    "text": "But this is not the sequel fans have wanted for twenty years.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's the 2003 game, fully remastered and modernized, according to Activision.",
+    "text": "It's the two thousand three game, fully remastered and modernized, according to Activision.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Steam calls it completely rebuilt, reimagined from the ground up.",
+    "text": "Steam calls it completely rebuilt, reimagined from the ground up.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s2d": {
+  "chunks": [
+   {
+    "heard": "It arrives in summer 2027 on PlayStation 5, Xbox Series X and S, Nintendo Switch 2 and  Steam.",
+    "text": "It arrives in summer twenty twenty-seven on PlayStation Five, Xbox Series X and S, Nintendo Switch Two and Steam.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "remaster first, sequel next",
+    "text": "Remaster first. Sequel next?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ },
+ "s3a": {
+  "chunks": [
+   {
+    "heard": "Before hit and run, there was a Simpsons game that Sega took to court.",
+    "text": "Before Hit and Run, there was a Simpsons game that Sega took to court.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "s3b": {
+  "chunks": [
+   {
+    "heard": "In 2001, Radical Entertainment released The Simpsons Road Rage.",
+    "text": "In two thousand one, Radical Entertainment released The Simpsons: Road Rage.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You picked up passengers and raced them across Springfield against the clock.",
+    "text": "You picked up passengers and raced them across Springfield against the clock.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s3c": {
+  "chunks": [
+   {
+    "heard": "Sound familiar? Sega thought so too.",
+    "text": "Sound familiar? Sega thought so too.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It sued Radical, Electronic Arts, and Fox Interactive, saying Road Rage infringed its  crazy taxi-penned.",
+    "text": "It sued Radical, Electronic Arts and Fox Interactive, saying Road Rage infringed its Crazy Taxi patent.",
+    "tries": 1,
+    "wer": 0.062
+   },
+   {
+    "heard": "The case was settled privately.",
+    "text": "The case was settled privately.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "s3d": {
+  "chunks": [
+   {
+    "heard": "Two years later, Radical stopped racing the clock and built a whole town instead.",
+    "text": "Two years later, Radical stopped racing the clock and built a whole town instead.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That game was hit and run.",
+    "text": "That game was Hit and Run.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ }
+}

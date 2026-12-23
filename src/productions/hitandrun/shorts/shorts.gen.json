@@ -1,0 +1,1894 @@
+{
+ "s1": {
+  "lines": [
+   {
+    "id": "s1a",
+    "start": 0.35,
+    "dur": 5.124
+   },
+   {
+    "id": "s1b",
+    "start": 5.754,
+    "dur": 9.436
+   },
+   {
+    "id": "s1c",
+    "start": 15.47,
+    "dur": 6.085
+   },
+   {
+    "id": "s1d",
+    "start": 21.835,
+    "dur": 5.058
+   },
+   {
+    "id": "s1e",
+    "start": 27.173,
+    "dur": 6.204
+   }
+  ],
+  "captions": [
+   {
+    "text": "Three",
+    "startMs": 350,
+    "endMs": 590,
+    "timestampMs": 470,
+    "confidence": null
+   },
+   {
+    "text": " sequels.",
+    "startMs": 590,
+    "endMs": 1050,
+    "timestampMs": 820,
+    "confidence": null
+   },
+   {
+    "text": " All",
+    "startMs": 1570,
+    "endMs": 1730,
+    "timestampMs": 1650,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 1730,
+    "endMs": 1870,
+    "timestampMs": 1800,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons",
+    "startMs": 1870,
+    "endMs": 2190,
+    "timestampMs": 2030,
+    "confidence": null
+   },
+   {
+    "text": " rights.",
+    "startMs": 2190,
+    "endMs": 2570,
+    "timestampMs": 2380,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 3210,
+    "endMs": 3370,
+    "timestampMs": 3290,
+    "confidence": null
+   },
+   {
+    "text": " voice",
+    "startMs": 3370,
+    "endMs": 3610,
+    "timestampMs": 3490,
+    "confidence": null
+   },
+   {
+    "text": " cast.",
+    "startMs": 3610,
+    "endMs": 4010,
+    "timestampMs": 3810,
+    "confidence": null
+   },
+   {
+    "text": " For",
+    "startMs": 4010,
+    "endMs": 4450,
+    "timestampMs": 4230,
+    "confidence": null
+   },
+   {
+    "text": " zero",
+    "startMs": 4450,
+    "endMs": 4790,
+    "timestampMs": 4620,
+    "confidence": null
+   },
+   {
+    "text": " dollars.",
+    "startMs": 4790,
+    "endMs": 5230,
+    "timestampMs": 5010,
+    "confidence": null
+   },
+   {
+    "text": " According",
+    "startMs": 5754,
+    "endMs": 6114,
+    "timestampMs": 5934,
+    "confidence": null
+   },
+   {
+    "text": " to",
+    "startMs": 6114,
+    "endMs": 6334,
+    "timestampMs": 6224,
+    "confidence": null
+   },
+   {
+    "text": " Joe",
+    "startMs": 6334,
+    "endMs": 6534,
+    "timestampMs": 6434,
+    "confidence": null
+   },
+   {
+    "text": " McGinn,",
+    "startMs": 6534,
+    "endMs": 6974,
+    "timestampMs": 6754,
+    "confidence": null
+   },
+   {
+    "text": " lead",
+    "startMs": 7394,
+    "endMs": 7514,
+    "timestampMs": 7454,
+    "confidence": null
+   },
+   {
+    "text": " designer",
+    "startMs": 7514,
+    "endMs": 7934,
+    "timestampMs": 7724,
+    "confidence": null
+   },
+   {
+    "text": " of",
+    "startMs": 7934,
+    "endMs": 8154,
+    "timestampMs": 8044,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 8154,
+    "endMs": 8254,
+    "timestampMs": 8204,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons:",
+    "startMs": 8254,
+    "endMs": 8654,
+    "timestampMs": 8454,
+    "confidence": null
+   },
+   {
+    "text": " Hit",
+    "startMs": 8974,
+    "endMs": 9094,
+    "timestampMs": 9034,
+    "confidence": null
+   },
+   {
+    "text": " &",
+    "startMs": 9094,
+    "endMs": 9214,
+    "timestampMs": 9154,
+    "confidence": null
+   },
+   {
+    "text": " Run,",
+    "startMs": 9214,
+    "endMs": 9454,
+    "timestampMs": 9334,
+    "confidence": null
+   },
+   {
+    "text": " that",
+    "startMs": 9934,
+    "endMs": 10094,
+    "timestampMs": 10014,
+    "confidence": null
+   },
+   {
+    "text": " was",
+    "startMs": 10094,
+    "endMs": 10274,
+    "timestampMs": 10184,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 10274,
+    "endMs": 10454,
+    "timestampMs": 10364,
+    "confidence": null
+   },
+   {
+    "text": " offer",
+    "startMs": 10454,
+    "endMs": 10794,
+    "timestampMs": 10624,
+    "confidence": null
+   },
+   {
+    "text": " Gracie",
+    "startMs": 10794,
+    "endMs": 11254,
+    "timestampMs": 11024,
+    "confidence": null
+   },
+   {
+    "text": " Films,",
+    "startMs": 11254,
+    "endMs": 11514,
+    "timestampMs": 11384,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 11774,
+    "endMs": 11874,
+    "timestampMs": 11824,
+    "confidence": null
+   },
+   {
+    "text": " company",
+    "startMs": 11874,
+    "endMs": 12094,
+    "timestampMs": 11984,
+    "confidence": null
+   },
+   {
+    "text": " that",
+    "startMs": 12094,
+    "endMs": 12354,
+    "timestampMs": 12224,
+    "confidence": null
+   },
+   {
+    "text": " produces",
+    "startMs": 12354,
+    "endMs": 12714,
+    "timestampMs": 12534,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 12714,
+    "endMs": 12994,
+    "timestampMs": 12854,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons,",
+    "startMs": 12994,
+    "endMs": 13334,
+    "timestampMs": 13164,
+    "confidence": null
+   },
+   {
+    "text": " made",
+    "startMs": 13694,
+    "endMs": 13954,
+    "timestampMs": 13824,
+    "confidence": null
+   },
+   {
+    "text": " to",
+    "startMs": 13954,
+    "endMs": 14154,
+    "timestampMs": 14054,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 14154,
+    "endMs": 14274,
+    "timestampMs": 14214,
+    "confidence": null
+   },
+   {
+    "text": " game's",
+    "startMs": 14274,
+    "endMs": 14654,
+    "timestampMs": 14464,
+    "confidence": null
+   },
+   {
+    "text": " publisher.",
+    "startMs": 14654,
+    "endMs": 14894,
+    "timestampMs": 14774,
+    "confidence": null
+   },
+   {
+    "text": " And",
+    "startMs": 15470,
+    "endMs": 15670,
+    "timestampMs": 15570,
+    "confidence": null
+   },
+   {
+    "text": " then,",
+    "startMs": 15670,
+    "endMs": 15930,
+    "timestampMs": 15800,
+    "confidence": null
+   },
+   {
+    "text": " in",
+    "startMs": 16150,
+    "endMs": 16310,
+    "timestampMs": 16230,
+    "confidence": null
+   },
+   {
+    "text": " his",
+    "startMs": 16310,
+    "endMs": 16530,
+    "timestampMs": 16420,
+    "confidence": null
+   },
+   {
+    "text": " words:",
+    "startMs": 16530,
+    "endMs": 16990,
+    "timestampMs": 16760,
+    "confidence": null
+   },
+   {
+    "text": " some",
+    "startMs": 17350,
+    "endMs": 17490,
+    "timestampMs": 17420,
+    "confidence": null
+   },
+   {
+    "text": " crazy",
+    "startMs": 17490,
+    "endMs": 17850,
+    "timestampMs": 17670,
+    "confidence": null
+   },
+   {
+    "text": " person",
+    "startMs": 17850,
+    "endMs": 18230,
+    "timestampMs": 18040,
+    "confidence": null
+   },
+   {
+    "text": " at",
+    "startMs": 18230,
+    "endMs": 18490,
+    "timestampMs": 18360,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 18490,
+    "endMs": 18630,
+    "timestampMs": 18560,
+    "confidence": null
+   },
+   {
+    "text": " publisher,",
+    "startMs": 18630,
+    "endMs": 19070,
+    "timestampMs": 18850,
+    "confidence": null
+   },
+   {
+    "text": " we",
+    "startMs": 19370,
+    "endMs": 19530,
+    "timestampMs": 19450,
+    "confidence": null
+   },
+   {
+    "text": " never",
+    "startMs": 19530,
+    "endMs": 19750,
+    "timestampMs": 19640,
+    "confidence": null
+   },
+   {
+    "text": " found",
+    "startMs": 19750,
+    "endMs": 20050,
+    "timestampMs": 19900,
+    "confidence": null
+   },
+   {
+    "text": " out",
+    "startMs": 20050,
+    "endMs": 20250,
+    "timestampMs": 20150,
+    "confidence": null
+   },
+   {
+    "text": " who,",
+    "startMs": 20250,
+    "endMs": 20550,
+    "timestampMs": 20400,
+    "confidence": null
+   },
+   {
+    "text": " said",
+    "startMs": 20850,
+    "endMs": 21110,
+    "timestampMs": 20980,
+    "confidence": null
+   },
+   {
+    "text": " no.",
+    "startMs": 21110,
+    "endMs": 21390,
+    "timestampMs": 21250,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 21835,
+    "endMs": 21995,
+    "timestampMs": 21915,
+    "confidence": null
+   },
+   {
+    "text": " publisher",
+    "startMs": 21995,
+    "endMs": 22315,
+    "timestampMs": 22155,
+    "confidence": null
+   },
+   {
+    "text": " never",
+    "startMs": 22315,
+    "endMs": 22675,
+    "timestampMs": 22495,
+    "confidence": null
+   },
+   {
+    "text": " explained",
+    "startMs": 22675,
+    "endMs": 23235,
+    "timestampMs": 22955,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 23235,
+    "endMs": 23435,
+    "timestampMs": 23335,
+    "confidence": null
+   },
+   {
+    "text": " decision.",
+    "startMs": 23435,
+    "endMs": 23835,
+    "timestampMs": 23635,
+    "confidence": null
+   },
+   {
+    "text": " And",
+    "startMs": 24275,
+    "endMs": 24835,
+    "timestampMs": 24555,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 24835,
+    "endMs": 25115,
+    "timestampMs": 24975,
+    "confidence": null
+   },
+   {
+    "text": " sequel",
+    "startMs": 25115,
+    "endMs": 25495,
+    "timestampMs": 25305,
+    "confidence": null
+   },
+   {
+    "text": " was",
+    "startMs": 25495,
+    "endMs": 25895,
+    "timestampMs": 25695,
+    "confidence": null
+   },
+   {
+    "text": " never",
+    "startMs": 25895,
+    "endMs": 26335,
+    "timestampMs": 26115,
+    "confidence": null
+   },
+   {
+    "text": " made.",
+    "startMs": 26335,
+    "endMs": 26675,
+    "timestampMs": 26505,
+    "confidence": null
+   },
+   {
+    "text": " Now,",
+    "startMs": 27173,
+    "endMs": 27493,
+    "timestampMs": 27333,
+    "confidence": null
+   },
+   {
+    "text": " twenty-three",
+    "startMs": 27733,
+    "endMs": 28273,
+    "timestampMs": 28003,
+    "confidence": null
+   },
+   {
+    "text": " years",
+    "startMs": 28273,
+    "endMs": 28533,
+    "timestampMs": 28403,
+    "confidence": null
+   },
+   {
+    "text": " later,",
+    "startMs": 28533,
+    "endMs": 28993,
+    "timestampMs": 28763,
+    "confidence": null
+   },
+   {
+    "text": " Hit",
+    "startMs": 29273,
+    "endMs": 29453,
+    "timestampMs": 29363,
+    "confidence": null
+   },
+   {
+    "text": " &",
+    "startMs": 29453,
+    "endMs": 29673,
+    "timestampMs": 29563,
+    "confidence": null
+   },
+   {
+    "text": " Run",
+    "startMs": 29673,
+    "endMs": 29953,
+    "timestampMs": 29813,
+    "confidence": null
+   },
+   {
+    "text": " is",
+    "startMs": 29953,
+    "endMs": 30113,
+    "timestampMs": 30033,
+    "confidence": null
+   },
+   {
+    "text": " coming",
+    "startMs": 30113,
+    "endMs": 30333,
+    "timestampMs": 30223,
+    "confidence": null
+   },
+   {
+    "text": " back",
+    "startMs": 30333,
+    "endMs": 30713,
+    "timestampMs": 30523,
+    "confidence": null
+   },
+   {
+    "text": " as",
+    "startMs": 30713,
+    "endMs": 30913,
+    "timestampMs": 30813,
+    "confidence": null
+   },
+   {
+    "text": " a",
+    "startMs": 30913,
+    "endMs": 31033,
+    "timestampMs": 30973,
+    "confidence": null
+   },
+   {
+    "text": " remaster.",
+    "startMs": 31033,
+    "endMs": 31673,
+    "timestampMs": 31353,
+    "confidence": null
+   },
+   {
+    "text": " Would",
+    "startMs": 32173,
+    "endMs": 32353,
+    "timestampMs": 32263,
+    "confidence": null
+   },
+   {
+    "text": " you",
+    "startMs": 32353,
+    "endMs": 32533,
+    "timestampMs": 32443,
+    "confidence": null
+   },
+   {
+    "text": " have",
+    "startMs": 32533,
+    "endMs": 32633,
+    "timestampMs": 32583,
+    "confidence": null
+   },
+   {
+    "text": " said",
+    "startMs": 32633,
+    "endMs": 32833,
+    "timestampMs": 32733,
+    "confidence": null
+   },
+   {
+    "text": " yes?",
+    "startMs": 32833,
+    "endMs": 33073,
+    "timestampMs": 32953,
+    "confidence": null
+   }
+  ],
+  "total": 35.977
+ },
+ "s2": {
+  "lines": [
+   {
+    "id": "s2a",
+    "start": 0.35,
+    "dur": 3.325
+   },
+   {
+    "id": "s2b",
+    "start": 3.955,
+    "dur": 10.203
+   },
+   {
+    "id": "s2c",
+    "start": 14.438,
+    "dur": 13.066
+   },
+   {
+    "id": "s2d",
+    "start": 27.784,
+    "dur": 10.741
+   }
+  ],
+  "captions": [
+   {
+    "text": "The",
+    "startMs": 350,
+    "endMs": 510,
+    "timestampMs": 430,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons:",
+    "startMs": 510,
+    "endMs": 970,
+    "timestampMs": 740,
+    "confidence": null
+   },
+   {
+    "text": " Hit",
+    "startMs": 970,
+    "endMs": 1470,
+    "timestampMs": 1220,
+    "confidence": null
+   },
+   {
+    "text": " &",
+    "startMs": 1470,
+    "endMs": 1610,
+    "timestampMs": 1540,
+    "confidence": null
+   },
+   {
+    "text": " Run",
+    "startMs": 1610,
+    "endMs": 1890,
+    "timestampMs": 1750,
+    "confidence": null
+   },
+   {
+    "text": " is",
+    "startMs": 1890,
+    "endMs": 2150,
+    "timestampMs": 2020,
+    "confidence": null
+   },
+   {
+    "text": " officially",
+    "startMs": 2150,
+    "endMs": 2630,
+    "timestampMs": 2390,
+    "confidence": null
+   },
+   {
+    "text": " coming",
+    "startMs": 2630,
+    "endMs": 3070,
+    "timestampMs": 2850,
+    "confidence": null
+   },
+   {
+    "text": " back.",
+    "startMs": 3070,
+    "endMs": 3470,
+    "timestampMs": 3270,
+    "confidence": null
+   },
+   {
+    "text": " Activision",
+    "startMs": 3955,
+    "endMs": 4395,
+    "timestampMs": 4175,
+    "confidence": null
+   },
+   {
+    "text": " revealed",
+    "startMs": 4395,
+    "endMs": 4955,
+    "timestampMs": 4675,
+    "confidence": null
+   },
+   {
+    "text": " it",
+    "startMs": 4955,
+    "endMs": 5215,
+    "timestampMs": 5085,
+    "confidence": null
+   },
+   {
+    "text": " at",
+    "startMs": 5215,
+    "endMs": 5455,
+    "timestampMs": 5335,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 5455,
+    "endMs": 5655,
+    "timestampMs": 5555,
+    "confidence": null
+   },
+   {
+    "text": " Game",
+    "startMs": 5655,
+    "endMs": 5915,
+    "timestampMs": 5785,
+    "confidence": null
+   },
+   {
+    "text": " Awards",
+    "startMs": 5915,
+    "endMs": 6335,
+    "timestampMs": 6125,
+    "confidence": null
+   },
+   {
+    "text": " on",
+    "startMs": 6335,
+    "endMs": 6595,
+    "timestampMs": 6465,
+    "confidence": null
+   },
+   {
+    "text": " December",
+    "startMs": 6595,
+    "endMs": 6915,
+    "timestampMs": 6755,
+    "confidence": null
+   },
+   {
+    "text": " 10th,",
+    "startMs": 6915,
+    "endMs": 7675,
+    "timestampMs": 7295,
+    "confidence": null
+   },
+   {
+    "text": " 2026.",
+    "startMs": 7675,
+    "endMs": 8455,
+    "timestampMs": 8065,
+    "confidence": null
+   },
+   {
+    "text": " It's",
+    "startMs": 9315,
+    "endMs": 9455,
+    "timestampMs": 9385,
+    "confidence": null
+   },
+   {
+    "text": " being",
+    "startMs": 9455,
+    "endMs": 9655,
+    "timestampMs": 9555,
+    "confidence": null
+   },
+   {
+    "text": " made",
+    "startMs": 9655,
+    "endMs": 9995,
+    "timestampMs": 9825,
+    "confidence": null
+   },
+   {
+    "text": " by",
+    "startMs": 9995,
+    "endMs": 10255,
+    "timestampMs": 10125,
+    "confidence": null
+   },
+   {
+    "text": " Beenox,",
+    "startMs": 10255,
+    "endMs": 10995,
+    "timestampMs": 10625,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 11315,
+    "endMs": 11355,
+    "timestampMs": 11335,
+    "confidence": null
+   },
+   {
+    "text": " studio",
+    "startMs": 11355,
+    "endMs": 11715,
+    "timestampMs": 11535,
+    "confidence": null
+   },
+   {
+    "text": " behind",
+    "startMs": 11715,
+    "endMs": 12115,
+    "timestampMs": 11915,
+    "confidence": null
+   },
+   {
+    "text": " Crash",
+    "startMs": 12115,
+    "endMs": 12395,
+    "timestampMs": 12255,
+    "confidence": null
+   },
+   {
+    "text": " Team",
+    "startMs": 12395,
+    "endMs": 12695,
+    "timestampMs": 12545,
+    "confidence": null
+   },
+   {
+    "text": " Racing",
+    "startMs": 12695,
+    "endMs": 13015,
+    "timestampMs": 12855,
+    "confidence": null
+   },
+   {
+    "text": " Nitro-Fueled.",
+    "startMs": 13015,
+    "endMs": 14095,
+    "timestampMs": 13555,
+    "confidence": null
+   },
+   {
+    "text": " But",
+    "startMs": 14438,
+    "endMs": 14578,
+    "timestampMs": 14508,
+    "confidence": null
+   },
+   {
+    "text": " this",
+    "startMs": 14578,
+    "endMs": 14758,
+    "timestampMs": 14668,
+    "confidence": null
+   },
+   {
+    "text": " is",
+    "startMs": 14758,
+    "endMs": 14898,
+    "timestampMs": 14828,
+    "confidence": null
+   },
+   {
+    "text": " not",
+    "startMs": 14898,
+    "endMs": 15098,
+    "timestampMs": 14998,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 15098,
+    "endMs": 15278,
+    "timestampMs": 15188,
+    "confidence": null
+   },
+   {
+    "text": " sequel",
+    "startMs": 15278,
+    "endMs": 15538,
+    "timestampMs": 15408,
+    "confidence": null
+   },
+   {
+    "text": " fans",
+    "startMs": 15538,
+    "endMs": 15938,
+    "timestampMs": 15738,
+    "confidence": null
+   },
+   {
+    "text": " have",
+    "startMs": 15938,
+    "endMs": 16118,
+    "timestampMs": 16028,
+    "confidence": null
+   },
+   {
+    "text": " wanted",
+    "startMs": 16118,
+    "endMs": 16398,
+    "timestampMs": 16258,
+    "confidence": null
+   },
+   {
+    "text": " for",
+    "startMs": 16398,
+    "endMs": 16678,
+    "timestampMs": 16538,
+    "confidence": null
+   },
+   {
+    "text": " twenty",
+    "startMs": 16678,
+    "endMs": 16978,
+    "timestampMs": 16828,
+    "confidence": null
+   },
+   {
+    "text": " years.",
+    "startMs": 16978,
+    "endMs": 17358,
+    "timestampMs": 17168,
+    "confidence": null
+   },
+   {
+    "text": " It's",
+    "startMs": 18058,
+    "endMs": 18218,
+    "timestampMs": 18138,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 18218,
+    "endMs": 18358,
+    "timestampMs": 18288,
+    "confidence": null
+   },
+   {
+    "text": " 2003",
+    "startMs": 18358,
+    "endMs": 19078,
+    "timestampMs": 18718,
+    "confidence": null
+   },
+   {
+    "text": " game,",
+    "startMs": 19078,
+    "endMs": 19518,
+    "timestampMs": 19298,
+    "confidence": null
+   },
+   {
+    "text": " fully",
+    "startMs": 19858,
+    "endMs": 20078,
+    "timestampMs": 19968,
+    "confidence": null
+   },
+   {
+    "text": " remastered",
+    "startMs": 20078,
+    "endMs": 20758,
+    "timestampMs": 20418,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 20758,
+    "endMs": 20978,
+    "timestampMs": 20868,
+    "confidence": null
+   },
+   {
+    "text": " modernized,",
+    "startMs": 20978,
+    "endMs": 21638,
+    "timestampMs": 21308,
+    "confidence": null
+   },
+   {
+    "text": " according",
+    "startMs": 21798,
+    "endMs": 22018,
+    "timestampMs": 21908,
+    "confidence": null
+   },
+   {
+    "text": " to",
+    "startMs": 22018,
+    "endMs": 22278,
+    "timestampMs": 22148,
+    "confidence": null
+   },
+   {
+    "text": " Activision.",
+    "startMs": 22278,
+    "endMs": 22678,
+    "timestampMs": 22478,
+    "confidence": null
+   },
+   {
+    "text": " Steam",
+    "startMs": 23538,
+    "endMs": 23798,
+    "timestampMs": 23668,
+    "confidence": null
+   },
+   {
+    "text": " calls",
+    "startMs": 23798,
+    "endMs": 24118,
+    "timestampMs": 23958,
+    "confidence": null
+   },
+   {
+    "text": " it",
+    "startMs": 24118,
+    "endMs": 24338,
+    "timestampMs": 24228,
+    "confidence": null
+   },
+   {
+    "text": " completely",
+    "startMs": 24338,
+    "endMs": 24798,
+    "timestampMs": 24568,
+    "confidence": null
+   },
+   {
+    "text": " rebuilt,",
+    "startMs": 24798,
+    "endMs": 25378,
+    "timestampMs": 25088,
+    "confidence": null
+   },
+   {
+    "text": " reimagined",
+    "startMs": 25818,
+    "endMs": 26378,
+    "timestampMs": 26098,
+    "confidence": null
+   },
+   {
+    "text": " from",
+    "startMs": 26378,
+    "endMs": 26598,
+    "timestampMs": 26488,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 26598,
+    "endMs": 26758,
+    "timestampMs": 26678,
+    "confidence": null
+   },
+   {
+    "text": " ground",
+    "startMs": 26758,
+    "endMs": 27058,
+    "timestampMs": 26908,
+    "confidence": null
+   },
+   {
+    "text": " up.",
+    "startMs": 27058,
+    "endMs": 27318,
+    "timestampMs": 27188,
+    "confidence": null
+   },
+   {
+    "text": " It",
+    "startMs": 27784,
+    "endMs": 27904,
+    "timestampMs": 27844,
+    "confidence": null
+   },
+   {
+    "text": " arrives",
+    "startMs": 27904,
+    "endMs": 28204,
+    "timestampMs": 28054,
+    "confidence": null
+   },
+   {
+    "text": " in",
+    "startMs": 28204,
+    "endMs": 28464,
+    "timestampMs": 28334,
+    "confidence": null
+   },
+   {
+    "text": " summer",
+    "startMs": 28464,
+    "endMs": 28724,
+    "timestampMs": 28594,
+    "confidence": null
+   },
+   {
+    "text": " 2027",
+    "startMs": 28724,
+    "endMs": 29704,
+    "timestampMs": 29214,
+    "confidence": null
+   },
+   {
+    "text": " on",
+    "startMs": 29704,
+    "endMs": 29944,
+    "timestampMs": 29824,
+    "confidence": null
+   },
+   {
+    "text": " PlayStation",
+    "startMs": 29944,
+    "endMs": 30304,
+    "timestampMs": 30124,
+    "confidence": null
+   },
+   {
+    "text": " 5,",
+    "startMs": 30304,
+    "endMs": 30984,
+    "timestampMs": 30644,
+    "confidence": null
+   },
+   {
+    "text": " Xbox",
+    "startMs": 31364,
+    "endMs": 31724,
+    "timestampMs": 31544,
+    "confidence": null
+   },
+   {
+    "text": " Series",
+    "startMs": 31724,
+    "endMs": 32184,
+    "timestampMs": 31954,
+    "confidence": null
+   },
+   {
+    "text": " X",
+    "startMs": 32184,
+    "endMs": 32564,
+    "timestampMs": 32374,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 32564,
+    "endMs": 32744,
+    "timestampMs": 32654,
+    "confidence": null
+   },
+   {
+    "text": " S,",
+    "startMs": 32744,
+    "endMs": 33024,
+    "timestampMs": 32884,
+    "confidence": null
+   },
+   {
+    "text": " Nintendo",
+    "startMs": 33364,
+    "endMs": 33624,
+    "timestampMs": 33494,
+    "confidence": null
+   },
+   {
+    "text": " Switch",
+    "startMs": 33624,
+    "endMs": 34104,
+    "timestampMs": 33864,
+    "confidence": null
+   },
+   {
+    "text": " 2",
+    "startMs": 34684,
+    "endMs": 34784,
+    "timestampMs": 34734,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 34784,
+    "endMs": 35084,
+    "timestampMs": 34934,
+    "confidence": null
+   },
+   {
+    "text": " Steam.",
+    "startMs": 35084,
+    "endMs": 35444,
+    "timestampMs": 35264,
+    "confidence": null
+   },
+   {
+    "text": " Remaster",
+    "startMs": 36084,
+    "endMs": 36704,
+    "timestampMs": 36394,
+    "confidence": null
+   },
+   {
+    "text": " first.",
+    "startMs": 36704,
+    "endMs": 37144,
+    "timestampMs": 36924,
+    "confidence": null
+   },
+   {
+    "text": " Sequel",
+    "startMs": 37684,
+    "endMs": 37984,
+    "timestampMs": 37834,
+    "confidence": null
+   },
+   {
+    "text": " next?",
+    "startMs": 37984,
+    "endMs": 38224,
+    "timestampMs": 38104,
+    "confidence": null
+   }
+  ],
+  "total": 41.125
+ },
+ "s3": {
+  "lines": [
+   {
+    "id": "s3a",
+    "start": 0.35,
+    "dur": 3.661
+   },
+   {
+    "id": "s3b",
+    "start": 4.291,
+    "dur": 9.456
+   },
+   {
+    "id": "s3c",
+    "start": 14.027,
+    "dur": 11.522
+   },
+   {
+    "id": "s3d",
+    "start": 25.829,
+    "dur": 7.029
+   }
+  ],
+  "captions": [
+   {
+    "text": "Before",
+    "startMs": 350,
+    "endMs": 650,
+    "timestampMs": 500,
+    "confidence": null
+   },
+   {
+    "text": " Hit",
+    "startMs": 650,
+    "endMs": 870,
+    "timestampMs": 760,
+    "confidence": null
+   },
+   {
+    "text": " &",
+    "startMs": 870,
+    "endMs": 1050,
+    "timestampMs": 960,
+    "confidence": null
+   },
+   {
+    "text": " Run,",
+    "startMs": 1050,
+    "endMs": 1310,
+    "timestampMs": 1180,
+    "confidence": null
+   },
+   {
+    "text": " there",
+    "startMs": 1710,
+    "endMs": 1710,
+    "timestampMs": 1710,
+    "confidence": null
+   },
+   {
+    "text": " was",
+    "startMs": 1710,
+    "endMs": 1850,
+    "timestampMs": 1780,
+    "confidence": null
+   },
+   {
+    "text": " a",
+    "startMs": 1850,
+    "endMs": 2030,
+    "timestampMs": 1940,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons",
+    "startMs": 2030,
+    "endMs": 2310,
+    "timestampMs": 2170,
+    "confidence": null
+   },
+   {
+    "text": " game",
+    "startMs": 2310,
+    "endMs": 2650,
+    "timestampMs": 2480,
+    "confidence": null
+   },
+   {
+    "text": " that",
+    "startMs": 2650,
+    "endMs": 2850,
+    "timestampMs": 2750,
+    "confidence": null
+   },
+   {
+    "text": " Sega",
+    "startMs": 2850,
+    "endMs": 3130,
+    "timestampMs": 2990,
+    "confidence": null
+   },
+   {
+    "text": " took",
+    "startMs": 3130,
+    "endMs": 3410,
+    "timestampMs": 3270,
+    "confidence": null
+   },
+   {
+    "text": " to",
+    "startMs": 3410,
+    "endMs": 3610,
+    "timestampMs": 3510,
+    "confidence": null
+   },
+   {
+    "text": " court.",
+    "startMs": 3610,
+    "endMs": 3850,
+    "timestampMs": 3730,
+    "confidence": null
+   },
+   {
+    "text": " In",
+    "startMs": 4291,
+    "endMs": 4451,
+    "timestampMs": 4371,
+    "confidence": null
+   },
+   {
+    "text": " 2001,",
+    "startMs": 4451,
+    "endMs": 5251,
+    "timestampMs": 4851,
+    "confidence": null
+   },
+   {
+    "text": " Radical",
+    "startMs": 5731,
+    "endMs": 5931,
+    "timestampMs": 5831,
+    "confidence": null
+   },
+   {
+    "text": " Entertainment",
+    "startMs": 5931,
+    "endMs": 6531,
+    "timestampMs": 6231,
+    "confidence": null
+   },
+   {
+    "text": " released",
+    "startMs": 6531,
+    "endMs": 7031,
+    "timestampMs": 6781,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 7031,
+    "endMs": 7391,
+    "timestampMs": 7211,
+    "confidence": null
+   },
+   {
+    "text": " Simpsons:",
+    "startMs": 7391,
+    "endMs": 7891,
+    "timestampMs": 7641,
+    "confidence": null
+   },
+   {
+    "text": " Road",
+    "startMs": 7891,
+    "endMs": 8671,
+    "timestampMs": 8281,
+    "confidence": null
+   },
+   {
+    "text": " Rage.",
+    "startMs": 8671,
+    "endMs": 9151,
+    "timestampMs": 8911,
+    "confidence": null
+   },
+   {
+    "text": " You",
+    "startMs": 9891,
+    "endMs": 10031,
+    "timestampMs": 9961,
+    "confidence": null
+   },
+   {
+    "text": " picked",
+    "startMs": 10031,
+    "endMs": 10251,
+    "timestampMs": 10141,
+    "confidence": null
+   },
+   {
+    "text": " up",
+    "startMs": 10251,
+    "endMs": 10431,
+    "timestampMs": 10341,
+    "confidence": null
+   },
+   {
+    "text": " passengers",
+    "startMs": 10431,
+    "endMs": 10911,
+    "timestampMs": 10671,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 10911,
+    "endMs": 11351,
+    "timestampMs": 11131,
+    "confidence": null
+   },
+   {
+    "text": " raced",
+    "startMs": 11351,
+    "endMs": 11611,
+    "timestampMs": 11481,
+    "confidence": null
+   },
+   {
+    "text": " them",
+    "startMs": 11611,
+    "endMs": 11851,
+    "timestampMs": 11731,
+    "confidence": null
+   },
+   {
+    "text": " across",
+    "startMs": 11851,
+    "endMs": 12131,
+    "timestampMs": 11991,
+    "confidence": null
+   },
+   {
+    "text": " Springfield",
+    "startMs": 12131,
+    "endMs": 12671,
+    "timestampMs": 12401,
+    "confidence": null
+   },
+   {
+    "text": " against",
+    "startMs": 12671,
+    "endMs": 13071,
+    "timestampMs": 12871,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 13071,
+    "endMs": 13291,
+    "timestampMs": 13181,
+    "confidence": null
+   },
+   {
+    "text": " clock.",
+    "startMs": 13291,
+    "endMs": 13511,
+    "timestampMs": 13401,
+    "confidence": null
+   },
+   {
+    "text": " Sound",
+    "startMs": 14027,
+    "endMs": 14347,
+    "timestampMs": 14187,
+    "confidence": null
+   },
+   {
+    "text": " familiar?",
+    "startMs": 14347,
+    "endMs": 14747,
+    "timestampMs": 14547,
+    "confidence": null
+   },
+   {
+    "text": " Sega",
+    "startMs": 15267,
+    "endMs": 15407,
+    "timestampMs": 15337,
+    "confidence": null
+   },
+   {
+    "text": " thought",
+    "startMs": 15407,
+    "endMs": 15667,
+    "timestampMs": 15537,
+    "confidence": null
+   },
+   {
+    "text": " so",
+    "startMs": 15667,
+    "endMs": 15907,
+    "timestampMs": 15787,
+    "confidence": null
+   },
+   {
+    "text": " too.",
+    "startMs": 15907,
+    "endMs": 16367,
+    "timestampMs": 16137,
+    "confidence": null
+   },
+   {
+    "text": " It",
+    "startMs": 16827,
+    "endMs": 16927,
+    "timestampMs": 16877,
+    "confidence": null
+   },
+   {
+    "text": " sued",
+    "startMs": 16927,
+    "endMs": 17327,
+    "timestampMs": 17127,
+    "confidence": null
+   },
+   {
+    "text": " Radical,",
+    "startMs": 17327,
+    "endMs": 17827,
+    "timestampMs": 17577,
+    "confidence": null
+   },
+   {
+    "text": " Electronic",
+    "startMs": 17967,
+    "endMs": 18487,
+    "timestampMs": 18227,
+    "confidence": null
+   },
+   {
+    "text": " Arts",
+    "startMs": 18487,
+    "endMs": 18787,
+    "timestampMs": 18637,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 18947,
+    "endMs": 19047,
+    "timestampMs": 18997,
+    "confidence": null
+   },
+   {
+    "text": " Fox",
+    "startMs": 19047,
+    "endMs": 19307,
+    "timestampMs": 19177,
+    "confidence": null
+   },
+   {
+    "text": " Interactive,",
+    "startMs": 19307,
+    "endMs": 19847,
+    "timestampMs": 19577,
+    "confidence": null
+   },
+   {
+    "text": " saying",
+    "startMs": 20287,
+    "endMs": 20627,
+    "timestampMs": 20457,
+    "confidence": null
+   },
+   {
+    "text": " Road",
+    "startMs": 20627,
+    "endMs": 20907,
+    "timestampMs": 20767,
+    "confidence": null
+   },
+   {
+    "text": " Rage",
+    "startMs": 20907,
+    "endMs": 21307,
+    "timestampMs": 21107,
+    "confidence": null
+   },
+   {
+    "text": " infringed",
+    "startMs": 21307,
+    "endMs": 21947,
+    "timestampMs": 21627,
+    "confidence": null
+   },
+   {
+    "text": " its",
+    "startMs": 21947,
+    "endMs": 22067,
+    "timestampMs": 22007,
+    "confidence": null
+   },
+   {
+    "text": " Crazy",
+    "startMs": 22067,
+    "endMs": 22587,
+    "timestampMs": 22327,
+    "confidence": null
+   },
+   {
+    "text": " Taxi",
+    "startMs": 22587,
+    "endMs": 23007,
+    "timestampMs": 22797,
+    "confidence": null
+   },
+   {
+    "text": " patent.",
+    "startMs": 23007,
+    "endMs": 23327,
+    "timestampMs": 23167,
+    "confidence": null
+   },
+   {
+    "text": " The",
+    "startMs": 24027,
+    "endMs": 24167,
+    "timestampMs": 24097,
+    "confidence": null
+   },
+   {
+    "text": " case",
+    "startMs": 24167,
+    "endMs": 24387,
+    "timestampMs": 24277,
+    "confidence": null
+   },
+   {
+    "text": " was",
+    "startMs": 24387,
+    "endMs": 24587,
+    "timestampMs": 24487,
+    "confidence": null
+   },
+   {
+    "text": " settled",
+    "startMs": 24587,
+    "endMs": 24887,
+    "timestampMs": 24737,
+    "confidence": null
+   },
+   {
+    "text": " privately.",
+    "startMs": 24887,
+    "endMs": 25347,
+    "timestampMs": 25117,
+    "confidence": null
+   },
+   {
+    "text": " Two",
+    "startMs": 25829,
+    "endMs": 26029,
+    "timestampMs": 25929,
+    "confidence": null
+   },
+   {
+    "text": " years",
+    "startMs": 26029,
+    "endMs": 26249,
+    "timestampMs": 26139,
+    "confidence": null
+   },
+   {
+    "text": " later,",
+    "startMs": 26249,
+    "endMs": 26689,
+    "timestampMs": 26469,
+    "confidence": null
+   },
+   {
+    "text": " Radical",
+    "startMs": 27049,
+    "endMs": 27169,
+    "timestampMs": 27109,
+    "confidence": null
+   },
+   {
+    "text": " stopped",
+    "startMs": 27169,
+    "endMs": 27629,
+    "timestampMs": 27399,
+    "confidence": null
+   },
+   {
+    "text": " racing",
+    "startMs": 27629,
+    "endMs": 27929,
+    "timestampMs": 27779,
+    "confidence": null
+   },
+   {
+    "text": " the",
+    "startMs": 27929,
+    "endMs": 28169,
+    "timestampMs": 28049,
+    "confidence": null
+   },
+   {
+    "text": " clock",
+    "startMs": 28169,
+    "endMs": 28449,
+    "timestampMs": 28309,
+    "confidence": null
+   },
+   {
+    "text": " and",
+    "startMs": 28449,
+    "endMs": 28789,
+    "timestampMs": 28619,
+    "confidence": null
+   },
+   {
+    "text": " built",
+    "startMs": 28789,
+    "endMs": 28949,
+    "timestampMs": 28869,
+    "confidence": null
+   },
+   {
+    "text": " a",
+    "startMs": 28949,
+    "endMs": 29149,
+    "timestampMs": 29049,
+    "confidence": null
+   },
+   {
+    "text": " whole",
+    "startMs": 29149,
+    "endMs": 29409,
+    "timestampMs": 29279,
+    "confidence": null
+   },
+   {
+    "text": " town",
+    "startMs": 29409,
+    "endMs": 29749,
+    "timestampMs": 29579,
+    "confidence": null
+   },
+   {
+    "text": " instead.",
+    "startMs": 29749,
+    "endMs": 30209,
+    "timestampMs": 29979,
+    "confidence": null
+   },
+   {
+    "text": " That",
+    "startMs": 31009,
+    "endMs": 31229,
+    "timestampMs": 31119,
+    "confidence": null
+   },
+   {
+    "text": " game",
+    "startMs": 31229,
+    "endMs": 31529,
+    "timestampMs": 31379,
+    "confidence": null
+   },
+   {
+    "text": " was",
+    "startMs": 31529,
+    "endMs": 31909,
+    "timestampMs": 31719,
+    "confidence": null
+   },
+   {
+    "text": " Hit",
+    "startMs": 31909,
+    "endMs": 32149,
+    "timestampMs": 32029,
+    "confidence": null
+   },
+   {
+    "text": " &",
+    "startMs": 32149,
+    "endMs": 32389,
+    "timestampMs": 32269,
+    "confidence": null
+   },
+   {
+    "text": " Run.",
+    "startMs": 32389,
+    "endMs": 32609,
+    "timestampMs": 32499,
+    "confidence": null
+   }
+  ],
+  "total": 35.458
+ }
+}
