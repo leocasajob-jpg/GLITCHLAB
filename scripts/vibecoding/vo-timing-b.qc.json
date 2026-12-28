@@ -313,5 +313,521 @@
    }
   ],
   "mood": "neutral"
+ },
+ "f4": {
+  "chunks": [
+   {
+    "heard": "Edwards had already worked on a game called Breathing Earth.",
+    "text": "Edwards had already worked on a game called Breathing Earth.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "For that project, he asked Claude Code to prepare views of a system of caves ahead of  time and break the pictures into little tiles the Nintendo could display.",
+    "text": "For that project, he asked Clawd Code to prepare views of a system of caves ahead of time and break the pictures into little tiles the Nintendo could display.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f5": {
+  "chunks": [
+   {
+    "heard": "Then he had an idea.",
+    "text": "Then he had an idea.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A lot of those little squares were doing the same job.",
+    "text": "A lot of those little squares were doing the same job.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a light corner here.",
+    "text": "A light corner here.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a dark edge there.",
+    "text": "A dark edge there.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Could you build up a collection of those patterns and use it to draw other things?",
+    "text": "Could you build up a collection of those patterns and use it to draw other things?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f6": {
+  "chunks": [
+   {
+    "heard": "For the island demo, Edward says Codex wrote the code under his direction.",
+    "text": "For the island demo, Edwards says Codex wrote the code under his direction.",
+    "tries": 1,
+    "wer": 0.077
+   },
+   {
+    "heard": "The cartridge holds 32 ground-level views of the island, all sharing a collection of  tiles just 8 pixels across and 8 pixels tall.",
+    "text": "The cartridge holds thirty-two ground-level views of the island, all sharing a collection of tiles just eight pixels across and eight pixels tall.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Oblo himself comes in 16 sizes.",
+    "text": "Oblo himself comes in sixteen sizes.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f7": {
+  "chunks": [
+   {
+    "heard": "The Nintendo keeps track of where he is, how high the ground is beneath him and which way  the camera faces.",
+    "text": "The Nintendo keeps track of where he is, how high the ground is beneath him and which way the camera faces.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That lets it pick the right pieces of the picture and hide part of the gnome behind  a hill.",
+    "text": "That lets it pick the right pieces of the picture and hide part of the gnome behind a hill.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f8": {
+  "chunks": [
+   {
+    "heard": "It's an experimental demo.",
+    "text": "It\u2019s an experimental demo.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The camera angles are limited, and Edwards is still working on the movement.",
+    "text": "The camera angles are limited, and Edwards is still working on the movement.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "but go back and watch that slope cover part of his body.",
+    "text": "But go back and watch that slope cover part of his body.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "your eyes fill in the rest.",
+    "text": "Your eyes fill in the rest.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a stack of tiny squares just convinced you there's a whole other side to that hill.",
+    "text": "A stack of tiny squares just convinced you there\u2019s a whole other side to that hill.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g1": {
+  "chunks": [
+   {
+    "heard": "I've spent a lot of time lately thinking about what's on the other side of a door.",
+    "text": "I\u2019ve spent a lot of time lately thinking about what\u2019s on the other side of a door.",
+    "tries": 3,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g2": {
+  "chunks": [
+   {
+    "heard": "Over Christmas, while things slowed down a little here on the channel, I was working  on a roguelike with Claude.",
+    "text": "Over Christmas, while things slowed down a little here on the channel, I was working on a roguelike with Clawd.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "If you've seen my video about spending 1100 hours in the binding of Isaac, you can probably  guess what the inside of my dungeons looks like.",
+    "text": "If you\u2019ve seen my video about spending eleven hundred hours in The Binding of Isaac, you can probably guess what the inside of my dungeons looks like.",
+    "tries": 1,
+    "wer": 0.074
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g3": {
+  "chunks": [
+   {
+    "heard": "I ask for a change, open the new version in my browser, play it and go back to the conversation.",
+    "text": "I ask for a change, open the new version in my browser, play it and go back to the conversation.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Sometimes I want to add something.",
+    "text": "Sometimes I want to add something.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Sometimes I want the thing I just asked for taken out again.",
+    "text": "Sometimes I want the thing I just asked for taken out again.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Being able to try it straight away is what kept me working like that.",
+    "text": "Being able to try it straight away is what kept me working like that.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g4": {
+  "chunks": [
+   {
+    "heard": "One of the things I wanted was to walk out of a dungeon, literally.",
+    "text": "One of the things I wanted was to walk out of a dungeon. Literally.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g5": {
+  "chunks": [
+   {
+    "heard": "You beat the boss, come back to the surface, and now you've got to find your way to the  next entrance.",
+    "text": "You beat the boss, come back to the surface, and now you\u2019ve got to find your way to the next entrance.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "In one area, there's a little task to open the route.",
+    "text": "In one area there\u2019s a little task to open the route.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "somewhere else you've got a different one.",
+    "text": "Somewhere else you\u2019ve got a different one.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I've played through those connections.  They work.",
+    "text": "I\u2019ve played through those connections. They work.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g6": {
+  "chunks": [
+   {
+    "heard": "Inside, you can combine items.",
+    "text": "Inside, you can combine items.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "There are pieces of a sword and pieces of a crown.",
+    "text": "There are pieces of a sword and pieces of a crown.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "A piece can give you a small bonus on its own, like faster shots.",
+    "text": "A piece can give you a small bonus on its own, like faster shots.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "put a set together and you get something stronger.",
+    "text": "Put a set together and you get something stronger.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g7": {
+  "chunks": [
+   {
+    "heard": "So now I've got a reason to look around a room.",
+    "text": "So now I\u2019ve got a reason to look around a room.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I've got a reason to cross the map.",
+    "text": "I\u2019ve got a reason to cross the map.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I've got characters to unlock, a daily challenge, even an endless mode.",
+    "text": "I\u2019ve got characters to unlock, a daily challenge, even an endless mode.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g8": {
+  "chunks": [
+   {
+    "heard": "Then I finished the game.",
+    "text": "Then I finished the game.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and the next thing I started planning was a whole new stretch of land between two villages.",
+    "text": "And the next thing I started planning was a whole new stretch of land between two villages.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a few jumps, a little exploration.",
+    "text": "A few jumps. A little exploration.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "may be a path you could only reach after finding a new ability.",
+    "text": "Maybe a path you could only reach after finding a new ability.",
+    "tries": 1,
+    "wer": 0.167
+   }
+  ],
+  "mood": "neutral"
+ },
+ "g9": {
+  "chunks": [
+   {
+    "heard": "You can probably see how I'd end up building another entire game before I ever answered the question I started with.",
+    "text": "You can probably see how I\u2019d end up building another entire game before I ever answered the question I started with.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h1": {
+  "chunks": [
+   {
+    "heard": "until recently, I still had unfinished business in Isaac.",
+    "text": "Until recently, I still had unfinished business in Isaac.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I was playing Tainted Lost and I had a few empty spaces left on that character's completion  sheet.",
+    "text": "I was playing Tainted Lost, and I had a few empty spaces left on that character\u2019s completion sheet.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "One of the fights I still needed was Mega Satan.",
+    "text": "One of the fights I still needed was Mega Satan.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "nostalgic"
+ },
+ "h10": {
+  "chunks": [
+   {
+    "heard": "Do you open the door?",
+    "text": "Do you open the door?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h2": {
+  "chunks": [
+   {
+    "heard": "The funny thing is, I'd spent so many runs going after a different boss that I kept looking  for a teleport card out of habit.",
+    "text": "The funny thing is, I\u2019d spent so many runs going after a different boss that I kept looking for a teleport card out of habit.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I'd beat mom and start thinking about how to get back out of the room.",
+    "text": "I\u2019d beat Mom and start thinking about how to get back out of the room.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "for the route I wanted that day. I could just keep going.",
+    "text": "For the route I wanted that day, I could just keep going.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h3": {
+  "chunks": [
+   {
+    "heard": "I finally got every completion mark on Tainted Lost.",
+    "text": "I finally got every completion mark on Tainted Lost.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "And now I'm looking at my own game, thinking about that stupid card.",
+    "text": "And now I\u2019m looking at my own game thinking about that stupid card.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the same room, the same character.",
+    "text": "The same room. The same character.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "a different destination, and suddenly I was playing the room wrong.",
+    "text": "A different destination, and suddenly I was playing the room wrong.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h4": {
+  "chunks": [
+   {
+    "heard": "So here's an experiment I want to try.",
+    "text": "So here\u2019s an experiment I want to try.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's still an idea.",
+    "text": "It\u2019s still an idea.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Before you start a run, you open a book and see a drawing of an item you've never found.",
+    "text": "Before you start a run, you open a book and see a drawing of an item you\u2019ve never found.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Underneath, one instruction, clear the first dungeon without taking a hit.",
+    "text": "Underneath, one instruction. Clear the first dungeon without taking a hit.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h5": {
+  "chunks": [
+   {
+    "heard": "If you pull it off, that item can turn up in future runs.",
+    "text": "If you pull it off, that item can turn up in future runs.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h6": {
+  "chunks": [
+   {
+    "heard": "Now imagine you're two rooms away from the boss.",
+    "text": "Now imagine you\u2019re two rooms away from the boss.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You've got enough damage to win.",
+    "text": "You\u2019ve got enough damage to win.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "There's an optional room on your left, and somewhere in there could be the last piece  of your sword.",
+    "text": "There\u2019s an optional room on your left, and somewhere in there could be the last piece of your sword.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h7": {
+  "chunks": [
+   {
+    "heard": "Yesterday, I'd have gone straight in.",
+    "text": "Yesterday, I\u2019d have gone straight in.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Today, one bad dodge cost me the unlock.",
+    "text": "Today, one bad dodge costs me the unlock.",
+    "tries": 1,
+    "wer": 0.125
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h8": {
+  "chunks": [
+   {
+    "heard": "I could ask Claude to build that path to the next village.",
+    "text": "I could ask Clawd to build that path to the next village.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I might still do it.",
+    "text": "I might still do it.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "But first, I want to see if I can get a player to stop.  In front of a doorway they've walked through a hundred times.",
+    "text": "But first I want to see if I can get a player to stop in front of a doorway they\u2019ve walked through a hundred times.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "h9": {
+  "chunks": [
+   {
+    "heard": "You're standing there, you're one piece short.",
+    "text": "You\u2019re standing there. You\u2019re one piece short.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
  }
 }

@@ -39,7 +39,8 @@ const Marks: React.FC<GP> = ({c, p}) => {
 	return (
 		<Bench tint={C.magenta}>
 			<Txt x={140} y={150} size={40} font="m" color={C.magenta}>THE BINDING OF ISAAC · EDITORIAL TEXT</Txt>
-			<Txt x={134} y={220} size={190} font="d" o={on(f, c.name ?? 0, 12)}>TAINTED LOST</Txt>
+			{f < (c.name ?? 0) ? <Txt x={134} y={220} size={190} font="d" o={on(f, 24, 12)}>UNFINISHED BUSINESS</Txt> : null}
+			<Txt x={134} y={220} size={190} font="d" o={f < (c.name ?? 0) ? 0 : 1}>TAINTED LOST</Txt>
 			{p.done ? <Txt x={140} y={500} size={110} font="d" color={C.green} o={done}>EVERY COMPLETION MARK</Txt> : <>
 				<Txt x={140} y={490} size={64} color={C.grey} o={on(f, c.empty)}>a few empty spaces left</Txt>
 				<Txt x={140} y={620} size={120} font="d" color={C.magenta} o={on(f, c.mega, 12)}>STILL MISSING: MEGA SATAN</Txt>
@@ -73,7 +74,7 @@ const Book: React.FC<GP> = ({c}) => {
 	return (
 		<Bench tint={C.amber}>
 			<Tag text="DESIGN CONCEPT" />
-			<div style={{position: 'absolute', left: 960 - W * op, top: 170, width: W * (1 + op), height: 700, background: '#e8dcc0', border: `14px solid #6b4326`, boxSizing: 'border-box'}} />
+			<div style={{position: 'absolute', left: 960 - W * op, opacity: op > 0 ? 1 : 0, top: 170, width: W * (1 + op), height: 700, background: '#e8dcc0', border: `14px solid #6b4326`, boxSizing: 'border-box'}} />
 			<div style={{position: 'absolute', left: 956, top: 184, width: 8, height: 672, background: '#c9b891', opacity: op}} />
 			<div style={{position: 'absolute', left: 960 - W + 120, top: 270, opacity: it * op}}>
 				<div style={{width: 420, height: 420, border: '6px dashed #a58a5c', display: 'flex', alignItems: 'center', justifyContent: 'center', boxSizing: 'border-box'}}>
@@ -84,6 +85,9 @@ const Book: React.FC<GP> = ({c}) => {
 			<div style={{position: 'absolute', left: 1020, top: 300, width: 540, opacity: r}}>
 				<div style={{fontFamily: F.m, fontWeight: 700, fontSize: 30, color: '#8a5a2a'}}>ONE INSTRUCTION</div>
 				<div style={{fontFamily: F.d, fontSize: 80, lineHeight: 1.1, color: '#2a2016', marginTop: 20}}>Clear dungeon one without taking a hit</div>
+			</div>
+			<div style={{position: 'absolute', left: 960, top: 170, width: W * (1 - op), height: 700, background: '#5a3520', border: '14px solid #6b4326', boxSizing: 'border-box', overflow: 'hidden', opacity: op > 0.97 ? 0 : 1}}>
+				<div style={{position: 'absolute', left: 60, top: 60, width: 512, height: 552, border: '6px solid #c98f3c'}} /><Px map={SP.flame} s={24} style={{position: 'absolute', left: 210, top: 200}} />
 			</div>
 			{pool > 0 ? <Chip text="UNLOCKED → CAN APPEAR IN FUTURE RUNS" color={C.amber} size={46} o={pool} style={{position: 'absolute', left: 420, top: 910}} /> : null}
 		</Bench>

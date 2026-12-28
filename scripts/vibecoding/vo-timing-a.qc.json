@@ -298,6 +298,23 @@
   ],
   "mood": "neutral"
  },
+ "c10": {
+  "chunks": [
+   {
+    "heard": "That's a pretty good reason to care about the person sitting at the keyboard.",
+    "text": "That\u2019s a pretty good reason to care about the person sitting at the keyboard.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "somebody has to think of the second line of enemies.",
+    "text": "Somebody has to think of the second line of enemies.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
  "c2": {
   "chunks": [
    {
@@ -377,6 +394,183 @@
    {
     "heard": "At high attack speeds, the bonus itself could disappear.",
     "text": "At high attack speeds, the bonus itself could disappear.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c7": {
+  "chunks": [
+   {
+    "heard": "The same set of notes describes a mushroom that passed damage from one enemy to another.",
+    "text": "The same set of notes describes a mushroom that passed damage from one enemy to another.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the damage got bigger with each jump.",
+    "text": "The damage got bigger with each jump.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Deep into endless mode, that mushroom was outperforming other poisons.",
+    "text": "Deep into endless mode, that mushroom was outperforming other poisons.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c8": {
+  "chunks": [
+   {
+    "heard": "I have absolutely no idea who or what wrote either of those bugs.",
+    "text": "I have absolutely no idea who or what wrote either of those bugs.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "What I do know is that if you're testing the mushroom against a single enemy,  you can play all afternoon and never see the problem.",
+    "text": "What I do know is that if you\u2019re testing the mushroom against a single enemy, you can play all afternoon and never see the problem.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c9": {
+  "chunks": [
+   {
+    "heard": "Here's the test I'd want to run.",
+    "text": "Here\u2019s the test I\u2019d want to run.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "put a whole line of enemies in front of it.",
+    "text": "Put a whole line of enemies in front of it.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Write down the damage on the first enemy and the last.",
+    "text": "Write down the damage on the first enemy and the last.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "then do it again with twice as many enemies.",
+    "text": "Then do it again with twice as many enemies.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d1": {
+  "chunks": [
+   {
+    "heard": "In another corner of the internet, a developer called Kazmo kept a diary.",
+    "text": "In another corner of the internet, a developer called Casmo kept a diary.",
+    "tries": 1,
+    "wer": 0.077
+   },
+   {
+    "heard": "11 days of building a space shooter with clock code, right down to the individual changes.",
+    "text": "Eleven days of building a space shooter with Clawd Code, right down to the individual changes.",
+    "tries": 1,
+    "wer": 0.062
+   },
+   {
+    "heard": "According to the diary, you could play through the core game by the end of day two.",
+    "text": "According to the diary, you could play through the core game by the end of day two.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d2": {
+  "chunks": [
+   {
+    "heard": "So what took another 9 days?",
+    "text": "So what took another nine days?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d3": {
+  "chunks": [
+   {
+    "heard": "Well, for one thing, a bullet had to make up its mind.",
+    "text": "Well, for one thing, a bullet had to make up its mind.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d4": {
+  "chunks": [
+   {
+    "heard": "In Space Shooter 3, you can pick up homing shots.",
+    "text": "In Spaceshooter Three, you can pick up homing shots.",
+    "tries": 1,
+    "wer": 0.222
+   },
+   {
+    "heard": "Imagine two targets. One is right in front of you, almost dead.",
+    "text": "Imagine two targets. One is right in front of you, almost dead.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The other one comes flying in from the side.",
+    "text": "The other one comes flying in from the side.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Halfway to its target, your bullet is now closer to the new guy.",
+    "text": "Halfway to its target, your bullet is now closer to the new guy.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d5": {
+  "chunks": [
+   {
+    "heard": "Should it turn?",
+    "text": "Should it turn?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d6": {
+  "chunks": [
+   {
+    "heard": "you can make a perfectly reasonable case either way.",
+    "text": "You can make a perfectly reasonable case either way.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "If the bullet always picks the closest enemy, it might save you from something coming up  alongside your ship.",
+    "text": "If the bullet always picks the closest enemy, it might save you from something coming up alongside your ship.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "If it sticks to its original target, you have a better chance of finishing the job you started.",
+    "text": "If it sticks to its original target, you have a better chance of finishing the job you started.",
     "tries": 1,
     "wer": 0.0
    }

@@ -2,25 +2,39 @@
  "slug": "vibecoding",
  "stages": {
   "sources": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "gameplay": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "script": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "narration": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "clips": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "edit": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "qa": {
-   "done": false
+   "done": true,
+   "at": "2026-12-28",
+   "note": ""
   },
   "render": {
    "done": false

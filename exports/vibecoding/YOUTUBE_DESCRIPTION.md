@@ -6,13 +6,13 @@ Would you open the door? Tell me in the comments.
 
 CHAPTERS
 00:00 The missing hit
-01:14 A slot machine builds an army
-03:23 Count the hits
-05:13 Which way should it turn?
-07:16 The first jump
-08:51 An island in eight pixels
-10:53 I built one, too
-12:59 Would you open the door?
+01:01 A slot machine builds an army
+02:52 Count the hits
+04:27 Which way should it turn?
+06:13 The first jump
+07:35 An island in eight pixels
+09:19 I built one, too
+11:01 Would you open the door?
 
 SOURCES
 Optima Arch, "I still can't code, but after 8 months, the Steam demo is finally live" (r/aigamedev): https://www.reddit.com/r/aigamedev/comments/1usuhxn/i_still_cant_code_but_after_8_months_the_steam/

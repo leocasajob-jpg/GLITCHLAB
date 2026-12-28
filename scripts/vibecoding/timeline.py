@@ -7,7 +7,7 @@ from edit import SHOTS
 P = os.path.join(R, 'src/productions/vibecoding')
 beats = json.load(open(os.path.join(P, 'beats.json')))['beats']
 W = json.load(open(os.path.join(P, 'words.json'))) if os.path.exists(os.path.join(P, 'words.json')) else {}
-FPS, LEAD, GAP, CH_GAP, INTRO, END = 60, 0.45, 0.38, 0.95, 3.0, 14.0
+FPS, LEAD, GAP, CH_GAP, INTRO, END = 60, 0.45, 0.55, 1.2, 3.0, 14.0
 # silences asked for by the direction (seconds after the line), plus small breaths
 PAUSE = {'a2': 0.5, 'a6': 0.55, 'b4': 4.5, 'c2': 3.1, 'c4': 3.1, 'd2': 0.5, 'd5': 5.0, 'e3': 3.1, 'f1': 5.1, 'g4': 6.1, 'h6': 3.1, 'h9': 0.7, 'h10': 3.4}
 n = lambda w: re.sub(r'[^a-z0-9]', '', w.lower().replace('\u2019', ''))

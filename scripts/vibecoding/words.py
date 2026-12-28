@@ -17,9 +17,9 @@ for b in beats:
     if out.get(b['id'], {}).get('sig') == sig: continue
     if model is None:
         from faster_whisper import WhisperModel
-        model = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=2)
+        model = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=4)
     dur = sf.info(f).duration
-    heard = [(n(w.word), w.start, w.end) for s in model.transcribe(f, word_timestamps=True, initial_prompt=b['vo'][:200])[0] for w in s.words]
+    heard = [(n(w.word), w.start, w.end) for s in model.transcribe(f, word_timestamps=True, condition_on_previous_text=False)[0] for w in s.words]
     script = b['vo'].split(); t = [None] * len(script)
     for a, bb, k in difflib.SequenceMatcher(None, [n(w) for w in script], [h[0] for h in heard], autojunk=False).get_matching_blocks():
         for i in range(k): t[a + i] = [heard[bb + i][1], heard[bb + i][2]]
@@ -36,5 +36,5 @@ for b in beats:
         else: i += 1
     out[b['id']] = dict(sig=sig, dur=round(dur, 3), match=round(hit / len(script), 3), w=[[w, round(x[0], 3), round(x[1], 3)] for w, x in zip(script, t)])
     print(b['id'], f"{hit}/{len(script)}", '' if hit / len(script) > 0.9 else '<-- LOOK', flush=True)
-json.dump(out, open(out_p, 'w'), ensure_ascii=False)
+    json.dump(out, open(out_p, 'w'), ensure_ascii=False)
 print('words:', len(out), 'beats')
