@@ -44,6 +44,11 @@ for name, t in TL['sfx']:
     elif name == 'fall': d = T(0.6); put(t, np.sin(2 * np.pi * np.cumsum(600 - 700 * d) / SR) * np.exp(-d * 3) * 0.3, 0.4)
     elif name == 'page': put(t, whoosh(0.32, 0.4), 0.5)
     else: raise SystemExit(name)
+# room tone so the directed silences never sound like a dropout, and a soft outdoor wind while the game is left alone on screen
+tone = flt(nz(TL['total']), 'bandpass', [90, 900])[:N]; tone *= 10 ** (-62 / 20) / np.std(tone); bus += tone
+ex = next(s for s in TL['shots'] if s['beat'] == 'g4'); a, b = (ex['f1'] - 6.6 * 60) / 60, ex['f1'] / 60 + 0.3
+d = T(b - a); w = flt(nz(b - a), 'bandpass', [180, 760])[:len(d)]; w /= np.std(w)
+w *= 10 ** (-37 / 20) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.21 * d)) * np.clip(d / 1.2, 0, 1) * np.clip((d[-1] - d) / 0.6, 0, 1); put(a, w)
 t0, t1 = TL['intro'] / 60, TL['intro'] / 60 + 3  # the official intro plays exactly as delivered
 bus[:, int(t0 * SR):int(t1 * SR)] = 0
 bus = np.tanh(bus * 1.0)
