@@ -1,0 +1,111 @@
+{
+ "a1": {
+  "chunks": [
+   {
+    "heard": "Imagine you pick up an upgrade that gives you an extra attack.",
+    "text": "Imagine you pick up an upgrade that gives you an extra attack.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You watch your little guy swing his sword.",
+    "text": "You watch your little guy swing his sword.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Sure enough, there's the extra hit.",
+    "text": "Sure enough, there\u2019s the extra hit.",
+    "tries": 1,
+    "wer": 0.286
+   },
+   {
+    "heard": "You go back to watching the other 30 things trying to kill you.",
+    "text": "You go back to watching the other thirty things trying to kill you.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "a3": {
+  "chunks": [
+   {
+    "heard": "on some units, that extra attack just took the place of the next regular one.",
+    "text": "On some units, that extra attack just took the place of the next regular one.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "you got an upgrade and ended up hitting the enemy roughly as often as you did before.",
+    "text": "You got an upgrade and ended up hitting the enemy roughly as often as you did before.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "a4": {
+  "chunks": [
+   {
+    "heard": "That was a real bug in a game called slot bound.",
+    "text": "That was a real bug in a game called Slotbound.",
+    "tries": 1,
+    "wer": 0.2
+   },
+   {
+    "heard": "His creator says he needed artificial intelligence to explain the code he was using.",
+    "text": "Its creator says he needed artificial intelligence to explain the code he was using.",
+    "tries": 1,
+    "wer": 0.071
+   },
+   {
+    "heard": "And somehow, the part of his story that interests me most is the part I can explain with two  little lines on a screen.",
+    "text": "And somehow, the part of his story that interests me most is the part I can explain with two little lines on a screen.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "a5": {
+  "chunks": [
+   {
+    "heard": "So I went looking for the people making games with Claude, Chat GPT and Codex.",
+    "text": "So I went looking for the people making games with Clawd, Chat G P T and Codex.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I've been making a game with Claude myself.",
+    "text": "I\u2019ve been making a game with Clawd myself.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I've beaten it. I can even keep playing forever if I want to.",
+    "text": "I\u2019ve beaten it. I can even keep playing forever if I want to.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "and I'm stuck on a question that's been bothering me  since I finished it.",
+    "text": "And I\u2019m stuck on a question that\u2019s been bothering me since I finished it.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "a6": {
+  "chunks": [
+   {
+    "heard": "Why would anybody start a second run?",
+    "text": "Why would anybody start a second run?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ }
+}

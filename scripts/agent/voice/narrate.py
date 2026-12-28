@@ -58,7 +58,14 @@ def chunks(text):
     return out
 
 
+# spelling variants Whisper uses for names the channel says often (compared on both sides, QC only)
+ALIAS = [(r'\b(claude|clawed|clod|cloud)\b', 'clawd'), (r'\bkasmo\b', 'casmo'), (r'\bchat ?gpt\b', 'chat g p t'), (r'\bai\b|\ba\.i\.', 'a i')]
+
+
 def norm(s):
+    s = s.lower().replace('\u2019', "'").replace('\u2018', "'")  # curly apostrophes are not reading errors
+    for a, b in ALIAS:
+        s = re.sub(a, b, s)
     s = re.sub(r'\b19(\d\d)\b', lambda m: 'nineteen ' + YR[int(m.group(1))], s.lower())
     s = re.sub(r'\b200(\d)\b', lambda m: 'two thousand ' + ONES[int(m.group(1))], s)
     s = re.sub(r'\b20([1-9]\d)\b', lambda m: 'twenty ' + NUM2[int(m.group(1))], s)

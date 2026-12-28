@@ -21,3 +21,7 @@ public/hitandrun/brand/
 public/hitandrun/stills/
 scripts/hitandrun/*.log
 public/hitandrun/shorts/vo/*.wav
+public/vibecoding/footage/*.mp4
+public/vibecoding/audio/*.wav
+public/vibecoding/vo/*.wav
+public/vibecoding/stills/

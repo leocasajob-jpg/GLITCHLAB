@@ -1,0 +1,1030 @@
+1
+00:00:00,550 --> 00:00:04,772
+Imagine you pick up an upgrade
+that gives you an extra attack.
+
+2
+00:00:04,942 --> 00:00:07,892
+You watch your little guy swing his sword.
+
+3
+00:00:08,062 --> 00:00:10,652
+Sure enough, there’s the extra hit.
+
+4
+00:00:10,822 --> 00:00:15,362
+You go back to watching the other
+thirty things trying to kill you.
+
+5
+00:00:16,112 --> 00:00:18,322
+Did you catch what went wrong?
+
+6
+00:00:19,192 --> 00:00:24,488
+On some units, that extra attack just
+took the place of the next regular one.
+
+7
+00:00:24,658 --> 00:00:29,602
+You got an upgrade and ended up hitting
+the enemy roughly as often as you did
+
+8
+00:00:29,642 --> 00:00:30,642
+before.
+
+9
+00:00:31,116 --> 00:00:34,442
+That was a real bug in
+a game called Slotbound.
+
+10
+00:00:34,612 --> 00:00:39,382
+Its creator says he needed artificial
+intelligence to explain the code he was
+
+11
+00:00:39,422 --> 00:00:44,958
+using. And somehow, the part of his story
+that interests me most is the part I
+
+12
+00:00:44,998 --> 00:00:48,214
+can explain with two
+little lines on a screen.
+
+13
+00:00:48,964 --> 00:00:52,750
+So I went looking for the
+people making games with Claude,
+
+14
+00:00:52,790 --> 00:00:57,374
+ChatGPT and Codex. I’ve been
+making a game with Claude myself.
+
+15
+00:00:57,544 --> 00:01:02,192
+I’ve beaten it. I can even keep
+playing forever if I want to.
+
+16
+00:01:02,362 --> 00:01:07,272
+And I’m stuck on a question that’s
+been bothering me since I finished it.
+
+17
+00:01:08,022 --> 00:01:10,654
+Why would anybody start a second run?
+
+18
+00:01:14,917 --> 00:01:19,859
+In February of twenty twenty-five, Andrej
+Karpathy gave a name to a particular
+
+19
+00:01:19,899 --> 00:01:22,899
+way of working with AI. Vibe coding.
+
+20
+00:01:23,069 --> 00:01:27,027
+You describe what you want,
+let the model make the changes,
+
+21
+00:01:27,067 --> 00:01:30,299
+run the result, and
+tell it what went wrong.
+
+22
+00:01:30,469 --> 00:01:35,417
+In his original description, you can
+get far enough into that rhythm that you
+
+23
+00:01:35,457 --> 00:01:38,037
+more or less forget the code exists.
+
+24
+00:01:38,787 --> 00:01:41,517
+There’s a distinction worth making here.
+
+25
+00:01:41,687 --> 00:01:46,515
+An engineer who reads every change and
+checks how the pieces fit together can
+
+26
+00:01:46,555 --> 00:01:48,551
+use exactly the same tools.
+
+27
+00:01:48,721 --> 00:01:53,555
+You’d have a hard time telling those
+two people apart from a screenshot of a
+
+28
+00:01:53,595 --> 00:01:58,843
+chat window. That’s why I wouldn’t call
+every project in this video pure vibe
+
+29
+00:01:58,883 --> 00:01:59,883
+coding.
+
+30
+00:02:00,357 --> 00:02:02,729
+So let’s look at what they made.
+
+31
+00:02:02,899 --> 00:02:07,329
+Starting with a question from a
+developer who goes by Optima Arch.
+
+32
+00:02:07,499 --> 00:02:12,207
+What if you pulled the lever on a
+slot machine and out came an army?
+
+33
+00:02:12,957 --> 00:02:16,241
+In Slotbound, you spin
+a three by three grid.
+
+34
+00:02:16,411 --> 00:02:19,361
+A match can put people on the battlefield.
+
+35
+00:02:23,911 --> 00:02:28,761
+Your troops fight on their own, and a
+weak recruit can be absorbed to make
+
+36
+00:02:28,801 --> 00:02:30,421
+another unit stronger.
+
+37
+00:02:31,171 --> 00:02:34,277
+Imagine you’ve got a
+warrior you really like.
+
+38
+00:02:34,447 --> 00:02:38,027
+You’ve spent the last few
+rounds building around him.
+
+39
+00:02:38,197 --> 00:02:42,457
+Now the machine gives you somebody
+you could feed to that warrior,
+
+40
+00:02:42,497 --> 00:02:45,551
+except the new arrival
+has a useful ability.
+
+41
+00:02:45,721 --> 00:02:47,873
+Do you sacrifice that recruit?
+
+42
+00:02:48,623 --> 00:02:51,787
+That’s where the idea
+gets its hooks into me.
+
+43
+00:02:51,957 --> 00:02:54,901
+I’m used to wanting
+three matching symbols.
+
+44
+00:02:55,071 --> 00:03:00,245
+Give one of those symbols a job in my
+army, and suddenly I’m looking at what I
+
+45
+00:03:00,285 --> 00:03:04,085
+already have before I can
+decide how good the spin was.
+
+46
+00:03:04,835 --> 00:03:09,483
+Optima Arch says the project used
+mostly Codex, OpenAI’s coding tool.
+
+47
+00:03:09,653 --> 00:03:14,941
+He’d describe a system, try the result,
+find out where it broke and go back for
+
+48
+00:03:14,981 --> 00:03:19,513
+another pass. He spent eight
+months getting to a public demo.
+
+49
+00:03:19,683 --> 00:03:22,471
+The full game reached Steam in November.
+
+50
+00:03:23,791 --> 00:03:26,799
+Now we can go back to that missing attack.
+
+51
+00:03:27,549 --> 00:03:29,713
+Take a look at the top line.
+
+52
+00:03:29,883 --> 00:03:31,989
+Each mark is one normal hit.
+
+53
+00:03:32,159 --> 00:03:37,055
+On the line underneath, we’ll give our
+little guy an extra swing between the
+
+54
+00:03:37,095 --> 00:03:39,511
+first two hits. Count them.
+
+55
+00:03:42,981 --> 00:03:45,501
+Four on top. Five underneath.
+
+56
+00:03:45,671 --> 00:03:46,979
+That’s the deal.
+
+57
+00:03:47,729 --> 00:03:51,627
+Now take away the regular hit
+immediately after the bonus.
+
+58
+00:03:51,797 --> 00:03:52,839
+Count again.
+
+59
+00:03:56,309 --> 00:04:00,161
+You can still see the two
+quick swings at the beginning.
+
+60
+00:04:00,331 --> 00:04:06,047
+They look great. By the end of the line,
+both versions have landed four hits.
+
+61
+00:04:06,797 --> 00:04:11,723
+That’s a simplified illustration of what
+the developer described in a hotfix for
+
+62
+00:04:11,763 --> 00:04:13,597
+an upgrade called Volley.
+
+63
+00:04:13,767 --> 00:04:16,873
+Melee units could lose
+the next basic attack.
+
+64
+00:04:17,043 --> 00:04:20,899
+At high attack speeds, the
+bonus itself could disappear.
+
+65
+00:04:21,649 --> 00:04:26,639
+The same set of notes describes a mushroom
+that passed damage from one enemy to
+
+66
+00:04:26,679 --> 00:04:30,257
+another. The damage got
+bigger with each jump.
+
+67
+00:04:30,427 --> 00:04:35,069
+Deep into endless mode, that mushroom
+was outperforming other poisons.
+
+68
+00:04:35,819 --> 00:04:40,255
+I have absolutely no idea who or
+what wrote either of those bugs.
+
+69
+00:04:40,425 --> 00:04:45,431
+What I do know is that if you’re testing
+the mushroom against a single enemy,
+
+70
+00:04:45,471 --> 00:04:49,109
+you can play all afternoon
+and never see the problem.
+
+71
+00:04:49,859 --> 00:04:52,231
+Here’s the test I’d want to run.
+
+72
+00:04:52,401 --> 00:04:55,519
+Put a whole line of
+enemies in front of it.
+
+73
+00:04:55,689 --> 00:04:59,437
+Write down the damage on the
+first enemy and the last.
+
+74
+00:04:59,607 --> 00:05:02,719
+Then do it again with
+twice as many enemies.
+
+75
+00:05:03,469 --> 00:05:08,587
+That’s a pretty good reason to care
+about the person sitting at the keyboard.
+
+76
+00:05:08,757 --> 00:05:12,343
+Somebody has to think of
+the second line of enemies.
+
+77
+00:05:13,663 --> 00:05:18,635
+In another corner of the internet, a
+developer called Casmo kept a diary.
+
+78
+00:05:18,805 --> 00:05:22,481
+Eleven days of building a
+space shooter with Claude Code,
+
+79
+00:05:22,521 --> 00:05:25,095
+right down to the individual changes.
+
+80
+00:05:25,265 --> 00:05:30,381
+According to the diary, you could play
+through the core game by the end of day
+
+81
+00:05:30,421 --> 00:05:31,421
+two.
+
+82
+00:05:31,739 --> 00:05:34,001
+So what took another nine days?
+
+83
+00:05:34,871 --> 00:05:38,917
+Well, for one thing, a bullet
+had to make up its mind.
+
+84
+00:05:39,667 --> 00:05:43,315
+In Spaceshooter Three, you
+can pick up homing shots.
+
+85
+00:05:43,485 --> 00:05:48,299
+Imagine two targets. One is right
+in front of you, almost dead.
+
+86
+00:05:48,469 --> 00:05:51,581
+The other one comes
+flying in from the side.
+
+87
+00:05:51,751 --> 00:05:56,255
+Halfway to its target, your bullet
+is now closer to the new guy.
+
+88
+00:05:57,005 --> 00:05:58,261
+Should it turn?
+
+89
+00:06:03,631 --> 00:06:07,159
+You can make a perfectly
+reasonable case either way.
+
+90
+00:06:07,329 --> 00:06:12,329
+If the bullet always picks the closest
+enemy, it might save you from something
+
+91
+00:06:12,369 --> 00:06:14,521
+coming up alongside your ship.
+
+92
+00:06:14,691 --> 00:06:19,749
+If it sticks to its original target, you
+have a better chance of finishing the
+
+93
+00:06:19,789 --> 00:06:21,097
+job you started.
+
+94
+00:06:21,847 --> 00:06:24,583
+Casmo’s log tells us which version won.
+
+95
+00:06:24,753 --> 00:06:29,795
+The shot picks the closest enemy when it
+spawns and stays with that target while
+
+96
+00:06:29,835 --> 00:06:30,835
+it’s there.
+
+97
+00:06:31,575 --> 00:06:36,299
+I love that you can explain the entire
+decision by pausing the game halfway
+
+98
+00:06:36,339 --> 00:06:38,017
+through a single shot.
+
+99
+00:06:38,767 --> 00:06:41,977
+There’s another one buried
+a few entries later.
+
+100
+00:06:42,147 --> 00:06:45,539
+Two upgrades, Spread and
+Multishot, became one.
+
+101
+00:06:45,709 --> 00:06:47,757
+The fan of bullets survived.
+
+102
+00:06:47,927 --> 00:06:50,125
+The separate choice disappeared.
+
+103
+00:06:50,875 --> 00:06:55,573
+If you’ve ever leveled up in a
+roguelike, read three cards and thought,
+
+104
+00:06:55,613 --> 00:06:59,585
+hang on, don’t two of these
+do basically the same thing?
+
+105
+00:06:59,755 --> 00:07:01,595
+That change was for you.
+
+106
+00:07:02,345 --> 00:07:07,081
+Casmo describes asking Claude to
+question the design before writing code.
+
+107
+00:07:07,251 --> 00:07:12,389
+You can see why. “Give me homing bullets”
+sounds like a complete instruction
+
+108
+00:07:12,429 --> 00:07:15,327
+right up until the second enemy flies in.
+
+109
+00:07:16,647 --> 00:07:20,557
+There’s a much smaller game
+I want to spend a minute on.
+
+110
+00:07:20,727 --> 00:07:24,063
+It’s called A Última
+Chama, or The Last Flame.
+
+111
+00:07:24,233 --> 00:07:26,449
+You can play it in a browser.
+
+112
+00:07:26,619 --> 00:07:31,849
+There’s one level, three fragments of a
+flame to collect, an enemy you can jump
+
+113
+00:07:31,889 --> 00:07:34,375
+on, a checkpoint and three lives.
+
+114
+00:07:35,125 --> 00:07:39,361
+The creator, LaddasOriginal,
+describes it as a first project.
+
+115
+00:07:39,531 --> 00:07:43,881
+They’re still studying. ChatGPT
+handled the structure and code,
+
+116
+00:07:43,921 --> 00:07:46,287
+and the creator made the artwork.
+
+117
+00:07:46,457 --> 00:07:50,037
+The project page also lists
+AI assistance with sound.
+
+118
+00:07:50,787 --> 00:07:55,379
+I think this might be the easiest
+game here to learn something from.
+
+119
+00:07:55,549 --> 00:08:00,447
+You can ask a friend to play it and
+watch what happens when they get to the
+
+120
+00:08:00,487 --> 00:08:03,539
+first jump. And here’s the hard part.
+
+121
+00:08:03,709 --> 00:08:05,335
+Keep your mouth shut.
+
+122
+00:08:08,805 --> 00:08:14,083
+If they walk right off the edge, your
+first instinct is going to be to tell them
+
+123
+00:08:14,123 --> 00:08:17,071
+to press space. Give them a second.
+
+124
+00:08:17,241 --> 00:08:20,295
+Did they even know the
+character could jump?
+
+125
+00:08:20,465 --> 00:08:23,999
+Did they think that gap
+was part of the background?
+
+126
+00:08:24,169 --> 00:08:28,027
+Did they press the key a
+fraction of a second too late?
+
+127
+00:08:28,777 --> 00:08:31,189
+Those are three different problems.
+
+128
+00:08:31,359 --> 00:08:36,239
+You could spend an evening making the
+jump more forgiving when all your friend
+
+129
+00:08:36,279 --> 00:08:39,975
+needed was a lighter color
+on the edge of a platform.
+
+130
+00:08:40,725 --> 00:08:43,733
+That’s a test I’d try with any first game.
+
+131
+00:08:43,903 --> 00:08:48,585
+And if you’re wondering how much
+difference a handful of pixels can make,
+
+132
+00:08:48,625 --> 00:08:50,575
+take a look at this hill.
+
+133
+00:08:51,895 --> 00:08:55,897
+There’s a little gnome called
+Oblo running around an island.
+
+134
+00:08:56,067 --> 00:08:59,283
+Watch what happens when
+he runs behind a hill.
+
+135
+00:08:59,453 --> 00:09:04,641
+The slope can hide part of his body
+while the rest of him is still in view.
+
+136
+00:09:10,111 --> 00:09:14,899
+Benj Edwards filmed that island running
+on an original eight-bit Nintendo.
+
+137
+00:09:15,649 --> 00:09:18,183
+Here’s what I want you to look at.
+
+138
+00:09:18,353 --> 00:09:22,945
+Forget the gnome for a second and
+watch the shading on the hillside.
+
+139
+00:09:23,115 --> 00:09:28,215
+How do you get a machine that draws little
+squares to show a landscape like that
+
+140
+00:09:28,255 --> 00:09:29,875
+from different angles?
+
+141
+00:09:30,625 --> 00:09:34,627
+Edwards had already worked on
+a game called Breathing Earth.
+
+142
+00:09:34,797 --> 00:09:39,751
+For that project, he asked Claude Code
+to prepare views of a system of caves
+
+143
+00:09:39,791 --> 00:09:44,353
+ahead of time and break the pictures
+into little tiles the Nintendo could
+
+144
+00:09:44,393 --> 00:09:45,393
+display.
+
+145
+00:09:45,919 --> 00:09:51,469
+Then he had an idea. A lot of those
+little squares were doing the same job.
+
+146
+00:09:51,639 --> 00:09:54,853
+A light corner here. A dark edge there.
+
+147
+00:09:55,023 --> 00:09:59,753
+Could you build up a collection of
+those patterns and use it to draw other
+
+148
+00:09:59,793 --> 00:10:00,793
+things?
+
+149
+00:10:01,267 --> 00:10:06,343
+For the island demo, Edwards says Codex
+wrote the code under his direction.
+
+150
+00:10:06,513 --> 00:10:10,495
+The cartridge holds thirty-two
+ground-level views of the island,
+
+151
+00:10:10,535 --> 00:10:15,201
+all sharing a collection of tiles just
+eight pixels across and eight pixels
+
+152
+00:10:15,241 --> 00:10:18,553
+tall. Oblo himself comes in sixteen sizes.
+
+153
+00:10:19,303 --> 00:10:24,471
+The Nintendo keeps track of where he is,
+how high the ground is beneath him and
+
+154
+00:10:24,511 --> 00:10:26,507
+which way the camera faces.
+
+155
+00:10:26,677 --> 00:10:31,569
+That lets it pick the right pieces of
+the picture and hide part of the gnome
+
+156
+00:10:31,609 --> 00:10:32,813
+behind a hill.
+
+157
+00:10:33,563 --> 00:10:35,449
+It’s an experimental demo.
+
+158
+00:10:35,619 --> 00:10:40,747
+The camera angles are limited, and
+Edwards is still working on the movement.
+
+159
+00:10:40,917 --> 00:10:44,827
+But go back and watch that
+slope cover part of his body.
+
+160
+00:10:44,997 --> 00:10:47,051
+Your eyes fill in the rest.
+
+161
+00:10:47,221 --> 00:10:52,107
+A stack of tiny squares just convinced
+you there’s a whole other side to that
+
+162
+00:10:52,147 --> 00:10:53,147
+hill.
+
+163
+00:10:54,087 --> 00:10:58,979
+I’ve spent a lot of time lately thinking
+about what’s on the other side of a
+
+164
+00:10:59,019 --> 00:11:00,019
+door.
+
+165
+00:11:00,389 --> 00:11:04,977
+Over Christmas, while things slowed
+down a little here on the channel,
+
+166
+00:11:05,017 --> 00:11:07,915
+I was working on a roguelike with Claude.
+
+167
+00:11:08,085 --> 00:11:12,913
+If you’ve seen my video about spending
+eleven hundred hours in The Binding of
+
+168
+00:11:12,953 --> 00:11:17,873
+Isaac, you can probably guess what
+the inside of my dungeons looks like.
+
+169
+00:11:18,623 --> 00:11:23,975
+I ask for a change, open the new version
+in my browser, play it and go back to
+
+170
+00:11:24,015 --> 00:11:27,905
+the conversation. Sometimes
+I want to add something.
+
+171
+00:11:28,075 --> 00:11:32,193
+Sometimes I want the thing I
+just asked for taken out again.
+
+172
+00:11:32,363 --> 00:11:37,065
+Being able to try it straight away
+is what kept me working like that.
+
+173
+00:11:37,815 --> 00:11:41,783
+One of the things I wanted
+was to walk out of a dungeon.
+
+174
+00:11:41,953 --> 00:11:42,953
+Literally.
+
+175
+00:11:49,303 --> 00:11:54,701
+You beat the boss, come back to the
+surface, and now you’ve got to find your way
+
+176
+00:11:54,741 --> 00:12:00,181
+to the next entrance. In one area
+there’s a little task to open the route.
+
+177
+00:12:00,351 --> 00:12:03,243
+Somewhere else you’ve got a different one.
+
+178
+00:12:03,413 --> 00:12:05,981
+I’ve played through those connections.
+
+179
+00:12:06,151 --> 00:12:07,151
+They work.
+
+180
+00:12:07,839 --> 00:12:10,111
+Inside, you can combine items.
+
+181
+00:12:10,281 --> 00:12:13,821
+There are pieces of a sword
+and pieces of a crown.
+
+182
+00:12:13,991 --> 00:12:18,605
+A piece can give you a small bonus
+on its own, like faster shots.
+
+183
+00:12:18,775 --> 00:12:22,199
+Put a set together and you
+get something stronger.
+
+184
+00:12:22,949 --> 00:12:26,333
+So now I’ve got a reason
+to look around a room.
+
+185
+00:12:26,503 --> 00:12:29,089
+I’ve got a reason to cross the map.
+
+186
+00:12:29,259 --> 00:12:34,189
+I’ve got characters to unlock, a
+daily challenge, even an endless mode.
+
+187
+00:12:34,939 --> 00:12:36,831
+Then I finished the game.
+
+188
+00:12:37,001 --> 00:12:41,887
+And the next thing I started planning
+was a whole new stretch of land between
+
+189
+00:12:41,927 --> 00:12:44,291
+two villages. A few jumps.
+
+190
+00:12:44,461 --> 00:12:49,605
+A little exploration. Maybe a path you
+could only reach after finding a new
+
+191
+00:12:49,645 --> 00:12:50,645
+ability.
+
+192
+00:12:51,171 --> 00:12:56,109
+You can probably see how I’d end up
+building another entire game before I ever
+
+193
+00:12:56,149 --> 00:12:58,723
+answered the question I started with.
+
+194
+00:13:00,043 --> 00:13:03,951
+Until recently, I still had
+unfinished business in Isaac.
+
+195
+00:13:04,121 --> 00:13:08,711
+I was playing Tainted Lost, and I
+had a few empty spaces left on that
+
+196
+00:13:08,751 --> 00:13:10,735
+character’s completion sheet.
+
+197
+00:13:10,905 --> 00:13:14,283
+One of the fights I still
+needed was Mega Satan.
+
+198
+00:13:15,033 --> 00:13:20,149
+The funny thing is, I’d spent so many
+runs going after a different boss that I
+
+199
+00:13:20,189 --> 00:13:23,405
+kept looking for a
+teleport card out of habit.
+
+200
+00:13:23,575 --> 00:13:28,387
+I’d beat Mom and start thinking about
+how to get back out of the room.
+
+201
+00:13:28,557 --> 00:13:32,639
+For the route I wanted that
+day, I could just keep going.
+
+202
+00:13:33,389 --> 00:13:36,917
+I finally got every completion
+mark on Tainted Lost.
+
+203
+00:13:37,087 --> 00:13:41,627
+And now I’m looking at my own game
+thinking about that stupid card.
+
+204
+00:13:41,797 --> 00:13:44,635
+The same room. The same character.
+
+205
+00:13:44,805 --> 00:13:49,349
+A different destination, and suddenly
+I was playing the room wrong.
+
+206
+00:13:50,099 --> 00:13:52,841
+So here’s an experiment I want to try.
+
+207
+00:13:53,011 --> 00:13:58,767
+It’s still an idea. Before you start a
+run, you open a book and see a drawing of
+
+208
+00:13:58,807 --> 00:14:00,803
+an item you’ve never found.
+
+209
+00:14:00,973 --> 00:14:03,025
+Underneath, one instruction.
+
+210
+00:14:03,195 --> 00:14:06,301
+Clear the first dungeon
+without taking a hit.
+
+211
+00:14:07,051 --> 00:14:11,191
+If you pull it off, that item
+can turn up in future runs.
+
+212
+00:14:11,941 --> 00:14:15,261
+Now imagine you’re two
+rooms away from the boss.
+
+213
+00:14:15,431 --> 00:14:17,745
+You’ve got enough damage to win.
+
+214
+00:14:17,915 --> 00:14:23,025
+There’s an optional room on your left,
+and somewhere in there could be the last
+
+215
+00:14:23,065 --> 00:14:24,639
+piece of your sword.
+
+216
+00:14:28,109 --> 00:14:30,803
+Yesterday, I’d have gone straight in.
+
+217
+00:14:30,973 --> 00:14:33,991
+Today, one bad dodge costs me the unlock.
+
+218
+00:14:34,741 --> 00:14:38,755
+I could ask Claude to build
+that path to the next village.
+
+219
+00:14:38,925 --> 00:14:44,521
+I might still do it. But first I want
+to see if I can get a player to stop in
+
+220
+00:14:44,561 --> 00:14:48,459
+front of a doorway they’ve
+walked through a hundred times.
+
+221
+00:14:49,209 --> 00:14:52,729
+You’re standing there.
+You’re one piece short.
+
+222
+00:14:53,799 --> 00:14:55,483
+Do you open the door?

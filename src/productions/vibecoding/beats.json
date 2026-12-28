@@ -1,0 +1,406 @@
+{
+ "beats": [
+  {
+   "id": "a1",
+   "sec": "a",
+   "mood": "excited",
+   "vo": "Imagine you pick up an upgrade that gives you an extra attack. You watch your little guy swing his sword. Sure enough, there’s the extra hit. You go back to watching the other thirty things trying to kill you."
+  },
+  {
+   "id": "a2",
+   "sec": "a",
+   "mood": "neutral",
+   "vo": "Did you catch what went wrong?"
+  },
+  {
+   "id": "a3",
+   "sec": "a",
+   "mood": "neutral",
+   "vo": "On some units, that extra attack just took the place of the next regular one. You got an upgrade and ended up hitting the enemy roughly as often as you did before."
+  },
+  {
+   "id": "a4",
+   "sec": "a",
+   "mood": "neutral",
+   "vo": "That was a real bug in a game called Slotbound. Its creator says he needed artificial intelligence to explain the code he was using. And somehow, the part of his story that interests me most is the part I can explain with two little lines on a screen."
+  },
+  {
+   "id": "a5",
+   "sec": "a",
+   "mood": "neutral",
+   "vo": "So I went looking for the people making games with Claude, ChatGPT and Codex. I’ve been making a game with Claude myself. I’ve beaten it. I can even keep playing forever if I want to. And I’m stuck on a question that’s been bothering me since I finished it."
+  },
+  {
+   "id": "a6",
+   "sec": "a",
+   "mood": "neutral",
+   "vo": "Why would anybody start a second run?"
+  },
+  {
+   "id": "b1",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "In February of twenty twenty-five, Andrej Karpathy gave a name to a particular way of working with AI. Vibe coding. You describe what you want, let the model make the changes, run the result, and tell it what went wrong. In his original description, you can get far enough into that rhythm that you more or less forget the code exists."
+  },
+  {
+   "id": "b2",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "There’s a distinction worth making here. An engineer who reads every change and checks how the pieces fit together can use exactly the same tools. You’d have a hard time telling those two people apart from a screenshot of a chat window. That’s why I wouldn’t call every project in this video pure vibe coding."
+  },
+  {
+   "id": "b3",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "So let’s look at what they made. Starting with a question from a developer who goes by Optima Arch. What if you pulled the lever on a slot machine and out came an army?"
+  },
+  {
+   "id": "b4",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "In Slotbound, you spin a three by three grid. A match can put people on the battlefield. Your troops fight on their own, and a weak recruit can be absorbed to make another unit stronger."
+  },
+  {
+   "id": "b5",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "Imagine you’ve got a warrior you really like. You’ve spent the last few rounds building around him. Now the machine gives you somebody you could feed to that warrior, except the new arrival has a useful ability. Do you sacrifice that recruit?"
+  },
+  {
+   "id": "b6",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "That’s where the idea gets its hooks into me. I’m used to wanting three matching symbols. Give one of those symbols a job in my army, and suddenly I’m looking at what I already have before I can decide how good the spin was."
+  },
+  {
+   "id": "b7",
+   "sec": "b",
+   "mood": "neutral",
+   "vo": "Optima Arch says the project used mostly Codex, OpenAI’s coding tool. He’d describe a system, try the result, find out where it broke and go back for another pass. He spent eight months getting to a public demo. The full game reached Steam in November."
+  },
+  {
+   "id": "c1",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "Now we can go back to that missing attack."
+  },
+  {
+   "id": "c2",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "Take a look at the top line. Each mark is one normal hit. On the line underneath, we’ll give our little guy an extra swing between the first two hits. Count them."
+  },
+  {
+   "id": "c3",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "Four on top. Five underneath. That’s the deal."
+  },
+  {
+   "id": "c4",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "Now take away the regular hit immediately after the bonus. Count again."
+  },
+  {
+   "id": "c5",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "You can still see the two quick swings at the beginning. They look great. By the end of the line, both versions have landed four hits."
+  },
+  {
+   "id": "c6",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "That’s a simplified illustration of what the developer described in a hotfix for an upgrade called Volley. Melee units could lose the next basic attack. At high attack speeds, the bonus itself could disappear."
+  },
+  {
+   "id": "c7",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "The same set of notes describes a mushroom that passed damage from one enemy to another. The damage got bigger with each jump. Deep into endless mode, that mushroom was outperforming other poisons."
+  },
+  {
+   "id": "c8",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "I have absolutely no idea who or what wrote either of those bugs. What I do know is that if you’re testing the mushroom against a single enemy, you can play all afternoon and never see the problem."
+  },
+  {
+   "id": "c9",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "Here’s the test I’d want to run. Put a whole line of enemies in front of it. Write down the damage on the first enemy and the last. Then do it again with twice as many enemies."
+  },
+  {
+   "id": "c10",
+   "sec": "c",
+   "mood": "neutral",
+   "vo": "That’s a pretty good reason to care about the person sitting at the keyboard. Somebody has to think of the second line of enemies."
+  },
+  {
+   "id": "d1",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "In another corner of the internet, a developer called Casmo kept a diary. Eleven days of building a space shooter with Claude Code, right down to the individual changes. According to the diary, you could play through the core game by the end of day two."
+  },
+  {
+   "id": "d2",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "So what took another nine days?"
+  },
+  {
+   "id": "d3",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "Well, for one thing, a bullet had to make up its mind."
+  },
+  {
+   "id": "d4",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "In Spaceshooter Three, you can pick up homing shots. Imagine two targets. One is right in front of you, almost dead. The other one comes flying in from the side. Halfway to its target, your bullet is now closer to the new guy."
+  },
+  {
+   "id": "d5",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "Should it turn?"
+  },
+  {
+   "id": "d6",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "You can make a perfectly reasonable case either way. If the bullet always picks the closest enemy, it might save you from something coming up alongside your ship. If it sticks to its original target, you have a better chance of finishing the job you started."
+  },
+  {
+   "id": "d7",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "Casmo’s log tells us which version won. The shot picks the closest enemy when it spawns and stays with that target while it’s there."
+  },
+  {
+   "id": "d8",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "I love that you can explain the entire decision by pausing the game halfway through a single shot."
+  },
+  {
+   "id": "d9",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "There’s another one buried a few entries later. Two upgrades, Spread and Multishot, became one. The fan of bullets survived. The separate choice disappeared."
+  },
+  {
+   "id": "d10",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "If you’ve ever leveled up in a roguelike, read three cards and thought, hang on, don’t two of these do basically the same thing? That change was for you."
+  },
+  {
+   "id": "d11",
+   "sec": "d",
+   "mood": "neutral",
+   "vo": "Casmo describes asking Claude to question the design before writing code. You can see why. “Give me homing bullets” sounds like a complete instruction right up until the second enemy flies in."
+  },
+  {
+   "id": "e1",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "There’s a much smaller game I want to spend a minute on. It’s called A Última Chama, or The Last Flame. You can play it in a browser. There’s one level, three fragments of a flame to collect, an enemy you can jump on, a checkpoint and three lives."
+  },
+  {
+   "id": "e2",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "The creator, LaddasOriginal, describes it as a first project. They’re still studying. ChatGPT handled the structure and code, and the creator made the artwork. The project page also lists AI assistance with sound."
+  },
+  {
+   "id": "e3",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "I think this might be the easiest game here to learn something from. You can ask a friend to play it and watch what happens when they get to the first jump. And here’s the hard part. Keep your mouth shut."
+  },
+  {
+   "id": "e4",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "If they walk right off the edge, your first instinct is going to be to tell them to press space. Give them a second. Did they even know the character could jump? Did they think that gap was part of the background? Did they press the key a fraction of a second too late?"
+  },
+  {
+   "id": "e5",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "Those are three different problems. You could spend an evening making the jump more forgiving when all your friend needed was a lighter color on the edge of a platform."
+  },
+  {
+   "id": "e6",
+   "sec": "e",
+   "mood": "neutral",
+   "vo": "That’s a test I’d try with any first game. And if you’re wondering how much difference a handful of pixels can make, take a look at this hill."
+  },
+  {
+   "id": "f1",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "There’s a little gnome called Oblo running around an island. Watch what happens when he runs behind a hill. The slope can hide part of his body while the rest of him is still in view."
+  },
+  {
+   "id": "f2",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "Benj Edwards filmed that island running on an original eight-bit Nintendo."
+  },
+  {
+   "id": "f3",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "Here’s what I want you to look at. Forget the gnome for a second and watch the shading on the hillside. How do you get a machine that draws little squares to show a landscape like that from different angles?"
+  },
+  {
+   "id": "f4",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "Edwards had already worked on a game called Breathing Earth. For that project, he asked Claude Code to prepare views of a system of caves ahead of time and break the pictures into little tiles the Nintendo could display."
+  },
+  {
+   "id": "f5",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "Then he had an idea. A lot of those little squares were doing the same job. A light corner here. A dark edge there. Could you build up a collection of those patterns and use it to draw other things?"
+  },
+  {
+   "id": "f6",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "For the island demo, Edwards says Codex wrote the code under his direction. The cartridge holds thirty-two ground-level views of the island, all sharing a collection of tiles just eight pixels across and eight pixels tall. Oblo himself comes in sixteen sizes."
+  },
+  {
+   "id": "f7",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "The Nintendo keeps track of where he is, how high the ground is beneath him and which way the camera faces. That lets it pick the right pieces of the picture and hide part of the gnome behind a hill."
+  },
+  {
+   "id": "f8",
+   "sec": "f",
+   "mood": "neutral",
+   "vo": "It’s an experimental demo. The camera angles are limited, and Edwards is still working on the movement. But go back and watch that slope cover part of his body. Your eyes fill in the rest. A stack of tiny squares just convinced you there’s a whole other side to that hill."
+  },
+  {
+   "id": "g1",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "I’ve spent a lot of time lately thinking about what’s on the other side of a door."
+  },
+  {
+   "id": "g2",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "Over Christmas, while things slowed down a little here on the channel, I was working on a roguelike with Claude. If you’ve seen my video about spending eleven hundred hours in The Binding of Isaac, you can probably guess what the inside of my dungeons looks like."
+  },
+  {
+   "id": "g3",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "I ask for a change, open the new version in my browser, play it and go back to the conversation. Sometimes I want to add something. Sometimes I want the thing I just asked for taken out again. Being able to try it straight away is what kept me working like that."
+  },
+  {
+   "id": "g4",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "One of the things I wanted was to walk out of a dungeon. Literally."
+  },
+  {
+   "id": "g5",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "You beat the boss, come back to the surface, and now you’ve got to find your way to the next entrance. In one area there’s a little task to open the route. Somewhere else you’ve got a different one. I’ve played through those connections. They work."
+  },
+  {
+   "id": "g6",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "Inside, you can combine items. There are pieces of a sword and pieces of a crown. A piece can give you a small bonus on its own, like faster shots. Put a set together and you get something stronger."
+  },
+  {
+   "id": "g7",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "So now I’ve got a reason to look around a room. I’ve got a reason to cross the map. I’ve got characters to unlock, a daily challenge, even an endless mode."
+  },
+  {
+   "id": "g8",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "Then I finished the game. And the next thing I started planning was a whole new stretch of land between two villages. A few jumps. A little exploration. Maybe a path you could only reach after finding a new ability."
+  },
+  {
+   "id": "g9",
+   "sec": "g",
+   "mood": "neutral",
+   "vo": "You can probably see how I’d end up building another entire game before I ever answered the question I started with."
+  },
+  {
+   "id": "h1",
+   "sec": "h",
+   "mood": "nostalgic",
+   "vo": "Until recently, I still had unfinished business in Isaac. I was playing Tainted Lost, and I had a few empty spaces left on that character’s completion sheet. One of the fights I still needed was Mega Satan."
+  },
+  {
+   "id": "h2",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "The funny thing is, I’d spent so many runs going after a different boss that I kept looking for a teleport card out of habit. I’d beat Mom and start thinking about how to get back out of the room. For the route I wanted that day, I could just keep going."
+  },
+  {
+   "id": "h3",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "I finally got every completion mark on Tainted Lost. And now I’m looking at my own game thinking about that stupid card. The same room. The same character. A different destination, and suddenly I was playing the room wrong."
+  },
+  {
+   "id": "h4",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "So here’s an experiment I want to try. It’s still an idea. Before you start a run, you open a book and see a drawing of an item you’ve never found. Underneath, one instruction. Clear the first dungeon without taking a hit."
+  },
+  {
+   "id": "h5",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "If you pull it off, that item can turn up in future runs."
+  },
+  {
+   "id": "h6",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "Now imagine you’re two rooms away from the boss. You’ve got enough damage to win. There’s an optional room on your left, and somewhere in there could be the last piece of your sword."
+  },
+  {
+   "id": "h7",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "Yesterday, I’d have gone straight in. Today, one bad dodge costs me the unlock."
+  },
+  {
+   "id": "h8",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "I could ask Claude to build that path to the next village. I might still do it. But first I want to see if I can get a player to stop in front of a doorway they’ve walked through a hundred times."
+  },
+  {
+   "id": "h9",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "You’re standing there. You’re one piece short."
+  },
+  {
+   "id": "h10",
+   "sec": "h",
+   "mood": "neutral",
+   "vo": "Do you open the door?"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "a2": {
+  "chunks": [
+   {
+    "heard": "Did you catch what went wrong?",
+    "text": "Did you catch what went wrong?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d10": {
+  "chunks": [
+   {
+    "heard": "If you've ever leveled up in a roguelike, read three cards and thought, hang on, don't  two of these do basically the same thing?",
+    "text": "If you\u2019ve ever leveled up in a roguelike, read three cards and thought, hang on, don\u2019t two of these do basically the same thing?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That change was for you.",
+    "text": "That change was for you.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d7": {
+  "chunks": [
+   {
+    "heard": "Kasmo's log tells us which version won.",
+    "text": "Casmo\u2019s log tells us which version won.",
+    "tries": 1,
+    "wer": 0.143
+   },
+   {
+    "heard": "The shot picks the closest enemy when it spawns and stays with that target while it's there.",
+    "text": "The shot picks the closest enemy when it spawns and stays with that target while it\u2019s there.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d8": {
+  "chunks": [
+   {
+    "heard": "I love that you can explain the entire decision by pausing the game halfway through a single  shot.",
+    "text": "I love that you can explain the entire decision by pausing the game halfway through a single shot.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "d9": {
+  "chunks": [
+   {
+    "heard": "There's another one buried a few entries later.",
+    "text": "There\u2019s another one buried a few entries later.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "two upgrades, spread and multi-shot became one.",
+    "text": "Two upgrades, Spread and Multishot, became one.",
+    "tries": 1,
+    "wer": 0.286
+   },
+   {
+    "heard": "the fan of bullets survived.",
+    "text": "The fan of bullets survived.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The separate choice disappeared.",
+    "text": "The separate choice disappeared.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ }
+}
