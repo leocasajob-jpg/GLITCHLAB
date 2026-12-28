@@ -32,7 +32,7 @@ S('a5', 'Ive been making', 'foot', dict(x='cr-run_a', **{'from': 1.5}, y=60), {}
 S('a5', 'Ive beaten it', 'foot', dict(x='cr-exit', **{'from': 11.2}, y=60))
 S('a5', 'I can even keep', 'foot', dict(x='cr-endless', **{'from': 5.5}, y=60), {}, over=[('chip', dict(at=0.4, text='ENDLESS MODE', x=64, y=880, color='a'))])
 S('a5', 'And Im stuck', 'occl', dict(tease=1), {'go': 0.0})
-S('a5', 'bothering me', 'foot', dict(x='cr-hive', **{'from': 6.6}, y=100, z0=1.05, z1=1.18, oy=55))
+S('a5', 'bothering me', 'foot', dict(x='cr-hive', **{'from': 8.0}, y=100, z0=1.05, z1=1.18, oy=55))
 S('a6', -0.1, 'question', dict(foot=dict(x='cr-door', **{'from': 6.0}, y=110, z0=1.1, z1=1.16, ox=25, oy=55, credit=None)), {'second': 'second run'}, sfx=[('hit', 'second')])
 # --- the official 3 s intro goes here (timeline.py) ---
 
@@ -100,8 +100,9 @@ S('f8', None, 'occl', dict(exp=1, fill=1), {'go': -1.0, 'fill': 'Your eyes'}, sf
 S('f8', 'A stack of', 'shade', {}, {'shading': 0.0, 'squares': 0.0})
 
 # ------------------------------------------------------------ 07 I built one, too
-S('g1', None, 'foot', dict(x='cr-hive', **{'from': 5.0}, y=100, z0=1.0, z1=1.12, oy=50), {}, over=[('tag', dict(at=0.6, **MINE))], chapter=('07', 'I built one, too'))
-S('g2', None, 'foot', dict(x='cr-title', **{'from': 0.5}, y=90, z0=1.0, z1=1.05))
+S('g1', None, 'foot', dict(x='cr-door', **{'from': 0.3}, y=90, z0=1.0, z1=1.08, ox=20, oy=50), {}, over=[('tag', dict(at=0.6, **MINE))], chapter=('07', 'I built one, too'))
+S('g2', None, 'foot', dict(x='cr-crypt', **{'from': 0.3}, y=100))
+S('g2', 'I was working', 'foot', dict(x='cr-title', **{'from': 0.5}, y=90, z0=1.0, z1=1.05))
 S('g2', 'If youve seen', 'foot', dict(x='cr-run_b', **{'from': 1.0}, y=60))
 S('g2', 'you can probably guess', 'foot', dict(x='cr-run_a', **{'from': 3.0}, y=60))
 S('g3', None, 'loop', dict(foot=dict(x='cr-slash', y=60), **{'from': 2.0}, from3=16.5), {'s0': 0.0, 's1': 'open the new', 's2': 'play it', 's3': 'go back to'}, sfx=[('tick', 's0'), ('tick', 's1'), ('tick', 's2'), ('tick', 's3')])
@@ -109,10 +110,12 @@ S('g3', 'Sometimes I want to add', 'foot', dict(x='cr-boss1', **{'from': 6.0}, y
 S('g3', 'Being able', 'foot', dict(x='cr-run_b', **{'from': 11.0}, y=60))
 S('g4', None, 'foot', dict(x='cr-exit', **{'from': 14.6}, y=60))
 S('g5', None, 'foot', dict(x='cr-boss1', **{'from': 20.0}, y=60))
-S('g5', 'come back to', 'foot', dict(x='cr-crypt', **{'from': 0.3}, y=100))
+S('g5', 'come back to', 'foot', dict(x='cr-hive', **{'from': 5.6}, y=100))
 S('g5', 'In one area', 'foot', dict(x='cr-lamp', **{'from': 0.6}, y=100), {}, over=[('chip', dict(at=0.5, text='LIGHT EVERY LAMP → THE GATE OPENS', x=64, y=860, color='a'))])
 S('g5', 'Somewhere else', 'foot', dict(x='cr-ferry', **{'from': 0.8}, y=100), {}, over=[('chip', dict(at=0.5, text='BRING THE OAR → THE FERRY RUNS', x=64, y=860, color='a'))])
-S('g6', None, 'foot', dict(x='cr-sword', **{'from': 0.2}, y=60, z0=1.0, z1=1.04), {}, over=[('chip', dict(at='pieces of a sword', text='SWORD: HILT + BLADE + GEM', x=64, y=860, color='a'))])
+S('g6', None, 'foot', dict(x='cr-run_b', **{'from': 15.0}, y=60))
+S('g6', 'There are pieces', 'foot', dict(x='cr-sword', **{'from': 0.0}, y=60, z0=1.0, z1=1.04), {}, over=[('chip', dict(at=0.3, text='SWORD: HILT + BLADE + GEM', x=64, y=860, color='a'))])
+S('g6', 'Put a set', 'foot', dict(x='cr-sword', **{'from': 5.0}, y=60, z0=1.1, z1=1.2, oy=45))
 S('g6', 'you get something', 'foot', dict(x='cr-slash', **{'from': 11.6}, y=60), {}, sfx=[('hit', 0.4)])
 S('g7', None, 'foot', dict(x='cr-run_a', **{'from': 16.4}, y=60))
 S('g7', 'cross the map', 'foot', dict(x='cr-map', **{'from': 0.7}, y=60))
@@ -121,7 +124,8 @@ S('g7', 'a daily', 'foot', dict(x='cr-daily', **{'from': 0.2}, y=100, z0=1.15, z
 S('g7', 'even an endless', 'foot', dict(x='cr-endless', **{'from': 5.0}, y=60))
 S('g8', None, 'foot', dict(x='cr-vil', **{'from': 1.0}, y=100))
 S('g8', 'And the next thing', 'link', {}, {'land': 'whole new stretch', 'jumps': 'A few jumps', 'explore': 'little exploration', 'ability': 'Maybe a path'}, sfx=[('whoosh', 'land'), ('pop', 'jumps'), ('pop', 'explore'), ('pop', 'ability')])
-S('g9', None, 'foot', dict(x='cr-bos', **{'from': 1.0}, y=100))
+S('g9', None, 'foot', dict(x='cr-bos', **{'from': 0.2}, y=100))
+S('g9', 'before I ever', 'foot', dict(x='cr-door', **{'from': 5.0}, y=90, z0=1.1, z1=1.2, ox=18, oy=50))
 
 # ------------------------------------------------------------ 08 Would you open the door?
 S('h1', None, 'marks', {}, {'name': 'Tainted Lost', 'empty': 'empty spaces', 'mega': 'Mega Satan'}, sfx=[('pop', 'name'), ('hit', 'mega')], chapter=('08', 'Would you open the door?'))

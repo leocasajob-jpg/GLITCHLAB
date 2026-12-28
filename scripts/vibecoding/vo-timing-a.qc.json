@@ -107,5 +107,28 @@
    }
   ],
   "mood": "neutral"
+ },
+ "b1": {
+  "chunks": [
+   {
+    "heard": "in February of 2025, Andre Carpathi gave a name to a particular way of working with  AI.",
+    "text": "In February of twenty twenty-five, Andrej Karpathy gave a name to a particular way of working with A I.",
+    "tries": 1,
+    "wer": 0.1
+   },
+   {
+    "heard": "VIVE Coding. You describe what you want, let the model make the changes, run the result,  and tell it what went wrong.",
+    "text": "Vibe coding. You describe what you want, let the model make the changes, run the result, and tell it what went wrong.",
+    "tries": 1,
+    "wer": 0.045
+   },
+   {
+    "heard": "In his original description, you can get far enough into that rhythm that you more or less  forget the code exists.",
+    "text": "In his original description, you can get far enough into that rhythm that you more or less forget the code exists.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
  }
 }

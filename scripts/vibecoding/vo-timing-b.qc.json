@@ -27,6 +27,29 @@
   ],
   "mood": "neutral"
  },
+ "d11": {
+  "chunks": [
+   {
+    "heard": "Casmo describes asking clock to question the design before writing code",
+    "text": "Casmo describes asking Clawd to question the design before writing code.",
+    "tries": 1,
+    "wer": 0.091
+   },
+   {
+    "heard": "You can see why.",
+    "text": "You can see why.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "give me homing bullets. Sounds like a complete instruction right up until the second enemy  flies in.",
+    "text": "\u201cGive me homing bullets\u201d sounds like a complete instruction right up until the second enemy flies in.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
  "d7": {
   "chunks": [
    {

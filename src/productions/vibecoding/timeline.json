@@ -790,7 +790,7 @@
 "uses": [
 {
 "id": "cr-hive",
-"from": 6.6,
+"from": 8.0,
 "dur": 2.917
 }
 ]
@@ -1066,8 +1066,8 @@
 {
 "uses": [
 {
-"id": "cr-hive",
-"from": 5.0,
+"id": "cr-door",
+"from": 0.3,
 "dur": 6.3
 }
 ]
@@ -1080,9 +1080,18 @@
 {
 "uses": [
 {
+"id": "cr-crypt",
+"from": 0.3,
+"dur": 4.833
+}
+]
+},
+{
+"uses": [
+{
 "id": "cr-title",
 "from": 0.5,
-"dur": 7.9
+"dur": 3.067
 }
 ]
 },
@@ -1158,8 +1167,8 @@
 {
 "uses": [
 {
-"id": "cr-crypt",
-"from": 0.3,
+"id": "cr-hive",
+"from": 5.6,
 "dur": 5.883
 }
 ]
@@ -1190,9 +1199,27 @@
 {
 "uses": [
 {
+"id": "cr-run_b",
+"from": 15.0,
+"dur": 2.65
+}
+]
+},
+{
+"uses": [
+{
 "id": "cr-sword",
-"from": 0.2,
-"dur": 12.633
+"from": 0.0,
+"dur": 8.483
+}
+]
+},
+{
+"uses": [
+{
+"id": "cr-sword",
+"from": 5.0,
+"dur": 1.5
 }
 ]
 },
@@ -1278,8 +1305,17 @@
 "uses": [
 {
 "id": "cr-bos",
-"from": 1.0,
-"dur": 8.883
+"from": 0.2,
+"dur": 4.283
+}
+]
+},
+{
+"uses": [
+{
+"id": "cr-door",
+"from": 5.0,
+"dur": 4.6
 }
 ]
 }
@@ -1611,7 +1647,7 @@
 "what": "foot",
 "props": {
 "x": "cr-hive",
-"from": 6.6,
+"from": 8.0,
 "y": 100,
 "z0": 1.05,
 "z1": 1.18,
@@ -1622,7 +1658,7 @@
 "uses": [
 {
 "id": "cr-hive",
-"from": 6.6,
+"from": 8.0,
 "dur": 2.917
 }
 ]
@@ -2479,11 +2515,12 @@
 "f1": 39611,
 "what": "foot",
 "props": {
-"x": "cr-hive",
-"from": 5.0,
-"y": 100,
+"x": "cr-door",
+"from": 0.3,
+"y": 90,
 "z0": 1.0,
-"z1": 1.12,
+"z1": 1.08,
+"ox": 20,
 "oy": 50
 },
 "cues": {},
@@ -2500,8 +2537,8 @@
 ],
 "uses": [
 {
-"id": "cr-hive",
-"from": 5.0,
+"id": "cr-door",
+"from": 0.3,
 "dur": 6.3
 }
 ],
@@ -2513,6 +2550,26 @@
 {
 "beat": "g2",
 "f0": 39611,
+"f1": 39901,
+"what": "foot",
+"props": {
+"x": "cr-crypt",
+"from": 0.3,
+"y": 100
+},
+"cues": {},
+"over": [],
+"uses": [
+{
+"id": "cr-crypt",
+"from": 0.3,
+"dur": 4.833
+}
+]
+},
+{
+"beat": "g2",
+"f0": 39901,
 "f1": 40085,
 "what": "foot",
 "props": {
@@ -2528,7 +2585,7 @@
 {
 "id": "cr-title",
 "from": 0.5,
-"dur": 7.9
+"dur": 3.067
 }
 ]
 },
@@ -2680,16 +2737,16 @@
 "f1": 42992,
 "what": "foot",
 "props": {
-"x": "cr-crypt",
-"from": 0.3,
+"x": "cr-hive",
+"from": 5.6,
 "y": 100
 },
 "cues": {},
 "over": [],
 "uses": [
 {
-"id": "cr-crypt",
-"from": 0.3,
+"id": "cr-hive",
+"from": 5.6,
 "dur": 5.883
 }
 ]
@@ -2759,11 +2816,31 @@
 {
 "beat": "g6",
 "f0": 43658,
-"f1": 44416,
+"f1": 43817,
+"what": "foot",
+"props": {
+"x": "cr-run_b",
+"from": 15.0,
+"y": 60
+},
+"cues": {},
+"over": [],
+"uses": [
+{
+"id": "cr-run_b",
+"from": 15.0,
+"dur": 2.65
+}
+]
+},
+{
+"beat": "g6",
+"f0": 43817,
+"f1": 44326,
 "what": "foot",
 "props": {
 "x": "cr-sword",
-"from": 0.2,
+"from": 0.0,
 "y": 60,
 "z0": 1.0,
 "z1": 1.04
@@ -2773,7 +2850,7 @@
 [
 "chip",
 {
-"at": 197,
+"at": 18,
 "text": "SWORD: HILT + BLADE + GEM",
 "x": 64,
 "y": 860,
@@ -2784,8 +2861,31 @@
 "uses": [
 {
 "id": "cr-sword",
-"from": 0.2,
-"dur": 12.633
+"from": 0.0,
+"dur": 8.483
+}
+]
+},
+{
+"beat": "g6",
+"f0": 44326,
+"f1": 44416,
+"what": "foot",
+"props": {
+"x": "cr-sword",
+"from": 5.0,
+"y": 60,
+"z0": 1.1,
+"z1": 1.2,
+"oy": 45
+},
+"cues": {},
+"over": [],
+"uses": [
+{
+"id": "cr-sword",
+"from": 5.0,
+"dur": 1.5
 }
 ]
 },
@@ -2953,11 +3053,11 @@
 {
 "beat": "g9",
 "f0": 46258,
-"f1": 46791,
+"f1": 46515,
 "what": "foot",
 "props": {
 "x": "cr-bos",
-"from": 1.0,
+"from": 0.2,
 "y": 100
 },
 "cues": {},
@@ -2965,8 +3065,32 @@
 "uses": [
 {
 "id": "cr-bos",
-"from": 1.0,
-"dur": 8.883
+"from": 0.2,
+"dur": 4.283
+}
+]
+},
+{
+"beat": "g9",
+"f0": 46515,
+"f1": 46791,
+"what": "foot",
+"props": {
+"x": "cr-door",
+"from": 5.0,
+"y": 90,
+"z0": 1.1,
+"z1": 1.2,
+"ox": 18,
+"oy": 50
+},
+"cues": {},
+"over": [],
+"uses": [
+{
+"id": "cr-door",
+"from": 5.0,
+"dur": 4.6
 }
 ]
 },

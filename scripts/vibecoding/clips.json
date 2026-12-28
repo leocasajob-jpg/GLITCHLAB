@@ -86,6 +86,291 @@
     "h": 1280
    },
    "credit_site": "creator's own game, test session"
+  },
+  "cr-boss1": {
+   "file": "cripta-boss1.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-run_b": {
+   "file": "cripta-run_b.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-hive": {
+   "file": "cripta-hive.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-lamp": {
+   "file": "cripta-lamp.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-ferry": {
+   "file": "cripta-ferry.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-map": {
+   "file": "cripta-map.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-chars": {
+   "file": "cripta-chars.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-daily": {
+   "file": "cripta-daily.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-endless": {
+   "file": "cripta-endless.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-vil": {
+   "file": "cripta-vil.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-bos": {
+   "file": "cripta-bos.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-crypt": {
+   "file": "cripta-crypt.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-sword": {
+   "file": "cripta-sword.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-title": {
+   "file": "cripta-title.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
+  },
+  "cr-door": {
+   "file": "cripta-door.mp4",
+   "title": "Cripta di Cera (the roguelike discussed in the video)",
+   "longplayer": "GLITCHLAB",
+   "site": "GLITCHLAB, creator's own build",
+   "page": "private claude.ai artifact of the channel owner (not linked)",
+   "download": "captured locally from the current build",
+   "platform": "Browser",
+   "region": "IT (Italian UI)",
+   "terms": "The channel owner's own game.",
+   "terms_checked": "2026-12-28",
+   "version_verified": "Captured from the current build on 2026-12-28 with an empty test save; the real save was not touched.",
+   "notes": "Scripted test session (keyboard input by a script, some rooms/items prepared for the shot), native 60 fps, no music.",
+   "output": {
+    "w": 1920,
+    "h": 1280
+   },
+   "credit_site": "creator's own game, test session"
   }
  },
  "clips": [
@@ -142,22 +427,127 @@
    "id": "cr-exit",
    "src": "cr-exit",
    "start": 0,
-   "dur": 28,
+   "dur": 28.22,
    "what": "boss falls asleep, back to the surface, walking the path"
   },
   {
    "id": "cr-run_a",
    "src": "cr-run_a",
    "start": 0,
-   "dur": 22,
+   "dur": 22.0,
    "what": "first floor of the dungeon"
   },
   {
    "id": "cr-slash",
    "src": "cr-slash",
    "start": 0,
-   "dur": 20,
+   "dur": 20.0,
    "what": "completed sword, crescent slash, boss Candelaio"
+  },
+  {
+   "id": "cr-boss1",
+   "src": "cr-boss1",
+   "start": 0,
+   "dur": 34.0,
+   "what": "boss Il Moccolo"
+  },
+  {
+   "id": "cr-run_b",
+   "src": "cr-run_b",
+   "start": 0,
+   "dur": 22.0,
+   "what": "later floor, combat"
+  },
+  {
+   "id": "cr-hive",
+   "src": "cr-hive",
+   "start": 0,
+   "dur": 12.0,
+   "what": "surface path to the next entrance, the Hive"
+  },
+  {
+   "id": "cr-lamp",
+   "src": "cr-lamp",
+   "start": 0,
+   "dur": 6.13,
+   "what": "lighting the last lamp opens the village gate"
+  },
+  {
+   "id": "cr-ferry",
+   "src": "cr-ferry",
+   "start": 0,
+   "dur": 7.6,
+   "what": "the ferry to the lighthouse, once the oar is found"
+  },
+  {
+   "id": "cr-map",
+   "src": "cr-map",
+   "start": 0,
+   "dur": 6.0,
+   "what": "village map"
+  },
+  {
+   "id": "cr-chars",
+   "src": "cr-chars",
+   "start": 0,
+   "dur": 7.0,
+   "what": "characters to choose"
+  },
+  {
+   "id": "cr-daily",
+   "src": "cr-daily",
+   "start": 0,
+   "dur": 4.0,
+   "what": "daily challenge"
+  },
+  {
+   "id": "cr-endless",
+   "src": "cr-endless",
+   "start": 0,
+   "dur": 16.0,
+   "what": "the Abyss, endless mode"
+  },
+  {
+   "id": "cr-vil",
+   "src": "cr-vil",
+   "start": 0,
+   "dur": 5.57,
+   "what": "the village"
+  },
+  {
+   "id": "cr-bos",
+   "src": "cr-bos",
+   "start": 0,
+   "dur": 5.28,
+   "what": "the wood"
+  },
+  {
+   "id": "cr-crypt",
+   "src": "cr-crypt",
+   "start": 0,
+   "dur": 12.67,
+   "what": "the surface outside the crypt"
+  },
+  {
+   "id": "cr-sword",
+   "src": "cr-sword",
+   "start": 0,
+   "dur": 8.17,
+   "what": "altar room: hilt, blade and gem become one sword"
+  },
+  {
+   "id": "cr-title",
+   "src": "cr-title",
+   "start": 0,
+   "dur": 6.0,
+   "what": "title screen"
+  },
+  {
+   "id": "cr-door",
+   "src": "cr-door",
+   "start": 0,
+   "dur": 40.0,
+   "what": "in front of a locked door"
   }
  ]
 }

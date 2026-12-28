@@ -1,1 +1,92 @@
-{"exit": [0, 28, "boss falls asleep, back to the surface, walking the path"], "run_a": [0, 22, "first floor of the dungeon"], "slash": [0, 20, "completed sword, crescent slash, boss Candelaio"]}
+{
+"exit": [
+0,
+28.22,
+"boss falls asleep, back to the surface, walking the path"
+],
+"run_a": [
+0,
+22.0,
+"first floor of the dungeon"
+],
+"slash": [
+0,
+20.0,
+"completed sword, crescent slash, boss Candelaio"
+],
+"boss1": [
+0,
+34.0,
+"boss Il Moccolo"
+],
+"run_b": [
+0,
+22.0,
+"later floor, combat"
+],
+"hive": [
+0,
+12.0,
+"surface path to the next entrance, the Hive"
+],
+"lamp": [
+0,
+6.13,
+"lighting the last lamp opens the village gate"
+],
+"ferry": [
+0,
+7.6,
+"the ferry to the lighthouse, once the oar is found"
+],
+"map": [
+0,
+6.0,
+"village map"
+],
+"chars": [
+0,
+7.0,
+"characters to choose"
+],
+"daily": [
+0,
+4.0,
+"daily challenge"
+],
+"endless": [
+0,
+16.0,
+"the Abyss, endless mode"
+],
+"vil": [
+0,
+5.57,
+"the village"
+],
+"bos": [
+0,
+5.28,
+"the wood"
+],
+"crypt": [
+0,
+12.67,
+"the surface outside the crypt"
+],
+"sword": [
+0,
+8.17,
+"altar room: hilt, blade and gem become one sword"
+],
+"title": [
+0,
+6.0,
+"title screen"
+],
+"door": [
+0,
+40.0,
+"in front of a locked door"
+]
+}
