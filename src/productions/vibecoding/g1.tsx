@@ -119,7 +119,7 @@ const Question: React.FC<GP> = ({c, p}) => {
 	return (
 		<AbsoluteFill>
 			<Foot {...(p.foot as {x: string; from: number})} dim={0.45} />
-			<Txt x={960} y={330} size={176} font="d" align="center" w={1800} o={on(f, 0, 10)} style={{textShadow: '0 10px 50px rgba(0,0,0,.8)', lineHeight: 1.04}}>WHY WOULD ANYBODY START</Txt>
+			<Txt x={960} y={330} size={150} font="d" align="center" w={1900} o={on(f, 0, 10)} style={{textShadow: '0 10px 50px rgba(0,0,0,.8)', lineHeight: 1.04}}>WHY WOULD ANYBODY START</Txt>
 			<Txt x={960} y={530} size={230} font="d" align="center" w={1800} color={C.magenta} o={on(f, c.second, 8)} style={{transform: `scale(${ip(f, [c.second, c.second + 12], [1.25, 1])})`, textShadow: '0 10px 50px rgba(0,0,0,.8)', lineHeight: 1.04}}>A SECOND RUN?</Txt>
 		</AbsoluteFill>
 	);
@@ -157,9 +157,9 @@ const Loop: React.FC<GP> = ({c, p}) => {
 					<Foot {...(p.foot as {x: string})} from={act >= 3 ? (p.from3 as number) : (p.from as number)} credit={null} dim={act >= 2 ? 0 : 0.72} />
 				</div>
 				{act < 2 ? <div style={{position: 'absolute', left: 60, top: 170, right: 60, fontFamily: F.s, fontWeight: 700, fontSize: 56, color: C.ink, lineHeight: 1.18}}>
-					{act >= 1 ? <span style={{color: C.cyan}}>working on it…</span> : 'Make the exit door open when the room is clear.'}
+					{act >= 1 ? <span style={{color: C.cyan}}>working on it…</span> : (p.t1 as string) ?? 'Make the exit door open when the room is clear.'}
 				</div> : null}
-				{act >= 3 ? <Chip text="“It opens. Now it’s too easy to miss.”" color={C.magenta} ink={C.ink} size={36} style={{position: 'absolute', left: 30, bottom: 30}} o={on(f, c.s3 + 8)} /> : null}
+				{act >= 3 ? <Chip text={(p.t3 as string) ?? '“It opens. Now it’s too easy to miss.”'} color={C.magenta} ink={C.ink} size={36} style={{position: 'absolute', left: 30, bottom: 30}} o={on(f, c.s3 + 8)} /> : null}
 				<Chip text="MY GAME · CREATOR’S OWN BUILD" color={C.amber} size={26} style={{position: 'absolute', right: 0, top: 0}} />
 			</div>
 			{q > 0 ? <div style={{position: 'absolute', left: 64, right: 64, top: 800, opacity: q, borderLeft: `12px solid ${C.cyan}`, paddingLeft: 30}}>

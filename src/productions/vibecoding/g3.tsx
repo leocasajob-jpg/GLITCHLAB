@@ -129,7 +129,7 @@ const End: React.FC<GP> = ({p}) => {
 	return (
 		<AbsoluteFill>
 			<Foot {...(p.foot as FootP)} credit={null} />
-			<AbsoluteFill style={{background: '#0b0b11', opacity: 0.72 * ip(f, [0, 50], [0, 1], lin)}} />
+			<AbsoluteFill style={{background: '#0b0b11', opacity: 0.86 * ip(f, [0, 50], [0, 1], lin)}} />
 			<Panel x={1080} y={210} w={720} h={405} o={o * 0.9} color={C.line}><div style={{fontFamily: F.m, fontSize: 28, color: C.grey, padding: 24}}>NEXT VIDEO</div></Panel>
 			<Txt x={120} y={210} size={130} font="d" o={o}>GLITCHLAB</Txt>
 			<Txt x={124} y={370} size={46} o={o} color={C.grey} w={800}>Would you open it?<br />Tell me in the comments.</Txt>

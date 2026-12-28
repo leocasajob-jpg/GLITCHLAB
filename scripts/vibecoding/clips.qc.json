@@ -1,0 +1,559 @@
+{
+ "clips": {
+  "sb-fight1": {
+   "sig": "2cf97ac957",
+   "probe": {
+    "dur": 2.368,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 1265192
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.1
+   },
+   "source_lufs": -15.0,
+   "issues": []
+  },
+  "sb-spin": {
+   "sig": "1a86750f82",
+   "probe": {
+    "dur": 4.16,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 3980479
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.0
+   },
+   "source_lufs": -14.5,
+   "issues": []
+  },
+  "sb-systems": {
+   "sig": "b2b8d09edd",
+   "probe": {
+    "dur": 3.52,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 3309980
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.1
+   },
+   "source_lufs": -13.0,
+   "issues": []
+  },
+  "sb-cave": {
+   "sig": "e094ae856d",
+   "probe": {
+    "dur": 4.458,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 3553952
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.0
+   },
+   "source_lufs": -16.5,
+   "issues": []
+  },
+  "sb-worlds": {
+   "sig": "777fee3383",
+   "probe": {
+    "dur": 3.37,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 3211820
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.1
+   },
+   "source_lufs": -11.1,
+   "issues": []
+  },
+  "sb-boss": {
+   "sig": "7c3efe5059",
+   "probe": {
+    "dur": 7.402,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 5958402
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.0
+   },
+   "source_lufs": -11.0,
+   "issues": []
+  },
+  "sb-war": {
+   "sig": "077d5043d1",
+   "probe": {
+    "dur": 8.554,
+    "w": 1920,
+    "h": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": "aac",
+    "ar": 48000,
+    "size": 9561606
+   },
+   "scan": {
+    "black": [
+     [
+      8.417,
+      8.533
+     ]
+    ],
+    "freeze": [],
+    "silence": [],
+    "lufs": -20.0
+   },
+   "source_lufs": -10.2,
+   "issues": []
+  },
+  "cr-exit": {
+   "sig": "fd19e20a43",
+   "probe": {
+    "dur": 28.217,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 61335568
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-run_a": {
+   "sig": "e3f75c382d",
+   "probe": {
+    "dur": 22.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 44545614
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-slash": {
+   "sig": "d5d576f548",
+   "probe": {
+    "dur": 20.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 43570857
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-boss1": {
+   "sig": "8c114acdc6",
+   "probe": {
+    "dur": 34.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 63417329
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-run_b": {
+   "sig": "453d4dd849",
+   "probe": {
+    "dur": 22.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 47229550
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-hive": {
+   "sig": "266d8ab806",
+   "probe": {
+    "dur": 12.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 30729468
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-lamp": {
+   "sig": "11bef2f944",
+   "probe": {
+    "dur": 6.133,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 11773311
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-ferry": {
+   "sig": "a741eb1cbd",
+   "probe": {
+    "dur": 7.6,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 13825709
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-map": {
+   "sig": "d197efb686",
+   "probe": {
+    "dur": 1.95,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 1734087
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-chars": {
+   "sig": "160598e14c",
+   "probe": {
+    "dur": 7.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 4755875
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-daily": {
+   "sig": "989218c979",
+   "probe": {
+    "dur": 1.9,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 1202080
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-endless": {
+   "sig": "f96b01a7e2",
+   "probe": {
+    "dur": 16.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 36347870
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-vil": {
+   "sig": "4dcfcbb68f",
+   "probe": {
+    "dur": 5.567,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 13238109
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-bos": {
+   "sig": "2900509c61",
+   "probe": {
+    "dur": 5.283,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 13091433
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-crypt": {
+   "sig": "7535b7dd9e",
+   "probe": {
+    "dur": 12.667,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 20638513
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-sword": {
+   "sig": "ccfc65fdd8",
+   "probe": {
+    "dur": 8.167,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 13848867
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-title": {
+   "sig": "12d61de4b4",
+   "probe": {
+    "dur": 6.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 8439317
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  },
+  "cr-door": {
+   "sig": "01997ecee2",
+   "probe": {
+    "dur": 40.0,
+    "w": 1920,
+    "h": 1280,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "field_order": "progressive",
+    "acodec": null,
+    "ar": null,
+    "size": 51797812
+   },
+   "scan": {
+    "black": [],
+    "freeze": [],
+    "silence": [],
+    "lufs": null
+   },
+   "source_lufs": null,
+   "issues": []
+  }
+ }
+}

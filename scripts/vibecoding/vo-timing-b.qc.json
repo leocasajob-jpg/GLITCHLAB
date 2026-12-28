@@ -106,5 +106,212 @@
    }
   ],
   "mood": "neutral"
+ },
+ "e1": {
+  "chunks": [
+   {
+    "heard": "There's a much smaller game I want to spend a minute on.",
+    "text": "There\u2019s a much smaller game I want to spend a minute on.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "It's called ah uti mashama or the last flame.",
+    "text": "It\u2019s called Ah Ooltima Shahma, or The Last Flame.",
+    "tries": 1,
+    "wer": 0.222
+   },
+   {
+    "heard": "You can play it in a browser.",
+    "text": "You can play it in a browser.",
+    "tries": 4,
+    "wer": 0.0
+   },
+   {
+    "heard": "There's one level, three fragments of a flame to collect,  an enemy you can jump on, a checkpoint, and three lives.",
+    "text": "There\u2019s one level, three fragments of a flame to collect, an enemy you can jump on, a checkpoint and three lives.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e2": {
+  "chunks": [
+   {
+    "heard": "The creator, Lattice Original, describes it as a first project.",
+    "text": "The creator, Laddas Original, describes it as a first project.",
+    "tries": 1,
+    "wer": 0.1
+   },
+   {
+    "heard": "they're still studying.  Chat GPT handled the structure and code  and the creator made the artwork.",
+    "text": "They\u2019re still studying. Chat G P T handled the structure and code, and the creator made the artwork.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The project page also lists AI assistance with sound.",
+    "text": "The project page also lists A I assistance with sound.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e3": {
+  "chunks": [
+   {
+    "heard": "I think this might be the easiest game here to learn something from.",
+    "text": "I think this might be the easiest game here to learn something from.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You can ask a friend to play it and watch what happens when they get to the first jump.",
+    "text": "You can ask a friend to play it and watch what happens when they get to the first jump.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "And here's the hard part.",
+    "text": "And here\u2019s the hard part.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Keep your mouth shut.",
+    "text": "Keep your mouth shut.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e4": {
+  "chunks": [
+   {
+    "heard": "If they walk right off the edge, your first instinct is going to be to tell them to press space.",
+    "text": "If they walk right off the edge, your first instinct is going to be to tell them to press space.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Give them a second.",
+    "text": "Give them a second.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Did they even know the character could jump?",
+    "text": "Did they even know the character could jump?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Did they think that gap was part of the background?",
+    "text": "Did they think that gap was part of the background?",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Did they press the key a fraction of a second too late?",
+    "text": "Did they press the key a fraction of a second too late?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e5": {
+  "chunks": [
+   {
+    "heard": "Those are three different problems.",
+    "text": "Those are three different problems.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You could spend an evening making the jump more forgiving when all your friend needed  was a lighter color on the edge of a platform.",
+    "text": "You could spend an evening making the jump more forgiving when all your friend needed was a lighter color on the edge of a platform.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "e6": {
+  "chunks": [
+   {
+    "heard": "That's a test I'd try with any first game.",
+    "text": "That\u2019s a test I\u2019d try with any first game.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "And if you're wondering how much difference a handful of pixels can make, take a look  at this hill.",
+    "text": "And if you\u2019re wondering how much difference a handful of pixels can make, take a look at this hill.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f1": {
+  "chunks": [
+   {
+    "heard": "There's a little gnome called Oblo running around an island.",
+    "text": "There\u2019s a little gnome called Oblo running around an island.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "Watch what happens when he runs behind a hill.",
+    "text": "Watch what happens when he runs behind a hill.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "the slope can hide part of his body while the rest of him is still in view.",
+    "text": "The slope can hide part of his body while the rest of him is still in view.",
+    "tries": 2,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f2": {
+  "chunks": [
+   {
+    "heard": "Binge Edwards filmed that island running on an original 8-bit Nintendo.",
+    "text": "Benj Edwards filmed that island running on an original eight-bit Nintendo.",
+    "tries": 1,
+    "wer": 0.083
+   }
+  ],
+  "mood": "neutral"
+ },
+ "f3": {
+  "chunks": [
+   {
+    "heard": "Here's what I want you to look at.",
+    "text": "Here\u2019s what I want you to look at.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Forget the gnome for a second and wash the shading on the hillside.",
+    "text": "Forget the gnome for a second and watch the shading on the hillside.",
+    "tries": 1,
+    "wer": 0.077
+   },
+   {
+    "heard": "How do you get a machine that draws little squares to show a landscape like that from  different angles?",
+    "text": "How do you get a machine that draws little squares to show a landscape like that from different angles?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
  }
 }

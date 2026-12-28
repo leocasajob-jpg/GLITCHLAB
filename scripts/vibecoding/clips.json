@@ -482,8 +482,8 @@
   {
    "id": "cr-map",
    "src": "cr-map",
-   "start": 0,
-   "dur": 6.0,
+   "start": 0.4,
+   "dur": 1.95,
    "what": "village map"
   },
   {
@@ -497,7 +497,7 @@
    "id": "cr-daily",
    "src": "cr-daily",
    "start": 0,
-   "dur": 4.0,
+   "dur": 1.9,
    "what": "daily challenge"
   },
   {

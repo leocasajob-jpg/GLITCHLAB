@@ -1090,7 +1090,7 @@
 "uses": [
 {
 "id": "cr-title",
-"from": 0.5,
+"from": 0.1,
 "dur": 3.067
 }
 ]
@@ -1250,7 +1250,7 @@
 "uses": [
 {
 "id": "cr-map",
-"from": 0.7,
+"from": 0.1,
 "dur": 1.967
 }
 ]
@@ -1268,7 +1268,7 @@
 "uses": [
 {
 "id": "cr-daily",
-"from": 0.2,
+"from": 0.0,
 "dur": 1.283
 }
 ]
@@ -1482,7 +1482,7 @@
 "z0": 1.02,
 "z1": 1.09,
 "ox": 60,
-"oy": 60,
+"oy": 100,
 "credit": "Slotbound · Optima Arch · official Steam screenshot"
 },
 "cues": {
@@ -1512,7 +1512,7 @@
 "z0": 1.03,
 "z1": 1.1,
 "ox": 70,
-"oy": 60,
+"oy": 100,
 "credit": "Slotbound · Optima Arch · official Steam screenshot"
 },
 "cues": {},
@@ -1553,7 +1553,7 @@
 "props": {
 "x": "cr-run_a",
 "from": 1.5,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [
@@ -1583,7 +1583,7 @@
 "props": {
 "x": "cr-exit",
 "from": 11.2,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -1603,7 +1603,7 @@
 "props": {
 "x": "cr-endless",
 "from": 5.5,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [
@@ -1675,7 +1675,7 @@
 "y": 110,
 "z0": 1.1,
 "z1": 1.16,
-"ox": 25,
+"ox": 0,
 "oy": 55,
 "credit": null
 }
@@ -1718,7 +1718,7 @@
 "props": {
 "foot": {
 "x": "cr-run_a",
-"y": 60
+"y": 100
 },
 "from": 2.0,
 "from3": 13.0
@@ -1953,7 +1953,7 @@
 "z0": 1.02,
 "z1": 1.1,
 "ox": 60,
-"oy": 60,
+"oy": 100,
 "credit": "Slotbound · Optima Arch · official Steam screenshot"
 },
 "cues": {},
@@ -1970,7 +1970,7 @@
 "z0": 1.02,
 "z1": 1.1,
 "ox": 60,
-"oy": 60,
+"oy": 100,
 "credit": "Slotbound · Optima Arch · official Steam screenshot"
 },
 "cues": {},
@@ -1981,7 +1981,7 @@
 "at": 164,
 "text": "MOSTLY CODEX",
 "x": 640,
-"y": 60,
+"y": 100,
 "color": "c"
 }
 ]
@@ -2517,10 +2517,10 @@
 "props": {
 "x": "cr-door",
 "from": 0.3,
-"y": 90,
+"y": 100,
 "z0": 1.0,
 "z1": 1.08,
-"ox": 20,
+"ox": 0,
 "oy": 50
 },
 "cues": {},
@@ -2574,7 +2574,7 @@
 "what": "foot",
 "props": {
 "x": "cr-title",
-"from": 0.5,
+"from": 0.1,
 "y": 90,
 "z0": 1.0,
 "z1": 1.05
@@ -2584,7 +2584,7 @@
 "uses": [
 {
 "id": "cr-title",
-"from": 0.5,
+"from": 0.1,
 "dur": 3.067
 }
 ]
@@ -2597,7 +2597,7 @@
 "props": {
 "x": "cr-run_b",
 "from": 1.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2617,7 +2617,7 @@
 "props": {
 "x": "cr-run_a",
 "from": 3.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2637,8 +2637,10 @@
 "props": {
 "foot": {
 "x": "cr-slash",
-"y": 60
+"y": 100
 },
+"t1": "Give the sword a bigger swing.",
+"t3": "“Too much. Take it out again.”",
 "from": 2.0,
 "from3": 16.5
 },
@@ -2659,7 +2661,7 @@
 "props": {
 "x": "cr-boss1",
 "from": 6.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2679,7 +2681,7 @@
 "props": {
 "x": "cr-run_b",
 "from": 11.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2699,7 +2701,7 @@
 "props": {
 "x": "cr-exit",
 "from": 14.6,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2719,7 +2721,7 @@
 "props": {
 "x": "cr-boss1",
 "from": 20.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2821,7 +2823,7 @@
 "props": {
 "x": "cr-run_b",
 "from": 15.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2841,7 +2843,7 @@
 "props": {
 "x": "cr-sword",
 "from": 0.0,
-"y": 60,
+"y": 100,
 "z0": 1.0,
 "z1": 1.04
 },
@@ -2874,7 +2876,7 @@
 "props": {
 "x": "cr-sword",
 "from": 5.0,
-"y": 60,
+"y": 100,
 "z0": 1.1,
 "z1": 1.2,
 "oy": 45
@@ -2897,7 +2899,7 @@
 "props": {
 "x": "cr-slash",
 "from": 11.6,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2917,7 +2919,7 @@
 "props": {
 "x": "cr-run_a",
 "from": 16.4,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -2936,15 +2938,15 @@
 "what": "foot",
 "props": {
 "x": "cr-map",
-"from": 0.7,
-"y": 60
+"from": 0.1,
+"y": 100
 },
 "cues": {},
 "over": [],
 "uses": [
 {
 "id": "cr-map",
-"from": 0.7,
+"from": 0.1,
 "dur": 1.967
 }
 ]
@@ -2979,7 +2981,7 @@
 "what": "foot",
 "props": {
 "x": "cr-daily",
-"from": 0.2,
+"from": 0.0,
 "y": 100,
 "z0": 1.15,
 "z1": 1.2,
@@ -2990,7 +2992,7 @@
 "uses": [
 {
 "id": "cr-daily",
-"from": 0.2,
+"from": 0.0,
 "dur": 1.283
 }
 ]
@@ -3003,7 +3005,7 @@
 "props": {
 "x": "cr-endless",
 "from": 5.0,
-"y": 60
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -3078,10 +3080,10 @@
 "props": {
 "x": "cr-door",
 "from": 5.0,
-"y": 90,
+"y": 100,
 "z0": 1.1,
 "z1": 1.2,
-"ox": 18,
+"ox": 0,
 "oy": 50
 },
 "cues": {},
@@ -3149,7 +3151,7 @@
 "props": {
 "x": "cr-door",
 "from": 0.2,
-"y": 90
+"y": 100
 },
 "cues": {},
 "over": [],
@@ -3200,10 +3202,10 @@
 "props": {
 "x": "cr-door",
 "from": 2.2,
-"y": 90,
+"y": 100,
 "z0": 1.0,
 "z1": 1.1,
-"ox": 20,
+"ox": 0,
 "oy": 55
 },
 "cues": {},
@@ -3258,10 +3260,10 @@
 "props": {
 "x": "cr-door",
 "from": 5.0,
-"y": 90,
+"y": 100,
 "z0": 1.15,
 "z1": 1.35,
-"ox": 14,
+"ox": 0,
 "oy": 55
 },
 "cues": {},
@@ -3283,10 +3285,10 @@
 "foot": {
 "x": "cr-door",
 "from": 10.0,
-"y": 90,
+"y": 100,
 "z0": 1.35,
 "z1": 1.45,
-"ox": 14,
+"ox": 0,
 "oy": 55
 }
 },
@@ -3311,10 +3313,10 @@
 "foot": {
 "x": "cr-door",
 "from": 19.983,
-"y": 90,
+"y": 100,
 "z0": 1.45,
 "z1": 1.45,
-"ox": 14,
+"ox": 0,
 "oy": 55
 }
 },

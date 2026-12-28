@@ -130,5 +130,257 @@
    }
   ],
   "mood": "neutral"
+ },
+ "b2": {
+  "chunks": [
+   {
+    "heard": "There's a distinction worth making here.",
+    "text": "There\u2019s a distinction worth making here.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "An engineer who reads every change and checks how the pieces fit together can use exactly  the same tools.",
+    "text": "An engineer who reads every change and checks how the pieces fit together can use exactly the same tools.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You'd have a hard time telling those two people apart from a screenshot of a chat window.",
+    "text": "You\u2019d have a hard time telling those two people apart from a screenshot of a chat window.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "That's why I wouldn't call every project in this video pure vibe coding.",
+    "text": "That\u2019s why I wouldn\u2019t call every project in this video pure vibe coding.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b3": {
+  "chunks": [
+   {
+    "heard": "So let's look at what they made.",
+    "text": "So let\u2019s look at what they made.",
+    "tries": 2,
+    "wer": 0.0
+   },
+   {
+    "heard": "starting with a question from a developer who goes by Optima Arch.",
+    "text": "Starting with a question from a developer who goes by Optima Arch.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "What if you pulled the lever on a slot machine and out came an army?",
+    "text": "What if you pulled the lever on a slot machine and out came an army?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b4": {
+  "chunks": [
+   {
+    "heard": "In slot bound, you spin a 3x3 grid.",
+    "text": "In Slotbound, you spin a three by three grid.",
+    "tries": 1,
+    "wer": 0.556
+   },
+   {
+    "heard": "A match can put people on the battlefield.",
+    "text": "A match can put people on the battlefield.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Your troops fight on their own, and a weak recruit can be absorbed to make another unit stronger.",
+    "text": "Your troops fight on their own, and a weak recruit can be absorbed to make another unit stronger.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b5": {
+  "chunks": [
+   {
+    "heard": "Imagine you've got a warrior you really like.",
+    "text": "Imagine you\u2019ve got a warrior you really like.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "You spent the last few rounds building around him.",
+    "text": "You\u2019ve spent the last few rounds building around him.",
+    "tries": 1,
+    "wer": 0.111
+   },
+   {
+    "heard": "Now the machine gives you somebody you could feed to that warrior, except the new arrival  has a useful ability.",
+    "text": "Now the machine gives you somebody you could feed to that warrior, except the new arrival has a useful ability.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Do you sacrifice that recruit?",
+    "text": "Do you sacrifice that recruit?",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b6": {
+  "chunks": [
+   {
+    "heard": "That's where the idea gets its hooks into me.",
+    "text": "That\u2019s where the idea gets its hooks into me.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "I'm used to wanting three matching symbols.",
+    "text": "I\u2019m used to wanting three matching symbols.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "give one of those symbols a job in my army and suddenly I'm looking at what I already  have before I can decide how good the spin was.",
+    "text": "Give one of those symbols a job in my army, and suddenly I\u2019m looking at what I already have before I can decide how good the spin was.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "b7": {
+  "chunks": [
+   {
+    "heard": "Optima Arch says the project used mostly codecs, OpenAI's coding tool.",
+    "text": "Optima Arch says the project used mostly Codex, OpenAI\u2019s coding tool.",
+    "tries": 2,
+    "wer": 0.091
+   },
+   {
+    "heard": "He'd describe a system, try the result,  find out where it broke, and go back for another pass.",
+    "text": "He\u2019d describe a system, try the result, find out where it broke and go back for another pass.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "He spent eight months getting to a public demo.",
+    "text": "He spent eight months getting to a public demo.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "The full game reached steam in November.",
+    "text": "The full game reached Steam in November.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c1": {
+  "chunks": [
+   {
+    "heard": "Now we can go back to that missing attack.",
+    "text": "Now we can go back to that missing attack.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c2": {
+  "chunks": [
+   {
+    "heard": "Take a look at the top line.",
+    "text": "Take a look at the top line.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Each mark is one normal hit.",
+    "text": "Each mark is one normal hit.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "on the line underneath will give our little guy an extra swing between the first two hits.  Count them.",
+    "text": "On the line underneath, we\u2019ll give our little guy an extra swing between the first two hits. Count them.",
+    "tries": 1,
+    "wer": 0.053
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c3": {
+  "chunks": [
+   {
+    "heard": "four on top, five underneath.  That's the deal.",
+    "text": "Four on top. Five underneath. That\u2019s the deal.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c4": {
+  "chunks": [
+   {
+    "heard": "Now take away the regular hit immediately after the bonus.  Count again.",
+    "text": "Now take away the regular hit immediately after the bonus. Count again.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c5": {
+  "chunks": [
+   {
+    "heard": "You can still see the two quick swings at the beginning.",
+    "text": "You can still see the two quick swings at the beginning.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "They look great.  By the end of the line, both versions have landed four hits.",
+    "text": "They look great. By the end of the line, both versions have landed four hits.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "c6": {
+  "chunks": [
+   {
+    "heard": "That's a simplified illustration of what the developer described in a hotfix for an upgrade  called Volley.",
+    "text": "That\u2019s a simplified illustration of what the developer described in a hotfix for an upgrade called Volley.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "Melee units could lose the next basic attack.",
+    "text": "Melee units could lose the next basic attack.",
+    "tries": 1,
+    "wer": 0.0
+   },
+   {
+    "heard": "At high attack speeds, the bonus itself could disappear.",
+    "text": "At high attack speeds, the bonus itself could disappear.",
+    "tries": 1,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
  }
 }
