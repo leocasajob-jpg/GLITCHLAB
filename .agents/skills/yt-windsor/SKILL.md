@@ -11,9 +11,9 @@ description: >-
 
 Channel: GLITCHLAB, `@glitchlab_4k`, `UCqZQtl_5cPW8tw9faUUQS-A`.
 
-**Status: not verified with live data.** When this was written the connector was not
-reachable from the session. On first use, confirm the points marked (verify) and
-correct this file.
+**Status:** field ids below come from Windsor.ai's own list
+(`https://connectors.windsor.ai/youtube/fields`, 117 fields, read 2026-12-29). Not yet run on
+the channel's data: the connector was not connected. On first use, check and correct this file.
 
 ## Rules
 
@@ -27,33 +27,35 @@ correct this file.
 ## Reading data
 
 1. `get_connectors`: find the YouTube connector and the account that is GLITCHLAB.
-2. `get_fields`: take the field ids from here, never from memory. Confirmed in Windsor's docs:
-   `date`, `average_view_duration`, `average_view_percentage`.
+2. `get_fields` when a field is not in the table below: never guess an id.
 3. `get_data`: explicit start and end dates; leave out the last days if they come back empty.
    A slow pull returns a pending job: repeat the same call.
 
 ## What each skill takes
 
-| Skill | Source |
+| Skill | Fields |
 |---|---|
-| yt-stats | Windsor.ai: views, watch time, subscribers, by day and by video |
-| yt-retention | Windsor.ai audience retention fields (verify), one video at a time; transcript from the user |
-| yt-plan | Windsor.ai daily results by weekday; viewers-online hours (verify), else `channel.md` |
-| yt-ideas | Windsor.ai for what works on GLITCHLAB; other channels from public YouTube pages |
-| yt-reply | comment text (verify), else Chrome or pasted comments |
-| yt-title, yt-thumb | CTR and impressions (verify); `titlecheck.py` and `thumbs.py` work without data |
-| yt-seo | traffic from search (verify); `seocheck.py` works without data. No search volumes |
+| yt-stats | `date`, `video`, `video_title`, `creator_content_type`, `views`, `engaged_views`, `estimated_minutes_watched`, `average_view_duration`, `average_view_percentage`; whole channel: `subscribers_gained_channel`, `subscribers_lost_channel` |
+| yt-retention | `elapsed_video_time_ratio`, `audience_watch_ratio`, `relative_retention_performance`, `stopped_watching`, one `video` at a time; `video_length` |
+| yt-reply | `comment_id`, `comment_text`, `comment_author`, `comment_published_at`, `comment_reply_count`, `comment_video_id` (top-level comments; a reply count does not say who replied) |
+| yt-plan | `week_day_iso` with `views`, `engaged_views`; upload days from `published_at`. No viewers-online hours |
+| yt-ideas | own best videos, `traffic_source`, `traffic_source_detail`; other channels from public YouTube pages |
+| yt-seo | `traffic_source_detail` for `YT_SEARCH`: the terms that already bring viewers; `video_tags`, `video_description`. No search volumes |
+| yt-title, yt-thumb | no impressions or CTR; `titlecheck.py` and `thumbs.py` work without data |
 | yt-script, yt-hook | the retention notes written from the data above |
-| yt-shorts | retention picks the moments; video file and transcript from the user |
+| yt-shorts | rises in the retention curve; video file and transcript from the user |
 | yt-human | none needed |
+
+Not in Windsor.ai's list: thumbnail impressions and CTR, viewers-online hours, transcripts
+(only `video_has_captions`), Test & Compare results, other channels' data, video files.
 
 ## Retention
 
 ```bash
-python3 .agents/skills/yt-windsor/curve_convert.py rows.json --length 9:18 --time FIELD --watch FIELD -o curve.txt
+python3 .agents/skills/yt-windsor/curve_convert.py rows.json --length 9:18 -o curve.txt
 python3 .agents/skills/yt-retention/retention.py drops curve.txt --srt transcript.srt
 ```
 
 YouTube gives about 100 points per video, so a 9 minute video has one every 5 to 6 s.
 The curve shows where viewers left, not why: give reasons as hypotheses.
-Views count from the first frame since 2026-08-27, so compare periods on engaged views if available.
+Views count from the first frame since 2026-08-27, so compare periods on engaged views.

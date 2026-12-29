@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Turn a Windsor.ai retention result into the curve.txt that yt-retention/retention.py reads.
 
-  python3 curve_convert.py rows.json --length 9:18 --time FIELD --watch FIELD [--video-field FIELD --video ID] -o curve.txt
+  python3 curve_convert.py rows.json --length 9:18 [--video ID] -o curve.txt
 
 rows.json is the get_data result: a list of rows, or an object holding them under "data" or "result".
---time is the field with the position in the video (0 to 1), --watch the audience watch ratio (1 = 100%).
-Take both ids from get_fields. Rows for several videos are refused unless --video picks one.
+It reads elapsed_video_time_ratio and audience_watch_ratio. Rows for several videos are refused
+unless --video picks one.
 Sends nothing anywhere.
 """
 import argparse
@@ -24,14 +24,12 @@ def main():
     ap = argparse.ArgumentParser(description='Windsor.ai retention rows to curve.txt.')
     ap.add_argument('src')
     ap.add_argument('--length', required=True, help='video length, 9:18 or 558')
-    ap.add_argument('--time', required=True)
-    ap.add_argument('--watch', required=True)
-    ap.add_argument('--video-field')
+    ap.add_argument('--time', default='elapsed_video_time_ratio')
+    ap.add_argument('--watch', default='audience_watch_ratio')
+    ap.add_argument('--video-field', default='video')
     ap.add_argument('--video')
     ap.add_argument('-o', '--out', required=True)
     a = ap.parse_args()
-    if bool(a.video) != bool(a.video_field):
-        sys.exit('--video and --video-field go together')
     with open(a.src, encoding='utf-8') as f:
         rows = json.load(f)
     if isinstance(rows, dict):
