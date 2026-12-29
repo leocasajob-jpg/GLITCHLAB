@@ -1,4 +1,4 @@
-"""Rebuild the GLITCHLAB narrator reference voice (glitchlab-narrator-ref.wav).
+"""Rebuild the GLITCHLAB narrator reference voice (glitchlab-narrator-ref.wav), version 1, used up to `vibecoding`.
 
 The channel voice is synthetic on purpose: no real person is cloned. The timbre seed is a
 Kokoro-82M (Apache-2.0) blend of am_michael 0.6 + am_onyx 0.4 (warm, slightly deep, ~99 Hz median F0).

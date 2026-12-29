@@ -1,94 +1,62 @@
-"""GLITCHLAB channel narrator: Chatterbox (Resemble AI, MIT) zero-shot from the fixed synthetic
-reference glitchlab-narrator-ref.wav, CPU only, no paid API.
+"""GLITCHLAB channel narrator, version 2 (approved by the client on 29 Dec 2026): VoxCPM2 (OpenBMB, Apache-2.0) speaking with
+the fixed synthetic reference glitchlab-narrator-v2-ref.wav. CPU only, no paid API. `vibecoding` and earlier use narrate_v1.py.
 
-Usage:
-  HF_HUB_DISABLE_XET=1 /opt/tts2/venv/bin/python -I scripts/agent/voice/narrate.py \
+  HF_HUB_DISABLE_XET=1 /opt/tts4/venv/bin/python -I scripts/agent/voice/narrate.py \
       --beats src/productions/<slug>/beats.json --out public/<slug>/vo \
       --timing src/productions/<slug>/vo-timing.json [--say say.json] [beat ids...]
 
-beats.json: {"beats": [{"id": "b01", "vo": "text", "mood": "neutral|nostalgic|excited|quote|cta"}]}
-Each line is split into sentences (very short ones merged), every chunk is generated with the mood's
-settings, checked with Whisper (retries with new seeds, keeps the best), trimmed, joined with natural
-pauses, resampled to 48 kHz and levelled to -20 LUFS / -2 dBTP. Never time-stretched.
-Writes <out>/<id>.wav, <timing> (seconds per line) and <timing minus .json>.qc.json (per chunk WER, retries).
-To use more cores, run two workers on disjoint ids with --threads 2 and separate --timing files, then merge them."""
-import argparse, json, os, re, subprocess, sys
+beats.json: {"beats": [{"id": "b01", "vo": "text", "mood": "neutral", "style": "optional delivery note for this line"}]}
+Short sentences are read together (up to MAXW words) so the phrasing flows. Every take is checked for its words (Whisper) and for
+being the same voice as the reference (speaker embedding), and re-read with a new seed when it fails; the best take is kept.
+Output: <out>/<id>.wav at 48 kHz, -20 LUFS / -2 dBTP, <timing> and <timing minus .json>.qc.json. Never time-stretched."""
+import argparse, json, os, re, subprocess, sys, types, importlib.util
 import numpy as np, soundfile as sf, torch
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))
-REF = os.path.join(HERE, 'glitchlab-narrator-ref.wav')
+sys.path.insert(0, HERE)
+from narrate_v1 import norm, spoken, trim, wer
 
-# Interpretation: Chatterbox exaggeration (emotion intensity) / cfg_weight (lower = looser, more
-# conversational pacing) / temperature, plus the pause after each sentence (seconds).
+REF = os.path.join(HERE, 'glitchlab-narrator-v2-ref.wav')
+# delivery note given to the model, and the pause after each take (s). Avoid whispering: it changes the voice.
 MOODS = {
-    'neutral':   dict(exaggeration=0.50, cfg_weight=0.45, temperature=0.75, gap=0.42),
-    'nostalgic': dict(exaggeration=0.42, cfg_weight=0.50, temperature=0.70, gap=0.55),
-    'excited':   dict(exaggeration=0.68, cfg_weight=0.40, temperature=0.80, gap=0.36),
-    'quote':     dict(exaggeration=0.38, cfg_weight=0.55, temperature=0.65, gap=0.60),
-    'cta':       dict(exaggeration=0.55, cfg_weight=0.45, temperature=0.75, gap=0.40),
+    'neutral':   ('relaxed and natural, telling a friend, quietly amused', 0.42),
+    'nostalgic': ('warm, nostalgic, slow', 0.60),
+    'excited':   ('curious and excited, telling a friend', 0.38),
+    'tense':     ('low and intense, building suspense', 0.60),
+    'ironic':    ('amused, dry humour, smiling', 0.45),
+    'quote':     ('calm and measured, reading a quote', 0.60),
+    'cta':       ('friendly, direct, smiling', 0.42),
 }
-# channel-wide spoken forms (on-screen text keeps the real spelling); a production can add more with --say
-SAY = [(r'\bGLITCHLAB\b', 'Glitch Lab'), (r'\b19(\d)(\d)\b', lambda m: 'nineteen ' + YR[int(m.group(1) + m.group(2))])]
-ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
-TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
-NUM2 = {n: ONES[n] if n < 20 else TENS[n // 10] + ('' if n % 10 == 0 else '-' + ONES[n % 10]) for n in range(100)}
-YR = {**NUM2, **{n: 'oh ' + ONES[n] for n in range(1, 10)}}
-MAX_WER, TRIES = 0.12, 4
+MAXW, TRIES = 32, 5
+GOOD_WER, GOOD_SIM = 0.02, 0.835   # accept at once
+MAX_WER, MIN_SIM = 0.12, 0.81      # below this the line is printed with <-- CHECK
 
 
-def spoken(t, extra):
-    for a, b in extra + SAY:
-        t = re.sub(a, b, t)
-    return t
-
-
-def chunks(text):
-    """Sentences, with fragments under 4 words merged into the next one (Chatterbox garbles very short inputs)."""
-    sents = [s.strip() for s in re.split(r'(?<=[.!?])\s+', text) if s.strip()]
+def takes(text):
     out = []
-    for s in sents:
-        if out and len(out[-1].split()) < 4:
+    for s in (x.strip() for x in re.split(r'(?<=[.!?])\s+', text) if x.strip()):
+        if out and len((out[-1] + ' ' + s).split()) <= MAXW:
             out[-1] += ' ' + s
         else:
             out.append(s)
-    if len(out) > 1 and len(out[-1].split()) < 4:
-        last = out.pop()
-        out[-1] += ' ' + last
     return out
 
 
-# spelling variants Whisper uses for names the channel says often (compared on both sides, QC only)
-ALIAS = [(r'\b(claude|clawed|clod|cloud)\b', 'clawd'), (r'\bkasmo\b', 'casmo'), (r'\bchat ?gpt\b', 'chat g p t'), (r'\bai\b|\ba\.i\.', 'a i')]
+def speaker():
+    """Speaker embedding from the chatterbox-tts package (MIT), loaded without the rest of that package."""
+    root = importlib.util.find_spec('chatterbox').submodule_search_locations[0]
+    for n, p in (('chatterbox', root), ('chatterbox.models', os.path.join(root, 'models'))):
+        m = types.ModuleType(n); m.__path__ = [p]; sys.modules[n] = m
+    from chatterbox.models.voice_encoder import VoiceEncoder
+    from huggingface_hub import hf_hub_download
+    from safetensors.torch import load_file
+    import librosa
+    ve = VoiceEncoder(); ve.load_state_dict(load_file(hf_hub_download('ResembleAI/chatterbox', 've.safetensors'))); ve.eval()
 
-
-def norm(s):
-    s = s.lower().replace('\u2019', "'").replace('\u2018', "'")  # curly apostrophes are not reading errors
-    for a, b in ALIAS:
-        s = re.sub(a, b, s)
-    s = re.sub(r'\b19(\d\d)\b', lambda m: 'nineteen ' + YR[int(m.group(1))], s.lower())
-    s = re.sub(r'\b200(\d)\b', lambda m: 'two thousand ' + ONES[int(m.group(1))], s)
-    s = re.sub(r'\b20([1-9]\d)\b', lambda m: 'twenty ' + NUM2[int(m.group(1))], s)
-    s = re.sub(r'\bthousand and\b', 'thousand', s)
-    s = re.sub(r'\b100\b', 'one hundred', s.replace('%', ' percent'))
-    s = re.sub(r'\b\d{1,2}\b', lambda m: NUM2[int(m.group(0))], s)
-    return re.sub(r"[^a-z0-9' ]", ' ', s.replace('-', ' ')).split()
-
-
-def wer(r, h):
-    d = np.arange(len(h) + 1)
-    for i in range(1, len(r) + 1):
-        p = d.copy(); d[0] = i
-        for j in range(1, len(h) + 1):
-            d[j] = min(p[j] + 1, d[j - 1] + 1, p[j - 1] + (r[i - 1] != h[j - 1]))
-    return d[-1] / max(1, len(r))
-
-
-def trim(x, sr, thr=0.01):
-    idx = np.where(np.abs(x) > thr)[0]
-    if len(idx) == 0:
-        return x
-    return x[max(0, idx[0] - int(0.04 * sr)):min(len(x), idx[-1] + int(0.12 * sr))]
+    def emb(x, sr):
+        e = ve.embeds_from_wavs([librosa.resample(x, orig_sr=sr, target_sr=16000)], sample_rate=16000).mean(0)
+        return e / np.linalg.norm(e)
+    return emb
 
 
 def main():
@@ -105,51 +73,41 @@ def main():
     qc = json.load(open(qc_path)) if os.path.exists(qc_path) else {}
     timing = json.load(open(a.timing)) if os.path.exists(a.timing) else {}
 
-    from chatterbox.tts import ChatterboxTTS
-    from faster_whisper import WhisperModel
     torch.set_num_threads(a.threads)
-    tts = ChatterboxTTS.from_pretrained(device='cpu')
+    if not hasattr(torch.jit, 'script'):  # removed in recent torch, only an optimisation in voxcpm
+        torch.jit.script = lambda f=None, **k: f
+    from voxcpm import VoxCPM
+    from faster_whisper import WhisperModel
+    tts = VoxCPM.from_pretrained('openbmb/VoxCPM2', load_denoiser=False)
+    sr = tts.tts_model.sample_rate
     asr = WhisperModel('small.en', device='cpu', compute_type='int8')
-    sr = tts.sr
-    beats = json.load(open(a.beats))['beats']
-    for b in beats:
+    emb = speaker(); r, rsr = sf.read(REF, dtype='float32'); ref = emb(r, rsr)
+    for b in json.load(open(a.beats))['beats']:
         if not b.get('vo') or (a.ids and b['id'] not in a.ids):
             continue
-        mood = b.get('mood') or ('quote' if b.get('voice') == 'quote' else 'neutral')
-        m = MOODS[mood]
+        mood = b.get('mood', 'neutral'); style, gap = MOODS[mood]; style = b.get('style', style)
         parts, rep = [], []
-        for ci, c in enumerate(chunks(spoken(b['vo'], extra))):
+        for ci, c in enumerate(takes(spoken(b['vo'], extra))):
             best = None
             for t in range(TRIES):
                 torch.manual_seed(1000 * ci + 17 * t + sum(map(ord, b['id'])) + 7919 * a.seed)
-                w = tts.generate(c, audio_prompt_path=REF, exaggeration=m['exaggeration'],
-                                 cfg_weight=m['cfg_weight'], temperature=m['temperature'])[0].numpy()
-                w = trim(w, sr)
+                w = trim(tts.generate(text=f'({style}){c}', reference_wav_path=REF, cfg_value=2.0, inference_timesteps=10).astype(np.float32), sr)
                 tmp = os.path.join(a.out, f".{b['id']}.chk.wav"); sf.write(tmp, w, sr)
-                hyp = ' '.join(s.text for s in asr.transcribe(tmp, beam_size=5, language='en')[0])
-                os.remove(tmp)
-                e = wer(norm(c), norm(hyp))
-                wps = len(c.split()) / (len(w) / sr)
-                score = e + (0.5 if not 1.6 <= wps <= 4.6 else 0)  # truncations / runaway tails
+                hyp = ' '.join(s.text for s in asr.transcribe(tmp, beam_size=5, language='en')[0]); os.remove(tmp)
+                e, sim = float(wer(norm(c), norm(hyp))), float(ref @ emb(w, sr))
+                pace = len(c.split()) / (len(w) / sr)
+                score = e + 2 * max(0, GOOD_SIM - sim) + (0.5 if not 1.4 <= pace <= 4.8 else 0)
                 if best is None or score < best[0]:
-                    best = (score, w, e, hyp, t)
-                if score <= MAX_WER:
+                    best = (score, w, e, sim, hyp, t)
+                if e <= GOOD_WER and score == e:
                     break
-            parts.append(best[1])
-            rep.append(dict(text=c, wer=round(best[2], 3), tries=best[4] + 1, heard=best[3].strip()))
-            gap = m['gap'] + (0.08 if c.endswith('?') else 0)
-            parts.append(np.zeros(int(gap * sr), np.float32))
-        x = np.concatenate(parts[:-1])
-        x *= 0.89 / max(1e-6, float(np.max(np.abs(x))))
-        tmp = os.path.join(a.out, b['id'] + '.24k.wav'); sf.write(tmp, x, sr, subtype='FLOAT')
-        subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', tmp, '-af',
-                        'aresample=48000:resampler=soxr:precision=28', '-c:a', 'pcm_s16le',
-                        os.path.join(a.out, b['id'] + '.wav')], check=True)
-        os.remove(tmp)
-        timing[b['id']] = round(len(x) / sr, 3)
-        qc[b['id']] = dict(mood=mood, chunks=rep)
-        worst = max(r['wer'] for r in rep)
-        print(b['id'], mood, timing[b['id']], 'worst WER', worst, '' if worst <= MAX_WER else '<-- CHECK', flush=True)
+            w = best[1]; parts += [w * (0.07 / max(1e-6, float(np.sqrt((w ** 2).mean())))), np.zeros(int(gap * sr), np.float32)]
+            rep.append(dict(text=c, wer=round(best[2], 3), voice=round(best[3], 2), tries=best[5] + 1, heard=best[4].strip()))
+        x = np.concatenate(parts[:-1]); x *= min(1, 0.89 / max(1e-6, float(np.max(np.abs(x)))))
+        sf.write(os.path.join(a.out, b['id'] + '.wav'), x, sr, subtype='PCM_16')
+        timing[b['id']] = round(len(x) / sr, 3); qc[b['id']] = dict(mood=mood, chunks=rep)
+        e, sim = max(q['wer'] for q in rep), min(q['voice'] for q in rep)
+        print(b['id'], mood, timing[b['id']], 'worst WER', e, 'voice', sim, '' if e <= MAX_WER and sim >= MIN_SIM else '<-- CHECK', flush=True)
         json.dump(timing, open(a.timing, 'w'), indent=1, sort_keys=True)
         json.dump(qc, open(qc_path, 'w'), indent=1, sort_keys=True)
     print('total VO s', round(sum(timing.values()), 1))

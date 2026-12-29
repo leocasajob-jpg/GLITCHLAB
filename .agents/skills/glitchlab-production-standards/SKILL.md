@@ -1,6 +1,6 @@
 ---
 name: glitchlab-production-standards
-description: Mandatory standards for every GLITCHLAB documentary and Short. Load at the start of any new production, before writing the edit, before generating narration, and before any QA pass. Covers the enforced 8-stage pipeline (scripts/production/pipeline.py), automated gameplay acquisition and extraction (acquire.py, scenes.py, extract.py, check_shots.py, credits.py, preflight.py), token rules, the mandatory gameplay acquisition procedure (no edit before authentic footage is acquired, verified and credited), the official channel narrator voice (Chatterbox + the fixed synthetic reference, settings, interpretation and pronunciation rules, QC), and the house aesthetic (first 30 seconds, arcade/console comparisons, 3D mannequins and lighting, brightness, phone-legible text, repetition, endings, black frames).
+description: Mandatory standards for every GLITCHLAB documentary and Short. Load at the start of any new production, before writing the edit, before generating narration, and before any QA pass. Covers the enforced 8-stage pipeline (scripts/production/pipeline.py), automated gameplay acquisition and extraction (acquire.py, scenes.py, extract.py, check_shots.py, credits.py, preflight.py), token rules, the mandatory gameplay acquisition procedure (no edit before authentic footage is acquired, verified and credited), the official channel narrator voice (version 2: VoxCPM2 + the fixed synthetic reference, settings, interpretation and pronunciation rules, QC), and the house aesthetic (first 30 seconds, arcade/console comparisons, 3D mannequins and lighting, brightness, phone-legible text, repetition, endings, black frames).
 ---
 
 # GLITCHLAB production standards
@@ -82,36 +82,37 @@ them, ask the user to allow those hosts rather than asking for recordings.
   input did not change. Scripts print one line per item and a summary; do not add intermediate reports.
 - Checkpoint with `scripts/agent/checkpoint.sh`; report to the user at stage ends, not after every command.
 
-## 2. The channel voice (official GLITCHLAB narrator)
+## 2. The channel voice (official GLITCHLAB narrator, version 2)
 
-> **Voice under replacement (client decision, 29 Dec 2026).** The client does not like the voice described below. `vibecoding` keeps it;
-> every later video must use a different one. Do not generate narration for a new production until the client has chosen the
-> new voice from samples and this section has been updated.
-
-One voice for every documentary and Short, so the channel is recognisable. Chosen and approved on the Tekken 3
-documentary: keep the engine, reference and settings below unchanged.
+One voice for every documentary and Short. The client chose this one on 29 December 2026 from 14 samples, because the previous
+narrator (Chatterbox) "sounds too fake and has no tone". It applies to every production after `vibecoding`, which keeps the
+old voice (`narrate_v1.py`, `glitchlab-narrator-ref.wav`); so do the earlier films. Do not mix the two.
 
 | | |
 |---|---|
-| Engine | Chatterbox (Resemble AI, **MIT**, 0.5B), CPU, local. Pip `chatterbox-tts==0.1.7` in `/opt/tts2/venv` (Python 3.11) plus `setuptools<81` (Perth watermark import) and `faster-whisper` for QC |
-| Rights | Chatterbox code and weights: MIT (commercial use allowed); the reference voice is synthetic (Kokoro-82M, Apache-2.0), so no person's likeness is used. Re-check both licences when upgrading the package or weights and note it in the production's `MISSING_AND_LIMITATIONS.md` |
-| Identity | `scripts/agent/voice/glitchlab-narrator-ref.wav`: **synthetic** reference (Kokoro-82M, Apache-2.0, am_michael 0.6 + am_onyx 0.4), adult male, warm, slightly deep (~100 Hz median F0). No real person is cloned. Never replace this file casually; `make_reference.py` rebuilds it |
+| Engine | VoxCPM2 (OpenBMB, **Apache-2.0**, 2B), CPU, local, cloning the fixed reference with a written delivery note |
+| Setup | Python 3.11 venv `/opt/tts4/venv`: `pip install voxcpm==2.0.3 faster-whisper librosa`, then `pip install --no-deps chatterbox-tts==0.1.7` (only its MIT speaker embedding is used, for QC). PyTorch comes from PyPI |
+| Identity | `scripts/agent/voice/glitchlab-narrator-v2-ref.wav`: **synthetic**, made with maya1 (Apache-2.0) from a written description: American man in his 30s, low and warm. No real person is cloned. Never replace it casually |
 | Script | `scripts/agent/voice/narrate.py --beats <beats.json> --out <vo dir> --timing <vo-timing.json> --say <say.json> [ids]` |
-| Network | model weights from Hugging Face: `HF_HUB_DISABLE_XET=1`; hosts huggingface.co and us.aws.cdn.hf.co must be allowed |
-| Speed | about 8-10x real time on 4 cores: a 9-minute narration takes about 1.5-3 hours. Run it in the background and do not render at the same time |
-| Watermark | Chatterbox adds an inaudible Perth watermark (responsible-AI marker). Keep it |
+| Network | weights from Hugging Face (`HF_HUB_DISABLE_XET=1`; huggingface.co and us.aws.cdn.hf.co) |
+| Speed | about 6x real time per take on 4 cores, plus re-reads. Run it in the background, never during a render |
 
 **Interpretation (direction).** The narrator is an American creator who loves games and is telling a
 story to their own audience. They sound conversational and engaged: not an announcer, not a movie
 trailer. Each beat in `beats.json` carries a `mood`:
 
-| mood | use for | exaggeration / cfg / temperature / pause after each sentence |
-|---|---|---|
-| `neutral` | explanation, facts | 0.50 / 0.45 / 0.75 / 0.42 s |
-| `nostalgic` | the 90s, memories, living rooms, the ending | 0.42 / 0.50 / 0.70 / 0.55 s |
-| `excited` | reveals, surprises, hooks, turning points | 0.68 / 0.40 / 0.80 / 0.36 s |
-| `quote` | quoting a person (read it calmly, never imitate them) | 0.38 / 0.55 / 0.65 / 0.60 s |
-| `cta` | the closing call to action | 0.55 / 0.45 / 0.75 / 0.40 s |
+| mood | use for |
+|---|---|
+| `neutral` | explanation, facts |
+| `nostalgic` | memories, living rooms, the ending |
+| `excited` | reveals, surprises, hooks, turning points |
+| `tense` | suspense before a reveal |
+| `ironic` | jokes and dry remarks |
+| `quote` | quoting a person (read it calmly, never imitate them) |
+| `cta` | the closing call to action |
+
+The delivery notes and pauses live in `MOODS` in `narrate.py`. A beat can override the note with `"style"`. Vary the moods: a whole
+chapter in `neutral` brings the flat reading back. Do not ask for whispering, it changes the voice.
 
 Rules:
 - Never time-stretch or speed up the voice to fit a cut. Re-time the edit instead: `timeline.py` builds
@@ -119,19 +120,13 @@ Rules:
 - Write numbers and hard names the way they are said in `say.json` (for example "Hwoarang" becomes
   "Hwarang", "1997" becomes "nineteen ninety-seven", "System 12" becomes "System Twelve"). The on-screen text keeps the
   real spelling. Check Japanese names against a trusted pronunciation source before adding them.
-- Fragments under 4 words are merged with the next sentence, because Chatterbox garbles very short inputs.
-- QC is automatic: every chunk is transcribed with Whisper small.en and retried with new seeds when the
-  WER is over 0.12 or the pace is implausible. Read `vo-qc.json`: any line printed with `<-- CHECK` must be
-  regenerated or rewritten.
+- Short sentences are read together, up to 32 words per take, so the phrasing flows.
+- QC is automatic: every take is transcribed (Whisper small.en) and compared with the reference voice, and re-read up to 5 times.
+  Any line printed with `<-- CHECK` must be regenerated (`--seed`) or rewritten.
 - Every line is levelled to -20 LUFS / -2 dBTP (`loudness-match.py`); in the mix the voice stays on top.
-- Breaths: Chatterbox breathes only lightly. Do not paste synthetic breaths in; natural pauses carry the rhythm.
+- Do not paste synthetic breaths in; natural pauses carry the rhythm.
 
-How the voice was chosen (Tekken 3, Dec 2026): three 20-30 s samples of the same intro passage were made:
-Chatterbox, Chatterbox-Turbo and Kokoro (the previous voice). All three transcribed cleanly (WER 0.045).
-Chatterbox had the widest pitch movement (9.5 semitones, 5th to 95th percentile) and the most natural phrasing,
-so it was chosen. Turbo's default voice is female; with the reference it is flatter. Rejected for licence
-or access reasons: XTTS-v2 and F5-TTS (non-commercial weights) and Orpheus (gated). If a better MIT or
-Apache model appears, repeat the three-sample test with the same reference and passage.
+Already rejected by the client: Chatterbox, and the voices designed from a description with Qwen3-TTS and VoxCPM2.
 
 ## 3. House aesthetic (from the client's review)
 
@@ -160,7 +155,7 @@ Apache model appears, repeat the three-sample test with the same reference and p
 ## 4. Permanent GLITCHLAB standards
 
 - Authentic gameplay is the main visual; 3D only where it explains something footage cannot.
-- Channel voice: Chatterbox with the settings above (licences verified as noted).
+- Channel voice: version 2 with the settings above (licences verified as noted).
 - Dynamic, cinematic cutting (section 3). Shorts: 1080x1920, word-by-word captions with `ShortsCaptions`
   (`src/glitchlab/typography`) from `scripts/production/captions.py`.
 - Light 720p previews only when a review is needed; final master 2560x1440 at 60 fps.
