@@ -31,6 +31,7 @@ const T = 400, H = 1000; // picture window
 /** Gameplay in the window. px: 0 shows the left of the picture, 1 the right. */
 const G: React.FC<{x: string; from?: number; px?: number; px1?: number; z0?: number; z1?: number; len: number; rate?: number}> = ({x, from = 0, px: pa = 0.5, px1 = pa, z0 = 1.02, z1 = 1.12, len, rate = 1}) => {
 	const f = useCurrentFrame(), k = CLIP[x], px = ip(f, [10, len], [pa, px1]);
+	if (from + (len / 60) * rate > k.dur - 0.05) throw new Error(`${x}: shot needs ${(from + (len / 60) * rate).toFixed(2)} s, clip has ${k.dur}`); // never a black window
 	const w = Math.max(1080, (H * k.w) / k.h);
 	return (
 		<>
@@ -48,6 +49,12 @@ const Note: React.FC<{text: string}> = ({text}) => <div style={{position: 'absol
 const Tick: React.FC<{x: number; y: number; o?: number; color?: string; s?: number; glow?: number}> = ({x, y, o = 1, color = C.cyan, s = 1, glow = 0}) => (
 	<div style={{position: 'absolute', left: x - 15, top: y - 75, width: 30, height: 150, background: color, opacity: o, transform: `scaleY(${s})`, boxShadow: `0 0 ${40 * glow}px ${color}`}} />
 );
+
+/** Slow push over a whole graphic shot, so a held diagram never looks like a frozen frame. */
+const Push: React.FC<{len: number; children: React.ReactNode}> = ({len, children}) => {
+	const f = useCurrentFrame();
+	return <AbsoluteFill style={{transform: `scale(${ip(f, [0, len], [0.965, 1.015], lin)})`, transformOrigin: `540px ${T + H / 2}px`}}>{children}</AbsoluteFill>;
+};
 
 // ---------------------------------------------------------------- 1 · the missing hit
 const Swing: React.FC<{off: number}> = ({off}) => {
@@ -110,7 +117,7 @@ const Bullet: React.FC = () => {
 	const f = useCurrentFrame(), q = (l: string, w: string, n = 0) => cue('v3', l, w, n);
 	const half = q('v3a', 'halfway'), second = q('v3a', 'second'), closer = q('v3a', 'closer'), turn = q('v3a', 'turn');
 	const close = q('v3b', 'closest'), stick = q('v3b', 'sticks'), c0 = start('v3', 'v3c'), locks = q('v3d', 'locks'), stays = q('v3d', 'stays'), e0 = start('v3', 'v3e'), which = q('v3e', 'which');
-	const A = {x: 400, y: T + 120}, S = {x: 400, y: T + 800}, h = {x: 400, y: T + 470};
+	const A = {x: 400, y: T + 124 + Math.sin(f * 0.05) * 9}, S = {x: 400 + Math.sin(f * 0.037) * 10, y: T + 800 + Math.sin(f * 0.06) * 7}, h = {x: 400, y: T + 470};
 	const inB = ip(f, [second - 10, closer], [0, 1]), B = {x: 1180 - inB * 370, y: T + 190 + inB * 190 + (f > closer ? Math.sin(f * 0.06) * 6 : 0)};
 	const go = ip(f, [stays, stays + 34], [0, 1], lin), boom = on(f, stays + 34, 22), back = on(f, e0, 14);
 	const nearO = on(f, close, 12) * (1 - on(f, stick, 12)), stickO = on(f, stick, 12) * (1 - on(f, c0, 12)), win = on(f, locks, 14) * (1 - back);
@@ -160,12 +167,14 @@ const game = (at: number, x: string, from = 0, px = 0.5, z0?: number, z1?: numbe
 const SPEC: Record<VibeShortId, {kicker: string; title: [string, string]; accent: string; shots: () => Shot[]}> = {
 	v1: {kicker: 'A REAL BUG · SLOTBOUND', title: ['THE UPGRADE', 'THAT DID NOTHING'], accent: C.magenta, shots: () => [
 		game(0, 'sb-war', 0.3, 0.75, 1.1, 1.2),
-		{at: cue('v1', 'v1a', 'your') - 8, el: (_, off) => <Swing off={off} />},
-		game(cue('v1', 'v1a', 'and') - 4, 'sb-boss', 0.2, 0.75, 1.1, 1.2),
-		game(start('v1', 'v1b') - 6, 'sb-spin', 0, 0),
-		{at: start('v1', 'v1c') - 8, el: (_, off) => <Count off={off} />},
-		{at: start('v1', 'v1d') - 8, el: (_, off) => <HotfixNote off={off} />},
+		{at: cue('v1', 'v1a', 'your') - 8, el: (len, off) => <Push len={len}><Swing off={off} /></Push>},
+		game(cue('v1', 'v1a', 'and') - 4, 'sb-boss', 0.1, 0.75, 1.1, 1.2),
+		game(start('v1', 'v1b') - 6, 'sb-cave', 0, 0),
+		game(cue('v1', 'v1b', 'slot') - 8, 'sb-spin', 0, 0),
+		{at: start('v1', 'v1c') - 8, el: (len, off) => <Push len={len}><Count off={off} /></Push>},
+		{at: start('v1', 'v1d') - 8, el: (len, off) => <Push len={len}><HotfixNote off={off} /></Push>},
 		game(start('v1', 'v1e') - 8, 'sb-war', 3.4, 0.75, 1.05, 1.18),
+		game(cue('v1', 'v1e', 'honestly') - 6, 'sb-boss', 3.6, 0.75, 1.05, 1.18),
 	]},
 	v2: {kicker: 'MY OWN GAME · BUILT WITH CLAUDE', title: ['I MADE IT.', 'I BEAT IT. NOW WHAT?'], accent: C.amber, shots: () => [
 		game(0, 'cr-title', 0.1, 0, 1, 1.02, 0.85),
@@ -179,7 +188,7 @@ const SPEC: Record<VibeShortId, {kicker: string; title: [string, string]; accent
 		game(cue('v2', 'v2c', 'endless') - 6, 'cr-endless', 5, 0.5),
 		game(start('v2', 'v2d') - 8, 'cr-exit', 16, 0.5),
 		game(cue('v2', 'v2d', 'why') - 8, 'cr-door', 8, 0, 1, 1.2),
-		game(start('v2', 'v2e') - 8, 'cr-title', 2.4, 0.85, 1, 1.02, 0),
+		game(start('v2', 'v2e') - 8, 'cr-title', 1.9, 0.85, 1, 1.02, 0),
 	]},
 	v3: {kicker: 'GAME DESIGN IN ONE BULLET', title: ['SHOULD', 'IT TURN?'], accent: C.cyan, shots: () => [{at: 0, el: () => <Bullet />}]},
 };
