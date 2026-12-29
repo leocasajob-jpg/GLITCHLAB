@@ -102,7 +102,7 @@ S('f8', 'A stack of', 'shade', {}, {'shading': 0.0, 'squares': 0.0})
 # ------------------------------------------------------------ 07 I built one, too
 S('g1', None, 'foot', dict(x='cr-door', **{'from': 0.3}, y=112, z0=1.0, z1=1.08, ox=0, oy=50), {}, over=[('tag', dict(at=0.6, **MINE))], chapter=('07', 'I built one, too'))
 S('g2', None, 'foot', dict(x='cr-crypt', **{'from': 0.3}, y=112))
-S('g2', 'I was working', 'foot', dict(x='cr-title', **{'from': 0.1}, y=90, z0=1.0, z1=1.05))
+S('g2', 'I was working', 'foot', dict(x='cr-title', **{'from': 0.1}, y=90, z0=1.0, z1=1.05, ox=0))
 S('g2', 'If youve seen', 'foot', dict(x='cr-run_b', **{'from': 1.0}, y=112))
 S('g2', 'you can probably guess', 'foot', dict(x='cr-run_a', **{'from': 3.0}, y=112))
 S('g3', None, 'loop', dict(foot=dict(x='cr-slash', y=112), t1='Give the sword a bigger swing.', t3='“Too much. Take it out again.”', **{'from': 2.0}, from3=16.5), {'s0': 0.0, 's1': 'open the new', 's2': 'play it', 's3': 'go back to'}, sfx=[('tick', 's0'), ('tick', 's1'), ('tick', 's2'), ('tick', 's3')])

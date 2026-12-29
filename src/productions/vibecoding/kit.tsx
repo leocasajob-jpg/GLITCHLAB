@@ -134,15 +134,18 @@ export const SP = {
 const IDLE = new Map<string[], number>([[SP.guy, 3], [SP.blob, 2], [SP.recruit, 3], [SP.person, 4], [SP.jumper, 2], [SP.mush, 2]]);
 
 // ---------------------------------------------------------------- footage
+/** Real length of the shot on screen: useVideoConfig() gives the whole film here, which flattened every slow push. */
+export const ShotLen = React.createContext(300);
 export type FootP = {x: string; from?: number; rate?: number; y?: number; z0?: number; z1?: number; ox?: number; oy?: number; credit?: string | null; dim?: number; still?: boolean};
 /** Authentic footage. 3:2 captures are framed to 16:9 with `y` (0 = top of the picture, 200 = bottom); z0 -> z1 is a slow push towards (ox, oy) in %. */
 export const Foot: React.FC<FootP> = ({x, from = 0, rate = 1, y = 100, z0 = 1, z1 = 1, ox = 50, oy = 50, credit, dim = 0}) => {
 	const f = useCurrentFrame();
-	const {durationInFrames, fps} = useVideoConfig();
+	const {fps} = useVideoConfig();
+	const len = React.useContext(ShotLen);
 	const k = CLIPS.find((c) => c.id === x);
 	if (!k) throw new Error(`clip ${x} is not in clips.gen.ts`);
 	const h = Math.round((1920 * k.h) / k.w);
-	const z = ip(f, [0, durationInFrames], [z0, z1], lin);
+	const z = ip(f, [0, len], [z0, z1], lin);
 	return (
 		<AbsoluteFill style={{background: C.void, overflow: 'hidden'}}>
 			<AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: `${ox}% ${oy}%`}}>
@@ -157,10 +160,10 @@ export const Foot: React.FC<FootP> = ({x, from = 0, rate = 1, y = 100, z0 = 1, z
 };
 export const Still: React.FC<{src: string; z0?: number; z1?: number; ox?: number; oy?: number; dim?: number; credit?: string}> = ({src, z0 = 1, z1 = 1.05, ox = 50, oy = 50, dim = 0, credit}) => {
 	const f = useCurrentFrame();
-	const {durationInFrames} = useVideoConfig();
+	const len = React.useContext(ShotLen);
 	return (
 		<AbsoluteFill style={{background: C.void, overflow: 'hidden'}}>
-			<Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${ip(f, [0, durationInFrames], [z0, z1], lin)})`, transformOrigin: `${ox}% ${oy}%`}} />
+			<Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${ip(f, [0, len], [z0, z1], lin)})`, transformOrigin: `${ox}% ${oy}%`}} />
 			{dim ? <AbsoluteFill style={{background: `rgba(6,6,8,${dim})`}} /> : null}
 			{credit ? <GameplayCredit text={credit} size={20} style={{color: C.ink, left: 34, bottom: 26, background: 'rgba(6,6,8,0.6)', padding: '4px 10px'}} /> : null}
 		</AbsoluteFill>

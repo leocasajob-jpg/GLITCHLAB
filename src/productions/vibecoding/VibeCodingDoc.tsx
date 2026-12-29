@@ -11,7 +11,7 @@ import {GlitchlabIntro, INTRO_FRAMES} from '../../glitchlab/branding';
 import {G1} from './g1';
 import {G2} from './g2';
 import {G3} from './g3';
-import {Box, C, Chapter, Chip, Cues, Foot, FootP, GP, NameTag, on, Still, Watermark} from './kit';
+import {Box, C, Chapter, Chip, Cues, Foot, FootP, GP, NameTag, on, ShotLen, Still, Watermark} from './kit';
 import TLj from './timeline.json';
 
 type Over = [string, Record<string, unknown>];
@@ -45,7 +45,7 @@ export const VibeCodingDoc: React.FC = () => (
 	<AbsoluteFill style={{background: C.void}}>
 		{TL.shots.map((s, i) => (
 			<Sequence key={i} from={s.f0} durationInFrames={s.f1 - s.f0} name={`${s.beat} ${s.what}`}>
-				<View s={s} />
+				<ShotLen.Provider value={s.f1 - s.f0}><View s={s} /></ShotLen.Provider>
 			</Sequence>
 		))}
 		<Sequence from={TL.intro} durationInFrames={INTRO_FRAMES} name="GLITCHLAB intro">
