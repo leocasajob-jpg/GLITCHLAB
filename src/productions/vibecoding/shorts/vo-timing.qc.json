@@ -34,5 +34,41 @@
    }
   ],
   "mood": "tense"
+ },
+ "v1d": {
+  "chunks": [
+   {
+    "heard": "On melee units the bonus attack was replacing the next regular one.  The developer found it, and fixed it.",
+    "text": "On melee units, the bonus attack was replacing the next regular one. The developer found it, and fixed it.",
+    "tries": 1,
+    "voice": 0.86,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "v1e": {
+  "chunks": [
+   {
+    "heard": "The funny part, it looked great, honestly.  Would you have noticed?",
+    "text": "The funny part? It looked great. Honestly... would you have noticed?",
+    "tries": 2,
+    "voice": 0.89,
+    "wer": 0.0
+   }
+  ],
+  "mood": "ironic"
+ },
+ "v2a": {
+  "chunks": [
+   {
+    "heard": "I built a roguelike with Claude, and I've already beaten it.",
+    "text": "I built a roguelike with Clawd. And I've already beaten it.",
+    "tries": 1,
+    "voice": 0.87,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
  }
 }
