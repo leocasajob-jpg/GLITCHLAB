@@ -6,6 +6,7 @@ import {BODY_FRAMES as HR_BODY, HitAndRunDoc, HOOK_FRAMES as HR_HOOK} from './pr
 import {HitAndRunThumbnail, HitAndRunThumbnailAI} from './productions/hitandrun/Thumbnail';
 import {HitAndRunShort, shortFrames} from './productions/hitandrun/shorts/HitAndRunShorts';
 import {VIBE_FRAMES, VibeCodingDoc} from './productions/vibecoding/VibeCodingDoc';
+import {VibeCodingShort, vibeShortFrames} from './productions/vibecoding/shorts/VibeCodingShorts';
 import {Lab3D, LabAudio, LabChapter, LabEffects, LabRemocn, LabTransitions, RenderCheck} from './lab/Lab';
 
 const HD = {fps: 30, width: 1920, height: 1080} as const;
@@ -29,6 +30,9 @@ export const RemotionRoot: React.FC = () => (
 		</Folder>
 		<Folder name="VibeCoding">
 			<Composition id="VibeCodingDoc" component={VibeCodingDoc} durationInFrames={VIBE_FRAMES} {...LONGFORM_VIDEO} />
+			<Composition id="VibeCodingShort1" component={VibeCodingShort} defaultProps={{id: 'v1' as const}} durationInFrames={vibeShortFrames('v1')} fps={60} width={1080} height={1920} />
+			<Composition id="VibeCodingShort2" component={VibeCodingShort} defaultProps={{id: 'v2' as const}} durationInFrames={vibeShortFrames('v2')} fps={60} width={1080} height={1920} />
+			<Composition id="VibeCodingShort3" component={VibeCodingShort} defaultProps={{id: 'v3' as const}} durationInFrames={vibeShortFrames('v3')} fps={60} width={1080} height={1920} />
 		</Folder>
 		<Folder name="Lab">
 			<Composition id="LabEffects" component={LabEffects} durationInFrames={120} {...HD} />
