@@ -11,9 +11,9 @@ description: >-
 
 Channel: GLITCHLAB, `@glitchlab_4k`, `UCqZQtl_5cPW8tw9faUUQS-A`.
 
-**Status:** field ids below come from Windsor.ai's own list
-(`https://connectors.windsor.ai/youtube/fields`, 117 fields, read 2026-12-29). Not yet run on
-the channel's data: the connector was not connected. On first use, check and correct this file.
+**Status:** channel totals, per-video results, traffic sources and retention read from live data
+on 2026-12-29 (connector `youtube`, account `292210`). Comments and search terms not tried yet.
+Field ids come from `https://connectors.windsor.ai/youtube/fields`. Data ended 3 days before today.
 
 ## Rules
 
@@ -36,7 +36,7 @@ the channel's data: the connector was not connected. On first use, check and cor
 | Skill | Fields |
 |---|---|
 | yt-stats | `date`, `video`, `video_title`, `creator_content_type`, `views`, `engaged_views`, `estimated_minutes_watched`, `average_view_duration`, `average_view_percentage`; whole channel: `subscribers_gained_channel`, `subscribers_lost_channel` |
-| yt-retention | `elapsed_video_time_ratio`, `audience_watch_ratio`, `relative_retention_performance`, `stopped_watching`, one `video` at a time; `video_length` |
+| yt-retention | `elapsed_video_time_ratio`, `audience_watch_ratio`, `relative_retention_performance`, `stopped_watching`, filter `video`, several ids work in one call; `video_length` |
 | yt-reply | `comment_id`, `comment_text`, `comment_author`, `comment_published_at`, `comment_reply_count`, `comment_video_id` (top-level comments; a reply count does not say who replied) |
 | yt-plan | `week_day_iso` with `views`, `engaged_views`; upload days from `published_at`. No viewers-online hours |
 | yt-ideas | own best videos, `traffic_source`, `traffic_source_detail`; other channels from public YouTube pages |
@@ -52,7 +52,7 @@ Not in Windsor.ai's list: thumbnail impressions and CTR, viewers-online hours, t
 ## Retention
 
 ```bash
-python3 .agents/skills/yt-windsor/curve_convert.py rows.json --length 9:18 -o curve.txt
+python3 .agents/skills/yt-windsor/curve_convert.py rows.json --length 9:18 --video=ID -o curve.txt
 python3 .agents/skills/yt-retention/retention.py drops curve.txt --srt transcript.srt
 ```
 
