@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Remotion + @remotion/* packages | node_modules (npm) | Remotion License: free for individuals and companies of up to 3 people; larger companies need a company license (remotion.dev/license) | remotion-dev/remotion |
 | Remotion agent skills | `.agents/skills/` (`.claude/skills` symlink) | Remotion (official), pinned in `skills-lock.json` | github.com/remotion-dev/skills |
-| YouTube agent skills (12, `yt-*`) | `.agents/skills/yt-*` (`.claude/skills` symlink) | MIT, © 2026 pedrambuilds (`.agents/skills/yt-script/LICENSE`) | github.com/pedrambuilds/youtube-agent-skill @ 81ff0e0 |
+| YouTube agent skills (12, `yt-*` except our own `yt-vidiq`) | `.agents/skills/yt-*` (`.claude/skills` symlink) | MIT, © 2026 pedrambuilds (`.agents/skills/yt-script/LICENSE`) | github.com/pedrambuilds/youtube-agent-skill @ 81ff0e0 |
 | Remocn components (41 items + libs) | `src/vendor/remocn/` | MIT, © 2026 Remocn (`src/vendor/remocn/LICENSE`) | github.com/Remocn/remocn |
 | @paper-design/shaders-react | npm (used by Remocn shader backgrounds) | Apache-2.0 | npm |
 | three, @react-three/fiber, @react-three/drei | npm | MIT | npm |

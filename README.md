@@ -34,6 +34,7 @@ src/
 public/fonts/google/    self-hosted woff2 files
 .agents/skills/         official Remotion agent skills (also at .claude/skills)
 .agents/skills/yt-*     YouTube skills (script, titles, thumbnails, Shorts, SEO...), MIT, by pedrambuilds
+.agents/skills/yt-vidiq/ our own: vidIQ as the data source for the yt-* skills
 ```
 
 ## Usage sketch
