@@ -6,7 +6,7 @@
  */
 import React from 'react';
 import {Video} from '@remotion/media';
-import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {GameplayCredit, theme} from '../../glitchlab';
 import {CLIPS} from './clips.gen';
 
@@ -24,9 +24,19 @@ export type Cues = Record<string, number>;
 export type GP = {c: Cues; p: Record<string, unknown>; D: number};
 
 // ---------------------------------------------------------------- backdrop + labels
+/** Slow pixel dust, so a diagram that waits for the narrator is never a frozen picture. */
+const Dust: React.FC<{tint: string}> = ({tint}) => {
+	const f = useCurrentFrame();
+	return <>{Array.from({length: 34}, (_, i) => {
+		const s = 6 + Math.floor(random(`ds${i}`) * 3) * 4, v = 0.35 + random(`dv${i}`) * 0.75;
+		const y = 1100 - ((random(`dy${i}`) * 1140 + f * v) % 1140), x = random(`dx${i}`) * 1920 + Math.sin(f * 0.012 + i) * 26;
+		return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: s, height: s, background: i % 4 ? tint : C.ink, opacity: 0.16 + 0.12 * Math.sin(f * 0.03 + i * 1.7), transform: `translate(${x}px, ${y}px)`}} />;
+	})}</>;
+};
 export const Bench: React.FC<{children?: React.ReactNode; tint?: string}> = ({children, tint = C.cyan}) => (
 	<AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 38%, #2a2c3c 0%, ${C.bg} 62%, #12131b 100%)`}}>
 		<AbsoluteFill style={{opacity: 0.1, backgroundImage: `linear-gradient(${tint} 2px, transparent 2px), linear-gradient(90deg, ${tint} 2px, transparent 2px)`, backgroundSize: '64px 64px', backgroundPosition: '0 28px'}} />
+		<Dust tint={tint} />
 		{children}
 	</AbsoluteFill>
 );
@@ -80,19 +90,23 @@ export const Panel: React.FC<{x: number; y: number; w: number; h?: number; o?: n
 export type Pal = Record<string, string>;
 const P0: Pal = {k: '#0b0b12', w: '#F4F4F2', g: '#8d90a6', d: '#565a72', c: C.cyan, m: C.magenta, a: C.amber, s: '#f0b58a', b: '#7a4b2c', r: '#d8434f', n: '#3fae6a', N: '#27764a', p: '#7e5bd6', y: '#ffe08a', o: '#ff8a3c', D: '#30334a', t: '#6fd3c8'};
 export const Px: React.FC<{map: string[]; s: number; pal?: Pal; flip?: boolean; style?: React.CSSProperties; tint?: string}> = ({map, s, pal, flip, style, tint}) => {
+	const f = useCurrentFrame();
 	const w = Math.max(...map.map((r) => r.length));
+	const feet = IDLE.get(map); // rows that stay on the ground while the body breathes one pixel down
+	const dip = feet !== undefined && (f + 60) % 104 > 62 ? 1 : 0;
+	const flick = map === SP.flame && f % 44 > 21;
 	const rects: React.ReactNode[] = [];
 	const P = pal ? {...P0, ...pal} : P0;
-	map.forEach((row, y) => {
+	map.map((row, y) => [row, y] as const).reverse().forEach(([row, y]) => {
 		for (let x = 0; x < row.length; ) {
 			const ch = row[x];
 			let n = 1;
 			while (x + n < row.length && row[x + n] === ch) n++;
-			if (ch !== '.' && ch !== ' ') rects.push(<rect key={`${x}-${y}`} x={x} y={y} width={n + 0.02} height={1.02} fill={tint ?? P[ch] ?? '#f0f'} />);
+			if (ch !== '.' && ch !== ' ') rects.push(<rect key={`${x}-${y}`} x={x} y={y < map.length - (feet ?? 0) ? y + dip : y} width={n + 0.02} height={1.02} fill={tint ?? P[ch] ?? '#f0f'} />);
 			x += n;
 		}
 	});
-	return <svg width={w * s} height={map.length * s} viewBox={`0 0 ${w} ${map.length}`} shapeRendering="crispEdges" style={{display: 'block', transform: flip ? 'scaleX(-1)' : undefined, ...style}}>{rects}</svg>;
+	return <svg width={w * s} height={map.length * s} viewBox={`0 0 ${w} ${map.length}`} shapeRendering="crispEdges" style={{display: 'block', transform: flip || flick ? 'scaleX(-1)' : undefined, ...style}}>{rects}</svg>;
 };
 export const SP = {
 	// little guy: idle (blade up) and swing (blade forward)
@@ -116,6 +130,8 @@ export const SP = {
 	question: ['..aaaa..', '.aa..aa.', '.....aa.', '....aa..', '...aa...', '........', '...aa...'],
 	skull: ['.wwwww.', 'wwwwwww', 'wkkwkkw', 'wkkwkkw', 'wwwkwww', '.wwwww.', '.wkwkw.'],
 };
+
+const IDLE = new Map<string[], number>([[SP.guy, 3], [SP.blob, 2], [SP.recruit, 3], [SP.person, 4], [SP.jumper, 2], [SP.mush, 2]]);
 
 // ---------------------------------------------------------------- footage
 export type FootP = {x: string; from?: number; rate?: number; y?: number; z0?: number; z1?: number; ox?: number; oy?: number; credit?: string | null; dim?: number; still?: boolean};

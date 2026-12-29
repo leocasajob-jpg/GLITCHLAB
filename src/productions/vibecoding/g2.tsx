@@ -48,15 +48,19 @@ const Homing: React.FC<GP> = ({c, p}) => {
 	const frozen = f >= c.half && f < c.win + 10;
 	const boom = on(f, c.win + 46, 20);
 	const side = f >= c.side && f < c.win ? 1 : 0;
-	
+	// ghost shot: previews the option under discussion while the real bullet waits
+	const gt = Math.min(1, (((f - (f >= c.stick ? c.stick : c.near)) % 110) - 14) / 70);
+	const ex = B.x - 90, qx = h.x + 40, qy = B.y + 20;
+	const gx = f >= c.stick ? h.x : (1 - gt) ** 2 * h.x + 2 * gt * (1 - gt) * qx + gt * gt * ex;
+	const gy = f >= c.stick ? h.y - gt * (h.y - A.y - 80) : (1 - gt) ** 2 * h.y + 2 * gt * (1 - gt) * qy + gt * gt * B.y;
 	return (
 		<Bench>
 			{Array.from({length: 26}, (_, i) => <div key={i} style={{position: 'absolute', left: 300 + random(`st${i}`) * 1560, top: (random(`sy${i}`) * 1080 + (frozen ? c.half : f) * 2.2) % 1080, width: 6, height: 6, background: C.line}} />)}
 			<Tag text="MECHANIC DIAGRAM" />
 			<Svg>
 				<g opacity={ask * (1 - go)}>
-					<path d={`M ${h.x} ${h.y} L ${A.x} ${A.y + 80}`} stroke={C.cyan} strokeWidth={10 + 8 * Math.max(stickO, win)} strokeDasharray="26 20" opacity={1 - 0.75 * nearO} />
-					<path d={`M ${h.x} ${h.y} Q ${h.x + 40} ${B.y + 20} ${B.x - 90} ${B.y}`} stroke={C.magenta} strokeWidth={10 + 8 * nearO} strokeDasharray="26 20" fill="none" opacity={1 - 0.75 * Math.max(stickO, win)} />
+					<path d={`M ${h.x} ${h.y} L ${A.x} ${A.y + 80}`} stroke={C.cyan} strokeWidth={10 + 8 * Math.max(stickO, win)} strokeDasharray="26 20" strokeDashoffset={-f * 0.8} opacity={1 - 0.75 * nearO} />
+					<path d={`M ${h.x} ${h.y} Q ${h.x + 40} ${B.y + 20} ${B.x - 90} ${B.y}`} stroke={C.magenta} strokeWidth={10 + 8 * nearO} strokeDasharray="26 20" strokeDashoffset={-f * 0.8} fill="none" opacity={1 - 0.75 * Math.max(stickO, win)} />
 				</g>
 			</Svg>
 			<Px map={SP.foe} s={14} style={{position: 'absolute', left: A.x - 77, top: A.y - 56, opacity: on(f, c.a) * (1 - boom)}} pal={{r: '#2ca7bd', y: C.ink}} />
@@ -71,6 +75,7 @@ const Homing: React.FC<GP> = ({c, p}) => {
 			<Px map={SP.ship} s={15} style={{position: 'absolute', left: S.x - 82, top: S.y - 60}} />
 			{side ? <Txt x={S.x + 120} y={S.y - 10} size={36} color={C.magenta} o={nearO}>protects your side</Txt> : null}
 			{boom < 1 && f >= c.shot ? <div style={{position: 'absolute', left: h.x - 16, top: by - 32, width: 32, height: 64, background: C.amber, boxShadow: `0 0 ${frozen ? 50 : 24}px ${C.amber}`}} /> : null}
+			{(nearO > 0 || stickO > 0) && gt > 0 ? <div style={{position: 'absolute', left: gx - 14, top: gy - 26, width: 28, height: 52, background: C.ink, boxShadow: `0 0 26px ${stickO > nearO ? C.cyan : C.magenta}`, opacity: 0.85 * Math.max(nearO, stickO) * (1 - ip(gt, [0.8, 1], [0, 1], lin)), transform: `rotate(${stickO > nearO ? 0 : 62}deg)`}} /> : null}
 			{frozen ? <Px map={['ww.ww', 'ww.ww', 'ww.ww', 'ww.ww', 'ww.ww']} s={9} style={{position: 'absolute', left: h.x - 120, top: h.y - 22, opacity: on(f, c.half, 6)}} /> : null}
 			{p.again ? <Txt x={1080} y={640} size={84} font="d" w={760} o={on(f, c.turn)}>ONE PAUSE.<br /><span style={{color: C.amber}}>THE WHOLE DECISION.</span></Txt> : null}
 			<div style={{opacity: p.again ? 0 : on(f, c.turn - 30, 10) * (1 - on(f, c.near, 10))}}><Txt x={1080} y={690} size={112} font="d" color={C.ink} w={800}>SHOULD IT TURN?</Txt></div>
@@ -81,9 +86,10 @@ const Homing: React.FC<GP> = ({c, p}) => {
 		</Bench>
 	);
 };
+const FanFlow: React.FC<{render: (f: number) => React.ReactNode}> = ({render}) => <>{render(useCurrentFrame())}</>;
 const UpCard: React.FC<{x: number; y?: number; name: string; col: string; fan: number; o?: number; s?: number}> = ({x, y = 270, name, col, fan, o = 1, s = 1}) => (
 	<div style={{position: 'absolute', left: x, top: y, width: 380, height: 520, background: C.panel, border: `6px solid ${col}`, boxSizing: 'border-box', opacity: o, transform: `scale(${s})`}}>
-		<svg width={368} height={330}>{Array.from({length: fan}, (_, i) => { const a = ((i - (fan - 1) / 2) * 15 * Math.PI) / 180; return <line key={i} x1={184} y1={300} x2={184 + Math.sin(a) * 240} y2={300 - Math.cos(a) * 240} stroke={col} strokeWidth={14} strokeDasharray="34 18" />; })}</svg>
+		<FanFlow render={(f) => <svg width={368} height={330}>{Array.from({length: fan}, (_, i) => { const a = ((i - (fan - 1) / 2) * 15 * Math.PI) / 180; return <line key={i} x1={184} y1={300} x2={184 + Math.sin(a) * 240} y2={300 - Math.cos(a) * 240} stroke={col} strokeWidth={14} strokeDasharray="34 18" strokeDashoffset={-f * 1.1} />; })}</svg>} />
 		<div style={{textAlign: 'center', fontFamily: F.d, fontSize: name.length > 11 ? 60 : 72, color: C.ink}}>{name}</div>
 	</div>
 );
@@ -124,7 +130,7 @@ const Ask: React.FC<GP> = ({c}) => {
 		<Bench>
 			<Tag text="ILLUSTRATION · ORIGINAL TEXT, NOT A REAL CHAT" />
 			<Txt x={64} y={180} size={56} o={on(f, 4) * (1 - on(f, c.give - 6, 8))} w={1500}>Casmo’s habit: <span style={{color: C.cyan}}>ask Claude to question the design first,</span> then write code.</Txt>
-			<Panel x={64} y={330} w={1400} h={190} color={C.cyan} o={on(f, c.give - 10)}><div style={{padding: '44px 40px', fontFamily: F.m, fontWeight: 700, fontSize: 76, color: C.ink}}>{t.slice(0, n)}<span style={{color: C.cyan}}>▌</span></div></Panel>
+			<Panel x={64} y={330} w={1400} h={190} color={C.cyan} o={on(f, 26)}><div style={{padding: '44px 40px', fontFamily: F.m, fontWeight: 700, fontSize: 76, color: C.ink}}>{t.slice(0, n)}<span style={{color: C.cyan, opacity: n > 0 && n < t.length ? 1 : f % 60 < 34 ? 1 : 0}}>▌</span></div></Panel>
 			<Chip text="SOUNDS COMPLETE" color={C.green} size={44} o={on(f, c.complete) * (1 - e2)} style={{position: 'absolute', left: 64, top: 570}} />
 			<Px map={SP.foe} s={22} style={{position: 'absolute', left: 1940 - e2 * 420, top: 590}} />
 			<Chip text="WHICH ONE?" color={C.magenta} ink={C.ink} size={64} o={e2} style={{position: 'absolute', left: 64, top: 600}} />
@@ -157,10 +163,12 @@ const Level: React.FC<GP> = ({c}) => {
 };
 const Roles: React.FC<GP> = ({c}) => {
 	const f = useCurrentFrame();
+	const mv = ip(f, [c.first - 14, c.first + 16], [0, 1]);
 	const rows: [string, string, string, number][] = [['CHATGPT', 'structure and code', C.green, c.gpt], ['THE CREATOR', 'the artwork', C.amber, c.art], ['AI ASSISTANCE', 'listed for sound, too', C.cyan, c.sound]];
 	return (
 		<Bench tint={C.amber}>
 			<Txt x={150} y={130} size={100} font="d" o={on(f, c.first)}>A FIRST PROJECT</Txt><Txt x={152} y={256} size={42} color={C.grey} o={on(f, c.study)}>by someone who is still studying</Txt>
+			<Px map={SP.jumper} s={20} style={{position: 'absolute', left: 820 + 510 * mv, top: 400 - 260 * mv, opacity: on(f, 8)}} /><Px map={SP.flame} s={16} style={{position: 'absolute', left: 1020 + 510 * mv, top: 410 - 260 * mv + Math.sin(f * 0.07) * 8, opacity: on(f, 20)}} />
 			{rows.map(([a, b, col, at], i) => <div key={a} style={{position: 'absolute', left: 150 - (1 - on(f, at, 16)) * 80, top: 370 + i * 170, opacity: on(f, at, 16), width: 1500, height: 140, background: C.panel, borderLeft: `16px solid ${col}`, display: 'flex', alignItems: 'center'}}>
 				<div style={{fontFamily: F.d, fontSize: 76, color: col, width: 560, paddingLeft: 40}}>{a}</div><div style={{fontFamily: F.s, fontWeight: 700, fontSize: 54, color: C.ink}}>{b}</div>
 			</div>)}
@@ -223,6 +231,10 @@ const Hill: React.FC<{y0: number; t: number; p?: number; grid?: number; mono?: n
 	return <g shapeRendering="crispEdges">{cells}</g>;
 };
 const T = 1920 / N;
+const Sea: React.FC<{y: number}> = ({y}) => {
+	const f = useCurrentFrame();
+	return <g shapeRendering="crispEdges"><rect x={0} y={y} width={1920} height={150} fill="#1d4a63" />{Array.from({length: 22}, (_, i) => <rect key={i} x={((random(`sx${i}`) * 2100 + Math.floor(f / 4) * (2 + (i % 3))) % 2100) - 120} y={y + 16 + (i % 6) * 22} width={60 + (i % 4) * 28} height={7} fill="#2f6c88" opacity={0.75} />)}</g>;
+};
 const Occl: React.FC<GP> = ({c, p}) => {
 	const f = useCurrentFrame();
 	const y0 = 930, x = 960 - 600 * Math.cos((f - (c.go ?? 0)) * 0.0118), r = 74;
@@ -233,7 +245,7 @@ const Occl: React.FC<GP> = ({c, p}) => {
 	return (
 		<Bench tint={C.green}>
 			<Svg>
-				<rect x={0} y={y0} width={1920} height={150} fill="#1d4a63" />
+				<Sea y={y0} />
 				<path d={`M ${x - 52} ${cy - 46} L ${x} ${cy - 150} L ${x + 52} ${cy - 46} Z`} fill={C.amber} /><circle cx={x} cy={cy} r={r} fill={C.magenta} /><rect x={x + 16} y={cy - 26} width={16} height={22} fill={C.void} /><rect x={x + 42} y={cy - 26} width={16} height={22} fill={C.void} />
 				<Hill y0={y0} t={T} grid={p.grid ? 2 : 0} />
 				{fill ? <circle cx={x} cy={cy} r={r} fill="none" stroke={C.ink} strokeWidth={6} strokeDasharray="16 14" opacity={fill} /> : null}
@@ -266,7 +278,7 @@ const Shade: React.FC<GP> = ({c}) => {
 	const g = on(f, c.squares, 30);
 	return (
 		<Bench tint={C.green}>
-			<Svg><rect x={0} y={930} width={1920} height={150} fill="#1d4a63" /><Hill y0={930} t={T} grid={g * 7} mono={f < c.shading ? 1 : 0} /></Svg>
+			<Svg><Sea y={930} /><Hill y0={930} t={T} grid={g * 7} mono={f < c.shading ? 1 : 0} /></Svg>
 			<Tag text={'DIAGRAM • BASED ON BENJ EDWARDS’ BX3D NOTES'} color={C.green} />
 			<div style={{opacity: on(f, c.shading + 6) * (1 - on(f, c.squares - 10))}}><Txt x={400} y={300} size={46} color={SH[0]}>light side</Txt><Txt x={860} y={300} size={46} color="#58b9a0">dark side</Txt></div>
 			<Txt x={960} y={180} size={64} align="center" w={1700} o={g}>One landscape. Only little squares.</Txt>
@@ -288,8 +300,8 @@ const Steps: React.FC<GP> = ({c}) => {
 		<Bench tint={C.green}>
 			<Tag text="DIAGRAM · ORIGINAL ARTWORK" color={C.green} />
 			<Chip text="1 · BREATHING EARTH" color={C.amber} size={48} style={{position: 'absolute', left: 64, top: 140}} /><Txt x={760} y={150} size={48} color={C.amber}>Claude Code</Txt>
-			<div style={{position: 'absolute', left: 64, top: 290, width: 820, height: 560, overflow: 'hidden', background: '#10222c', opacity: a}}>
-				<svg width={820} height={560}>{[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={410 + i * 14} cy={300 + i * 12} rx={400 - i * 84} ry={270 - i * 56} fill={['#2b5a66', '#24505f', '#1c3f4e', '#142e3b', '#0b1a24'][i]} />)}</svg>
+			<div style={{position: 'absolute', left: 64, top: 290, width: 820, height: 560, overflow: 'hidden', background: '#10222c', opacity: on(f, 16, 24)}}>
+				<svg width={820} height={560}>{[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={410 + i * 14} cy={300 + i * 12} rx={(400 - i * 84) * (1 + 0.07 * Math.sin(f * 0.045 - i * 0.5))} ry={(270 - i * 56) * (1 + 0.09 * Math.sin(f * 0.045 - i * 0.5))} fill={['#2b5a66', '#24505f', '#1c3f4e', '#142e3b', '#0b1a24'][i]} />)}</svg>
 			</div>
 			<Txt x={64} y={870} size={42} color={C.grey} o={a}>cave views, prepared ahead of time</Txt>
 			<Svg><path d="M 910 570 L 1010 570" stroke={C.ink} strokeWidth={12} opacity={b} /><path d="M 1000 540 L 1040 570 L 1000 600 Z" fill={C.ink} opacity={b} /></Svg>
@@ -306,7 +318,7 @@ const Library: React.FC<GP> = ({c}) => {
 		<Bench tint={C.green}>
 			<Tag text="DIAGRAM · ORIGINAL ARTWORK" color={C.green} />
 			<Txt x={64} y={130} size={76} font="d">A SHARED COLLECTION OF PATTERNS</Txt>
-			{Array.from({length: 8}, (_, i) => <TileSq key={i} k={i} s={180} hl={(i === 6 && f >= c.light && f < c.dark) || (i === 7 && f >= c.dark && f < c.other) ? 1 : 0} style={{left: 64 + (i % 4) * 206, top: 270 + Math.floor(i / 4) * 206, opacity: on(f, 6 + i * 5)}} />)}
+			{Array.from({length: 8}, (_, i) => <TileSq key={i} k={i} s={180} hl={(i === 6 && f >= c.light && f < c.dark) || (i === 7 && f >= c.dark && f < c.other) || (f > 60 && f < c.light - 10 && i === Math.floor((f - 60) / 22) % 8) ? 1 : 0} style={{left: 64 + (i % 4) * 206, top: 270 + Math.floor(i / 4) * 206, opacity: on(f, 6 + i * 5)}} />)}
 			<Txt x={64} y={720} size={52} color={SH[0]} o={on(f, c.light)}>a light corner here</Txt><Txt x={64} y={790} size={52} color="#58b9a0" o={on(f, c.dark)}>a dark edge there</Txt>
 			<svg style={{position: 'absolute', left: 980, top: 240, opacity: use > 0 ? Math.min(1, use * 6) : 0}} width={880} height={620} viewBox="0 0 1920 1353"><rect x={0} y={1150} width={1920} height={200} fill="#1d4a63" /><Hill y0={1150} t={T} p={use} grid={3} /></svg>
 			<Txt x={1420} y={890} size={46} align="center" w={900} o={use}>same pieces, new picture</Txt>
@@ -320,7 +332,7 @@ const Counts: React.FC<GP> = ({c}) => {
 		<Bench tint={C.green}>
 			<Chip text="2 · THE ISLAND DEMO (OBLO)" size={48} style={{position: 'absolute', left: 64, top: 90}} /><Txt x={960} y={100} size={48} color={C.cyan} o={on(f, c.codex)}>Codex, directed by Benj Edwards</Txt>
 			<Panel x={64} y={220} w={570} h={680} o={card(c.views)}>
-				<svg width={562} height={330}>{Array.from({length: 32}, (_, i) => { const a = (i / 32) * Math.PI * 2, o = on(f, c.views + i * 1.6, 8); return <line key={i} x1={281 + Math.cos(a) * 60} y1={172 + Math.sin(a) * 60} x2={281 + Math.cos(a) * 140} y2={172 + Math.sin(a) * 140} stroke={C.green} strokeWidth={9} opacity={o} />; })}</svg>
+				<svg width={562} height={330}>{Array.from({length: 32}, (_, i) => { const a = (i / 32) * Math.PI * 2, o = on(f, c.views + i * 1.6, 8); return <line key={i} x1={281 + Math.cos(a) * 60} y1={172 + Math.sin(a) * 60} x2={281 + Math.cos(a) * 140} y2={172 + Math.sin(a) * 140} stroke={C.green} strokeWidth={9} opacity={o * (0.5 + 0.5 * Math.max(0, Math.cos(a - f * 0.05)))} />; })}</svg>
 				<div style={{textAlign: 'center', fontFamily: F.d, fontSize: 200, color: C.green, lineHeight: 1}}>32</div><div style={{textAlign: 'center', fontFamily: F.s, fontWeight: 700, fontSize: 44, color: C.ink, marginTop: 14}}>ground angles</div>
 			</Panel>
 			<Panel x={675} y={220} w={570} h={680} o={card(c.tiles)}>
@@ -329,7 +341,7 @@ const Counts: React.FC<GP> = ({c}) => {
 				<div style={{textAlign: 'center', fontFamily: F.d, fontSize: 200, color: C.cyan, lineHeight: 1}}>8 × 8</div><div style={{textAlign: 'center', fontFamily: F.s, fontWeight: 700, fontSize: 44, color: C.ink, marginTop: 14}}>pixels per tile</div>
 			</Panel>
 			<Panel x={1286} y={220} w={570} h={680} o={card(c.sizes)}>
-				<svg width={562} height={330}>{Array.from({length: 16}, (_, i) => { const r = 5 + i * 1.25; return <circle key={i} cx={52 + (i % 8) * 65} cy={(i < 8 ? 120 : 230)} r={r + 3} fill={C.magenta} opacity={on(f, c.sizes + i * 2.5, 8)} />; })}</svg>
+				<svg width={562} height={330}>{Array.from({length: 16}, (_, i) => { const r = 5 + i * 1.25; return <circle key={i} cx={52 + (i % 8) * 65} cy={(i < 8 ? 120 : 230) - 6 * Math.max(0, Math.sin(f * 0.09 - i * 0.4))} r={r + 3} fill={C.magenta} opacity={on(f, c.sizes + i * 2.5, 8)} />; })}</svg>
 				<div style={{textAlign: 'center', fontFamily: F.d, fontSize: 200, color: C.magenta, lineHeight: 1}}>16</div><div style={{textAlign: 'center', fontFamily: F.s, fontWeight: 700, fontSize: 44, color: C.ink, marginTop: 14}}>sizes for Oblo</div>
 			</Panel>
 			<Src text="Benj Edwards, BX3D notes (bxfoundry.com). Diagram, not NES footage." />
@@ -363,9 +375,10 @@ const Grid8: React.FC<GP> = ({c}) => {
 		<Bench tint={C.green}>
 			<Svg>
 				<rect x={0} y={930} width={1920} height={150} fill={h > 0.5 ? '#1d4a63' : '#2d2a36'} />
-				{Array.from({length: N}, (_, i) => <rect key={i} x={i * T} y={930 - 40} width={T - g * 6} height={40} fill={i / N < 0.45 || i / N > 0.64 ? C.amber : 'none'} opacity={1 - h} />)}
-				<Hill y0={930} t={T} p={h} grid={5} />
+				{Array.from({length: N}, (_, i) => <rect key={i} x={i * T} y={930 - 40 - 8 * Math.round(2.4 * Math.max(0, Math.sin(f * 0.05 - i * 0.42)) * ip(f, [20, 60], [0, 1]) * (1 - h))} width={T - g * 6} height={40} fill={i / N < 0.45 || i / N > 0.64 ? C.amber : 'none'} opacity={1 - h} />)}
+				{h > 0 ? <Hill y0={930} t={T} p={h} grid={5} /> : null}
 			</Svg>
+			<Px map={SP.jumper} s={20} style={{position: 'absolute', left: 560, top: 690, opacity: 1 - h}} />
 			<Txt x={960} y={200} size={72} align="center" w={1600} o={g * (1 - h)}>A handful of pixels.</Txt>
 		</Bench>
 	);

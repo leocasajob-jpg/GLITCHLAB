@@ -178,8 +178,8 @@ const TwoPeople: React.FC<GP> = ({c}) => {
 			<div style={{height: 54, background: C.line, display: 'flex', alignItems: 'center', gap: 12, paddingLeft: 18}}>{[0, 1, 2].map((i) => <span key={i} style={{width: 18, height: 18, background: C.grey}} />)}</div>
 			{[0, 1, 2, 3, 4, 5].map((i) => {
 				const mine = i % 2 === 0, w = [420, 560, 340, 600, 380, 520][i];
-				const scan = read && split > 0 ? ip((f - c.reads) / 26 - i, [0, 0.3, 1.2, 1.6], [0, 1, 1, 0.25], lin) : 0;
-				return <div key={i} style={{position: 'absolute', left: mine ? 780 - w - 40 : 30, top: 90 + i * 74, width: w, height: 50, background: mine ? '#46506e' : '#343850', outline: scan ? `6px solid rgba(0,224,255,${scan})` : undefined}} />;
+				const scan = read && split > 0 ? ip((((f - c.reads) / 26) % 8) - i, [0, 0.3, 1.2, 1.6], [0, 1, 1, 0.25], lin) : 0;
+				return <div key={i} style={{position: 'absolute', left: mine ? 780 - w - 40 : 30, top: 90 + i * 74, width: w, height: 50, background: mine ? '#46506e' : '#343850', opacity: on(f, 10 + i * 24, 10), outline: scan ? `6px solid rgba(0,224,255,${scan})` : undefined}} />;
 			})}
 		</Panel>
 	);
@@ -362,6 +362,12 @@ const Mush: React.FC<GP> = ({c, p}) => {
 			{mode === 'chain' ? <><Row y={560} n={8} at={6} gap={190} /><Txt x={960} y={760} size={52} align="center" w={1600} o={on(f, c.endless ?? 1e9)}>The longer the line, <span style={{color: C.magenta}}>the bigger the last hit.</span></Txt></> : null}
 			{mode === 'single' ? <>
 				<Txt x={960} y={170} size={60} align="center" w={1600} o={on(f, c.who)}>Who wrote the bug? <span style={{color: C.amber}}>The notes don’t say.</span></Txt>
+				<div style={{opacity: on(f, c.who + 24, 20) * (1 - on(f, c.one - 16, 14))}}>
+					<Px map={SP.person} s={30} style={{position: 'absolute', left: 390, top: 400}} />
+					<Panel x={1130} y={400} w={480} h={360}><div style={{height: 54, background: C.line}} /><div style={{padding: '40px 36px', fontFamily: F.m, fontWeight: 700, fontSize: 64, color: C.cyan}}>&gt; {f % 60 < 34 ? '▌' : ''}</div></Panel>
+					<Px map={SP.question} s={20} style={{position: 'absolute', left: 860, top: 500 + Math.round(Math.sin(f * 0.06) * 2) * 8}} />
+					<Txt x={570} y={800} size={46} align="center" w={600} color={C.grey}>a person?</Txt><Txt x={1370} y={800} size={46} align="center" w={600} color={C.grey}>the model?</Txt>
+				</div>
 				<div style={{position: 'absolute', left: 520, top: 0, width: 900, height: 1080, opacity: on(f, c.one)}}><Row y={560} n={1} at={c.one} gap={0} /></div>
 				<Txt x={960} y={760} size={56} align="center" w={1600} o={on(f, c.never)}>One target. <span style={{color: C.green}}>Everything looks fine.</span></Txt>
 			</> : null}

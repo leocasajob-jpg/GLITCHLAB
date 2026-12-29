@@ -8,12 +8,15 @@ const Node: React.FC<{x: number; y: number; t: string; col: string; o?: number; 
 		{icon ? <Px map={icon} s={8} /> : null}<div style={{fontFamily: F.d, fontSize: 46, color: C.ink}}>{t}</div>
 	</div>
 );
-const Line: React.FC<{d: string; col: string; p: number; dash?: boolean; id: string}> = ({d, col, p, dash, id}) => (
+const Line: React.FC<{d: string; col: string; p: number; dash?: boolean; id: string}> = ({d, col, p, dash, id}) => {
+	const f = useCurrentFrame();
+	return (
 	<svg style={{position: 'absolute', left: 0, top: 0}} width={1920} height={1080}>
 		<defs><mask id={id} maskUnits="userSpaceOnUse" x={0} y={0} width={1920} height={1080}><path d={d} stroke="#fff" strokeWidth={30} fill="none" pathLength={1} strokeDasharray={`${p} 1`} /></mask></defs>
-		<path d={d} stroke={col} strokeWidth={12} fill="none" strokeDasharray={dash ? '30 24' : undefined} mask={`url(#${id})`} />
+		<path d={d} stroke={col} strokeWidth={12} fill="none" strokeDasharray={dash ? '30 24' : undefined} strokeDashoffset={-f * 0.7} mask={`url(#${id})`} />
 	</svg>
 );
+};
 /** Solid = already played. Dashed = an idea. */
 const Link: React.FC<GP> = ({c}) => {
 	const f = useCurrentFrame();
@@ -74,8 +77,8 @@ const Book: React.FC<GP> = ({c}) => {
 	return (
 		<Bench tint={C.amber}>
 			<Tag text="DESIGN CONCEPT" />
-			<div style={{position: 'absolute', left: 960 - W * op, opacity: op > 0 ? 1 : 0, top: 170, width: W * (1 + op), height: 700, background: '#e8dcc0', border: `14px solid #6b4326`, boxSizing: 'border-box'}} />
-			<div style={{position: 'absolute', left: 956, top: 184, width: 8, height: 672, background: '#c9b891', opacity: op}} />
+			<div style={{position: 'absolute', left: 960 - W * op - (W / 2) * (1 - op), opacity: op > 0 ? 1 : 0, top: 170, width: W * (1 + op), height: 700, background: '#e8dcc0', border: `14px solid #6b4326`, boxSizing: 'border-box'}} />
+			<div style={{position: 'absolute', left: 956 - (W / 2) * (1 - op), top: 184, width: 8, height: 672, background: '#c9b891', opacity: op}} />
 			<div style={{position: 'absolute', left: 960 - W + 120, top: 270, opacity: it * op}}>
 				<div style={{width: 420, height: 420, border: '6px dashed #a58a5c', display: 'flex', alignItems: 'center', justifyContent: 'center', boxSizing: 'border-box'}}>
 					<Px map={SP.question} s={34} tint={pool > 0.5 ? '#b8860b' : '#8a7650'} />
@@ -86,7 +89,7 @@ const Book: React.FC<GP> = ({c}) => {
 				<div style={{fontFamily: F.m, fontWeight: 700, fontSize: 30, color: '#8a5a2a'}}>ONE INSTRUCTION</div>
 				<div style={{fontFamily: F.d, fontSize: 80, lineHeight: 1.1, color: '#2a2016', marginTop: 20}}>Clear dungeon one without taking a hit</div>
 			</div>
-			<div style={{position: 'absolute', left: 960, top: 170, width: W * (1 - op), height: 700, background: '#5a3520', border: '14px solid #6b4326', boxSizing: 'border-box', overflow: 'hidden', opacity: op > 0.97 ? 0 : 1}}>
+			<div style={{position: 'absolute', left: 960 - (W / 2) * (1 - op), top: 170, width: W * (1 - op), height: 700, background: '#5a3520', border: '14px solid #6b4326', boxSizing: 'border-box', overflow: 'hidden', opacity: op > 0.97 ? 0 : 1}}>
 				<div style={{position: 'absolute', left: 60, top: 60, width: 512, height: 552, border: '6px solid #c98f3c'}} /><Px map={SP.flame} s={24} style={{position: 'absolute', left: 210, top: 200}} />
 			</div>
 			{pool > 0 ? <Chip text="UNLOCKED → CAN APPEAR IN FUTURE RUNS" color={C.amber} size={46} o={pool} style={{position: 'absolute', left: 420, top: 910}} /> : null}
