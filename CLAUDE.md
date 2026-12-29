@@ -13,3 +13,4 @@
 - To add more Remocn items, copy the registry JSON (`registry-artifacts/<name>.json` in github.com/Remocn/remocn) into `src/vendor/remocn/`, rewrite `@/` imports to relative paths, and keep the MIT header.
 - No paid APIs or services.
 - For channel data (stats, retention, comments, ideas, SEO) load the `yt-windsor` skill before any other `yt-*` skill: Windsor.ai is the main source; do not use vidIQ or anything that spends credits. Never change or publish anything on the YouTube channel without the user's explicit approval of that exact change.
+- For anything about the GLITCHLAB YouTube channel, and before preparing any video, load the `glitchlab-channel` skill first: it opens the private channel archive. This repository is public: never commit channel statistics, retention or strategy.

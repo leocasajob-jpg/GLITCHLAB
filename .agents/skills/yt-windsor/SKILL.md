@@ -12,8 +12,9 @@ description: >-
 Channel: GLITCHLAB, `@glitchlab_4k`, `UCqZQtl_5cPW8tw9faUUQS-A`.
 
 **Status:** channel totals, per-video results, traffic sources and retention read from live data
-on 2026-12-29 (connector `youtube`, account `292210`). Comments and search terms not tried yet.
+on 2026-12-29 (connector `youtube`). Comments, search terms, audience and lifetime totals work too.
 Field ids come from `https://connectors.windsor.ai/youtube/fields`. Data ended 3 days before today.
+The free plan refuses any request that starts more than 30 days ago: keep older days with `glitchlab-channel`.
 
 ## Rules
 
