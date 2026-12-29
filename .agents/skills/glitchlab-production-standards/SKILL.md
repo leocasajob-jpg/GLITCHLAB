@@ -84,6 +84,10 @@ them, ask the user to allow those hosts rather than asking for recordings.
 
 ## 2. The channel voice (official GLITCHLAB narrator)
 
+> **Voice under replacement (client decision, 29 Dec 2026).** The client does not like the voice described below. `vibecoding` keeps it;
+> every later video must use a different one. Do not generate narration for a new production until the client has chosen the
+> new voice from samples and this section has been updated.
+
 One voice for every documentary and Short, so the channel is recognisable. Chosen and approved on the Tekken 3
 documentary: keep the engine, reference and settings below unchanged.
 
