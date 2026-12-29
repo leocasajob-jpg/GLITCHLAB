@@ -33,6 +33,7 @@ src/
   productions/<slug>/   put each documentary here, in its own <Folder>
 public/fonts/google/    self-hosted woff2 files
 .agents/skills/         official Remotion agent skills (also at .claude/skills)
+.agents/skills/yt-*     YouTube skills (script, titles, thumbnails, Shorts, SEO...), MIT, by pedrambuilds
 ```
 
 ## Usage sketch
