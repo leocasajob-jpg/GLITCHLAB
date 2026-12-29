@@ -27,10 +27,10 @@ const cue = (id: VibeShortId, line: string, word: string, nth = 0) => {
 };
 const start = (id: VibeShortId, line: string) => Math.round(data(id).lines.find((x) => x.id === line)!.start * 60);
 
-const T = 400, H = 900; // picture window
+const T = 400, H = 1000; // picture window
 /** Gameplay in the window. px: 0 shows the left of the picture, 1 the right. */
-const G: React.FC<{x: string; from?: number; px?: number; z0?: number; z1?: number; len: number; rate?: number}> = ({x, from = 0, px = 0.5, z0 = 1.02, z1 = 1.12, len, rate = 1}) => {
-	const f = useCurrentFrame(), k = CLIP[x];
+const G: React.FC<{x: string; from?: number; px?: number; px1?: number; z0?: number; z1?: number; len: number; rate?: number}> = ({x, from = 0, px: pa = 0.5, px1 = pa, z0 = 1.02, z1 = 1.12, len, rate = 1}) => {
+	const f = useCurrentFrame(), k = CLIP[x], px = ip(f, [10, len], [pa, px1]);
 	const w = Math.max(1080, (H * k.w) / k.h);
 	return (
 		<>
@@ -156,7 +156,7 @@ const Bullet: React.FC = () => {
 
 // ---------------------------------------------------------------- edit
 type Shot = {at: number; el: (len: number, off: number) => React.ReactNode};
-const game = (at: number, x: string, from = 0, px = 0.5, z0?: number, z1?: number): Shot => ({at, el: (len) => <G x={x} from={from} px={px} z0={z0} z1={z1} len={len} />});
+const game = (at: number, x: string, from = 0, px = 0.5, z0?: number, z1?: number, px1?: number): Shot => ({at, el: (len) => <G x={x} from={from} px={px} px1={px1} z0={z0} z1={z1} len={len} />});
 const SPEC: Record<VibeShortId, {kicker: string; title: [string, string]; accent: string; shots: () => Shot[]}> = {
 	v1: {kicker: 'A REAL BUG · SLOTBOUND', title: ['THE UPGRADE', 'THAT DID NOTHING'], accent: C.magenta, shots: () => [
 		game(0, 'sb-war', 0.3, 0.75, 1.1, 1.2),
@@ -168,7 +168,7 @@ const SPEC: Record<VibeShortId, {kicker: string; title: [string, string]; accent
 		game(start('v1', 'v1e') - 8, 'sb-war', 3.4, 0.75, 1.05, 1.18),
 	]},
 	v2: {kicker: 'MY OWN GAME · BUILT WITH CLAUDE', title: ['I MADE IT.', 'I BEAT IT. NOW WHAT?'], accent: C.amber, shots: () => [
-		game(0, 'cr-title', 0.1, 0.25, 1, 1.05),
+		game(0, 'cr-title', 0.1, 0, 1, 1.02, 0.85),
 		game(cue('v2', 'v2a', 'and') - 6, 'cr-boss1', 6, 0.6),
 		game(start('v2', 'v2b') - 8, 'cr-run_a', 3, 0.5),
 		game(cue('v2', 'v2b', 'fight') - 10, 'cr-slash', 6, 0.5),
@@ -178,7 +178,8 @@ const SPEC: Record<VibeShortId, {kicker: string; title: [string, string]; accent
 		game(cue('v2', 'v2c', 'daily') - 6, 'cr-daily', 0.2, 0.5),
 		game(cue('v2', 'v2c', 'endless') - 6, 'cr-endless', 5, 0.5),
 		game(start('v2', 'v2d') - 8, 'cr-exit', 16, 0.5),
-		game(cue('v2', 'v2d', 'why') - 8, 'cr-door', 8, 0, 1, 1.25),
+		game(cue('v2', 'v2d', 'why') - 8, 'cr-door', 8, 0, 1, 1.2),
+		game(start('v2', 'v2e') - 8, 'cr-title', 2.4, 0.85, 1, 1.02, 0),
 	]},
 	v3: {kicker: 'GAME DESIGN IN ONE BULLET', title: ['SHOULD', 'IT TURN?'], accent: C.cyan, shots: () => [{at: 0, el: () => <Bullet />}]},
 };
@@ -194,7 +195,7 @@ export const VibeCodingShort: React.FC<{id: VibeShortId}> = ({id}) => {
 					<Chip text={sp.kicker} color={sp.accent} ink={id === 'v1' ? C.ink : C.void} size={30} />
 					<div style={{fontFamily: F.d, fontSize: 92, lineHeight: 1.06, color: C.ink, marginTop: 20, transform: `scale(${ip(f, [0, 10], [1.12, 1])})`}}>{sp.title[0]}{id === 'v3' ? ' ' : <br />}<span style={{color: sp.accent}}>{sp.title[1]}</span></div>
 				</div>
-				<ShortsCaptions captions={captions} y={0.735} size={82} accent={sp.accent} maxChars={22} />
+				<ShortsCaptions captions={captions} y={0.765} size={82} accent={sp.accent} maxChars={22} />
 				<Img src={staticFile('glitchlab/brand/watermark-white.svg')} style={{position: 'absolute', right: 30, top: 36, width: 76, height: 76, opacity: 0.7}} />
 			</Sequence>
 			<Sequence from={end} durationInFrames={dur - end} layout="none"><End accent={sp.accent} /></Sequence>

@@ -70,5 +70,113 @@
    }
   ],
   "mood": "excited"
+ },
+ "v2b": {
+  "chunks": [
+   {
+    "heard": "You're a little candle.  You go down into a crypt.  You fight whatever lives there, and you put a sword together, piece by piece.",
+    "text": "You're a little candle. You go down into a crypt, you fight whatever lives there, and you put a sword together, piece by piece.",
+    "tries": 1,
+    "voice": 0.86,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "v2c": {
+  "chunks": [
+   {
+    "heard": "There are bosses, characters to unlock, a daily challenge, even an endless mode.",
+    "text": "There are bosses, characters to unlock, a daily challenge, even an endless mode!",
+    "tries": 3,
+    "voice": 0.85,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "v2d": {
+  "chunks": [
+   {
+    "heard": "but there's one question I still can't answer.  Once you've seen the ending,  why would you start a second run?",
+    "text": "But there's one question I still can't answer. Once you've seen the ending... why would you start a second run?",
+    "tries": 2,
+    "voice": 0.87,
+    "wer": 0.0
+   }
+  ],
+  "mood": "tense"
+ },
+ "v2e": {
+  "chunks": [
+   {
+    "heard": "So tell me, what makes you press start one more time?",
+    "text": "So tell me. What makes you press start one more time?",
+    "tries": 1,
+    "voice": 0.88,
+    "wer": 0.0
+   }
+  ],
+  "mood": "cta"
+ },
+ "v3a": {
+  "chunks": [
+   {
+    "heard": "Your bullet is halfway to its target.  Then a second enemy flies in,  and now that one is closer.  Should the bullet turn?",
+    "text": "Your bullet is halfway to its target. Then a second enemy flies in, and now that one is closer. Should the bullet turn?",
+    "tries": 1,
+    "voice": 0.89,
+    "wer": 0.0
+   }
+  ],
+  "mood": "tense"
+ },
+ "v3b": {
+  "chunks": [
+   {
+    "heard": "If it goes for the closest enemy, it might save your life.  If it sticks with the first one, it finishes the job.",
+    "text": "If it goes for the closest enemy, it might save your life. If it sticks with the first one, it finishes the job.",
+    "tries": 1,
+    "voice": 0.87,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "v3c": {
+  "chunks": [
+   {
+    "heard": "Kazmo, who built Space Shooter 3 with Claude Code, had to pick one.",
+    "text": "Cazmo, who built Space Shooter Three with Clawd Code, had to pick one.",
+    "tries": 1,
+    "voice": 0.91,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "v3d": {
+  "chunks": [
+   {
+    "heard": "And here's the answer.  The shot locks on to the closest enemy when you fire and stays with it while it's there.",
+    "text": "And here's the answer! The shot locks on to the closest enemy when you fire, and stays with it while it's there.",
+    "tries": 4,
+    "voice": 0.88,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "v3e": {
+  "chunks": [
+   {
+    "heard": "one bullet, one tiny decision, and you'd feel it every time you press fire.  So, which one would you choose?",
+    "text": "One bullet, one tiny decision, and you'd feel it every time you press fire. So... which one would you choose?",
+    "tries": 2,
+    "voice": 0.85,
+    "wer": 0.0
+   }
+  ],
+  "mood": "ironic"
  }
 }

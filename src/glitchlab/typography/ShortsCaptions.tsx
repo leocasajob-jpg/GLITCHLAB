@@ -64,7 +64,7 @@ export const ShortsCaptions: React.FC<{
 			{pages.map((p, i) => {
 				const from = Math.round((p.startMs / 1000) * fps);
 				const end = i < pages.length - 1 ? Math.min(pages[i + 1].startMs, p.startMs + p.durationMs + 600) : p.startMs + p.durationMs + 400;
-				const dur = Math.max(1, Math.round(((end - p.startMs) / 1000) * fps));
+				const dur = Math.max(1, Math.round((end / 1000) * fps) - from); // same rounding as the next page's start: no shared frame
 				return (
 					<Sequence key={i} from={from} durationInFrames={dur} layout="none">
 						<Page tokens={p.tokens} startMs={p.startMs} y={y} size={size} accent={accent} toneAt={toneAt} toneColors={toneColors} activeBg={activeBg} centered={centered} maxWidth={maxWidth} />
