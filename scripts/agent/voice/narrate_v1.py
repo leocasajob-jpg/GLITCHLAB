@@ -59,7 +59,7 @@ def chunks(text):
 
 
 # spelling variants Whisper uses for names the channel says often (compared on both sides, QC only)
-ALIAS = [(r'\b(claude|clawed|clod|cloud)\b', 'clawd'), (r'\bkasmo\b', 'casmo'), (r'\bchat ?gpt\b', 'chat g p t'), (r'\bai\b|\ba\.i\.', 'a i')]
+ALIAS = [(r'\b(claude|clawed|clod|cloud)\b', 'clawd'), (r'\b[kc]a[sz]mo\b', 'casmo'), (r'\bchat ?gpt\b', 'chat g p t'), (r'\bai\b|\ba\.i\.', 'a i')]
 
 
 def norm(s):

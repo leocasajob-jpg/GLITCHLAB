@@ -1,0 +1,19 @@
+{
+ "beats": [
+  {"id": "v1a", "mood": "excited", "vo": "You pick up an extra attack. Your guy swings twice. And somehow... you're barely hitting any more than before."},
+  {"id": "v1b", "mood": "neutral", "vo": "This was a real bug in Slotbound, a game where a slot machine builds your army."},
+  {"id": "v1c", "mood": "tense", "vo": "Count the hits. Without the upgrade: four. With the upgrade, you get a quick double swing... and then the next hit goes missing. Still four."},
+  {"id": "v1d", "mood": "neutral", "vo": "On melee units, the bonus attack was replacing the next regular one. The developer found it, and fixed it."},
+  {"id": "v1e", "mood": "ironic", "vo": "The funny part? It looked great. Honestly... would you have noticed?"},
+  {"id": "v2a", "mood": "excited", "vo": "I built a roguelike with Claude. And I've already beaten it."},
+  {"id": "v2b", "mood": "neutral", "vo": "You're a little candle. You go down into a crypt, you fight whatever lives there, and you put a sword together, piece by piece."},
+  {"id": "v2c", "mood": "excited", "vo": "There are bosses, characters to unlock, a daily challenge, even an endless mode!"},
+  {"id": "v2d", "mood": "tense", "vo": "But there's one question I still can't answer. Once you've seen the ending... why would you start a second run?"},
+  {"id": "v2e", "mood": "cta", "vo": "So tell me. What makes you press start one more time?"},
+  {"id": "v3a", "mood": "tense", "vo": "Your bullet is halfway to its target. Then a second enemy flies in, and now that one is closer. Should the bullet turn?"},
+  {"id": "v3b", "mood": "neutral", "vo": "If it goes for the closest enemy, it might save your life. If it sticks with the first one, it finishes the job."},
+  {"id": "v3c", "mood": "neutral", "vo": "Casmo, who built Spaceshooter 3 with Claude Code, had to pick one."},
+  {"id": "v3d", "mood": "excited", "vo": "And here's the answer! The shot locks on to the closest enemy when you fire, and stays with it while it's there."},
+  {"id": "v3e", "mood": "ironic", "vo": "One bullet, one tiny decision, and you'd feel it every time you press fire. So... which one would you choose?"}
+ ]
+}

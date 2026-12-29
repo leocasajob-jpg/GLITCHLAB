@@ -1,0 +1,38 @@
+{
+ "v1a": {
+  "chunks": [
+   {
+    "heard": "you pick up an extra attack, your guy swings twice,  and somehow you're barely hitting any more than before.",
+    "text": "You pick up an extra attack. Your guy swings twice. And somehow... you're barely hitting any more than before.",
+    "tries": 1,
+    "voice": 0.88,
+    "wer": 0.0
+   }
+  ],
+  "mood": "excited"
+ },
+ "v1b": {
+  "chunks": [
+   {
+    "heard": "This was a real bug in Slotbound, a game where a slot machine builds your army.",
+    "text": "This was a real bug in Slotbound, a game where a slot machine builds your army.",
+    "tries": 1,
+    "voice": 0.87,
+    "wer": 0.0
+   }
+  ],
+  "mood": "neutral"
+ },
+ "v1c": {
+  "chunks": [
+   {
+    "heard": "Count the hits.  Without the upgrade 4.  With the upgrade, you get a quick double swing, and then the next hit goes missing.  Still 4.",
+    "text": "Count the hits. Without the upgrade: four. With the upgrade, you get a quick double swing... and then the next hit goes missing. Still four.",
+    "tries": 1,
+    "voice": 0.86,
+    "wer": 0.0
+   }
+  ],
+  "mood": "tense"
+ }
+}
