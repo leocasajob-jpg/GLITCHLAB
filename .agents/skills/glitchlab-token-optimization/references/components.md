@@ -22,6 +22,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   index: string | number; title: string; subtitle?: string; accent?: string = theme.color.signal
 - **ChromaticAberration** `src/glitchlab/effects/Overlays.tsx`
   amount?: number = 4; jitter?: number = 0; children: ReactNode
+- **clamp01** `src/glitchlab/explainer/perspective.ts` `(u: number) => number`
 - **cuesToFrames** `src/glitchlab/audio/useAudioSync.ts` `(seconds: number[], fps: number) => number[]`
 - **DataCallout** `src/glitchlab/typography/DataCallout.tsx`
   value: number; label: string; prefix?: string = ''; suffix?: string = ''; decimals?: number = 0; duration?: number = 45; color?: string = theme.color.acid
@@ -30,12 +31,15 @@ the component itself, or when a prop's meaning is not clear from its name and ty
   opacity?: number = 0.12; scale?: number = 0.9; every?: number = 1
 - **Finish** `src/glitchlab/effects/Finish.tsx`
   grain?: number = 0.1; vignette?: number = 0.6; scanlines?: number = 0; letterbox?: number | false = false; grade?: string = 'contrast(1.06) saturat…; children: ReactNode
+- **FULL** `src/glitchlab/explainer/perspective.ts` `Rect`
 - **GlitchlabIntro** `src/glitchlab/branding/OfficialIntro.tsx`
   (no props)
 - **GlitchlabIntroDraft** `src/glitchlab/branding/Intro.tsx`
   sound?: boolean = true; tagline?: string = BRAND.tagline
 - **GlitchlabOutro** `src/glitchlab/branding/Outro.tsx`
   sound?: boolean = true; guides?: boolean = false; cta?: string = 'Every game has somethi…; nextLabel?: string = 'WATCH NEXT'; subLabel?: string = 'SUBSCRIBE'
+- **Headline** `src/glitchlab/explainer/Labels.tsx`
+  text: string; at: number; out?: number; y?: number = 150
 - **HeroObject** `src/glitchlab/three/HeroObject.tsx`
   shape?: "box" | "icosa" | "torusKnot" = 'icosa'; color?: string = theme.color.ink; wireframe?: boolean = false; spin?: number = 0.6
 - **HOOK_MAX_FRAMES** `src/glitchlab/branding/LongForm.tsx` `number`
@@ -58,28 +62,45 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **longFormMarks** `src/glitchlab/branding/LongForm.tsx` `(hookFrames: number) => { introFrom: number; bodyFrom: number; }`
 - **LowerThird** `src/glitchlab/typography/LowerThird.tsx`
   name: string; role?: string; accent?: string = theme.color.signal
+- **makePainter** `src/glitchlab/explainer/perspective.ts` `(g: CanvasRenderingContext2D, cam: Camera, mask: boolean) => { cam: Camera; face: (pts: Vec3[], c: s…`
 - **MaskReveal** `src/glitchlab/motion/MaskReveal.tsx`
   shape?: MaskShape = 'wipe-right'; start?: number = 0; duration?: number = 24; bars?: number = 6; children: ReactNode
+- **mix** `src/glitchlab/explainer/perspective.ts` `(a: number, b: number, u: number) => number`
 - **OFFICIAL_INTRO** `src/glitchlab/branding/OfficialIntro.tsx` `{ readonly src: "glitchlab/branding/glitchlab-intro-official.mp4"; readonly fps: 60; read…`
+- **orbitCamera** `src/glitchlab/explainer/perspective.ts` `(target: Vec3, dist: number, elevationDeg: number, f: number, rect: Rect) => Camera`
 - **OUTRO_FRAMES** `src/glitchlab/branding/Outro.tsx` `540`
 - **PowerLine** `src/glitchlab/branding/Brand.tsx`
   w: number; h?: number = 3; color?: string = BRAND.ink; o?: number = 1
+- **project** `src/glitchlab/explainer/perspective.ts` `(c: Camera, p: Vec3) => [number, number]`
 - **RetroGrid** `src/glitchlab/three/RetroGrid.tsx`
   speed?: number = 2; color?: string = theme.color.signal; size?: number = 60
+- **RevealRing** `src/glitchlab/explainer/Labels.tsx`
+  x: number; y: number; r?: number = 70; at: number; out?: number; label: string; side?: "left" | "right"
 - **Scanlines** `src/glitchlab/effects/Overlays.tsx`
   opacity?: number = 0.18; pitch?: number = 3
 - **SignalField** `src/glitchlab/branding/Brand.tsx`
   intensity?: number = 1; seed?: string = 'sf'; glyphs?: number = 90
+- **smooth** `src/glitchlab/explainer/perspective.ts` `(u: number) => number`
+- **SplitDivider** `src/glitchlab/explainer/Labels.tsx`
+  at: number; dur?: number = 14
+- **StatusChip** `src/glitchlab/explainer/Labels.tsx`
+  rows: { label: string; value: string; tone: "signal" …; x: number; y: number; at: number; out?: number; align?: "left" | "right" | "center" = 'left'
+- **TermTitle** `src/glitchlab/explainer/Labels.tsx`
+  text: string; at: number; out?: number
 - **theme** `src/glitchlab/theme.ts` `{ readonly color: { readonly ink: "#F2F2F0"; readonly inkDim: "rgba(242,242,240,0.62)"; r…`
 - **ThreeStage** `src/glitchlab/three/ThreeStage.tsx`
   children: ReactNode; background?: string = theme.color.void; fov?: number = 40; cameraPosition?: [number, number, number] = [0, 1.2, 6]; fog?: false | [number, number] = [6, 22]
+- **toCamera** `src/glitchlab/explainer/perspective.ts` `(c: Camera, p: Vec3) => Vec3`
+- **toScreen** `src/glitchlab/explainer/perspective.ts` `(c: Camera, q: Vec3) => [number, number]`
 - **useAudioSpectrum** `src/glitchlab/audio/useAudioSync.ts` `(src: string, numberOfSamples: number, smoothing: boolean) => number[] | null`
 - **useBassLevel** `src/glitchlab/audio/useAudioSync.ts` `(src: string) => number`
+- **ViewTag** `src/glitchlab/explainer/Labels.tsx`
+  text: string; x: number; align: "left" | "right" | "center"; y?: number = 70; at: number; out?: number; tone?: "signal" | "cyan" | "amber" | "ink" = 'ink'; glyph?: "eye" | "cutaway" | "none" = 'none'
 - **Vignette** `src/glitchlab/effects/Overlays.tsx`
   strength?: number = 0.7
 - **Wordmark** `src/glitchlab/branding/Brand.tsx`
   size?: number = 230; glitch?: number = 0; reveal?: number = 1; depth?: number = 1; tilt?: number = 0; seed?: string = 'wm'; slices?: number = 16
-- Types: FinishProps, GlitchlabTheme, LongFormMusic, MaskShape
+- Types: Camera, FinishProps, GlitchlabTheme, LabelTone, LongFormMusic, MaskShape, Painter, Rect, Vec3
 
 ## Remocn (`remocn.X`)
 
@@ -175,7 +196,7 @@ the component itself, or when a prop's meaning is not clear from its name and ty
 - **T.slide** `node_modules/@remotion/transitions/dist/presentations/slide.d.ts` `(props: SlideProps) => TransitionPresentation<SlideProps>`
 - **T.springTiming** `node_modules/@remotion/transitions/dist/timings/spring-timing.d.ts` `(options: { config?: Partial<SpringConfig>; durationInFrame…) => TransitionTiming`
 - **T.whipPan** `src/vendor/remocn/components/remocn/whip-pan.tsx` -> `TransitionPresentation<WhipPanProps>`
-  direction?: "right" | "down" | "left" | "up"; blur?: number
+  direction?: "left" | "right" | "down" | "up"; blur?: number
 - **T.wipe** `node_modules/@remotion/transitions/dist/presentations/wipe.d.ts` `(props: WipeProps) => TransitionPresentation<WipeProps>`
 - **T.zoomBlur** `src/vendor/remocn/components/remocn/zoom-blur.tsx` -> `TransitionPresentation<ZoomBlurProps>`
   blur?: number; rise?: number

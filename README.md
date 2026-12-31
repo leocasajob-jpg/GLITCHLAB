@@ -24,6 +24,7 @@ src/
     transitions/        `transitions.*`: official fade/wipe/slide/flip/clockWipe + Remocn glitchCut,
                         whipPan, zoomBlur, lensZoom, lightLeak, irisWipe, pixelSort, grainDissolve,
                         ditherDissolve, displacement
+    explainer/          explanatory scenes: canvas perspective painter, orbit camera, titles, tags, callouts
     remocn.ts           `remocn.*`: curated vendored components (CrtScreen, VhsFilter, SustainedGlitch,
                         RGBGlitchText, BossBar, ComboCounter, AchievementPop, VersusSplit, CrosshairLock,
                         XRayScan, DollyZoom, ParallaxDepth, AnamorphicFlare, QuoteHero, YearInReview, ...)
@@ -35,6 +36,9 @@ public/fonts/google/    self-hosted woff2 files
 .agents/skills/         official Remotion agent skills (also at .claude/skills)
 .agents/skills/yt-*     YouTube skills (script, titles, thumbnails, Shorts, SEO...), MIT, by pedrambuilds
 .agents/skills/glitchlab-channel/ our own: runs the channel from its private archive (no channel data here)
+.agents/skills/glitchlab-studio/ our own: how the gl-* agents produce a video, step by step
+.claude/agents/gl-*.md  the eight production agents
+scripts/production/     timeline + SRT from the voice, sound effects, delivery checks, publish check
 .agents/skills/yt-windsor/ our own: Windsor.ai as the data source for the yt-* skills
 ```
 
