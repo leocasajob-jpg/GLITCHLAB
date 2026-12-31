@@ -38,7 +38,7 @@ free with a `{"fixed": seconds}` pause. Shorts never have the intro.
 
 ## 3. Build
 
-`VENV` is a Python environment outside the repository with `numpy scipy soundfile faster-whisper`; the channel's voice kit
+`VENV` is a Python environment outside the repository with `numpy scipy soundfile faster-whisper "av<19"`; the channel's voice kit
 (private archive) installs one. Media is never committed.
 
 ```bash
