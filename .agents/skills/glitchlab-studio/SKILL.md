@@ -44,7 +44,7 @@ free with a `{"fixed": seconds}` pause. Shorts never have the intro.
 ```bash
 VENV/bin/python -I scripts/production/build_timeline.py --slug <slug>   # timeline.json, SRT, narration.wav (edit.json is described in the file)
 VENV/bin/python -I scripts/production/sfx.py --slug <slug>              # sfx.wav, ducked under the voice
-scripts/agent/quiet.sh npx remotion render <Id> out/<slug>/master.mp4 --crf=16
+scripts/agent/quiet.sh npx remotion render <Id> out/<slug>/master.mp4 --crf=16 --color-space=bt709
 ```
 
 Reuse `src/glitchlab/explainer`: `makePainter` + `orbitCamera` (flat perspective scenes on a canvas, no WebGL), `Headline`,
