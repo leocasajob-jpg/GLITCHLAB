@@ -13,6 +13,7 @@ double click: Blender on the AMD GPU (HIP RT), compositing, editing, sound, expo
 | `motore/componi.py`, `grafica.py` | finished frames, in parallel with the GPU; image library (bloom, vignette, grain, lines, overlays) |
 | `motore/finisci.py` | audio mix, H.264 BT.709, checks, report |
 | `make_overlays.py` | Remotion transparent PNG sequence to small layers |
+| `profilo.py`, `profili/` | hardware limits: `generico.json` is public, `locale.local.json` is private and ignored by Git |
 | `pack_production.py`, `build_package.sh` | seal a production, build the ZIP for the PC |
 
 Presets: preview 16, standard 32, cinematic 64 samples.

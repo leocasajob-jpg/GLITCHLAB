@@ -1,0 +1,10 @@
+{
+ "nome": "generico",
+ "nota": "Limiti prudenti per una scheda AMD con HIP. Copia questo file in locale.local.json (ignorato da Git) e metti i valori del PC vero.",
+ "memoria_video_gb": 8,
+ "memoria_video_massima_scena_gb": 5,
+ "ram_gb": 16,
+ "disco_libero_gb": 100,
+ "secondi_per_passaggio_1080p": {"16": null, "32": null, "64": null},
+ "mb_per_passaggio_1080p": 11
+}
