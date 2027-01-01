@@ -41,10 +41,11 @@ def immagini(O):
 
 for c in sc.collection.children_recursive:
     O = [o for o in c.objects if o.type == 'MESH' and not della_libreria(o, c)]
-    if O: lavori.append((c.name, O, c.get('gl_scheda')))
-for c, O, extra in lavori:
-    i = nome(c); d = os.path.join(dest, i); os.makedirs(d, exist_ok=True); im = immagini(O); x = dict(id=i, nome=c, categoria='', tipo='modello', descrizione='', ingresso=dict(file='modello.blend', uso=f"LIB.metti(coll, '{i}@1')"), dipendenze=dict(asset=[], programmi=dict(blender='.'.join(bpy.app.version_string.split('.')[:2]))))
+    if O: n = nome(c.name)[:50].strip('-'); k = sum(q[3] == n for q in lavori); lavori.append((c.name, O, c.get('gl_scheda'), n, f'{n}-{k + 1}' if k else n))
+for c, O, extra, _, i in lavori:
+    d = os.path.join(dest, i); os.makedirs(d); im = immagini(O); x = dict(id=i, nome=c, categoria='', tipo='modello', descrizione='', ingresso=dict(file='modello.blend', uso=f"LIB.metti(coll, '{i}@1')"), dipendenze=dict(asset=[], programmi=dict(blender='.'.join(bpy.app.version_string.split('.')[:2]))))
     if extra: import json; x.update(json.loads(extra))  # nome, categoria e descrizione scritti nella collezione durante la produzione
+    x['id'] = i  # il nome della cartella comanda, qualunque cosa dica la collezione
     ig = sorted(q.name for q in im if ignota(q))
     if ig: x['texture_ignote'] = ig
     C.scrivi(os.path.join(d, 'asset.json'), x)
@@ -53,7 +54,7 @@ for c, O, extra in lavori:
         for z in q.packed_files: z.filepath = n
         q.filepath = q.filepath_raw = n
     bpy.data.libraries.write(os.path.join(d, 'modello.blend'), set(O), path_remap='NONE', compress=False)
-fatti = [nome(c) for c, _, _ in lavori]
+fatti = [q[4] for q in lavori]
 for i in fatti:  # anteprima e misure di ogni candidato, con il set comune
     d = os.path.join(dest, i); s = misura.scena()
     with bpy.data.libraries.load(os.path.join(d, 'modello.blend')) as (da, al): al.objects = list(da.objects)

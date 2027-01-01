@@ -68,5 +68,6 @@ Le prove si costruiscono da sole una libreria finta (`test/finta.py`): non serve
 
 ```bash
 python3 scripts/library/test/prova.py [--blender PYTHON-CON-BPY]      # vogliono numpy e Pillow; con --blender anche misure e anteprime 3D
+python3 scripts/library/test/raccolta.py      # la raccolta non cancella nulla fuori da candidati/
 python3 scripts/library/test/finta.py CARTELLA && NODE_PATH=$(npm root -g) node scripts/library/test/catalogo.cjs CARTELLA/CATALOGO.html CARTELLA
 ```

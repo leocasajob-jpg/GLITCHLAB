@@ -68,6 +68,15 @@ def dentro(base, rel):
 
 
 # ---------- nomi e versioni
+RISERVATI = {'con', 'prn', 'aux', 'nul', *(f'{a}{i}' for a in ('com', 'lpt') for i in range(1, 10))}  # Windows non li accetta come nomi di file
+
+
+def identificativo(t, cosa='identificativo'):
+    """Nome usabile come cartella: minuscole, numeri e trattini, al massimo 60 caratteri. Tutto il resto viene rifiutato, mai corretto."""
+    if not isinstance(t, str) or len(t) > 60 or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', t) or t in RISERVATI: raise Errore(f'{cosa} non valido: {str(t)[:80]!r} (minuscole, numeri e trattini)')
+    return t
+
+
 def dividi(nome):
     """'sedia@2' -> ('sedia', 2); 'sedia' -> ('sedia', None)"""
     m = re.fullmatch(r'([a-z0-9]+(?:-[a-z0-9]+)*)(?:@(\d+))?', nome)
