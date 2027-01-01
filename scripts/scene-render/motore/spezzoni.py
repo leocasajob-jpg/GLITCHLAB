@@ -77,7 +77,7 @@ def unisci(film, pezzi, audio, dst, lavoro, log):
     L = []; lista = os.path.join(lavoro, 'unione.txt')
     try:
         for i, p in enumerate(pezzi): t = os.path.join(lavoro, f'unione-{i:03d}.ts'); L.append(t); run('ffmpeg', '-y', '-i', p, '-map', '0:v:0', '-c', 'copy', '-bsf:v', 'h264_mp4toannexb', '-f', 'mpegts', t)
-        with open(lista, 'w', encoding='utf-8') as f: f.write(''.join(f"file '{os.path.basename(t)}'\n" for t in L))
+        with open(lista, 'w', encoding='utf-8') as f: f.write(''.join(f"file '{os.path.basename(t)}'\nduration {s.n / film.fps:.6f}\n" for t, s in zip(L, film.scene)))  # durata esatta: quella stimata dal .ts può sbagliare di un fotogramma
         run('ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-i', audio, '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-video_track_timescale', 15360, '-movflags', '+faststart', dst)
     finally: [os.remove(t) for t in [*L, lista] if os.path.exists(t)]
 

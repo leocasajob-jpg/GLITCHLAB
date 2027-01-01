@@ -34,4 +34,7 @@ for giro, k in enumerate(ritardi):
 c, t = vai(NORMALE); m = M(); x = V.controlli(v, m)
 prova(f'dopo {len(tagli)} chiusure il film è completo', len(tagli) >= 3 and len(x) == m.n and all(s.stato()['stato'] == 'completata' for s in m.scene) and [q for s in m.scene for q in s.sigillo()['controlli']] == x, f'-> tagliato su {sorted(set(tagli))}')
 prova('i video consegnati prima ci sono ancora', len(glob.glob(r + '/VIDEO/**/*.mp4', recursive=True)) >= len(consegnati)); prova('nessuna immagine 3D rifatta o sparita', {q: n for q, n in file().items() if q.endswith(('.exr', '.png')) and 'provino' not in q} == {q: n for q, n in prima.items() if q.endswith(('.exr', '.png')) and 'provino' not in q})
+print('--- unione di molti spezzoni'); import random, types; random.seed(3); w = os.path.join(r, 'lavoro', 'prova-unione'); os.makedirs(w, exist_ok=True); K = []
+for i, n in enumerate((1, 2, 3, 5, 7, 11, 24, 40)): q = f'{w}/{i}.mp4'; V.codifica(q, m, V.MKV, V.mkv(m, (bytes([(40 + g * 9 + i) % 200 + 20]) * (192 * 108 * 3 // 2) for g in range(n))), w + '/log'); K.append((q, n))
+P = [random.choice(K) for _ in range(120)]; V.unisci(types.SimpleNamespace(fps=m.fps, scene=[types.SimpleNamespace(n=n) for _, n in P]), [q for q, _ in P], d + '/audio/voce.wav', w + '/unito.mp4', w, w + '/log'); n, passi = V.tempi(w + '/unito.mp4'); prova('120 spezzoni cortissimi uniti a ritmo regolare', n == sum(k for _, k in P) and len(passi) == 1, f'-> {n} fotogrammi, distanze {passi}')
 print(f'\n{sum(esiti)} prove riuscite su {len(esiti)}'); sys.exit(0 if all(esiti) else 1)
