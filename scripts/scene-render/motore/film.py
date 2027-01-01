@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [p for p in (H
 import comune  # del motore precedente, usato com'è
 
 # Si alzano solo quando cambia l'immagine prodotta: una correzione che non tocca i pixel non deve far rifare il 3D.
-CALCOLO, COMPOSIZIONE, SPEZZONE = 1, 1, 1
+CALCOLO, COMPOSIZIONE, SPEZZONE = 1, 1, 2
 TIPI = ('3d', 'remotion', 'filmato', 'raccordo'); NOME = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 LIVELLI = dict(calcolo='calcolo 3D', finali='colori e grafica', spezzone='montaggio della scena', sottotitoli='sottotitoli')
 

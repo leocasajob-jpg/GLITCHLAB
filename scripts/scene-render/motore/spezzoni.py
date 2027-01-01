@@ -46,10 +46,10 @@ MKV = ['-f', 'matroska']  # questo FFmpeg non legge video grezzo da solo: gli si
 
 
 def mkv(film, fotogrammi):
-    """Fotogrammi yuv420p -> Matroska non compresso, un fotogramma alla volta."""
+    """Fotogrammi yuv420p -> Matroska non compresso, un fotogramma alla volta. Dichiara BT.709: altrimenti FFmpeg 7 suppone BT.601 e sposta i colori."""
     def e(i, b): return bytes.fromhex(i) + (1 << 56 | len(b)).to_bytes(8, 'big') + b
     def u(i, v): return e(i, v.to_bytes(8, 'big'))
-    yield e('1A45DFA3', u('4286', 1) + u('42F7', 1) + u('42F2', 4) + u('42F3', 8) + e('4282', b'matroska') + u('4287', 4) + u('4285', 2)) + bytes.fromhex('18538067') + b'\x01' + b'\xff' * 7 + e('1549A966', u('2AD7B1', 1000)) + e('1654AE6B', e('AE', u('D7', 1) + u('73C5', 1) + u('83', 1) + u('23E383', 10 ** 9 // film.fps) + e('86', b'V_UNCOMPRESSED') + e('E0', u('B0', film.w) + u('BA', film.h) + e('2EB524', b'I420'))))
+    yield e('1A45DFA3', u('4286', 1) + u('42F7', 1) + u('42F2', 4) + u('42F3', 8) + e('4282', b'matroska') + u('4287', 4) + u('4285', 2)) + bytes.fromhex('18538067') + b'\x01' + b'\xff' * 7 + e('1549A966', u('2AD7B1', 1000)) + e('1654AE6B', e('AE', u('D7', 1) + u('73C5', 1) + u('83', 1) + u('23E383', 10 ** 9 // film.fps) + e('86', b'V_UNCOMPRESSED') + e('E0', u('B0', film.w) + u('BA', film.h) + e('2EB524', b'I420') + e('55B0', u('55B1', 1) + u('55B9', 1) + u('55BA', 1) + u('55BB', 1)))))
     for i, b in enumerate(fotogrammi): yield bytes.fromhex('1F43B675') + (1 << 56 | len(b) + 23).to_bytes(8, 'big') + b'\xe7\x88' + round(i * 10 ** 6 / film.fps).to_bytes(8, 'big') + b'\xa3' + (1 << 56 | len(b) + 4).to_bytes(8, 'big') + b'\x81\0\0\x80' + b
 
 

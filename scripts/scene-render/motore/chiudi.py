@@ -12,6 +12,18 @@ p = argparse.ArgumentParser(); [p.add_argument(x, required=True) for x in ('--fi
 
 def prova(n, ok, v): prove.append([n, bool(ok), str(v)]); print(('OK   ' if ok else 'GUARDA ') + n, v, flush=True)
 def esito(x): return 'SUPERATO' if all(q[1] for q in x) else 'DA GUARDARE'
+def tinta(b): v = np.frombuffer(b, np.uint8); return [float(q[::7].mean()) for q in (v[:Y], v[Y:Y * 5 // 4], v[Y * 5 // 4:])]
+
+
+def segna(fotogrammi, L):
+    for b in fotogrammi: L.append(tinta(b)); yield b
+
+
+def colori(nome, prima, dopo):
+    """I tre piani dell'immagine prima e dopo la codifica: nessuno spostamento di colore."""
+    d = np.abs(np.array(prima) - np.array(dopo)).max() if len(prima) == len(dopo) else 99; prova(nome, d < .5, f'scarto massimo {d:.2f} su 255')
+
+
 def luce(b): return float(np.frombuffer(b, np.uint8, Y).reshape(H, W)[::8, ::8].mean() - 16) * 255 / 219
 
 
@@ -104,21 +116,22 @@ def sigilla(S, livello, dst, extra):
 def scena(S):
     os.makedirs(S.lavoro, exist_ok=True); log = os.path.join(S.lavoro, 'ffmpeg.log')
     if not S.video():
-        dst = S.dove('spezzone', '.mp4'); mini = {}; x = {}
+        dst = S.dove('spezzone', '.mp4'); mini = {}; origine, resa = [], []; x = {}
         if S.tipo == '3d': V.codifica(dst, M, V.png(M), da_png(S, mini), log, filtro=V.RGB)
-        elif S.tipo == 'raccordo': V.codifica(dst, M, V.MKV, V.mkv(M, (yuv(q, i) for i, q in enumerate(raccordo(S)))), log)
+        elif S.tipo == 'raccordo': V.codifica(dst, M, V.MKV, V.mkv(M, segna((yuv(q, i) for i, q in enumerate(raccordo(S))), origine)), log)
         else:
             i = V.info(S.file); intero = not S.da and i['n'] == S.n and V.adatto(i, M)
             if S.sigla and not intero: raise F.Errore(f'{S.id}: la sigla va usata intera e così com\'è ({i["n"]} fotogrammi a {i["fps"]:g} fps)')
             if intero: shutil.copyfile(S.file, dst + '.tmp'); os.replace(dst + '.tmp', dst)
-            else: V.codifica(dst, M, V.MKV, V.mkv(M, da_file(S, S.da, S.n)), log)
+            else: V.codifica(dst, M, V.MKV, V.mkv(M, segna(da_file(S, S.da, S.n), origine)), log)
         i = V.info(dst); prova('Formato', V.adatto(i, M), f'{i["w"]}x{i["h"]}, {i["fps"]:g} fps, {i["spazio"]}'); crc, L = [], []
-        for b in V.fotogrammi(dst, Y * 3 // 2): crc.append(zlib.crc32(b)); L.append(luce(b))
+        for b in V.fotogrammi(dst, Y * 3 // 2): crc.append(zlib.crc32(b)); L.append(luce(b)); origine and resa.append(tinta(b))
         n, passi = V.tempi(dst); prova('Numero di fotogrammi', len(crc) == n == S.n, f'{len(crc)} su {S.n}'); prova('Ritmo regolare', len(passi) <= 1, f'{len(passi)} distanze diverse'); neri = [m for m, l in enumerate(L) if l < 4]; prova('Nessun fotogramma nero', not neri or S.d.get('neri_ammessi') or S.sigla, f'{len(neri)} sotto 4 su 255' + (' (ammessi)' if neri and (S.sigla or S.d.get('neri_ammessi')) else ''))
+        if origine: colori('Colori identici all\'originale', origine, resa)
         if S.tipo == '3d' and len(crc) == S.n: controlla_3d(S, dst, mini)
         sigilla(S, 'spezzone', dst, dict(fotogrammi=S.n, controlli=crc)); prove.clear()
     if 'sottotitoli' in S.fonti() and not S.video(True):
-        dst = S.dove('sottotitoli', '.mp4'); T = Scritte(S); V.codifica(dst, M, V.MKV, V.mkv(M, (T.sopra(b, m) for m, b in enumerate(V.fotogrammi(S.video(), Y * 3 // 2)))), log, crf=max(1, M.d.get('esportazione', {}).get('crf', 14) - 2)); crc = V.controlli(dst, M); i = V.info(dst); prova('Formato, con sottotitoli', V.adatto(i, M), f'{i["fps"]:g} fps'); prova('Numero di fotogrammi, con sottotitoli', len(crc) == S.n, f'{len(crc)} su {S.n}'); sigilla(S, 'sottotitoli', dst, dict(fotogrammi=S.n, controlli=crc))
+        dst = S.dove('sottotitoli', '.mp4'); T = Scritte(S); origine = []; V.codifica(dst, M, V.MKV, V.mkv(M, segna((T.sopra(b, m) for m, b in enumerate(V.fotogrammi(S.video(), Y * 3 // 2))), origine)), log, crf=max(1, M.d.get('esportazione', {}).get('crf', 14) - 2)); resa = []; crc = [zlib.crc32(b) for b in segna(V.fotogrammi(dst, Y * 3 // 2), resa)]; colori('Colori identici all\'originale, con sottotitoli', origine, resa); i = V.info(dst); prova('Formato, con sottotitoli', V.adatto(i, M), f'{i["fps"]:g} fps'); prova('Numero di fotogrammi, con sottotitoli', len(crc) == S.n, f'{len(crc)} su {S.n}'); sigilla(S, 'sottotitoli', dst, dict(fotogrammi=S.n, controlli=crc))
 
 
 def controlla_3d(S, video, mini):

@@ -17,7 +17,13 @@ def M(): return F.Film(d, r)
 def S(i): return next(s for s in M().scene if s.id == i)
 def vai(*x): q = subprocess.run([*REG, *x], capture_output=True, text=True, stdin=subprocess.DEVNULL); return q.returncode, q.stdout.replace('\r', '\n') + q.stderr
 def cambia(p, **k): F.scrivi(p, dict(F.leggi(p), **k))
-def quando(): return {q: os.stat(q).st_mtime_ns for q in glob.glob(os.path.join(glob.escape(M().lavoro), '**', '*.*'), recursive=True) if q.endswith(('.exr', '.png', '.mp4'))}
+def quando():
+    x = {}
+    for q in glob.glob(os.path.join(glob.escape(M().lavoro), '**', '*.*'), recursive=True):
+        if q.endswith(('.exr', '.png', '.mp4')):
+            try: x[q] = os.stat(q).st_mtime_ns
+            except FileNotFoundError: pass  # file provvisorio rinominato proprio adesso
+    return x
 def finito(n, c, t, e=0): prova(n, c == e, f'-> codice {c}' + ('' if c == e else '\n' + t[-1500:]))
 
 
