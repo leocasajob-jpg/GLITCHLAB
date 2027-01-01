@@ -1,0 +1,36 @@
+﻿GLITCHLAB LOCAL RENDER
+
+COME SI USA
+1. Clic destro sullo ZIP, Estrai tutto. Scegli Download o una cartella corta, per esempio C:\GLITCHLAB. Non OneDrive.
+2. Apri la cartella estratta e fai doppio clic su AVVIA.
+   Se Windows mostra un avviso: Ulteriori informazioni, Esegui comunque.
+3. Il video finito è nella cartella VIDEO, con sottotitoli, provino e rapporto.
+
+Se AVVIA non parte, apri PowerShell in questa cartella e incolla:
+powershell -ExecutionPolicy Bypass -File .\motore\avvia.ps1
+
+INTERRUZIONI
+Puoi chiudere la finestra o spegnere il PC quando vuoi. Al prossimo doppio clic riprende dal punto in cui era.
+
+PRESET
+AVVIA usa quello scelto per la produzione (di norma Standard). Gli altri sono nella cartella "altri preset":
+Preview 16 campioni, Standard 32, Cinematic 64. Ogni preset ha il suo video e non cancella gli altri.
+
+NUOVI VIDEO
+Metti lo ZIP della nuova produzione, senza estrarlo, nella cartella produzioni. Poi doppio clic su AVVIA.
+Le produzioni già finite non vengono rifatte.
+
+SPAZIO
+La cartella lavoro contiene le immagini intermedie. Quando un video ti va bene puoi cancellarla.
+
+COSA NON FA
+Non chiede privilegi di amministratore, non installa nulla, non cambia driver o impostazioni di Windows e non invia dati.
+Internet serve solo la prima volta, per controllare Blender sul sito ufficiale o per scaricarlo se manca.
+Per togliere tutto basta cancellare questa cartella.
+
+SE QUALCOSA VA STORTO
+Compare il file DA-INVIARE.txt: mandamelo. Il tuo nome e quello del PC vengono tolti.
+
+PROGRAMMI INCLUSI
+FFmpeg 7.1 (versione distribuita da Remotion): licenze in motore\ffmpeg.
+Blender 5.3.1: licenza GPL, blender.org.

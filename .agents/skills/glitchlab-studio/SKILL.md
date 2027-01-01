@@ -50,6 +50,9 @@ scripts/agent/quiet.sh npx remotion render <Id> out/<slug>/master.mp4 --crf=16 -
 Reuse `src/glitchlab/explainer`: `makePainter` + `orbitCamera` (flat perspective scenes on a canvas, no WebGL), `Headline`,
 `TermTitle`, `ViewTag`, `StatusChip`, `RevealRing`, `SplitDivider`.
 
+Blender scenes: the user's PC renders them (AMD GPU, one double click). Prepare the production for `scripts/local-render` (its README
+says how) instead of rendering it in the cloud; here render only a few test frames.
+
 ## 4. Check, then deliver
 
 ```bash
