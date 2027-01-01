@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Builds the folder (and ZIP) the user runs on the PC.
 #   build_package.sh FFMPEG_DIR OUT_DIR [production.zip ...]
-# FFMPEG_DIR = the unpacked npm package @remotion/compositor-win32-x64-msvc of this repository's Remotion version
-#   (npm pack @remotion/compositor-win32-x64-msvc@<version>; npm verifies its sha512).
+# FFMPEG_DIR = output of fetch_ffmpeg.py.
 set -eu
 here=$(cd "$(dirname "$0")" && pwd); ff=$1; d=$2/GLITCHLAB-Local-Render; shift 2
 [ ! -e "$d" ] || { echo "$d exists already"; exit 1; }
 mkdir -p "$d/motore/ffmpeg" "$d/produzioni" "$d/VIDEO"
-cp -r "$here/pacchetto/." "$d/"; cp "$here"/motore/*.py "$here/motore/avvia.ps1" "$d/motore/"
-cp "$ff"/{ffmpeg,ffprobe}.exe "$ff"/*.dll "$ff/LICENSE.md" "$d/motore/ffmpeg/"
+cp -r "$here/pacchetto/." "$d/"; cp "$here"/motore/*.py "$here"/motore/*.cs "$here/motore/avvia.ps1" "$d/motore/"
+[ -f "$ff/PROVENIENZA.txt" ] || { echo "use fetch_ffmpeg.py first"; exit 1; }
+cp "$ff"/* "$d/motore/ffmpeg/"
 for p in "$@"; do cp "$p" "$d/produzioni/"; done
 echo "I video finiti arrivano qui." > "$d/VIDEO/qui arrivano i video.txt"
 python3 - "$d/motore" <<'P'

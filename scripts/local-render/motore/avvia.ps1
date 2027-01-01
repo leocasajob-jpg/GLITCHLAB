@@ -3,8 +3,8 @@ param([ValidateSet('', 'preview', 'standard', 'cinematic')][string]$Preset = '',
 $ErrorActionPreference = 'Stop'
 $Versione = '5.3.1'; $Sito = 'https://download.blender.org/release/Blender5.3'; $Nome = "blender-$Versione-windows-x64"
 $Motore = Split-Path -Parent $MyInvocation.MyCommand.Path; $Radice = Split-Path -Parent $Motore
-$Strumenti = Join-Path $Radice 'strumenti'; $Lavoro = Join-Path $Radice 'lavoro'; $Video = Join-Path $Radice 'VIDEO'; $Elenco = Join-Path $Strumenti 'impronte-blender.json'
-$Codice = 4; $Errore = ''
+$Strumenti = Join-Path $Radice 'strumenti'; $Lavoro = Join-Path $Radice 'lavoro'; $Video = Join-Path $Radice 'VIDEO'; $Elenco = Join-Path $Strumenti 'impronte-blender.txt'
+$Codice = 4; $Errore = ''; $Firmatario = ''
 
 function Dire($t, $c = 'Gray') { Write-Host $t -ForegroundColor $c }
 function Pulisci([string]$t) {
@@ -16,9 +16,11 @@ function Pulisci([string]$t) {
 function Impronta($f) { return (Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLower() }
 
 function Controlla-Motore {
-    $l = [IO.File]::ReadAllText((Join-Path $Motore 'impronte.json')) | ConvertFrom-Json; $male = @()
-    foreach ($p in $l.PSObject.Properties) { $f = Join-Path $Motore $p.Name; if (-not (Test-Path -LiteralPath $f) -or (Impronta $f) -ne $p.Value) { $male += $p.Name } }
-    if ($male.Count) { throw "File del motore mancanti o danneggiati: $($male -join ', '). Estrai di nuovo lo ZIP." }
+    # Prima di eseguire qualsiasi cosa: FFmpeg, le sue DLL e gli script devono essere quelli del pacchetto, senza file in più.
+    $l = [IO.File]::ReadAllText((Join-Path $Motore 'impronte.json')) | ConvertFrom-Json; $male = @(); $noti = @{}
+    foreach ($p in $l.PSObject.Properties) { $noti[$p.Name] = 1; $f = Join-Path $Motore $p.Name; if (-not (Test-Path -LiteralPath $f) -or (Impronta $f) -ne $p.Value) { $male += $p.Name } }
+    foreach ($f in @(Get-ChildItem -LiteralPath $Motore -Recurse -File -Force)) { $n = $f.FullName.Substring($Motore.Length + 1).Replace('\', '/'); if (-not $noti.ContainsKey($n) -and $n -ne 'impronte.json') { $male += "$n (in più)" } }
+    if ($male.Count) { throw "File del motore mancanti, modificati o in più: $($male -join ', '). Non eseguo nulla: cancella la cartella motore ed estrai di nuovo lo ZIP." }
 }
 
 function Scarica($url, $dst) {
@@ -28,8 +30,9 @@ function Scarica($url, $dst) {
 }
 
 function Firma-Buona($exe) {
-    if (-not (Get-Command Get-AuthenticodeSignature -ErrorAction SilentlyContinue)) { return $true }
-    try { return "$((Get-AuthenticodeSignature -LiteralPath $exe).Status)" -eq 'Valid' } catch { return $false }
+    if ($env:OS -ne 'Windows_NT') { return $true }  # solo nei collaudi fuori da Windows
+    $f = Get-AuthenticodeSignature -LiteralPath $exe; $script:Firmatario = if ($f.SignerCertificate) { $f.SignerCertificate.GetNameInfo('SimpleName', $false) } else { 'nessuno' }
+    return "$($f.Status)" -eq 'Valid'
 }
 
 function Cerca-Prova {
@@ -38,7 +41,7 @@ function Cerca-Prova {
     foreach ($b in ($basi | Where-Object { $_ -and (Test-Path -LiteralPath $_) } | Select-Object -Unique)) {
         foreach ($d in @(Get-ChildItem -LiteralPath $b -Directory -Filter 'strumenti' -Recurse -Depth 3 -ErrorAction SilentlyContinue)) {
             if ($d.FullName -eq $Strumenti) { continue }
-            $e = Join-Path $d.FullName "b/$Nome/blender.exe"; if ((Test-Path -LiteralPath $e) -and (Firma-Buona $e)) { return (Split-Path -Parent $e) }
+            $e = Join-Path $d.FullName "b/$Nome/blender.exe"; if (Test-Path -LiteralPath $e) { return (Split-Path -Parent $e) }
         }
     }
     return $null
@@ -59,23 +62,35 @@ function Scarica-Blender {
     [IO.Compression.ZipFile]::ExtractToDirectory($zip, $tmp); Move-Item -LiteralPath $tmp -Destination (Join-Path $Strumenti 'b'); Remove-Item -LiteralPath $zip
 }
 
+function Buono($cartella, $voci, $fonte) {
+    # Legge i file e basta: Blender non viene mai avviato prima che questo controllo sia superato.
+    $exe = Join-Path $cartella 'blender.exe'; if (-not (Test-Path -LiteralPath $exe)) { return $false }
+    $male = [GlVerifica]::Controlla($cartella, $voci); Dire "  Blender, prima di avviarlo: $($voci.Count) file confrontati con $fonte, $($male.Count) non conformi."
+    if ($male.Count) { Dire "  $(($male | Select-Object -First 3) -join ', ')" 'Yellow'; return $false }
+    if (-not (Firma-Buona $exe)) { Dire '  La firma digitale di blender.exe non è valida.' 'Yellow'; return $false }
+    if ($script:Firmatario) { Dire "  Firma digitale valida: $script:Firmatario." }
+    return $true
+}
+
+function Svuota($d) { if (Test-Path -LiteralPath $d) { Remove-Item -LiteralPath $d -Recurse -Force } }
+
 function Prepara-Blender {
-    $b = Join-Path $Strumenti 'b'; $cartella = Join-Path $b $Nome; $exe = Join-Path $cartella 'blender.exe'; $scaricato = $false
-    foreach ($giro in 1, 2) {
-        if (-not (Test-Path -LiteralPath $exe)) {
-            if (Test-Path -LiteralPath $b) { Remove-Item -LiteralPath $b -Recurse -Force }; if (Test-Path -LiteralPath $Elenco) { Remove-Item -LiteralPath $Elenco }
-            $prova = $null; if ($giro -eq 1) { $prova = Cerca-Prova }
-            if ($prova) { Dire '  Riuso il Blender della prova: ne faccio una copia qui.'; $tmp = Join-Path $Strumenti 'b.tmp'; if (Test-Path -LiteralPath $tmp) { Remove-Item -LiteralPath $tmp -Recurse -Force }; [void](New-Item -ItemType Directory -Path $tmp); Copy-Item -LiteralPath $prova -Destination $tmp -Recurse; Move-Item -LiteralPath $tmp -Destination $b }
-            else { Scarica-Blender; $scaricato = $true }
-        }
-        $esito = 5
-        if (Firma-Buona $exe) { & $exe -b --factory-startup --python-exit-code 4 --python (Join-Path $Motore 'verifica.py') -- --dir $cartella --list $Elenco --url "$Sito/$Nome.zip" | Where-Object { "$_" -match '^  ' } | ForEach-Object { Dire $_ }; $esito = $LASTEXITCODE }
-        if ($esito -eq 0) { return $exe }
-        if ($esito -eq 6) { Dire '  Controllo completo rimandato al prossimo avvio: firma digitale valida, proseguo.' 'Yellow'; return $exe }
-        if ($scaricato) { break }
-        Dire '  Questa copia di Blender non è integra: la sostituisco.' 'Yellow'; Remove-Item -LiteralPath $b -Recurse -Force
+    $b = Join-Path $Strumenti 'b'; $cartella = Join-Path $b $Nome; $exe = Join-Path $cartella 'blender.exe'; $tmp = Join-Path $Strumenti 'b.tmp'
+    $voci = [GlVerifica]::Leggi($Elenco)
+    if ($voci) { if (Buono $cartella $voci 'le impronte SHA-256 salvate') { return $exe }; Dire '  Questa copia di Blender non è integra: la sostituisco.' 'Yellow'; Svuota $b }
+    if (Test-Path -LiteralPath $Elenco) { Remove-Item -LiteralPath $Elenco }
+    Dire '  Prima verifica: leggo dal sito ufficiale di Blender l''elenco dei suoi file...'
+    try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $voci = [GlVerifica]::Indice("$Sito/$Nome.zip", $Nome) }
+    catch { $x = $_.Exception; while ($x.InnerException) { $x = $x.InnerException }; throw "Non posso verificare Blender, quindi non lo avvio. La prima verifica ha bisogno di internet e del sito download.blender.org. Controlla la connessione e fai di nuovo doppio clic. Dettaglio: $($x.Message)" }
+    $fonte = 'l''elenco ufficiale'; $ok = $false
+    if (Test-Path -LiteralPath $cartella) { $ok = Buono $cartella $voci $fonte }
+    if (-not $ok) {
+        Svuota $b; Svuota $tmp; $prova = Cerca-Prova
+        if ($prova) { Dire '  Riuso il Blender della prova: ne copio qui solo i file ufficiali.'; [GlVerifica]::Copia($prova, (Join-Path $tmp $Nome), $voci); $ok = Buono (Join-Path $tmp $Nome) $voci $fonte; if ($ok) { Move-Item -LiteralPath $tmp -Destination $b } else { Dire '  La copia della prova non è integra: non la uso.' 'Yellow'; Svuota $tmp } }
     }
-    throw 'Non riesco a ottenere un Blender integro.'
+    if (-not $ok) { Scarica-Blender; $ok = Buono $cartella $voci $fonte }
+    if (-not $ok) { Svuota $b; throw 'Il Blender scaricato non supera la verifica: non lo avvio. Riprova più tardi e, se succede ancora, mandami DA-INVIARE.txt.' }
+    [GlVerifica]::Scrivi($Elenco, $voci); return $exe
 }
 
 $vecchie = @{}; foreach ($v in 'TEMP', 'TMP', 'BLENDER_USER_RESOURCES', 'PYTHONPATH', 'PYTHONHOME') { $vecchie[$v] = [Environment]::GetEnvironmentVariable($v) }
@@ -89,8 +104,9 @@ try {
     if ($Radice -match 'OneDrive' -and -not $SenzaPause) { Dire '  La cartella è dentro OneDrive: verrebbero sincronizzati molti GB. Meglio spostarla in Download.' 'Yellow'; [void](Read-Host '  Premi INVIO per continuare comunque, oppure chiudi la finestra') }
     foreach ($d in $Strumenti, $Lavoro, $Video) { if (-not (Test-Path -LiteralPath $d)) { [void](New-Item -ItemType Directory -Path $d) } }
     Dire '1/2  Controllo gli strumenti' 'Cyan'; Controlla-Motore
+    Add-Type -TypeDefinition ([IO.File]::ReadAllText((Join-Path $Motore 'Verifica.cs'))) -IgnoreWarnings
     $env:TEMP = $Lavoro; $env:TMP = $Lavoro; $env:BLENDER_USER_RESOURCES = Join-Path $Lavoro 'profilo'; $env:PYTHONPATH = $null; $env:PYTHONHOME = $null
-    $exe = Prepara-Blender; Dire '  Strumenti integri.' 'Green'
+    $exe = Prepara-Blender; Dire '  Strumenti verificati: ora posso avviarli.' 'Green'
     try {  # il PC non va in sospensione finché questa finestra è aperta; nessuna impostazione cambiata
         Add-Type -Name Veglia -Namespace Glitchlab -MemberDefinition '[System.Runtime.InteropServices.DllImport("kernel32.dll")] public static extern uint SetThreadExecutionState(uint f);'; [void][Glitchlab.Veglia]::SetThreadExecutionState([uint32]2147483649)
     } catch { }

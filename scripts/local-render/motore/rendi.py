@@ -2,6 +2,7 @@
 Every finished pass is kept with its final name; running it again renders only what is missing. The CPU never replaces the GPU."""
 import argparse, os, sys, time, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True
 import bpy, comune
 p = argparse.ArgumentParser(); [p.add_argument(x, required=True) for x in ('--prod', '--out', '--preset')]; p.add_argument('--device', default='HIP'); p.add_argument('--rt', type=int, default=1); p.add_argument('--gpu-denoise', type=int, default=1); p.add_argument('--log', required=True); p.add_argument('--beat', default=''); a = comune.args(p)
 say = comune.Log(a.log)
