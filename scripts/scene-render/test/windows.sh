@@ -18,6 +18,8 @@ rm -f "$G/DA-INVIARE.txt"; go stato; esito "stato: elenca le scene mancanti e no
 giu; go calcola; esito "calcolo completo, senza internet" 'TUTTO PRONTO'; grep -q 'ESITO: SUPERATO' "$G"/VIDEO/*-RAPPORTO.txt
 go calcola; esito "secondo avvio: niente da fare" 'Già pronto'
 go libera; esito "libera spazio senza conferma: non cancella" 'Fatto\|Qualcosa\|0 risultati' 'Liberati'
+printf 'prova / 010-apre : campioni 3\r\n' >> "$G/SCELTE.txt"; go calcola; esito "campioni cambiati in SCELTE.txt" 'TUTTO PRONTO'
+echo CANCELLA > "$w/si"; go libera "$w/si"; esito "libera spazio con la conferma scritta" 'Liberati'; go calcola; esito "dopo la pulizia il film è ancora pronto" 'Già pronto'
 echo >> "$G/motore/film.py"; go calcola; esito "file del motore modificato: non avvia nulla" 'film.py'
 python3 - "$G" <<'PY'
 import glob,re,sys
