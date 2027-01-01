@@ -1,0 +1,46 @@
+﻿GLITCHLAB, MOTORE A SCENE
+
+COME SI USA
+1. Clic destro sullo ZIP, Estrai tutto. Scegli Download o una cartella corta, per esempio C:\SCENE. Non OneDrive.
+   Non estrarlo sopra GLITCHLAB Local Render: sono due programmi separati e quello di prima continua a funzionare.
+2. Apri la cartella estratta e fai doppio clic su AVVIA.
+3. Il film finito è nella cartella VIDEO, con sottotitoli, provino e rapporto.
+
+Se AVVIA non parte, apri PowerShell in questa cartella e incolla:
+powershell -ExecutionPolicy Bypass -File .\motore\avvia.ps1
+
+PRIMA DI CALCOLARE
+AVVIA mostra le scene fatte, mancanti e da rifare, il tempo previsto e lo spazio che serve. Se lo spazio non basta non parte.
+Per vedere solo questi dati: STATO E STIMA. Restano anche nel file STATO-nome-del-film.txt.
+
+INTERRUZIONI
+Puoi chiudere la finestra o spegnere il PC quando vuoi. Al prossimo doppio clic riprende dal punto in cui era.
+Se una scena ha un problema le altre vanno avanti, e il rapporto dice quale rifare.
+
+AGGIORNAMENTI
+Quando ricevi lo ZIP di una revisione mettilo nella cartella produzioni, senza estrarlo, accanto a quello di prima. Poi AVVIA.
+Si rifanno solo le scene cambiate. Voce, effetti, musica e sottotitoli non fanno mai ricalcolare il 3D.
+
+CAMPIONI E FPS
+Il file SCELTE.txt cambia campioni e fotogrammi al secondo di una singola scena.
+
+RENDER GIÀ FATTI
+RIPRENDI RENDER GIA FATTI copia le immagini 3D calcolate da GLITCHLAB Local Render, se la scena è identica. Gli originali restano dove sono.
+Cerca nelle cartelle accanto a questa. Se Local Render è altrove, trascina la sua cartella sul file.
+
+SPAZIO
+Nessun render viene cancellato da solo. Anche i video sostituiti restano, in VIDEO\precedenti.
+LIBERA SPAZIO elenca ciò che non serve più e cancella solo se scrivi CANCELLA.
+
+COSA NON FA
+Non chiede privilegi di amministratore, non installa nulla, non cambia driver o impostazioni di Windows e non invia dati.
+Internet serve solo la prima volta, per controllare i file di Blender con l'elenco ufficiale prima di avviarlo.
+Se trova il Blender di GLITCHLAB Local Render lo copia, senza scaricarlo di nuovo.
+Non aprire i due programmi insieme: il secondo si ferma da solo.
+
+SE QUALCOSA VA STORTO
+Compare il file DA-INVIARE.txt: mandamelo. Il tuo nome e quello del PC vengono tolti.
+
+PROGRAMMI INCLUSI
+FFmpeg 7.1 (versione distribuita da Remotion): origine di ogni file e licenze in motore\ffmpeg, PROVENIENZA.txt.
+Blender 5.3.1: licenza GPL, blender.org.

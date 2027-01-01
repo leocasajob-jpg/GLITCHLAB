@@ -1,0 +1,6 @@
+﻿# Campioni e fotogrammi al secondo di una scena 3D, se vuoi cambiarli. Una riga per scena, senza il simbolo # davanti.
+# Campioni: più sono, più l'immagine è pulita e più tempo serve. Fps: 30 oppure 60 (60 raddoppia il tempo).
+# I nomi del film e delle scene sono nel file STATO. Si rifà solo la scena che cambi, e il render di prima resta.
+#
+# Esempio:
+# nome-del-film / 010-nome-della-scena : campioni 64, fps 60

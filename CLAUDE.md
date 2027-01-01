@@ -16,6 +16,7 @@
 - To add more Remocn items, copy the registry JSON (`registry-artifacts/<name>.json` in github.com/Remocn/remocn) into `src/vendor/remocn/`, rewrite `@/` imports to relative paths, and keep the MIT header.
 - Before every production load the `glitchlab-library` skill: search the private asset library, propose what to reuse, and at the end propose the new assets. Nothing enters or is uploaded without the user's approval.
 - Blender and 3D scenes are rendered by the user's PC, not in the cloud: load the `glitchlab-local-render` skill before building a 3D scene or a render package. Details of the user's PC are private: never commit them.
+- Films with several 3D scenes use the scene engine, `scripts/scene-render` (README there): 60 fps master, Blender at 30 fps by default, 30 or 60 and samples per scene. It is separate from `scripts/local-render`, which stays as it is.
 - No paid APIs or services.
 - For channel data (stats, retention, comments, ideas, SEO) load the `yt-windsor` skill before any other `yt-*` skill: Windsor.ai is the main source; do not use vidIQ or anything that spends credits. Never change or publish anything on the YouTube channel without the user's explicit approval of that exact change.
 - For anything about the GLITCHLAB YouTube channel, and before preparing any video, load the `glitchlab-channel` skill first: it opens the private channel archive. This repository is public: never commit channel statistics, retention or strategy.

@@ -34,6 +34,8 @@ Read the RAPPORTO first. Quote measured times only, and update the local profile
 
 - AMD only: HIP, HIP RT, OpenImageDenoise. Nothing that needs an NVIDIA card (OptiX, DLSS, CUDA).
 - No scipy on the PC: compositions use numpy and `grafica.py`.
-- One scene file per production; the final check keeps the whole film in memory: up to about two minutes of film.
+- Films with several scenes, or longer than about a minute: use the scene engine, `scripts/scene-render` (read its README). It renders each scene
+  on its own, joins them with the official intro and never redoes what did not change. In trial until the user approves the 45 s test on the PC.
+- This engine: one scene file per production; the final check keeps the whole film in memory: up to about two minutes of film.
 - Presets: preview 16, standard 32 (default), cinematic 64 samples. More samples clean the picture, they do not make it richer.
 - No administrator rights, no permanent change to the PC, no paid service.
