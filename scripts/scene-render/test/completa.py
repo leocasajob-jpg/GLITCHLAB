@@ -58,10 +58,20 @@ m = M(); n = A.volume(v); fi = glob.glob(glob.escape(m.lavoro) + '/film/audio-*.
 a0 = quando(); c, t = vai(); prova('riavviando non si fa nulla', c == 0 and 'Già pronto' in t and quando() == a0)
 
 
+def resoconto():
+    """La parte QUESTA ESECUZIONE del RAPPORTO, letta come la legge una persona."""
+    import re
+    t = open(f'{r}/VIDEO/prova-RAPPORTO.txt', encoding='utf-8-sig').read(); q = re.search(r'\nQUESTA ESECUZIONE\n(.*?)\n\nSCENE\n', t, re.S)
+    if not q: return None
+    q = q[1]; m, s = map(int, re.search(r'Tempo totale: (\d+) min (\d+) s', q).groups())
+    return dict(rifatte=set(re.findall(r'^    (\S+): (?:3D|rimontata|solo)', q, re.M)), riusate=int(re.search(r'riutilizzate: (\d+)', q)[1]), calcolate=int(re.search(r'3D calcolate: (\d+)', q)[1]), secondi=m * 60 + s)
+
+
 def modifica(nome, f, tocca, mai=('.exr',), codice=0):
     """Dopo la modifica si rifanno solo i risultati di `tocca`, e mai i file di tipo `mai`; niente di prima sparisce."""
     prima = quando(); f(); finta.impronte(d); t0 = time.time(); c, t = vai(); ora = quando(); nuovi = {q for q in ora if prima.get(q) != ora[q] and os.sep + 'film' + os.sep not in q and 'tmp' not in os.path.basename(q)}; scene = {os.path.relpath(q, M().lavoro).split(os.sep)[0] for q in nuovi}; persi = [q for q in prima if q not in ora and os.sep + 'film' + os.sep not in q and 'tmp' not in os.path.basename(q)]
     prova(nome, c == codice and scene == set(tocca) and not [q for q in nuovi if q.endswith(mai)] and not persi, f'-> {sorted(scene)}, {len(nuovi)} file nuovi, {len(persi)} spariti, {time.time() - t0:.0f} s' + ('' if c == codice else f'\ncodice {c}\n' + t[-1200:]))
+    x = resoconto(); exr = sum(q.endswith('.exr') for q in nuovi); prova('  il resoconto dice il vero', x and x['rifatte'] == scene and x['calcolate'] == exr and x['riusate'] == len(M().scene) - len(scene) and x['secondi'] <= time.time() - t0, f"-> {exr} immagini 3D nuove, resoconto {x}")
 print('--- modifiche'); J = lambda i: f'{d}/scene/{i}/scena.json'; h0 = V.controlli(v, M())
 modifica('voce nuova: nessuna scena rifatta', lambda: finta.wav(d + '/audio/voce.wav', .3, 330), [], ('.exr', '.png')); prova('immagini del film identiche', V.controlli(v, M()) == h0); prova('il video di prima è conservato', len(glob.glob(glob.escape(r) + '/VIDEO/precedenti/prova-2*.mp4')) == 1)
 modifica('effetto sonoro aggiunto: nessuna scena rifatta', lambda: (finta.wav(d + '/audio/colpo.wav', .1, 800), cambia(d + '/film.json', audio=dict(F.leggi(d + '/film.json')['audio'], effetti=[dict(file='audio/colpo.wav', scena='030-gira', da=.05)]))), [], ('.exr', '.png'))

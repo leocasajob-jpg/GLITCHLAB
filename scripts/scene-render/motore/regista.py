@@ -2,7 +2,7 @@
 Modi: calcola (di norma), stato, recupera, libera. Non cancella mai un render: solo `libera`, dopo la conferma scritta dall'utente."""
 import argparse, json, os, shutil, statistics, subprocess, sys, time, traceback
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.dont_write_bytecode = True
-import film as F, gestione as Q, pacchi
+import film as F, gestione as Q, pacchi, sessione
 from film import comune
 p = argparse.ArgumentParser(); p.add_argument('--root', required=True); p.add_argument('--blender', required=True); p.add_argument('--preset', default=''); p.add_argument('--device', default='HIP'); p.add_argument('--ram', type=float, default=0); p.add_argument('--stall', type=int, default=600); p.add_argument('--only', default=''); p.add_argument('--procs', type=int, default=0); p.add_argument('--modo', default=os.environ.get('GL_MODO') or 'calcola'); a = comune.args(p)
 ROOT = os.path.abspath(a.root); CONF = [(1, 1), (0, 1), (0, 0)]; LOW = 0x4000 if os.name == 'nt' else 0
@@ -146,7 +146,10 @@ def main():
             if a.modo == 'stato': stato(M)
             elif a.modo == 'libera': Q.libera(M, out, input)
             elif a.modo == 'recupera': Q.recupera(M, [x for x in os.environ.get('GL_DA', '').split('|') if os.path.isdir(x)] or [os.path.dirname(ROOT)], out); stato(M)
-            else: bene = film(M, battito) and bene
+            else:
+                Z = sessione.Sessione(M); fatto = os.path.join(M.lavoro, 'film', 'stato.json'); era = sessione._data(fatto)
+                try: bene = film(M, battito) and bene
+                finally: Z.chiudi(out, rapporto=sessione._data(fatto) != era)  # il RAPPORTO riguarda il film appena unito, non un tentativo interrotto
         except (Ferma, F.Errore, KeyError, TypeError) as e: out(); out(f'  {os.path.basename(d)}: FERMO. {e if not isinstance(e, KeyError) else f"manca {e}"}'); bene = False
         except FermaTutto as e: out(); out(f'  FERMO: {e}'); return 2
     return (5 if a.modo != 'calcola' else 0) if bene else 2

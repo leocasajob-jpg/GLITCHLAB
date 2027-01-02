@@ -114,7 +114,7 @@ def sigilla(S, livello, dst, extra):
 
 
 def scena(S):
-    os.makedirs(S.lavoro, exist_ok=True); log = os.path.join(S.lavoro, 'ffmpeg.log')
+    t0 = time.time(); os.makedirs(S.lavoro, exist_ok=True); log = os.path.join(S.lavoro, 'ffmpeg.log')
     if not S.video():
         dst = S.dove('spezzone', '.mp4'); mini = {}; origine, resa = [], []; x = {}
         if S.tipo == '3d': V.codifica(dst, M, V.png(M), da_png(S, mini), log, filtro=V.RGB)
@@ -129,9 +129,9 @@ def scena(S):
         n, passi = V.tempi(dst); prova('Numero di fotogrammi', len(crc) == n == S.n, f'{len(crc)} su {S.n}'); prova('Ritmo regolare', len(passi) <= 1, f'{len(passi)} distanze diverse'); neri = [m for m, l in enumerate(L) if l < 4]; prova('Nessun fotogramma nero', not neri or S.d.get('neri_ammessi') or S.sigla, f'{len(neri)} sotto 4 su 255' + (' (ammessi)' if neri and (S.sigla or S.d.get('neri_ammessi')) else ''))
         if origine: colori('Colori identici all\'originale', origine, resa)
         if S.tipo == '3d' and len(crc) == S.n: controlla_3d(S, dst, mini)
-        sigilla(S, 'spezzone', dst, dict(fotogrammi=S.n, controlli=crc)); prove.clear()
+        sigilla(S, 'spezzone', dst, dict(fotogrammi=S.n, controlli=crc, secondi=round(time.time() - t0, 1))); prove.clear(); t0 = time.time()
     if 'sottotitoli' in S.fonti() and not S.video(True):
-        dst = S.dove('sottotitoli', '.mp4'); T = Scritte(S); origine = []; V.codifica(dst, M, V.MKV, V.mkv(M, segna((T.sopra(b, m) for m, b in enumerate(V.fotogrammi(S.video(), Y * 3 // 2))), origine)), log, crf=max(1, M.d.get('esportazione', {}).get('crf', 14) - 2)); resa = []; crc = [zlib.crc32(b) for b in segna(V.fotogrammi(dst, Y * 3 // 2), resa)]; colori('Colori identici all\'originale, con sottotitoli', origine, resa); i = V.info(dst); prova('Formato, con sottotitoli', V.adatto(i, M), f'{i["fps"]:g} fps'); prova('Numero di fotogrammi, con sottotitoli', len(crc) == S.n, f'{len(crc)} su {S.n}'); sigilla(S, 'sottotitoli', dst, dict(fotogrammi=S.n, controlli=crc))
+        dst = S.dove('sottotitoli', '.mp4'); T = Scritte(S); origine = []; V.codifica(dst, M, V.MKV, V.mkv(M, segna((T.sopra(b, m) for m, b in enumerate(V.fotogrammi(S.video(), Y * 3 // 2))), origine)), log, crf=max(1, M.d.get('esportazione', {}).get('crf', 14) - 2)); resa = []; crc = [zlib.crc32(b) for b in segna(V.fotogrammi(dst, Y * 3 // 2), resa)]; colori('Colori identici all\'originale, con sottotitoli', origine, resa); i = V.info(dst); prova('Formato, con sottotitoli', V.adatto(i, M), f'{i["fps"]:g} fps'); prova('Numero di fotogrammi, con sottotitoli', len(crc) == S.n, f'{len(crc)} su {S.n}'); sigilla(S, 'sottotitoli', dst, dict(fotogrammi=S.n, controlli=crc, secondi=round(time.time() - t0, 1)))
 
 
 def controlla_3d(S, video, mini):

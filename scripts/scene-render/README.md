@@ -11,6 +11,7 @@ com'è e continua a servire i pacchetti già consegnati. Da lì prende, senza mo
 | `motore/rendi_scena.py`, `componi_scena.py` | 3D sulla scheda video e fotogrammi finiti, insieme |
 | `motore/chiudi.py`, `spezzoni.py`, `audio.py` | spezzoni, sottotitoli, unione, traccia audio, controlli, rapporto; tutto a flusso |
 | `motore/gestione.py`, `pacchi.py` | stima, recupero dei render precedenti, pulizia su conferma; ZIP e revisioni |
+| `motore/sessione.py` | nel RAPPORTO, che cosa ha fatto quella esecuzione: tempo, scene rifatte e riutilizzate, immagini 3D, tempo risparmiato, spazio |
 | `prepara.py`, `costruisci.py` | nel cloud: ZIP di un film (o della sola revisione) e pacchetto per il PC |
 | `pacchetto/` | BAT, `LEGGIMI.txt`, `SCELTE.txt` |
 

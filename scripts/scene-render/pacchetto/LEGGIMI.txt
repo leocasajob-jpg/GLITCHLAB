@@ -5,6 +5,7 @@ COME SI USA
    Non estrarlo sopra GLITCHLAB Local Render: sono due programmi separati e quello di prima continua a funzionare.
 2. Apri la cartella estratta e fai doppio clic su AVVIA.
 3. Il film finito è nella cartella VIDEO, con sottotitoli, provino e rapporto.
+   Il rapporto dice anche quanto è durata l'esecuzione, che cosa è stato rifatto o riutilizzato e quanto spazio occupa il film.
 
 Se AVVIA non parte, apri PowerShell in questa cartella e incolla:
 powershell -ExecutionPolicy Bypass -File .\motore\avvia.ps1

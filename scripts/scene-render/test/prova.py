@@ -67,6 +67,14 @@ try:
 
     m = M(); t = Q.righe(m, Q.stima(m))[0]; prova('lo stato dice la revisione', f'revisione {m.d.get("revisione", 0)}' in t, t)
 
+    print('--- resoconto dell\'esecuzione'); import sessione, time; m = M(); s = next(x for x in m.scene if x.id == '010-apre'); reg = s.lavoro + '/registri'; os.makedirs(reg, exist_ok=True); tutte = s.immagini(); ieri = time.time() - 9000
+    def segna(L): open(reg + '/rendering.jsonl', 'a').write(''.join(json.dumps(dict(event='render', at=at, k=k, g=g, s=sec, campioni=s.campioni)) + '\n' for (k, g), at, sec in L))
+    segna([(i, ieri, 10) for i in tutte[:-3]]); Z = sessione.Sessione(m); D0 = Z.dati(); segna([(i, time.time() + 1, 7) for i in tutte[:2]]); D1 = Z.dati(); a0, a1 = (next(r for r in D['scene'] if r['id'] == s.id) for D in (D0, D1)); n = len(tutte)
+    prova('niente fatto: nessuna immagine calcolata', not D0['lavorato'] and a0['come'] == 'riutilizzata' and (a0['calcolate'], a0['riprese']) == (0, n)); prova('tempo risparmiato solo dalle misure vere', (a0['risparmio'], a0['senza_misura']) == (10 * (n - 3), 3), a0)
+    prova('le immagini di questa esecuzione non contano come risparmio', (a1['calcolate'], a1['secondi'], a1['riprese'], a1['risparmio']) == (2, 14, n - 2, 10 * (n - 5)) and D1['lavorato'], a1)
+    b0 = sessione.spazio(m); V = m.radice + '/VIDEO'; os.makedirs(V + '/precedenti', exist_ok=True); [open(f'{V}/{x}', 'wb').write(b'0' * 1000) for x in (m.nome + '.mp4', m.nome + '-con-sottotitoli.mp4', f'precedenti/{m.nome}-20270101-101010-2.mp4', m.nome + '-due.mp4')]; b1 = sessione.spazio(m); vero = sum(os.path.getsize(os.path.join(b, x)) for b, _, N in os.walk(m.lavoro) for x in N)
+    prova('spazio: lavoro intero, solo i video di questo film', sum(b1[k] for k in ('calcolo', 'finali', 'altro')) == vero and b1['video'] - b0['video'] == 3000, b1); [os.remove(f'{V}/{x}') for x in (m.nome + '.mp4', m.nome + '-con-sottotitoli.mp4', f'precedenti/{m.nome}-20270101-101010-2.mp4', m.nome + '-due.mp4')]; os.remove(reg + '/rendering.jsonl')
+
     print('--- sottotitoli'); g = d + '/sottotitoli'; os.makedirs(g); open(g + '/a.png', 'w').write('a'); open(g + '/b.png', 'w').write('b'); F.scrivi(g + '/indice.json', {'5': [['a.png', 10, 90]], '50': [['b.png', 10, 90]]}); cambia(d + '/film.json', sottotitoli=dict(grafica='sottotitoli')); x = {s.id: s.stato() for s in M().scene}
     prova('aggiunti: solo le scene che li hanno, senza 3D', {i for i, q in x.items() if q['stato'] != 'completata'} == {'010-apre', '030-gira'} and {q.get('lavoro') for q in x.values()} == {None, 'sottotitoli'}); completa(M()); solo('una didascalia cambiata: una scena, senza 3D', ['010-apre'], lambda: open(g + '/a.png', 'a').write('!'), 'sottotitoli'); solo('una didascalia spostata di scena', ['030-gira'], lambda: F.scrivi(g + '/indice.json', {'5': [['a.png', 10, 90]], '51': [['b.png', 10, 90]]}), 'sottotitoli')
 
