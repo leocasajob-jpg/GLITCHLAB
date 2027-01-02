@@ -194,9 +194,9 @@ def tutte(): return prove + [q for s in M.scene for q in s.sigillo()['prove']]
 
 
 def rapporto(X, fatti, t0):
-    R = [f'RAPPORTO GLITCHLAB, MOTORE A SCENE - {M.d.get("titolo", M.nome)}', f'Data: {time.strftime("%d/%m/%Y %H:%M")}   Durata: {F.durata(M.n, M.fps)}, {M.fps} fps, {W}x{H}', '', f'ESITO: {esito(tutte())}', '', 'SCENE']
+    R = [f'RAPPORTO GLITCHLAB, MOTORE A SCENE - {M.d.get("titolo", M.nome)}', f'Data: {time.strftime("%d/%m/%Y %H:%M")}   Durata: {F.durata(M.n, M.fps)}, {M.fps} fps, {W}x{H}   Revisione: {M.d.get("revisione", 0)}', '', f'ESITO: {esito(tutte())}', '', 'SCENE']
     for s in M.scene:
-        z = s.sigillo(); R.append(f'  {s.id}: {s.tipo}, {F.durata(s.n, M.fps)}, {z["esito"]}' + (f', {s.campioni} campioni, {s.fps} fps' if s.tipo == '3d' else ''))
+        z = s.sigillo(); R.append(f'  {s.id}: {s.tipo}, {F.durata(s.n, M.fps)}, {z["esito"]}' + (f', {s.campioni} campioni, {s.fps} fps' if s.tipo == '3d' else '') + f', montata il {z["quando"]}')
         if s.tipo == '3d':
             ev = comune.events(os.path.join(s.lavoro, 'registri', 'rendering.jsonl')); ora = set(s.immagini()); ren = {(e['k'], e['g']): e['s'] for e in ev if e['event'] == 'render' and e.get('campioni') == s.campioni and (e['k'], e['g']) in ora}; g = [e for e in ev if e['event'] == 'gpu']
             if g: R.append(f'    {g[-1]["name"]}, HIP RT {"attivo" if g[-1]["rt"] else "spento"}, pulizia dal rumore sulla scheda: {"sì" if g[-1]["gpu_denoise"] else "no"}')

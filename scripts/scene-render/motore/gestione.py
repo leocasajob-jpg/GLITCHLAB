@@ -55,7 +55,7 @@ def pronto(film):
 
 def righe(film, E):
     """Lo stesso testo per la finestra e per STATO.txt."""
-    segni = {'completata': '[FATTA]   ', 'parziale': '[IN CORSO]', 'mancante': '[MANCA]   ', 'da ricalcolare': '[DA RIFARE]'}; L = [f'{film.d.get("titolo", film.nome)}: {F.durata(film.n, film.fps)}, {film.fps} fps, {len(film.scene)} scene']
+    segni = {'completata': '[FATTA]   ', 'parziale': '[IN CORSO]', 'mancante': '[MANCA]   ', 'da ricalcolare': '[DA RIFARE]'}; L = [f'{film.d.get("titolo", film.nome)}: {F.durata(film.n, film.fps)}, {film.fps} fps, {len(film.scene)} scene, revisione {film.d.get("revisione", 0)}']
     for s, r in zip(film.scene, E['scene']):
         t = f'{segni[r["stato"]]:<12}{s.id}  {s.tipo}, {F.durata(s.n, film.fps)}' + (f', {s.campioni} campioni, {s.fps} fps' if s.tipo == '3d' else '')
         if r['stato'] != 'completata':
